@@ -24,6 +24,16 @@
       ]
     },
     {
+      "t": "embed",
+      "id": "action-stay",
+      "title": "Ät på Gallis, bo var du vill i Rovaniemi",
+      "text": "Glass Resort utvecklar Gallis till ett mål i sig, och vem som helst kan komma på middag. Jämför boenden i hela Rovaniemi.",
+      "items": [
+        "Boenden i Rovaniemi",
+        "Boenden i Levi"
+      ]
+    },
+    {
       "t": "h2",
       "text": "Gallis inleder sin fjärde säsong"
     },

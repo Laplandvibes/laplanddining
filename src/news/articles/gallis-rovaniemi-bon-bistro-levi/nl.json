@@ -24,6 +24,16 @@
       ]
     },
     {
+      "t": "embed",
+      "id": "action-stay",
+      "title": "Eten bij Gallis, overnachten waar u wilt in Rovaniemi",
+      "text": "Glass Resort ontwikkelt Gallis bewust tot een bestemming op zich, en iedereen kan er komen dineren. Vergelijk accommodaties in heel Rovaniemi.",
+      "items": [
+        "Overnachten in Rovaniemi",
+        "Overnachten in Levi"
+      ]
+    },
+    {
       "t": "h2",
       "text": "Gallis begint aan zijn vierde seizoen"
     },

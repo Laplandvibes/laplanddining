@@ -24,6 +24,16 @@
       ]
     },
     {
+      "t": "embed",
+      "id": "action-stay",
+      "title": "Syö Galliksessa, yövy missä vain Rovaniemellä",
+      "text": "Glass Resort kehittää Gallista omaksi kohteekseen, ja illalliselle voi tulla kuka tahansa. Vertaa majoituksia eri puolilta Rovaniemeä.",
+      "items": [
+        "Rovaniemen majoitukset",
+        "Levin majoitukset"
+      ]
+    },
+    {
       "t": "h2",
       "text": "Gallis aloittaa neljännen sesonkinsa"
     },

@@ -24,6 +24,16 @@
       ]
     },
     {
+      "t": "embed",
+      "id": "action-stay",
+      "title": "在Gallis用餐，住在罗瓦涅米哪里都行",
+      "text": "Glass Resort有意把Gallis打造成独立的目的地，任何人都可以来吃晚餐。可以比较罗瓦涅米各处的住宿。",
+      "items": [
+        "罗瓦涅米住宿",
+        "莱维住宿"
+      ]
+    },
+    {
       "t": "h2",
       "text": "Gallis进入第四个季节"
     },

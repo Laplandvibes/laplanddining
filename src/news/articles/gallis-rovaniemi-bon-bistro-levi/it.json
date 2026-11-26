@@ -24,6 +24,16 @@
       ]
     },
     {
+      "t": "embed",
+      "id": "action-stay",
+      "title": "Cenare da Gallis, dormire dove vuole a Rovaniemi",
+      "text": "Glass Resort sta facendo di Gallis una meta a sé, e chiunque può venire a cena. Confronti gli alloggi in tutta Rovaniemi.",
+      "items": [
+        "Alloggi a Rovaniemi",
+        "Alloggi a Levi"
+      ]
+    },
+    {
       "t": "h2",
       "text": "Gallis inizia la sua quarta stagione"
     },

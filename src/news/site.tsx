@@ -31,6 +31,7 @@ import type { NewsBlock, NewsMeta } from './types'
 import { renderFactsEmbed } from './factsEmbeds'
 import './news.css'
 import JsonLd from '../components/JsonLd'
+import { renderActionEmbed } from './actionEmbed'
 
 export const SITE = {
   name: 'LaplandDining',
@@ -102,6 +103,9 @@ export function useNewsHead(m: {
 
 /** Tietokortit ja pylväät (factsEmbeds.tsx, 12.11.2026). Muita jutun omia upotuksia tällä sivustolla ei ole. */
 export function renderEmbed(block: Extract<NewsBlock, { t: 'embed' }>, meta: NewsMeta): ReactNode {
+  // Toimintanappi (actionEmbed.tsx, 26.11.2026) ensin: type 'action'.
+  const action = renderActionEmbed(block, meta)
+  if (action) return action
   const facts = renderFactsEmbed(block, meta)
   if (facts) return facts
   return null

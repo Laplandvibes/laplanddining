@@ -24,6 +24,16 @@
       ]
     },
     {
+      "t": "embed",
+      "id": "action-stay",
+      "title": "Dine at Gallis, stay anywhere in Rovaniemi",
+      "text": "Glass Resort is developing Gallis as a destination of its own, and anyone can come for dinner. Compare places to stay across Rovaniemi.",
+      "items": [
+        "Stays in Rovaniemi",
+        "Stays in Levi"
+      ]
+    },
+    {
       "t": "h2",
       "text": "Gallis begins its fourth season"
     },

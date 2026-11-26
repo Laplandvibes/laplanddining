@@ -24,6 +24,16 @@
       ]
     },
     {
+      "t": "embed",
+      "id": "action-stay",
+      "title": "Jante no Gallis e fique onde quiser em Rovaniemi",
+      "text": "O Glass Resort está fazendo do Gallis um destino por si só, e qualquer pessoa pode ir jantar. Compare hospedagens em toda Rovaniemi.",
+      "items": [
+        "Hospedagem em Rovaniemi",
+        "Hospedagem em Levi"
+      ]
+    },
+    {
       "t": "h2",
       "text": "O Gallis começa a quarta temporada"
     },

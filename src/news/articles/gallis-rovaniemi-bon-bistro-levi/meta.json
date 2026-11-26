@@ -53,6 +53,12 @@
   "embeds": {
     "facts-lyhyesti": {
       "kind": "facts"
+    },
+    "action-stay": {
+      "type": "action",
+      "kind": "stay",
+      "href": "https://go.laplandvibes.com/go/hotels?sid=news_gallis_rovaniemi_stay&ss=Rovaniemi",
+      "secondaryHref": "https://go.laplandvibes.com/go/hotels?sid=news_bonbistro_levi_stay&ss=Levi"
     }
   }
 }
