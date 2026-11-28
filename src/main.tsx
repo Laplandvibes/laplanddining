@@ -3,6 +3,10 @@ import { createRoot } from 'react-dom/client'
 import './index.css'
 import i18n, { ensureLocaleLoaded, localeFromSegment, type Locale } from './i18n/config'
 import App from './App.tsx'
+import { adoptPrerenderedHead } from './shared/seo/adoptPrerenderedHead'
+
+// Esirenderöity head-tagi väistyy, kun sivu kirjoittaa saman tagin samalla arvolla (ks. tiedoston otsake).
+adoptPrerenderedHead()
 
 // Determine the active locale from the URL before mounting React. We then
 // await its translation chunk so the first paint is in the correct language
