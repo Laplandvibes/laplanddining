@@ -1,4 +1,4 @@
-import { useState, useEffect, useRef } from 'react';
+import { useState, useEffect, useRef, useCallback } from 'react';
 import type { ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import { AlertCircle, Briefcase, Newspaper, X } from 'lucide-react';
@@ -51,6 +51,192 @@ const PINK_FILL_HOVER = '#BE185D';
 const CONTACT_ENDPOINT = 'https://oogioaxmfnqcbvjbcodh.supabase.co/functions/v1/send-contact-email';
 const CONTACT_ANON_KEY =
   'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im9vZ2lvYXhtZm5xY2J2amJjb2RoIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzQ4NjMyNDIsImV4cCI6MjA5MDQzOTI0Mn0.eTfgsux0zV3_gPyFRUcE8M_-DuDpU2xE9gehQM9pz54';
+
+// ─── Cloudflare Turnstile: ihmistarkistus yhteydenottolomakkeisiin ─────────
+// Tekstisäännöt (send-contact-email/roskaposti.ts) eivät pysäytä roskapostittajaa, joka kirjoittaa jokaisen
+// viestin eri sanoin. Turnstile erottaa koneen ihmisestä eikä katso tekstiä. Palvelimen puoli:
+// laplandvibes/supabase/functions/send-contact-email/turnstile.ts (sama ryhmäjako, salaiset avaimet siellä).
+//  - Skripti ladataan vasta kun lukija koskee lomakkeeseen (ensimmäinen kenttä tai lähetys), ei sivun latauksessa.
+//  - Ilmaisversiossa 10 verkkotunnusta per tarkistus, joten tarkistuksia on kolme. Uusi sivusto: verkkotunnus
+//    ryhmään, jossa on tilaa, JA saman tarkistuksen hostname-listaan Cloudflaren paneelissa. Portti
+//    `gate:turnstile` kaataa sivuston, jonka verkkotunnus puuttuu täältä.
+//  - Ei hiljaista epäonnistumista: jos tarkistus ei lataudu tai ei mene läpi, lomake kertoo sen ja näyttää
+//    sähköpostiosoitteen (TurnstileFallback). Muuten mainosten estoa käyttävän asiakkaan viesti katoaisi.
+export type TurnstileGroup = 'a' | 'b' | 'c';
+export type TurnstileAction = 'contact' | 'partner' | 'tour';
+const TURNSTILE_SITES: Record<TurnstileGroup, { sitekey: string; hosts: string[] }> = {
+  a: {
+    sitekey: '0x4AAAAAAGbDxqFLDIAIIppA',
+    hosts: ['laplandvibes.com', 'lapland.blog', 'laplandactivities.fi', 'laplandbars.com', 'laplandcarrental.com',
+      'laplandchristmas.com', 'laplanddeals.com', 'laplanddining.com', 'laplandfood.com', 'laplandgifts.com'],
+  },
+  b: {
+    sitekey: '0x4AAAAAAGbDxximia_S_2fF',
+    hosts: ['laplandhoteldeals.com', 'laplandhuskysafaris.com', 'laplandkids.com', 'laplandluxuryvillas.com',
+      'laplandnature.com', 'laplandnightlife.com', 'laplandskiresorts.com', 'laplandsnowmobile.com',
+      'laplandstays.com', 'laplandstore.fi'],
+  },
+  c: {
+    sitekey: '0x4AAAAAAGbDyMqTaiYT85VV',
+    hosts: ['laplandtours.online', 'laplandtransport.com', 'laplandvisit.com', 'laplandweddings.fi',
+      'laplandwellness.com', 'laplandwork.com', 'stayinlapland.com', 'laplandflights.fi'],
+  },
+};
+/** Cloudflaren julkinen testiavain (näkymätön, menee aina läpi): vain paikalliselle kehityspalvelimelle.
+ *  Palvelin hylkää sen tokenin, joten se ei ohita tarkistusta tuotannossa. */
+const TURNSTILE_TEST_SITEKEY = '1x00000000000000000000BB';
+const TURNSTILE_SCRIPT = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=__lvTurnstileReady';
+export const CONTACT_FALLBACK_EMAIL = 'info@laplandvibes.com';
+
+function turnstileTarget(hostname: string): { group: TurnstileGroup; sitekey: string } | null {
+  const h = hostname.toLowerCase();
+  if (h === 'localhost' || h === '127.0.0.1' || h === '[::1]') return { group: 'a', sitekey: TURNSTILE_TEST_SITEKEY };
+  for (const g of Object.keys(TURNSTILE_SITES) as TurnstileGroup[]) {
+    if (TURNSTILE_SITES[g].hosts.some((d) => h === d || h.endsWith('.' + d))) return { group: g, sitekey: TURNSTILE_SITES[g].sitekey };
+  }
+  return null; // esikatselu (pages.dev) tai uusi sivusto, jota ei ole lisätty: lomake ohjaa sähköpostiin
+}
+
+interface TurnstileApi {
+  render: (el: HTMLElement, opts: Record<string, unknown>) => string | undefined;
+  reset: (id?: string) => void;
+  remove: (id?: string) => void;
+}
+let turnstileLoading: Promise<TurnstileApi> | null = null;
+/** Lataa api.js kerran. Hylkää heti, jos mainosten esto pysäyttää skriptin, tai 12 s jälkeen. */
+function loadTurnstile(): Promise<TurnstileApi> {
+  const w = window as unknown as { turnstile?: TurnstileApi; __lvTurnstileReady?: () => void };
+  if (w.turnstile) return Promise.resolve(w.turnstile);
+  if (turnstileLoading) return turnstileLoading;
+  turnstileLoading = new Promise<TurnstileApi>((resolve, reject) => {
+    const s = document.createElement('script');
+    const fail = () => { window.clearTimeout(timer); turnstileLoading = null; s.remove(); reject(new Error('turnstile')); };
+    const timer = window.setTimeout(fail, 12000);
+    w.__lvTurnstileReady = () => { window.clearTimeout(timer); if (w.turnstile) resolve(w.turnstile); else fail(); };
+    s.src = TURNSTILE_SCRIPT;
+    s.async = true;
+    s.onerror = fail;
+    document.head.appendChild(s);
+  });
+  return turnstileLoading;
+}
+
+/**
+ * Turnstile-tarkistus lomakkeelle. `start()` lomakkeen ensimmäiseen fokukseen, `getToken()` lähetykseen
+ * (odottaa enintään 10 s), `spend()` jokaisen lähetysyrityksen jälkeen (token kelpaa kerran). `failed` = tarkistus
+ * ei latautunut tai ei mennyt läpi: näytä TurnstileFallback. Lomakkeen juureen `<div ref={ref} />`: näkymätön
+ * tarkistus ei piirrä siihen mitään, ja jos Cloudflare joskus pyytää ihmiseltä klikkauksen, ruutu näkyy siinä.
+ * Käyttäjät: SharedFooterin ContactModal (`contact`), hubin /partners (`partner`), laplandtoursin räätälilomake (`tour`).
+ */
+export function useTurnstile(action: TurnstileAction) {
+  const ref = useRef<HTMLDivElement | null>(null);
+  const widget = useRef<string | null>(null);
+  const token = useRef<string | null>(null);
+  const waiting = useRef<Array<(t: string | null) => void>>([]);
+  const started = useRef(false);
+  const [failed, setFailed] = useState(false);
+
+  const settle = useCallback((t: string | null) => {
+    token.current = t;
+    const w = waiting.current;
+    waiting.current = [];
+    w.forEach((f) => f(t));
+  }, []);
+  const fail = useCallback(() => { setFailed(true); settle(null); }, [settle]);
+
+  const start = useCallback(() => {
+    if (started.current || typeof window === 'undefined') return;
+    started.current = true;
+    const target = turnstileTarget(window.location.hostname);
+    if (!target) { fail(); return; }
+    loadTurnstile().then((ts) => {
+      if (!ref.current) { started.current = false; return; }
+      widget.current = ts.render(ref.current, {
+        sitekey: target.sitekey,
+        action,
+        appearance: 'interaction-only',
+        size: 'flexible',
+        'refresh-expired': 'auto',
+        'response-field': false,
+        callback: (t: string) => settle(t),
+        'error-callback': () => { fail(); return true; },
+        'expired-callback': () => { token.current = null; },
+        'timeout-callback': () => { token.current = null; },
+      }) ?? null;
+    }).catch(() => { started.current = false; fail(); });
+  }, [action, fail, settle]);
+
+  const getToken = useCallback((ms = 10000) => new Promise<{ token: string; group: TurnstileGroup } | null>((resolve) => {
+    const target = typeof window === 'undefined' ? null : turnstileTarget(window.location.hostname);
+    if (!target) { fail(); resolve(null); return; }
+    // Ilmoitus poistuu vasta onnistuneessa yrityksessä, ei kesken lukemisen kun uusi token saapuu taustalla.
+    const done = (t: string | null) => { if (t) setFailed(false); resolve(t ? { token: t, group: target.group } : null); };
+    if (token.current) { done(token.current); return; }
+    const timer = window.setTimeout(() => {
+      waiting.current = waiting.current.filter((f) => f !== waiter);
+      setFailed(true);
+      done(null);
+    }, ms);
+    const waiter = (t: string | null) => { window.clearTimeout(timer); done(t); };
+    waiting.current.push(waiter);
+    start();
+  }), [fail, start]);
+
+  const spend = useCallback(() => {
+    token.current = null;
+    const ts = (window as unknown as { turnstile?: TurnstileApi }).turnstile;
+    try { if (ts && widget.current) ts.reset(widget.current); } catch { /* ignore */ }
+  }, []);
+
+  useEffect(() => () => {
+    const ts = (window as unknown as { turnstile?: TurnstileApi }).turnstile;
+    try { if (ts && widget.current) ts.remove(widget.current); } catch { /* ignore */ }
+  }, []);
+
+  return { ref, start, getToken, spend, failed, setFailed };
+}
+
+/** Teksti, kun tarkistus ei mennyt läpi. Sähköpostilinkki täyttää aiheen ja viestin valmiiksi, jottei kirjoitettu teksti katoa. */
+export const TURNSTILE_FALLBACK_COPY: Record<string, string> = {
+  en: "We couldn't confirm that this message comes from a person. An ad blocker or strict privacy settings can block this check. You can email us instead:",
+  fi: 'Emme pystyneet varmistamaan, että viestin lähettää ihminen. Mainostenestäjä tai tiukat tietosuoja-asetukset voivat estää tarkistuksen. Voit lähettää viestisi myös sähköpostilla:',
+  de: 'Wir konnten nicht bestätigen, dass die Nachricht von einem Menschen stammt. Ein Werbeblocker oder strenge Datenschutzeinstellungen können diese Prüfung verhindern. Sie können uns auch per E-Mail schreiben:',
+  ja: '送信者が人であることを確認できませんでした。広告ブロッカーや厳しいプライバシー設定によって確認が妨げられることがあります。メールでもお問い合わせいただけます：',
+  es: 'No hemos podido confirmar que el mensaje lo envíe una persona. Un bloqueador de anuncios o una configuración de privacidad estricta pueden impedir esta comprobación. También puede escribirnos por correo electrónico:',
+  'pt-BR': 'Não conseguimos confirmar que a mensagem foi enviada por uma pessoa. Um bloqueador de anúncios ou configurações de privacidade rígidas podem impedir essa verificação. Você também pode nos escrever por e-mail:',
+  'zh-CN': '我们无法确认这条留言是否由真人发送。广告拦截插件或严格的隐私设置可能会阻止验证。您也可以发邮件给我们：',
+  ko: '메시지를 사람이 보냈는지 확인하지 못했습니다. 광고 차단기나 엄격한 개인정보 보호 설정 때문에 확인이 차단될 수 있습니다. 이메일로도 문의하실 수 있습니다:',
+  fr: 'Nous n’avons pas pu vérifier que ce message provient bien d’une personne. Un bloqueur de publicités ou des réglages de confidentialité stricts peuvent empêcher cette vérification. Vous pouvez aussi nous écrire par e-mail :',
+  it: 'Non siamo riusciti a verificare che il messaggio provenga da una persona. Un ad blocker o impostazioni di privacy restrittive possono impedire questo controllo. Può scriverci anche via e-mail:',
+  nl: 'We konden niet bevestigen dat het bericht van een persoon afkomstig is. Een adblocker of strenge privacy-instellingen kunnen deze controle blokkeren. U kunt ons ook mailen:',
+  sv: 'Vi kunde inte bekräfta att meddelandet kommer från en människa. En annonsblockerare eller strikta integritetsinställningar kan stoppa kontrollen. Du kan också mejla oss:',
+};
+
+/** Lomakkeen ilmoitus tarkistuksen epäonnistumisesta. `tone`: vaalea lomake (alatunnisteen modaali) tai tumma
+ *  (hubin /partners). Linkin klikkaus mitataan `{form}_mailto`-tapahtumana (Umami-attribuutti, ei JS:ää). */
+export function TurnstileFallback({ lang, form, subject, body, tone = 'light' }: {
+  lang: string; form: string; subject?: string; body?: string; tone?: 'light' | 'dark';
+}) {
+  const text = TURNSTILE_FALLBACK_COPY[lang] ?? TURNSTILE_FALLBACK_COPY.en;
+  const q = [subject ? `subject=${encodeURIComponent(subject)}` : '', body ? `body=${encodeURIComponent(body.slice(0, 1500))}` : '']
+    .filter(Boolean).join('&');
+  const dark = tone === 'dark';
+  return (
+    <div role="alert" style={{
+      margin: '0 0 12px', padding: '12px 14px', borderRadius: 8, fontSize: 14, lineHeight: 1.55,
+      background: dark ? 'rgba(255,255,255,0.06)' : '#EEF2F7',
+      borderLeft: `3px solid ${dark ? 'rgba(255,255,255,0.4)' : BLUE}`,
+      color: dark ? '#F9FAFB' : '#1f2937',
+    }}>
+      {text}{' '}
+      <a
+        href={`mailto:${CONTACT_FALLBACK_EMAIL}${q ? `?${q}` : ''}`}
+        data-umami-event={`${form}_mailto`}
+        style={{ color: dark ? '#BAE6FD' : BLUE, fontWeight: 700, textDecoration: 'underline', textUnderlineOffset: 2, overflowWrap: 'anywhere' }}
+      >{CONTACT_FALLBACK_EMAIL}</a>
+    </div>
+  );
+}
 
 type ContactKind = 'error' | 'partner' | 'press' | 'general';
 interface ContactFormCopy {
@@ -867,11 +1053,14 @@ function ContactModal({ kind, title, c, lang, onClose }: { kind: ContactKind; ti
   const [website, setWebsite] = useState(''); // honeypot, humans leave blank
   const [status, setStatus] = useState<'idle' | 'sending' | 'success' | 'error'>('idle');
   const [err, setErr] = useState('');
+  // Turnstile: skripti latautuu ensimmäisestä kenttäfokuksesta (trackStart), ei modaalin avauksesta.
+  const verify = useTurnstile('contact');
   // [LV-FUNNEL] view = modaali auki (mount), start = 1. kenttäfokus.
   const funnelData = { kind };
   const startTracked = useRef(false);
   useEffect(() => { track('contact_view', { kind }); }, [kind]);
   const trackStart = () => {
+    verify.start();
     if (startTracked.current) return;
     startTracked.current = true;
     track('contact_start', funnelData);
@@ -899,6 +1088,13 @@ function ContactModal({ kind, title, c, lang, onClose }: { kind: ContactKind; ti
       return;
     }
     setStatus('sending'); setErr('');
+    // Turnstile ennen submit-tapahtumaa: ilman tokenia pyyntö ei lähde, joten se on blocked, ei submit.
+    const ts = await verify.getToken();
+    if (!ts) {
+      setStatus('idle');
+      track('contact_blocked', { ...funnelData, reason: 'verify' });
+      return;
+    }
     track('contact_submit', funnelData);
     const host = typeof window !== 'undefined' ? window.location.hostname : '';
     try {
@@ -915,12 +1111,21 @@ function ContactModal({ kind, title, c, lang, onClose }: { kind: ContactKind; ti
           // palaa entiseen FI+EN-muotoon, joten kentan puuttuminen ei riko.
           lang,
           website, // honeypot
+          turnstileToken: ts.token,
+          turnstileGroup: ts.group,
         }),
       });
+      verify.spend();
+      if (res.status === 403 && (await res.json().catch(() => null))?.code === 'TURNSTILE') {
+        verify.setFailed(true); setStatus('idle');
+        track('contact_error', { ...funnelData, reason: 'verify' });
+        return;
+      }
       if (!res.ok) throw new Error(String(res.status));
       setStatus('success');
       track('contact_success', funnelData);
     } catch {
+      verify.spend();
       setErr(c.errorMsg); setStatus('error');
       track('contact_error', funnelData);
     }
@@ -977,6 +1182,8 @@ function ContactModal({ kind, title, c, lang, onClose }: { kind: ContactKind; ti
                 name="website" tabIndex={-1} autoComplete="off" aria-hidden="true"
                 style={{ position: 'absolute', left: '-9999px', width: 1, height: 1, opacity: 0 }}
               />
+              <div ref={verify.ref} />
+              {verify.failed && <TurnstileFallback lang={lang} form="contact" subject={subject.trim()} body={message.trim()} />}
               {status === 'error' && <p style={{ color: '#dc2626', fontSize: 13, marginBottom: 12 }}>{err}</p>}
               <button
                 type="submit" disabled={status === 'sending'}
@@ -998,31 +1205,35 @@ function ContactModal({ kind, title, c, lang, onClose }: { kind: ContactKind; ti
  * piirretään vain ilmoitusjakson ajan (päättyy Suomen aikaa) ja poistuu sen jälkeen itsestään.
  * Uusi päivitys: vaihda date, until ja teksti, älä lisää toista riviä.
  */
-const POLICY_NOTICE = { date: '2026-10-08T12:00:00Z', until: Date.parse('2026-10-23T00:00:00+03:00') };
+const POLICY_NOTICE = { date: '2026-12-01T12:00:00Z', until: Date.parse('2026-12-16T00:00:00+02:00') };
 const POLICY_NOTICE_LOCALE: Record<string, string> = {
   en: 'en-GB', fi: 'fi-FI', de: 'de-DE', ja: 'ja-JP', es: 'es-ES', 'pt-BR': 'pt-BR', 'zh-CN': 'zh-CN',
   ko: 'ko-KR', fr: 'fr-FR', it: 'it-IT', nl: 'nl-NL', sv: 'sv-SE',
 };
 const POLICY_NOTICE_TEXT: Record<string, string> = {
-  en: 'Updated {{date}}: our partners’ scripts now load only after you accept cookies, and you can change your choice on the cookie policy page.',
-  fi: 'Päivitetty {{date}}: kumppaniemme skriptit latautuvat nyt vasta, kun hyväksyt evästeet, ja voit muuttaa valintaasi evästekäytännön sivulla.',
-  de: 'Aktualisiert am {{date}}: Die Skripte unserer Partner werden jetzt erst geladen, wenn Sie Cookies akzeptieren, und Sie können Ihre Wahl auf der Seite der Cookie-Richtlinie ändern.',
-  ja: '{{date}}更新：パートナーのスクリプトは、クッキーに同意した後にのみ読み込まれるようになりました。選択はクッキーポリシーのページで変更できます。',
-  es: 'Actualizado el {{date}}: los scripts de nuestros socios ahora solo se cargan cuando acepta las cookies, y puede cambiar su elección en la página de la política de cookies.',
-  'pt-BR': 'Atualizado em {{date}}: os scripts dos nossos parceiros agora só carregam depois que você aceita os cookies, e você pode mudar sua escolha na página da política de cookies.',
-  'zh-CN': '{{date}}更新：合作伙伴的脚本现在只会在您接受 Cookie 后加载，您可以在 Cookie 政策页面更改选择。',
-  ko: '{{date}} 업데이트: 파트너 스크립트는 이제 쿠키에 동의하신 후에만 로드되며, 쿠키 정책 페이지에서 선택을 변경하실 수 있습니다.',
-  fr: 'Mis à jour le {{date}} : les scripts de nos partenaires ne se chargent désormais qu’après votre acceptation des cookies, et vous pouvez modifier votre choix sur la page de la politique des cookies.',
-  it: 'Aggiornato il {{date}}: gli script dei nostri partner ora si caricano solo dopo che ha accettato i cookie, e può modificare la Sua scelta nella pagina dell’informativa sui cookie.',
-  nl: 'Bijgewerkt op {{date}}: de scripts van onze partners laden nu pas nadat u cookies accepteert, en u kunt uw keuze wijzigen op de pagina van het cookiebeleid.',
-  sv: 'Uppdaterad {{date}}: våra partners skript laddas nu först när du godkänner cookies, och du kan ändra ditt val på sidan om cookiepolicyn.',
+  en: 'Updated {{date}}: our contact forms now use Cloudflare Turnstile to check that messages come from a person.',
+  fi: 'Päivitetty {{date}}: yhteydenottolomakkeemme tarkistavat nyt Cloudflare Turnstilella, että viestin lähettää ihminen.',
+  de: 'Aktualisiert am {{date}}: Unsere Kontaktformulare prüfen jetzt mit Cloudflare Turnstile, ob eine Nachricht von einem Menschen stammt.',
+  ja: '{{date}}更新：お問い合わせフォームで、送信者が人であることを Cloudflare Turnstile で確認するようになりました。',
+  es: 'Actualizado el {{date}}: nuestros formularios de contacto usan ahora Cloudflare Turnstile para comprobar que cada mensaje lo envía una persona.',
+  'pt-BR': 'Atualizado em {{date}}: nossos formulários de contato agora verificam com o Cloudflare Turnstile se a mensagem é enviada por uma pessoa.',
+  'zh-CN': '{{date}}更新：我们的联系表单现在会通过 Cloudflare Turnstile 确认留言由真人发送。',
+  ko: '{{date}} 업데이트: 이제 문의 양식에서 Cloudflare Turnstile로 메시지를 사람이 보내는지 확인합니다.',
+  fr: 'Mis à jour le {{date}} : nos formulaires de contact vérifient désormais, grâce à Cloudflare Turnstile, que les messages proviennent bien d’une personne.',
+  it: 'Aggiornato il {{date}}: i nostri moduli di contatto ora verificano con Cloudflare Turnstile che il messaggio provenga da una persona.',
+  nl: 'Bijgewerkt op {{date}}: onze contactformulieren controleren nu met Cloudflare Turnstile of een bericht door een persoon wordt verstuurd.',
+  sv: 'Uppdaterad {{date}}: våra kontaktformulär kontrollerar nu med Cloudflare Turnstile att meddelandet skickas av en människa.',
 };
+/** Kuun ensimmäinen päivä järjestysluvuksi, kuten kielen oikeinkirjoitus vaatii (Intl.DateTimeFormat ei tee sitä). */
+const POLICY_NOTICE_FIRST: Record<string, string> = { fr: '1er', it: '1º', 'pt-BR': '1º' };
 function policyNoticeText(lang: string): string | null {
   if (Date.now() >= POLICY_NOTICE.until) return null;
   const tmpl = POLICY_NOTICE_TEXT[lang] ?? POLICY_NOTICE_TEXT.en;
   let date = POLICY_NOTICE.date.slice(0, 10);
   try {
     date = new Intl.DateTimeFormat(POLICY_NOTICE_LOCALE[lang] ?? 'en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Europe/Helsinki' }).format(new Date(POLICY_NOTICE.date));
+    const first = POLICY_NOTICE_FIRST[lang];
+    if (first) date = date.replace(/^1(?=\s)/, first);
   } catch { /* Intl puuttuu: ISO-päivä */ }
   return tmpl.replace('{{date}}', date);
 }
