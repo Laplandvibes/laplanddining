@@ -64,6 +64,11 @@ const COPY: Record<Lang, {
   s1Body: (siteName: string) => React.ReactNode;
   s2Title: string;
   s2Body: string;
+  /** Yhteydenottolomakkeet + Cloudflare Turnstile (1.12.2026). Linkki = Cloudflaren Turnstile Privacy Addendum, jonka viittausta
+   *  näkymätön tarkistus edellyttää tietosuojaselosteessa. */
+  s2Contact: (turnstileLink: React.ReactNode) => React.ReactNode;
+  s2aContact: { strong: string; body: string };
+  s7Turnstile: string;
   s2aTitle: string;
   s2aIntro: string;
   s2aItems: { strong: string; body: string }[];
@@ -104,11 +109,14 @@ const COPY: Record<Lang, {
 }> = {
   en: {
     h1: 'Privacy Policy',
-    lastUpdated: 'Last updated: October 2026',
+    lastUpdated: 'Last updated: December 2026',
     s1Title: '1. Controller',
     s1Body: () => <>LaPeso Oy (business ID 3309136-7), Finland. Email: <a href="mailto:info@laplandvibes.com" className="text-vibe-pink">info@laplandvibes.com</a></>,
     s2Title: '2. Data We Collect',
     s2Body: 'We collect pseudonymous analytics data via Google Analytics 4 and cookieless visitor statistics via Umami. If you subscribe to our newsletter, we store your email address securely. We do not collect any other personally identifiable information unless you contact us directly.',
+    s2Contact: (link) => <>When you send a message through a contact form on our sites, we receive your name, email address and message by email. To keep automated spam out, the forms use Cloudflare Turnstile. It loads only when you start filling in a form and checks in the background that the message comes from a person. For this check, Cloudflare processes your IP address, the address of the site and technical information about your browser and device. Cloudflare also uses this information to improve its bot detection, as described in its {link}.</>,
+    s2aContact: { strong: 'Legitimate interest (Art. 6(1)(f))', body: 'for using Cloudflare Turnstile to check that messages sent through our contact forms come from a person. Our interest is keeping automated spam out so that real messages reach us; the check runs only when you use a form.' },
+    s7Turnstile: 'Cloudflare Turnstile: spam protection for our contact forms, only when you start filling in a form',
     s2aTitle: '2a. Legal Basis for Processing (GDPR Art. 6)',
     s2aIntro: 'We rely on the following legal bases for each processing activity:',
     s2aItems: [
@@ -181,11 +189,14 @@ const COPY: Record<Lang, {
   },
   fi: {
     h1: 'Tietosuojaseloste',
-    lastUpdated: 'Viimeksi päivitetty: lokakuu 2026',
+    lastUpdated: 'Viimeksi päivitetty: joulukuu 2026',
     s1Title: '1. Rekisterinpitäjä',
     s1Body: () => <>LaPeso Oy (Y-tunnus 3309136-7), Suomi. Sähköposti: <a href="mailto:info@laplandvibes.com" className="text-vibe-pink">info@laplandvibes.com</a></>,
     s2Title: '2. Mitä tietoja keräämme',
     s2Body: 'Keräämme pseudonyymejä kävijäanalytiikkatietoja Google Analytics 4:n kautta ja evästeettömiä kävijätilastoja Umamin kautta. Jos tilaat uutiskirjeemme, tallennamme sähköpostiosoitteesi turvallisesti. Emme kerää muuta tunnistettavaa henkilötietoa, ellet ota meihin yhteyttä suoraan.',
+    s2Contact: (link) => <>Kun lähetät viestin sivustojemme yhteydenottolomakkeella, saamme nimesi, sähköpostiosoitteesi ja viestisi sähköpostiimme. Automaattisen roskapostin torjumiseksi lomakkeissa on käytössä Cloudflare Turnstile. Se latautuu vasta, kun alat täyttää lomaketta, ja tarkistaa taustalla, että viestin lähettää ihminen. Tarkistusta varten Cloudflare käsittelee IP-osoitettasi ja sivuston osoitetta sekä selaintasi ja laitettasi koskevia teknisiä tietoja. Cloudflare käyttää tietoja myös automaattisten ohjelmien tunnistuksen kehittämiseen, kuten Cloudflaren {link} -asiakirjassa kerrotaan.</>,
+    s2aContact: { strong: 'Oikeutettu etu (6 art. 1 kohta f)', body: 'sen tarkistamiseen Cloudflare Turnstilella, että yhteydenottolomakkeidemme viestit lähettää ihminen. Oikeutettu etumme on pitää automaattinen roskaposti poissa, jotta aidot viestit tavoittavat meidät. Tarkistus tehdään vain, kun käytät lomaketta.' },
+    s7Turnstile: 'Cloudflare Turnstile: yhteydenottolomakkeiden roskapostisuoja, vasta kun alat täyttää lomaketta',
     s2aTitle: '2a. Käsittelyn oikeusperuste (GDPR 6 artikla)',
     s2aIntro: 'Käsittelemme henkilötietoja seuraavilla oikeusperusteilla:',
     s2aItems: [
@@ -258,11 +269,14 @@ const COPY: Record<Lang, {
   },
   de: {
     h1: 'Datenschutzerklärung',
-    lastUpdated: 'Zuletzt aktualisiert: Oktober 2026',
+    lastUpdated: 'Zuletzt aktualisiert: Dezember 2026',
     s1Title: '1. Verantwortlicher',
     s1Body: () => <>LaPeso Oy (Handelsregisternummer 3309136-7), Finnland. E-Mail: <a href="mailto:info@laplandvibes.com" className="text-vibe-pink">info@laplandvibes.com</a></>,
     s2Title: '2. Welche Daten wir erheben',
     s2Body: 'Wir erheben pseudonyme Analysedaten über Google Analytics 4 und cookielose Besucherstatistiken über Umami. Wenn Sie unseren Newsletter abonnieren, speichern wir Ihre E-Mail-Adresse sicher. Weitere personenbezogene Daten erheben wir nicht, sofern Sie uns nicht direkt kontaktieren.',
+    s2Contact: (link) => <>Wenn Sie uns über ein Kontaktformular auf unseren Websites schreiben, erhalten wir Ihren Namen, Ihre E-Mail-Adresse und Ihre Nachricht per E-Mail. Zum Schutz vor automatisiertem Spam verwenden die Formulare Cloudflare Turnstile. Turnstile wird erst geladen, wenn Sie beginnen, ein Formular auszufüllen, und prüft im Hintergrund, ob die Nachricht von einem Menschen stammt. Für diese Prüfung verarbeitet Cloudflare Ihre IP-Adresse, die Adresse der Website sowie technische Angaben zu Ihrem Browser und Gerät. Cloudflare nutzt diese Angaben auch, um seine Bot-Erkennung zu verbessern; Näheres steht im {link} von Cloudflare.</>,
+    s2aContact: { strong: 'Berechtigtes Interesse (Art. 6 Abs. 1 lit. f)', body: 'für die Prüfung mit Cloudflare Turnstile, ob über unsere Kontaktformulare gesendete Nachrichten von einem Menschen stammen. Unser Interesse ist, automatisierten Spam fernzuhalten, damit uns echte Nachrichten erreichen; die Prüfung läuft nur, wenn Sie ein Formular nutzen.' },
+    s7Turnstile: 'Cloudflare Turnstile: Spamschutz für unsere Kontaktformulare, erst wenn Sie beginnen, ein Formular auszufüllen',
     s2aTitle: '2a. Rechtsgrundlage der Verarbeitung (Art. 6 DSGVO)',
     s2aIntro: 'Wir stützen uns auf folgende Rechtsgrundlagen:',
     s2aItems: [
@@ -335,11 +349,14 @@ const COPY: Record<Lang, {
   },
   ja: {
     h1: 'プライバシーポリシー',
-    lastUpdated: '最終更新：2026年10月',
+    lastUpdated: '最終更新：2026年12月',
     s1Title: '1. 管理者',
     s1Body: () => <>LaPeso Oy（ID 3309136-7）、フィンランド。メール：<a href="mailto:info@laplandvibes.com" className="text-vibe-pink">info@laplandvibes.com</a></>,
     s2Title: '2. 収集するデータ',
     s2Body: 'Google Analytics 4 を通じて仮名化されたアクセス解析データを、Umami を通じてクッキーを使用しない訪問者統計を収集しています。ニュースレターにご登録いただいた場合は、メールアドレスを安全に保管します。それ以外の個人を識別できる情報は、お客様から直接ご連絡をいただかない限り収集しません。',
+    s2Contact: (link) => <>当サイトのお問い合わせフォームからメッセージを送信されると、お名前、メールアドレス、メッセージがメールで当方に届きます。自動送信によるスパムを防ぐため、フォームでは Cloudflare Turnstile を使用しています。Turnstile はフォームへの入力を始めたときにのみ読み込まれ、送信者が人であることをバックグラウンドで確認します。この確認のため、Cloudflare は IP アドレス、サイトのアドレス、ブラウザと端末に関する技術情報を処理します。Cloudflare はこれらの情報をボット検知の改善にも利用しており、その内容は Cloudflare の {link} に記載されています。</>,
+    s2aContact: { strong: '正当な利益（第6条第1項(f)）', body: 'Cloudflare Turnstile によるお問い合わせフォームの送信者確認について。当方の利益は、自動送信のスパムを防ぎ、実際のメッセージが当方に届くようにすることです。確認はフォームをご利用になるときにのみ行われます。' },
+    s7Turnstile: 'Cloudflare Turnstile：お問い合わせフォームのスパム対策（フォームへの入力を始めたときのみ）',
     s2aTitle: '2a. 処理の法的根拠（GDPR 第6条）',
     s2aIntro: '各処理活動について、以下の法的根拠に基づいて処理しています：',
     s2aItems: [
@@ -412,11 +429,14 @@ const COPY: Record<Lang, {
   },
   es: {
     h1: 'Política de Privacidad',
-    lastUpdated: 'Última actualización: octubre de 2026',
+    lastUpdated: 'Última actualización: diciembre de 2026',
     s1Title: '1. Responsable del Tratamiento',
     s1Body: () => <>LaPeso Oy (ID 3309136-7), Finlandia. Correo electrónico: <a href="mailto:info@laplandvibes.com" className="text-vibe-pink">info@laplandvibes.com</a></>,
     s2Title: '2. Datos que recopilamos',
     s2Body: 'Recopilamos datos analíticos seudonimizados a través de Google Analytics 4 y estadísticas de visitas sin cookies a través de Umami. Si se suscribe a nuestro boletín, almacenamos su dirección de correo electrónico de forma segura. No recogemos ningún otro dato personal identificable salvo que usted nos contacte directamente.',
+    s2Contact: (link) => <>Cuando nos envía un mensaje a través de un formulario de contacto de nuestros sitios, recibimos por correo electrónico su nombre, su dirección de correo electrónico y su mensaje. Para evitar el spam automatizado, los formularios utilizan Cloudflare Turnstile. Solo se carga cuando usted empieza a rellenar un formulario y comprueba en segundo plano que el mensaje lo envía una persona. Para esta comprobación, Cloudflare trata su dirección IP, la dirección del sitio e información técnica sobre su navegador y su dispositivo. Cloudflare también utiliza esta información para mejorar la detección de bots, tal como se describe en el {link} de Cloudflare.</>,
+    s2aContact: { strong: 'Interés legítimo (Art. 6(1)(f))', body: 'para comprobar con Cloudflare Turnstile que los mensajes enviados a través de nuestros formularios de contacto proceden de una persona. Nuestro interés es mantener alejado el spam automatizado para que los mensajes reales nos lleguen; la comprobación solo se realiza cuando usted utiliza un formulario.' },
+    s7Turnstile: 'Cloudflare Turnstile: protección contra el spam en nuestros formularios de contacto, solo cuando usted empieza a rellenar un formulario',
     s2aTitle: '2a. Base jurídica del tratamiento (Art. 6 RGPD)',
     s2aIntro: 'Nos basamos en las siguientes bases jurídicas para cada actividad de tratamiento:',
     s2aItems: [
@@ -489,11 +509,14 @@ const COPY: Record<Lang, {
   },
   'pt-BR': {
     h1: 'Política de Privacidade',
-    lastUpdated: 'Última atualização: outubro de 2026',
+    lastUpdated: 'Última atualização: dezembro de 2026',
     s1Title: '1. Controlador',
     s1Body: () => <>LaPeso Oy (registro 3309136-7), Finlândia. E-mail: <a href="mailto:info@laplandvibes.com" className="text-vibe-pink">info@laplandvibes.com</a></>,
     s2Title: '2. Dados que coletamos',
     s2Body: 'Coletamos dados analíticos pseudonimizados por meio do Google Analytics 4 e estatísticas de visitas sem cookies por meio do Umami. Se você se inscrever em nosso boletim, armazenamos seu endereço de e-mail com segurança. Não coletamos nenhuma outra informação pessoal identificável, a menos que você entre em contato conosco diretamente.',
+    s2Contact: (link) => <>Quando você nos envia uma mensagem por um formulário de contato dos nossos sites, recebemos por e-mail seu nome, seu endereço de e-mail e sua mensagem. Para barrar spam automatizado, os formulários usam o Cloudflare Turnstile. Ele só é carregado quando você começa a preencher um formulário e verifica em segundo plano se a mensagem é enviada por uma pessoa. Para essa verificação, a Cloudflare trata seu endereço IP, o endereço do site e informações técnicas sobre seu navegador e seu dispositivo. A Cloudflare também usa essas informações para aprimorar a detecção de bots, conforme descrito no {link} da Cloudflare.</>,
+    s2aContact: { strong: 'Interesse legítimo (Art. 6(1)(f) GDPR / Art. 7º, IX LGPD)', body: 'para verificar com o Cloudflare Turnstile se as mensagens enviadas pelos nossos formulários de contato vêm de uma pessoa. Nosso interesse é barrar spam automatizado para que as mensagens reais cheguem até nós; a verificação só acontece quando você usa um formulário.' },
+    s7Turnstile: 'Cloudflare Turnstile: proteção contra spam nos nossos formulários de contato, só quando você começa a preencher um formulário',
     s2aTitle: '2a. Base legal para o tratamento (Art. 6º do GDPR / Art. 7º da LGPD)',
     s2aIntro: 'Apoiamo-nos nas seguintes bases legais para cada atividade de tratamento (GDPR europeu e LGPD brasileira):',
     s2aItems: [
@@ -566,11 +589,14 @@ const COPY: Record<Lang, {
   },
   'zh-CN': {
     h1: '隐私政策',
-    lastUpdated: '最后更新：2026年10月',
+    lastUpdated: '最后更新：2026年12月',
     s1Title: '1. 数据控制者',
     s1Body: () => <>LaPeso Oy（企业代码 3309136-7），芬兰。电子邮件：<a href="mailto:info@laplandvibes.com" className="text-vibe-pink">info@laplandvibes.com</a></>,
     s2Title: '2. 我们收集的数据',
     s2Body: '我们通过 Google Analytics 4 收集假名化的访问分析数据，并通过 Umami 收集不使用 cookie 的访客统计。如果您订阅了我们的电子简报，我们会安全地存储您的电子邮件地址。除非您直接与我们联系，否则我们不会收集任何其他可识别个人身份的信息。',
+    s2Contact: (link) => <>当您通过我们网站上的联系表单发送留言时，我们会通过电子邮件收到您的姓名、电子邮件地址和留言内容。为防止自动发送的垃圾信息，表单使用了 Cloudflare Turnstile。它仅在您开始填写表单时加载，并在后台确认留言由真人发送。为进行这项确认，Cloudflare 会处理您的 IP 地址、网站地址，以及有关您的浏览器和设备的技术信息。Cloudflare 还会将这些信息用于改进其机器人检测，详见 Cloudflare 的 {link}。</>,
+    s2aContact: { strong: '合法利益（第6(1)(f)条）', body: '用于通过 Cloudflare Turnstile 确认经由我们联系表单发送的留言来自真人。我们的利益在于阻挡自动发送的垃圾信息，让真实留言能够送达；仅在您使用表单时才会进行确认。' },
+    s7Turnstile: 'Cloudflare Turnstile：联系表单的垃圾信息防护（仅在您开始填写表单时）',
     s2aTitle: '2a. 处理的法律依据（通用数据保护条例第6条）',
     s2aIntro: '我们针对每一项处理活动依据以下法律依据进行处理：',
     s2aItems: [
@@ -643,11 +669,14 @@ const COPY: Record<Lang, {
   },
   ko: {
     h1: '개인정보 처리방침',
-    lastUpdated: '최종 업데이트: 2026년 10월',
+    lastUpdated: '최종 업데이트: 2026년 12월',
     s1Title: '1. 관리자',
     s1Body: () => <>LaPeso Oy(ID 3309136-7), 핀란드. 이메일: <a href="mailto:info@laplandvibes.com" className="text-vibe-pink">info@laplandvibes.com</a></>,
     s2Title: '2. 수집하는 데이터',
     s2Body: '당사는 Google Analytics 4를 통해 가명 처리된 분석 데이터를, Umami를 통해 쿠키를 사용하지 않는 방문자 통계를 수집합니다. 뉴스레터를 구독하시면 귀하의 이메일 주소를 안전하게 보관합니다. 귀하가 당사에 직접 연락하시지 않는 한, 그 외의 식별 가능한 개인정보는 수집하지 않습니다.',
+    s2Contact: (link) => <>당사 사이트의 문의 양식으로 메시지를 보내시면 귀하의 이름, 이메일 주소, 메시지가 이메일로 당사에 전달됩니다. 자동화된 스팸을 막기 위해 양식에는 Cloudflare Turnstile이 사용됩니다. Turnstile은 양식 작성을 시작하실 때에만 로드되며, 메시지를 사람이 보내는지 백그라운드에서 확인합니다. 이 확인을 위해 Cloudflare는 귀하의 IP 주소, 사이트 주소, 브라우저 및 기기에 관한 기술 정보를 처리합니다. Cloudflare는 이 정보를 봇 탐지 개선에도 사용하며, 자세한 내용은 Cloudflare의 {link}에 나와 있습니다.</>,
+    s2aContact: { strong: '정당한 이익(제6조 제1항 (f))', body: 'Cloudflare Turnstile을 이용한 문의 양식 발신자 확인. 당사의 이익은 자동화된 스팸을 막아 실제 메시지가 당사에 전달되도록 하는 것이며, 확인은 귀하가 양식을 이용하실 때에만 이루어집니다.' },
+    s7Turnstile: 'Cloudflare Turnstile: 문의 양식 스팸 방지(양식 작성을 시작하실 때에만)',
     s2aTitle: '2a. 처리의 법적 근거(GDPR 제6조)',
     s2aIntro: '당사는 각 처리 활동에 대해 다음 법적 근거에 의존합니다:',
     s2aItems: [
@@ -720,11 +749,14 @@ const COPY: Record<Lang, {
   },
   fr: {
     h1: 'Politique de Confidentialité',
-    lastUpdated: 'Dernière mise à jour : octobre 2026',
+    lastUpdated: 'Dernière mise à jour : décembre 2026',
     s1Title: '1. Responsable du traitement',
     s1Body: () => <>LaPeso Oy (n° 3309136-7), Finlande. Courriel : <a href="mailto:info@laplandvibes.com" className="text-vibe-pink">info@laplandvibes.com</a></>,
     s2Title: '2. Données que nous collectons',
     s2Body: 'Nous collectons des données analytiques pseudonymes via Google Analytics 4 et des statistiques de visite sans cookies via Umami. Si vous vous inscrivez à notre newsletter, nous stockons votre adresse e-mail en toute sécurité. Nous ne collectons aucune autre information personnelle identifiable, sauf si vous nous contactez directement.',
+    s2Contact: (link) => <>Lorsque vous nous écrivez via un formulaire de contact de nos sites, nous recevons par e-mail votre nom, votre adresse e-mail et votre message. Pour écarter le spam automatisé, les formulaires utilisent Cloudflare Turnstile. Il ne se charge que lorsque vous commencez à remplir un formulaire et vérifie en arrière-plan que le message est envoyé par une personne. Pour cette vérification, Cloudflare traite votre adresse IP, l'adresse du site et des informations techniques sur votre navigateur et votre appareil. Cloudflare utilise aussi ces informations pour améliorer sa détection des robots, comme l'explique son {link}.</>,
+    s2aContact: { strong: 'Intérêt légitime (Art. 6(1)(f))', body: 'pour vérifier avec Cloudflare Turnstile que les messages envoyés via nos formulaires de contact proviennent d\'une personne. Notre intérêt est d\'écarter le spam automatisé afin que les vrais messages nous parviennent ; la vérification n\'a lieu que lorsque vous utilisez un formulaire.' },
+    s7Turnstile: 'Cloudflare Turnstile : protection anti-spam de nos formulaires de contact, uniquement lorsque vous commencez à remplir un formulaire',
     s2aTitle: '2a. Base légale du traitement (Art. 6 RGPD)',
     s2aIntro: 'Nous nous appuyons sur les bases légales suivantes pour chaque activité de traitement :',
     s2aItems: [
@@ -797,11 +829,14 @@ const COPY: Record<Lang, {
   },
   it: {
     h1: 'Informativa sulla Privacy',
-    lastUpdated: 'Ultimo aggiornamento: ottobre 2026',
+    lastUpdated: 'Ultimo aggiornamento: dicembre 2026',
     s1Title: '1. Titolare del trattamento',
     s1Body: () => <>LaPeso Oy (ID 3309136-7), Finlandia. Email: <a href="mailto:info@laplandvibes.com" className="text-vibe-pink">info@laplandvibes.com</a></>,
     s2Title: '2. Dati che raccogliamo',
     s2Body: 'Raccogliamo dati analitici pseudonimi tramite Google Analytics 4 e statistiche di visita senza cookie tramite Umami. Se Lei si iscrive alla nostra newsletter, conserviamo il Suo indirizzo email in modo sicuro. Non raccogliamo altre informazioni personali identificabili, salvo Lei ci contatti direttamente.',
+    s2Contact: (link) => <>Quando Lei ci scrive tramite un modulo di contatto dei nostri siti, riceviamo via email il Suo nome, il Suo indirizzo email e il Suo messaggio. Per tenere lontano lo spam automatico, i moduli usano Cloudflare Turnstile. Si carica solo quando Lei inizia a compilare un modulo e verifica in background che il messaggio sia inviato da una persona. Per questa verifica Cloudflare tratta il Suo indirizzo IP, l'indirizzo del sito e informazioni tecniche sul Suo browser e sul Suo dispositivo. Cloudflare usa queste informazioni anche per migliorare il proprio rilevamento dei bot, come descritto nel suo {link}.</>,
+    s2aContact: { strong: 'Legittimo interesse (Art. 6(1)(f))', body: 'per verificare con Cloudflare Turnstile che i messaggi inviati tramite i nostri moduli di contatto provengano da una persona. Il nostro interesse è tenere lontano lo spam automatico, così che i messaggi reali ci raggiungano; la verifica avviene solo quando Lei usa un modulo.' },
+    s7Turnstile: 'Cloudflare Turnstile: protezione antispam dei nostri moduli di contatto, solo quando Lei inizia a compilare un modulo',
     s2aTitle: '2a. Base giuridica del trattamento (Art. 6 GDPR)',
     s2aIntro: 'Ci basiamo sulle seguenti basi giuridiche per ciascuna attività di trattamento:',
     s2aItems: [
@@ -874,11 +909,14 @@ const COPY: Record<Lang, {
   },
   nl: {
     h1: 'Privacybeleid',
-    lastUpdated: 'Laatst bijgewerkt: oktober 2026',
+    lastUpdated: 'Laatst bijgewerkt: december 2026',
     s1Title: '1. Verwerkingsverantwoordelijke',
     s1Body: () => <>LaPeso Oy (ondernemingsnummer 3309136-7), Finland. E-mail: <a href="mailto:info@laplandvibes.com" className="text-vibe-pink">info@laplandvibes.com</a></>,
     s2Title: '2. Welke gegevens wij verzamelen',
     s2Body: 'Wij verzamelen gepseudonimiseerde analysegegevens via Google Analytics 4 en bezoekersstatistieken zonder cookies via Umami. Als u zich abonneert op onze nieuwsbrief, slaan wij uw e-mailadres veilig op. Wij verzamelen geen andere identificeerbare persoonsgegevens, tenzij u rechtstreeks contact met ons opneemt.',
+    s2Contact: (link) => <>Als u ons via een contactformulier op onze sites een bericht stuurt, ontvangen wij uw naam, uw e-mailadres en uw bericht per e-mail. Om geautomatiseerde spam te weren, gebruiken de formulieren Cloudflare Turnstile. Dit wordt pas geladen wanneer u begint met het invullen van een formulier en controleert op de achtergrond of het bericht door een persoon wordt verstuurd. Voor deze controle verwerkt Cloudflare uw IP-adres, het adres van de site en technische gegevens over uw browser en apparaat. Cloudflare gebruikt deze gegevens ook om de eigen botdetectie te verbeteren, zoals beschreven in het {link} van Cloudflare.</>,
+    s2aContact: { strong: 'Gerechtvaardigd belang (Art. 6(1)(f))', body: 'om met Cloudflare Turnstile te controleren of berichten via onze contactformulieren van een persoon afkomstig zijn. Ons belang is geautomatiseerde spam te weren, zodat echte berichten ons bereiken; de controle vindt alleen plaats wanneer u een formulier gebruikt.' },
+    s7Turnstile: 'Cloudflare Turnstile: spambescherming voor onze contactformulieren, pas wanneer u begint met het invullen van een formulier',
     s2aTitle: '2a. Rechtsgrondslag voor verwerking (Art. 6 AVG)',
     s2aIntro: 'Wij baseren ons op de volgende rechtsgrondslagen voor elke verwerkingsactiviteit:',
     s2aItems: [
@@ -951,11 +989,14 @@ const COPY: Record<Lang, {
   },
   sv: {
     h1: 'Integritetspolicy',
-    lastUpdated: 'Senast uppdaterad: oktober 2026',
+    lastUpdated: 'Senast uppdaterad: december 2026',
     s1Title: '1. Personuppgiftsansvarig',
     s1Body: () => <>LaPeso Oy (FO-nummer 3309136-7), Finland. E-post: <a href="mailto:info@laplandvibes.com" className="text-vibe-pink">info@laplandvibes.com</a></>,
     s2Title: '2. Uppgifter vi samlar in',
     s2Body: 'Vi samlar in pseudonym analysdata via Google Analytics 4 och besöksstatistik utan cookies via Umami. Om du prenumererar på vårt nyhetsbrev lagrar vi din e-postadress säkert. Vi samlar inte in några andra personuppgifter som kan identifiera dig, om du inte kontaktar oss direkt.',
+    s2Contact: (link) => <>När du skickar ett meddelande via ett kontaktformulär på våra webbplatser får vi ditt namn, din e-postadress och ditt meddelande via e-post. För att stoppa automatiserad skräppost använder formulären Cloudflare Turnstile. Det laddas först när du börjar fylla i ett formulär och kontrollerar i bakgrunden att meddelandet skickas av en människa. För kontrollen behandlar Cloudflare din IP-adress, webbplatsens adress och teknisk information om din webbläsare och enhet. Cloudflare använder också informationen för att förbättra sin botdetektering, enligt Cloudflares {link}.</>,
+    s2aContact: { strong: 'Berättigat intresse (artikel 6.1 f)', body: 'för att med Cloudflare Turnstile kontrollera att meddelanden via våra kontaktformulär kommer från en människa. Vårt intresse är att hålla automatiserad skräppost borta så att riktiga meddelanden når oss; kontrollen görs bara när du använder ett formulär.' },
+    s7Turnstile: 'Cloudflare Turnstile: skydd mot skräppost i våra kontaktformulär, först när du börjar fylla i ett formulär',
     s2aTitle: '2a. Rättslig grund för behandling (GDPR artikel 6)',
     s2aIntro: 'Vi grundar varje behandlingsaktivitet på följande rättsliga grunder:',
     s2aItems: [
@@ -1058,6 +1099,7 @@ export default function PrivacyContent({
   const sep = cjk ? '：' : lang === 'fr' ? '\u00a0:' : ':';
   const gap = cjk ? '' : ' ';
   const email = <a href="mailto:info@laplandvibes.com" className="text-vibe-pink">info@laplandvibes.com</a>;
+  const turnstileLink = <a href="https://www.cloudflare.com/turnstile-privacy-policy/" target="_blank" rel="noopener" className="text-vibe-pink">Turnstile Privacy Addendum</a>;
   const cookieLink = <Link to={localePath('/cookie-policy', lang)} className="text-vibe-pink">{
     lang === 'fi' ? 'evästekäytännöstämme'
     : lang === 'de' ? 'unserer Cookie-Richtlinie'
@@ -1113,9 +1155,12 @@ export default function PrivacyContent({
   const mpNo = `4${'abc'[(sessionRecording ? 1 : 0) + (yt ? 1 : 0)]}`;
   const metaLink = mp ? <a href="https://www.facebook.com/privacy/policy" target="_blank" rel="noopener" className="text-vibe-pink">{mp.metaPrivacy}</a> : null;
   const adPrefsLink = mp ? <a href="https://www.facebook.com/adpreferences" target="_blank" rel="noopener" className="text-vibe-pink">{mp.adPrefs}</a> : null;
-  const s2aAll = mp ? [s2aItems[0], mp.s2aItem(mpNo), ...s2aItems.slice(1)] : s2aItems;
+  const s2aMp = mp ? [s2aItems[0], mp.s2aItem(mpNo), ...s2aItems.slice(1)] : s2aItems;
+  /* Turnstile-rivit viimeisiksi kohtiin 2a ja 7, jotta yllä olevat paikkalaskelmat (slice(-3) jne.) pysyvät ennallaan. */
+  const s2aAll = [...s2aMp, t.s2aContact];
   const s3All = mp ? [...s3Items, mp.s3Item(mpNo)] : s3Items;
-  const s7All = mp ? [...s7Items.slice(0, -3), mp.s7Item(mpNo), ...s7Items.slice(-3)] : s7Items;
+  const s7Mp = mp ? [...s7Items.slice(0, -3), mp.s7Item(mpNo), ...s7Items.slice(-3)] : s7Items;
+  const s7All = [...s7Mp, t.s7Turnstile];
   const s8aMeta = s8aGoogle + (yt ? 1 : 0);
   const s8aItems = mp ? [...s8aYoutube.slice(0, s8aMeta), mp.s8aItem, ...s8aYoutube.slice(s8aMeta)] : s8aYoutube;
 
@@ -1136,6 +1181,7 @@ export default function PrivacyContent({
             <p>{t.s2Body}</p>
             {sessionRecording && <p className="mt-3">{rec.s2}</p>}
             {mp && <p className="mt-3">{mp.s2(mpNo)}</p>}
+            <p className="mt-3">{t.s2Contact(turnstileLink)}</p>
           </section>
 
           <section>
