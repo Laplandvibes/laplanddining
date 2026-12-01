@@ -56,14 +56,14 @@ export default function FAQ() {
   return (
     <section id="faq" className="py-20 sm:py-28 px-4 sm:px-6 bg-night border-t border-white/5">
       <div className="max-w-7xl mx-auto">
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-10 lg:gap-12">
-          <div className="md:col-span-5 md:sticky md:top-24 md:self-start">
-            {/* Alle 768 px palsta on yksin: yläotsikko ja otsikko keskiakselille, johdanto vasemmalle
-                (gate:tabletti laaja 9.11.2026). 768 px+ kysymykset ovat vieressä ja otsikko pysyy vasemmalla. */}
-            <p className="text-amber text-sm font-semibold tracking-[0.2em] uppercase mb-3 max-md:text-center">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12">
+          <div className="w-full max-lg:max-w-2xl max-lg:mx-auto lg:col-span-5 lg:sticky lg:top-24 lg:self-start">
+            {/* Alle 1024 px palsta on yksin (1.12.2026: ennen 768, jolloin vasen palsta oli tabletilla 277 px ja otsikko rivittyi kolmelle riville): yläotsikko ja otsikko keskiakselille, johdanto vasemmalle
+                (gate:tabletti laaja 9.11.2026). 1024 px+ kysymykset ovat vieressä ja otsikko pysyy vasemmalla. */}
+            <p className="text-amber text-sm font-semibold tracking-[0.2em] uppercase mb-3 max-lg:text-center">
               {t('home.faq.eyebrow')}
             </p>
-            <h2 className="font-heading tracking-wide text-4xl sm:text-5xl md:text-6xl text-white mb-5 leading-[0.95] max-md:text-center">
+            <h2 className="font-heading tracking-wide text-4xl sm:text-5xl md:text-6xl text-white mb-5 leading-[0.95] max-lg:text-center">
               {t('home.faq.headline')}
             </h2>
             <p className="text-white/65 text-base sm:text-lg leading-relaxed mb-7">
@@ -103,7 +103,7 @@ export default function FAQ() {
             </div>
           </div>
 
-          <div className="md:col-span-7">
+          <div className="w-full max-lg:max-w-2xl max-lg:mx-auto lg:col-span-7">
             <div className="space-y-3">
               {items.map((faq, index) => {
                 const isOpen = openIndex === index;
