@@ -1854,13 +1854,18 @@ export default function SharedFooter({ pillarLinks = defaultPillarLinks, onPilla
               <span aria-hidden="true">ⓘ </span>
               {d.affiliate}
             </p>
+            {/* Ilmoitus omalla rivillään, linkit Erotinrivinä: kirjoitettu " · " jäi rivin alkuun tai loppuun
+                (gate:valipiste, 12 löydöstä / 30 näkymää laplandvisit.comissa). Piste piirtyy vain linkkien ollessa samalla rivillä. */}
             {policyNotice && (
-              <p className="max-w-3xl text-[12px] sm:text-[11px] leading-relaxed text-left font-medium" style={{ color: BLUE }}>
-                {policyNotice}{' '}
-                <Link to={localeHref(`${localePrefix}${legalPaths?.privacy ?? '/privacy'}/`, localePrefix)} className="underline underline-offset-2" style={{ color: BLUE }}>{d.legal.privacy}</Link>
-                <span aria-hidden="true"> · </span>
-                <Link to={localeHref(`${localePrefix}${legalPaths?.cookie ?? '/cookie-policy'}/`, localePrefix)} className="underline underline-offset-2" style={{ color: BLUE }}>{d.legal.cookie}</Link>
-              </p>
+              <div className="max-w-3xl text-[12px] sm:text-[11px] leading-relaxed text-left font-medium" style={{ color: BLUE }}>
+                <p>{policyNotice}</p>
+                <Erotinrivi
+                  osat={[
+                    <Link to={localeHref(`${localePrefix}${legalPaths?.privacy ?? '/privacy'}/`, localePrefix)} className="underline underline-offset-2" style={{ color: BLUE }}>{d.legal.privacy}</Link>,
+                    <Link to={localeHref(`${localePrefix}${legalPaths?.cookie ?? '/cookie-policy'}/`, localePrefix)} className="underline underline-offset-2" style={{ color: BLUE }}>{d.legal.cookie}</Link>,
+                  ]}
+                />
+              </div>
             )}
 
             {/* Bottom strip: ALL legal links on one full-width centred row so
