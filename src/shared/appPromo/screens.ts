@@ -33,7 +33,10 @@ export const SCREEN_TAB: Record<Screen, string> = {
   ski: 'outdoors&mode=ski',
   taxi: 'taxi',
   carhelp: 'carhelp',
-  outdoors: 'outdoors',
+  // 🔴 Ulkoilu avautuu talvella hiihtokeskuksiin (kauden oletus), jolloin kuva olisi sama kuin ski-näkymän ja vaelluksen
+  // kansikuva on ruskakuva (mitattu 4.12.2026). Ulkoilureitit = talvinen kansi ja mainoksen rivi "Reitit, leirintä, laavut".
+  // Kesällä (kuvat otetaan uudelleen kauden vaihtuessa) harkitse 'outdoors&mode=hiking'.
+  outdoors: 'outdoors&mode=trails',
   activities: 'activities',
   events: 'events',
   aurora: 'near&view=aurora',
@@ -63,7 +66,7 @@ export const FOCUS_SCREENS: Record<Focus, readonly Screen[]> = {
  * päivittää tämän rivin; gate:apppromo-kopiot tarkistaa että se vastaa shots/-kansiota. Uusi kaappaus samalla tiedostonimellä
  * ⇒ uusi ?v= ⇒ CDN ja selain hakevat uuden kuvan (version-images.mjs versioi vain kirjaimelliset polut, ei tätä).
  */
-export const SHOTS_V = 'a009f9e8';
+export const SHOTS_V = 'cb7bf00b';
 
 /** Kuvan polku sivustolla. Kieli = sivun lokaali (fi, de, pt-BR, zh-CN …). */
 export const shotSrc = (screen: Screen, lang: string): string => `/images/app-promo/${screen}-${lang}.webp?v=${SHOTS_V}`;
