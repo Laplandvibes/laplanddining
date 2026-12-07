@@ -140,13 +140,16 @@ function track(placement: string) {
  * revontulijutussa (johdanto 15 px, huomautus 12 px); staysin revontuliuutisessa sama 15/12 px, jota portti ei näe
  * (mittaa vain /blog/). Hubilla sääntö oli sivuston omassa index.css:ssä; nyt se kulkee komponentin mukana jokaiselle
  * sivustolle, joka upottaa yksikön juttuun. Johdannon sääntö vain alle 900 px:n kortissa: leveämmässä se on jo 16–18 px.
+ * 6.12.2026 KORTIN LIUKUVÄRIN ALKU #4a1236 → #3a0e2b: sanamerkin VIBES (logon pinkki #EC4899, ei muuteta) oli kortin
+ * vasemmassa yläkulmassa 4,3–4,4:1 (kirjainmaski, hubin vaaleat sivut). Tummempi alkupää nostaa sen yli 4,5:1; keski- ja
+ * loppusävy ennallaan.
  * 🔴 Selitykset tänne, EI CSS-merkkijonon sisään: CSS-kommentti merkkijonossa päätyy sellaisenaan JS-pakettiin ja
  * selaimelle (gate:kommentit, hubi 6.10.2026). JS-kommentin minifioija poistaa.
  */
 const CSS = `
 .lvap{width:100%;margin:32px 0;font-family:'DM Sans',system-ui,sans-serif;color:#F9FAFB;container-type:inline-size}
 .lvap *{box-sizing:border-box}
-.lvap-card{position:relative;overflow:hidden;border-radius:24px;border:1px solid rgba(255,255,255,.16);background:linear-gradient(to bottom right,#4a1236,#241a3f,#123152);padding:20px}
+.lvap-card{position:relative;overflow:hidden;border-radius:24px;border:1px solid rgba(255,255,255,.16);background:linear-gradient(to bottom right,#3a0e2b,#241a3f,#123152);padding:20px}
 /* Ei sumeita väripalloja. Elementti jää DOMiin, jotta rakenne ei muutu. */
 .lvap-glow{display:none}
 .lvap-in{position:relative;display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
