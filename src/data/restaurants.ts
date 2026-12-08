@@ -151,6 +151,8 @@ export interface Restaurant {
    * `lastVerified: 2026-05-03`, the strings are English-only 12-hour clock, and
    * Places terms allow storing `place_id` only — not cached content. Send the
    * reader to the restaurant's own page instead, as `restaurants.introP2` does.
+   * The front-page hero (8.12.2026, components/heroRavintolat) shows open now from the app's weekly opening-hours snapshot
+   * via /api/ravintolat-nyt, not from this field.
    */
   openingHours?: string[];
   photo?: string;                   // /images/restaurants/{slug}.webp

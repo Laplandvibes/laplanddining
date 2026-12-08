@@ -5,14 +5,13 @@ import suomikauppaPicks from '../shared/ads/data/suomikauppaPicks'
 import { useTranslation } from 'react-i18next';
 import Hreflang from '../i18n/Hreflang';
 import { useLocale } from '../i18n/useLocale';
-import { bebasEm, Fraasit, ilmanValeja, riveiksi } from '../lib/otsikkoRivit';
-import { ChevronDown, MapPin, Star, UtensilsCrossed, Flame, Sun } from 'lucide-react';
+import { MapPin, Star, UtensilsCrossed, Flame, Sun } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import AffiliateCTA from '../components/AffiliateCTA';
 import EditorsPicks from '../components/EditorsPicks';
 import NewsletterInline from '../shared/NewsletterInline';
 import FAQ from '../components/FAQ';
-import { DINING, PHOTO, photoSrcSet, seasonal } from '../data/images';
+import { DINING, PHOTO, photoSrcSet } from '../data/images';
 import PhotoCredit, { CreditRow } from '../components/PhotoCredit';
 import { imageAlt } from '../data/imageAlts';
 import { restaurants, cities } from '../data/restaurants';
@@ -23,6 +22,7 @@ import { AppPromoHero } from '../components/AppPromo';
 import { lazy, Suspense } from 'react';
 import { midsummerStay } from '../lib/midnightSun';
 import JsonLd from '../components/JsonLd';
+import HeroRavintolat from '../components/heroRavintolat/HeroRavintolat';
 
 /**
  * Uutisnosto (src/news/): laiskasti ladattuna, jotta etusivun nippu ei kanna
@@ -48,9 +48,6 @@ const cuisineCardsMeta = [
 export default function Home() {
   const { t } = useTranslation('pages');
   const { to, locale } = useLocale();
-  // Heron otsikko on yksi lause: tietokoneella se kootaan lauseen rakenteesta yhdelle tai kahdelle riville
-  // ("Descubra los mejores / restaurantes de Laponia"), ks. lib/otsikkoRivit.
-  const h1 = riveiksi(t('home.heroH1'), locale, (s) => bebasEm(s, 0.025));
 
   const cuisineCardsCopy = (t('home.cuisineCards', { returnObjects: true }) as CuisineCardI18n[]) || [];
   // FAQPage JSON-LD is generated from the same localized items the visible
@@ -75,71 +72,9 @@ export default function Home() {
           }} />
       )}
 
-      {/* ── Hero ─────────────────────────────────────────────────── */}
-      <section className="relative min-h-[100svh] flex items-center justify-center overflow-hidden">
-        {/* 4.10.2026: tekoälykuvituksen tilalle aito ravintolasali (Kemin Meripuiston paviljonki,
-            Estormiz, CC0), talvella lumiset puut ikkunoissa ja kesällä vihreät. Esilataus samalla
-            kausisäännöllä index.html:ssä. */}
-        <img
-          src={seasonal(PHOTO.pavilionWinter, PHOTO.pavilionSummer)}
-          srcSet={photoSrcSet(seasonal(PHOTO.pavilionWinter, PHOTO.pavilionSummer))}
-          sizes="100vw"
-          alt={t('home.heroAlt')}
-          className="absolute inset-0 w-full h-full object-cover"
-          loading="eager"
-          decoding="async"
-          fetchPriority="high"
-        />
-        <PhotoCredit src={seasonal(PHOTO.pavilionWinter, PHOTO.pavilionSummer)} locale={locale} />
-        <div
-          className="absolute inset-0"
-          style={{
-            background:
-              'linear-gradient(to top, rgba(15,23,42,0.86) 0%, rgba(15,23,42,0.66) 50%, rgba(15,23,42,0.48) 100%)',
-          }}
-        />
-
-        {/* Vesa 3.10.2026: "tehdään turhaan kolmirivisiä". 848 px:n palstassa ja 106 px:n koolla otsikko oli 3–4 riviä
-            de/ja/es/pt-BR/fr/it ja fi:llä yhden sanan loppurivi. lg+: palsta 1104 px (@container), rivit lauseesta
-            (riveiksi) ja koko = pienempi kahdesta, suunniteltu --h1-max tai koko jolla pidempi rivi mahtuu (100cqi / em).
-            Puhelin ja tabletti pitävät entisen koon ja rivityksen; ja/zh katkeavat vain fraasien välistä. */}
-        <div className="@container relative z-10 text-center px-4 sm:px-6 w-full max-w-4xl lg:max-w-6xl mx-auto">
-          <h1
-            className={`font-heading text-5xl sm:text-6xl md:text-7xl lg:[--h1-max:6rem] xl:[--h1-max:clamp(96px,1.5vw_+_76.8px,115.2px)] lg:[font-size:min(var(--h1-max),calc(100cqi/var(--h1-em)))] text-white tracking-wide leading-tight mb-6 drop-shadow-[0_2px_18px_rgba(0,0,0,0.9)]${ilmanValeja(locale) ? ' [word-break:keep-all] [overflow-wrap:anywhere]' : ''}`}
-            style={{ ['--h1-em' as string]: h1.em.toFixed(2) }}
-          >
-            {h1.rivit.map((r, i) => (
-              <span key={i} className="lg:block">
-                {i > 0 && (ilmanValeja(locale) ? <wbr /> : ' ')}
-                <Fraasit text={r} lang={locale} />
-              </span>
-            ))}
-          </h1>
-          <p className="text-lg sm:text-xl text-white max-w-2xl xl:max-w-4xl mx-auto max-lg:w-fit max-lg:text-left mb-10 font-body leading-relaxed drop-shadow-[0_2px_12px_rgba(0,0,0,0.9)] xl:text-2xl">
-            {t('home.heroLead')}
-          </p>
-          {/* Puhelimella (alle 640 px) napit pinossa saman levyisinä (gate:tabletti laaja 9.11.2026). */}
-          <div className="flex flex-col items-stretch gap-3 max-w-sm mx-auto sm:max-w-none sm:flex-row sm:items-center sm:justify-center">
-            <Link
-              to={to('/restaurants')}
-              className="inline-flex items-center justify-center gap-2 bg-amber hover:bg-amber-warm text-night px-8 py-4 rounded-full font-semibold text-lg transition-all duration-300 hover:scale-105 shadow-lg shadow-black/30 no-underline"
-            >
-              {t('home.heroCtaExplore')}
-              <ChevronDown size={20} />
-            </Link>
-            <Link
-              to={to('/fine-dining')}
-              className="inline-flex items-center justify-center gap-2 bg-white/10 backdrop-blur-sm border border-white/30 hover:border-amber/60 hover:bg-white/15 text-white px-8 py-4 rounded-full font-semibold text-lg transition-all duration-300 no-underline"
-            >
-              {t('home.heroCtaFine')}
-            </Link>
-          </div>
-        </div>
-
-        <div className="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce">
-          <ChevronDown size={28} className="text-white/80" />
-        </div>
-      </section>
+      {/* ── Hero: "Minne syömään?" (8.12.2026). Kysymysotsikko, kahdeksan kaupunkisivua ja niiden ravintolat auki nyt
+          viikoittaisesta aukiolotilannekuvasta, kortti ja yksi majoitusnappi. Malli ja perustelut: components/heroRavintolat. */}
+      <HeroRavintolat />
 
 
 

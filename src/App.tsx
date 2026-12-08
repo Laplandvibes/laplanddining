@@ -144,6 +144,10 @@ function AppLayout() {
   const { locale } = useLocale();
   const pillarLinks = useFooterPillarLinks();
   const dict = useFooterDict();
+  // Etusivulla ei vapaan paikan myyntinauhaa heron yläpuolella (Vesa 8.12.2026: "Julkaise, rivi pois").
+  // Myyty pääkumppani näkyy yhä joka sivulla, myös etusivulla.
+  const { pathname } = useLocation();
+  const etusivu = /^\/(?:(?:fi|de|ja|es|br|cn|kr|fr|it|nl|sv)\/?)?$/.test(pathname);
   return (
     <div className="min-h-screen bg-night text-white">
       <ScrollToTop />
@@ -152,12 +156,12 @@ function AppLayout() {
       <Navbar />
       <MainOrDiv>
         {/* Pääkumppaninauha — sivuston näkyvin mainospaikka, joka sivulla
-            heti navin alla. Tyhjänä myyntinauha → LV Media -portaali. */}
+            heti navin alla. Tyhjänä myyntinauha → LV Media -portaali (ei etusivulla). */}
         <SponsorStrip
           partner={AD_SLOTS.mainPartner ?? null}
           siteSlug={AD_SLOTS.siteSlug}
           locale={locale}
-          showHouseAd
+          showHouseAd={!etusivu}
         />
         <Suspense fallback={<div className="min-h-screen" />}>
           <Routes>

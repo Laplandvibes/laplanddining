@@ -16,7 +16,7 @@ const CROPPED: Record<Locale, string> = {
 /** Sulkeet: ja ja zh täysleveinä verkoston kanonin mukaan, muissa välilyönti eteen. */
 const PARENS: Partial<Record<Locale, [string, string]>> = { ja: ['（', '）'], 'zh-CN': ['（', '）'] };
 
-function CreditLinks({ c, linkClass, locale }: { c: PhotoCreditEntry; linkClass: string; locale: Locale }) {
+export function CreditLinks({ c, linkClass, locale }: { c: PhotoCreditEntry; linkClass: string; locale: Locale }) {
   return (
     <>
       {c.author},{' '}
