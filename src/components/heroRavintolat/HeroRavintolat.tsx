@@ -39,7 +39,8 @@ import './heroRavintolat.css';
  */
 
 const CJK = /[぀-ヿ㐀-鿿가-힯＀-￯]/;
-const NBSP = ' ';
+/** No-break space as a code point: a pasted U+00A0 literal had turned into a plain space here, so units and arrows broke onto their own line. */
+const NBSP = String.fromCharCode(0xa0);
 /** Lodging partner by page language (Worker SEMBO_MARKETS; CLAUDE.md: name the partner the button reaches). */
 const SEMBO_LANGS: Locale[] = ['fi', 'sv', 'de', 'en'];
 /** Open restaurants named in the card; the rest are on the city page. */
