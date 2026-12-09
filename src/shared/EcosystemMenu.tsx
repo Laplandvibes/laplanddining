@@ -1,5 +1,5 @@
 import { Fragment, useState, useEffect, useLayoutEffect, useRef, useMemo, useCallback } from 'react';
-import type { CSSProperties, KeyboardEvent as ReactKeyboardEvent } from 'react';
+import type { CSSProperties, KeyboardEvent as ReactKeyboardEvent, ReactNode } from 'react';
 import { createPortal } from 'react-dom';
 import APP_STATS from './appStats';
 import { LayoutGrid, ChevronDown, ArrowUpRight, MapPin, Search, X, BedDouble, Compass, UtensilsCrossed, Car, Sparkles, ShoppingBag, BookOpen, Download } from 'lucide-react';
@@ -64,6 +64,19 @@ import { LayoutGrid, ChevronDown, ArrowUpRight, MapPin, Search, X, BedDouble, Co
  * at 1024–1100 px the text column is 78–89 px, "31 bestemmingen" is 93 px and
  * "31 destinations" 80 px, and a bound figure ran past the column into the
  * screenshot. There, and only there, the number sits above its noun.
+ *
+ * v2.7 (2026-12-08, Vesa: "Korjaa kortti"): the app tile at 768 px and
+ * 1024–1199 px is 180–220 px wide, and the text column beside the phone was
+ * 77–104 px. Measured live (12 locales): the title ran 12 px into the
+ * screenshot, the button text ran up to 28 px past the pill (de "Kostenlose"),
+ * the button wrapped to 3–4 lines, ja/zh broke mid-word ("無料ア|プリを",
+ * "一个应|用。"), ko broke "Everythi|ng" and the phone was cropped 11–22 %.
+ * A tile narrower than 250 px (container query) now puts the button on its own
+ * full-width row, sizes the phone so the text column keeps at least 96 px
+ * (the longest figure, nl "31 bestemmingen", is 93 px) and never crops it.
+ * The title's two sentences ("Everything Lapland." + the local line) always
+ * start their own lines, and ja/zh lines break only between phrases
+ * (APP_PHRASES + keep-all).
  *
  * SHARED across all sites, so it is THEME-INDEPENDENT: brand colours are inline
  * hex, and ALL layout lives in the scoped <style> block below (no Tailwind
@@ -184,6 +197,37 @@ function sepClass(L: string, kind: 'list' | 'pair'): string {
   if (kind === 'list' && (L === 'ja' || L === 'zh-CN')) return ' lv-eco-sep--ten';
   if (kind === 'pair' && L === 'ja') return ' lv-eco-sep--naka';
   return '';
+}
+
+/**
+ * The app tile's title is two sentences, "Everything Lapland." and the local line ("Yksi sovellus."). Each starts its
+ * own line, so a narrow tile never ends a line on the first word of the second sentence ("… LAPLAND. YKSI / SOVELLUS.").
+ */
+function splitAppTitle(title: string): [string, string] {
+  const i = title.indexOf('. ');
+  return i < 0 ? [title, ''] : [title.slice(0, i + 1), title.slice(i + 2)];
+}
+
+/**
+ * Phrase boundaries for the ja/zh lines of the app tile. CJK text may otherwise break between any two characters
+ * ("無料ア|プリを", "一个应|用。"); with `word-break: keep-all` (`.lv-eco-cjk`) a line breaks only at these <wbr>s.
+ * Keyed by the whole phrase as it stands in APP_I18N: if the copy changes and a key no longer matches, the text
+ * renders unbroken as before, never wrong. laplandstays converts this file to Traditional Chinese, keys included.
+ */
+const APP_PHRASES: Record<string, Record<string, string[]>> = {
+  ja: { 'ひとつのアプリに。': ['ひとつの', 'アプリに。'], '無料アプリを入手': ['無料', 'アプリを', '入手'] },
+  'zh-CN': { '一个应用。': ['一个', '应用。'], '免费下载应用': ['免费', '下载', '应用'] },
+};
+const isCjkPhrased = (L: string): boolean => L in APP_PHRASES;
+function phrased(text: string, L: string): ReactNode {
+  const m = APP_PHRASES[L];
+  if (!m) return text;
+  for (const [koko, osat] of Object.entries(m)) {
+    const i = text.indexOf(koko);
+    if (i < 0) continue;
+    return <>{text.slice(0, i)}{osat.map((o, k) => <Fragment key={k}>{k > 0 && <wbr />}{o}</Fragment>)}{text.slice(i + koko.length)}</>;
+  }
+  return text;
 }
 
 /** App tile copy, verbatim from laplandvibes/src/components/AppPromo.tsx COPY (title, stats[0..2], cta). Numbers come from ./appStats, never typed here. */
@@ -361,6 +405,18 @@ const CSS = `
 .lv-eco-app-shot{flex:none;align-self:center;height:160px;width:auto;max-width:40%;margin:0;border-radius:12px;overflow:hidden;border:2px solid rgba(255,255,255,.22);box-shadow:0 8px 24px -10px rgba(0,0,0,.8);background:#0F172A;transition:transform .2s}
 .lv-eco-app:hover .lv-eco-app-shot{transform:translateY(-2px)}
 .lv-eco-app-shot img{display:block;height:100%;width:auto;object-fit:cover;object-position:top}
+.lv-eco-group--app{container-type:inline-size}
+.lv-eco-app-title>span{display:block}
+.lv-eco-cjk{word-break:keep-all}
+@container (max-width:249.98px){
+.lv-eco-group--app .lv-eco-app{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"t s" "f s" "c c";column-gap:10px;row-gap:10px;align-content:center;padding:12px}
+.lv-eco-app-txt{display:contents}
+.lv-eco-app-title{grid-area:t;align-self:end;font-size:20px}
+.lv-eco-app-title .lv-eco-cjk{font-size:.9em}
+.lv-eco-app-stats{grid-area:f;align-self:start}
+.lv-eco-app-shot{grid-area:s;align-self:center;height:clamp(96px,calc((100cqi - 136px) * 2.1645),160px);max-width:none}
+.lv-eco-app-cta{grid-area:c;justify-self:start;align-self:start}
+}
 .lv-eco-h{display:flex;align-items:center;gap:8px;font-family:${WORDMARK_FONT};font-weight:400;font-size:19px;letter-spacing:.06em;line-height:1.1;color:${SNOW};margin:0 0 5px 3px;padding-bottom:6px;border-bottom:1px solid rgba(255,255,255,.12);text-transform:none}
 .lv-eco-h svg{flex:none;color:rgb(var(--c))}
 .lv-eco-h .lv-eco-here{margin-left:auto}
@@ -456,6 +512,7 @@ export default function EcosystemMenu({ currentDomain = HUB, lang, variant = 'da
   const closeLabel = chrome('close', 'Sulje', 'Close');
   const appLabel = chrome('getApp', 'Lataa sovellus', 'Get the app');
   const app = APP_I18N[L] ?? (isFi ? APP_I18N.fi : APP_I18N.en);
+  const [titleBrand, titleLocal] = splitAppTitle(app.title);
   const onHub = currentDomain === HUB;
   // The hub's own localised name, straight from SITES/NAME_I18N (12 languages,
   // already written). The brand block used to say only "Koko Lapland-verkosto ·
@@ -747,13 +804,13 @@ export default function EcosystemMenu({ currentDomain = HUB, lang, variant = 'da
           <div className="lv-eco-group lv-eco-group--app">
             <a className="lv-eco-app" href={APP_URL} target="_blank" rel="noopener" aria-label={`${app.title} ${app.cta}`} data-umami-event="eco_jump" data-umami-event-site={APP}>
               <span className="lv-eco-app-txt">
-                <span className="lv-eco-app-title">{app.title}</span>
+                <span className="lv-eco-app-title"><span>{titleBrand}</span>{titleLocal ? <>{' '}<span className={isCjkPhrased(L) ? 'lv-eco-cjk' : undefined}>{phrased(titleLocal, L)}</span></> : null}</span>
                 <span className={`lv-eco-app-stats lv-eco-sep${sepClass(L, 'list')}`}>
                   {[APP_STATS.destinations, APP_STATS.slopes, APP_STATS.lifts].map((n, k) => (
                     <Fragment key={k}>{k > 0 && ' '}<span>{n} {app.stats[k]}</span></Fragment>
                   ))}
                 </span>
-                <span className="lv-eco-app-cta"><Download size={13} strokeWidth={2.4} aria-hidden="true" />{app.cta}</span>
+                <span className={`lv-eco-app-cta${isCjkPhrased(L) ? ' lv-eco-cjk' : ''}`}><Download size={13} strokeWidth={2.4} aria-hidden="true" /><span>{phrased(app.cta, L)}</span></span>
               </span>
               <span className="lv-eco-app-shot" aria-hidden="true">
                 <img src={appShot(L)} alt="" loading="lazy" decoding="async" width={468} height={1013} onError={(e) => { (e.currentTarget.parentElement as HTMLElement).style.display = 'none'; }} />
