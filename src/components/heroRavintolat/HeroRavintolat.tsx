@@ -41,6 +41,9 @@ import './heroRavintolat.css';
 const CJK = /[぀-ヿ㐀-鿿가-힯＀-￯]/;
 /** No-break space as a code point: a pasted U+00A0 literal had turned into a plain space here, so units and arrows broke onto their own line. */
 const NBSP = String.fromCharCode(0xa0);
+/** Word joiner before a restaurant's time: no line break between the name's last word and the time, also where the time starts
+ *  with an ideograph ("营业至"), so the time never drops alone onto a line of its own. As a code point, like NBSP above. */
+const WJ = String.fromCharCode(0x2060);
 /** Lodging partner by page language (Worker SEMBO_MARKETS; CLAUDE.md: name the partner the button reaches). */
 const SEMBO_LANGS: Locale[] = ['fi', 'sv', 'de', 'en'];
 /** Open restaurants named in the card; the rest are on the city page. */
@@ -331,7 +334,7 @@ export default function HeroRavintolat() {
                     {auki.slice(0, NIMETTY).map((x) => (
                       <span key={x.r.googlePlaceId} className="drh-ravintola">
                         <span className="drh-rnimi" translate="no">{x.r.name}</span>
-                        {x.tila.auki && x.tila.kiinni != null && <span className="drh-aika">{h('until', { time: kello(x.tila.kiinni, lang) })}</span>}
+                        {x.tila.auki && x.tila.kiinni != null && <span className="drh-aika">{WJ}{h('until', { time: kello(x.tila.kiinni, lang) })}</span>}
                       </span>
                     ))}
                     {auki.length > NIMETTY && <span className="drh-ala">{h('andMore', { count: auki.length - NIMETTY })}</span>}
@@ -345,7 +348,7 @@ export default function HeroRavintolat() {
                     <b>{h('nextOpen')}</b>
                     <span className="drh-ravintola">
                       <span className="drh-rnimi" translate="no">{seuraava.r.name}</span>
-                      <span className="drh-aika">{avautuuTeksti(seuraava.tila.avautuu)}</span>
+                      <span className="drh-aika">{WJ}{avautuuTeksti(seuraava.tila.avautuu)}</span>
                     </span>
                   </span>
                 </li>

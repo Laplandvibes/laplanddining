@@ -127,11 +127,13 @@
 .drh-ikoni { display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; }
 .drh-ikoni svg { width: 15px; height: 15px; flex: none; color: #526073; }
 
-/* Open now: the label, then each open restaurant on its own line with its closing time. */
+/* Open now: the label, then each open restaurant on its own line with its closing time. The row is running text, not a
+   wrapping flex row: there is no break before the time (no space, a word joiner), so a long name wraps and its last word
+   takes the time along, instead of the time dropping alone onto a line ("Restaurant Roka Street Bistro / bis 23:00"). */
 .drh-faktat li > span.drh-auki { display: flex; flex-direction: column; align-items: stretch; gap: 3px; }
-.drh-ravintola { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 10px; }
+.drh-ravintola { display: block; }
 .drh-rnimi { font-weight: 600; color: #0f172a; overflow-wrap: anywhere; }
-.drh-aika { font-size: 14px; color: #334155; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.drh-aika { margin-inline-start: 10px; font-size: 14px; color: #334155; white-space: nowrap; font-variant-numeric: tabular-nums; }
 
 /* Phones: the price and the button before the facts (the notice still under the button). */
 .drh-tieto-ala { order: 3; margin: 12px 0 0; }
