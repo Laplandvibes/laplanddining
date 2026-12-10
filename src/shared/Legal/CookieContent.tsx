@@ -47,6 +47,19 @@ interface CookieContentProps {
    * PrivacyContentissa. Oletus false. Teksti tiedoston lopussa haravointimerkin alla (META_PIXEL_COOKIES).
    */
   metaPixel?: boolean;
+  /**
+   * Yrityksen oman varausjärjestelmän (Bókun) varauskalenteri aktiviteetin varaussivulla /varaa/<id>: kortti ja taulukkorivi
+   * evästeestä bokunSessionId_<kanava>. Vain laplandactivities.fi, jonka varaussivu upottaa Bókunin (7.12.2026). Oletus false.
+   * Teksti tiedoston lopussa haravointimerkin alla (BOKUN_COOKIES).
+   */
+  bokunBooking?: boolean;
+  /**
+   * Yrityksen oman varausjärjestelmän (FareHarbor) varauskalenteri aktiviteetin varaussivulla /varaa/<id>: kortti ja neljä
+   * taulukkoriviä. Kalenteri on FareHarborin oma sivu kehyksessä: sivulla ei ajeta FareHarborin skriptiä, eikä sivuston omaan
+   * domainiin tallennu mitään. Vain laplandactivities.fi, jonka varaussivu upottaa FareHarborin (9.12.2026). Oletus false.
+   * Teksti tiedoston lopussa haravointimerkin alla (FAREHARBOR_COOKIES).
+   */
+  fareharborBooking?: boolean;
 }
 
 interface CookieCopy {
@@ -759,12 +772,16 @@ export default function CookieContent({
   flightSearch = false,
   youtubeEmbeds = false,
   metaPixel = false,
+  bokunBooking = false,
+  fareharborBooking = false,
 }: CookieContentProps) {
   const t = COPY[lang] ?? COPY.en;
   const rec = SESSION_RECORDING[lang] ?? SESSION_RECORDING.en;
   const fl = FLIGHT_SEARCH[lang] ?? FLIGHT_SEARCH.en;
   const yt = YOUTUBE_COOKIES[lang] ?? YOUTUBE_COOKIES.en;
   const mp = META_PIXEL_COOKIES[lang] ?? META_PIXEL_COOKIES.en;
+  const bk = BOKUN_COOKIES[lang] ?? BOKUN_COOKIES.en;
+  const fhb = FAREHARBOR_COOKIES[lang] ?? FAREHARBOR_COOKIES.en;
   const consentKey = `${siteId}_cookie_consent`;
   const popupKey = `${siteId}_newsletter_popup`;
   /* Label/description separator. ja + zh-CN take the fullwidth colon with no space; fr puts a no-break
@@ -919,6 +936,15 @@ export default function CookieContent({
         ]
       : []),
     ...(youtubeEmbeds ? [{ name: 'youtube-nocookie.com, …', type: yt.badge, purpose: yt.purpose, duration: yt.dur }] : []),
+    ...(bokunBooking ? [{ name: 'bokunSessionId_*', type: bk.badge, purpose: bk.purpose, duration: bk.dur }] : []),
+    ...(fareharborBooking
+      ? [
+          { name: FAREHARBOR_SESSION_COOKIES, type: fhb.badge, purpose: nimetKokonaisina(fhb.pCookies), duration: fhb.dSession },
+          { name: 'persistentStorageIdentifier, fh-lfm-cart-disabled:*', type: fhb.badge, purpose: nimetKokonaisina(fhb.pLocal), duration: fhb.dLocal },
+          { name: 'fh-web-telemetry.session, contact.details.isSubscribed', type: fhb.badge, purpose: nimetKokonaisina(fhb.pSession), duration: fhb.dSession },
+          { name: 'm', type: fhb.badge, purpose: nimetKokonaisina(fhb.pStripe), duration: fhb.dStripe },
+        ]
+      : []),
   ];
 
   const email = <a href="mailto:info@laplandvibes.com" className="text-vibe-pink">info@laplandvibes.com</a>;
@@ -1030,6 +1056,31 @@ export default function CookieContent({
                 </div>
               )}
 
+              {/* Yrityksen varausjärjestelmä (Bókun), vain laplandactivities.fi:n varaussivu (bokunBooking) */}
+              {bokunBooking && (
+                <div className="rounded-xl p-5" style={{ background: 'rgba(0,47,108,0.12)', border: '1px solid rgba(0,47,108,0.30)' }}>
+                  <div className="flex flex-wrap items-center gap-2 mb-2">
+                    <span className="text-xs font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">{bk.badge}</span>
+                    <span className="text-snow/80 font-medium text-sm">{bk.note}</span>
+                  </div>
+                  <p className="text-sm">{bk.body}</p>
+                  <Erotinrivi className="text-xs text-snow/70 mt-2 font-mono" osat={['bokunSessionId_*', bk.dur]} />
+                </div>
+              )}
+
+              {/* Yrityksen varausjärjestelmä (FareHarbor), vain laplandactivities.fi:n varaussivu (fareharborBooking) */}
+              {fareharborBooking && (
+                <div className="rounded-xl p-5" style={{ background: 'rgba(0,47,108,0.12)', border: '1px solid rgba(0,47,108,0.30)' }}>
+                  <div className="flex flex-wrap items-center gap-2 mb-2">
+                    <span className="text-xs font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">{fhb.badge}</span>
+                    <span className="text-snow/80 font-medium text-sm">{nimetKokonaisina(fhb.note)}</span>
+                  </div>
+                  <p className="text-sm">{nimetKokonaisina(fhb.body)}</p>
+                  <Erotinrivi className="text-xs text-snow/70 mt-2 font-mono" osat={[nimetKokonaisina(FAREHARBOR_SESSION_COOKIES), fhb.dSession]} />
+                  <Erotinrivi className="text-xs text-snow/70 mt-1 font-mono" osat={['m (m.stripe.com)', fhb.dStripe]} />
+                </div>
+              )}
+
               {/* localStorage */}
               <div className="rounded-xl p-5" style={{ background: 'rgba(0,47,108,0.08)', border: '1px solid rgba(0,47,108,0.25)' }}>
                 <div className="flex items-center gap-2 mb-2">
@@ -1057,7 +1108,7 @@ export default function CookieContent({
               {cookieTable.map((row) => (
                 <div key={row.name} className="rounded-lg border border-white/10 p-3">
                   <div className="flex items-baseline justify-between gap-2 flex-wrap">
-                    <span className="font-mono text-xs text-snow/80 break-all">{row.name}</span>
+                    <span className="font-mono text-xs text-snow/80 break-all">{nimetKokonaisina(row.name)}</span>
                     <span className="text-xs text-snow/60 shrink-0">{row.type}</span>
                   </div>
                   <p className="text-sm text-snow/60 mt-1">{row.purpose}</p>
@@ -1078,7 +1129,7 @@ export default function CookieContent({
                 <tbody>
                   {cookieTable.map((row) => (
                     <tr key={row.name} style={{ borderBottom: '1px solid rgba(255,255,255,0.07)' }}>
-                      <td className="py-2 pr-4 font-mono text-xs text-snow/70 align-top">{row.name}</td>
+                      <td className="py-2 pr-4 font-mono text-xs text-snow/70 align-top">{nimetKokonaisina(row.name)}</td>
                       <td className="py-2 pr-4 text-snow/60 align-top whitespace-nowrap">{row.type}</td>
                       <td className="py-2 pr-4 text-snow/60 align-top">{row.purpose}</td>
                       <td className="py-2 text-snow/60 align-top">{row.duration}</td>
@@ -1682,5 +1733,303 @@ const META_PIXEL_COOKIES: Record<Lang, MetaPixelCookieCopy> = {
     pFbp: 'Meta-pixeln (endast med samtycke): låter Meta skilja din webbläsare från andra när vi mäter våra annonser på Facebook och Instagram',
     pFr: 'Meta (facebook.com, tredjepartscookie, endast om din webbläsare tillåter cookies från Facebook): mätning av våra annonser och visning av dem för personer som sannolikt är intresserade',
     pFbc: 'Meta-pixeln (endast med samtycke och endast om du kommer via en länk från Facebook eller Instagram med klick-id:t fbclid i adressen, till exempel från vår annons): sparar klick-id:t så att Meta kan koppla ditt besök till annonsen',
+  },
+};
+
+/**
+ * Yrityksen oman varausjärjestelmän (Bókun) varauskalenteri, vain `bokunBooking`-propilla (laplandactivities.fi:n varaussivu
+ * /varaa/<id>, 7.12.2026). Mitattu selaimessa 7.12.2026 (Snowtrail Safarisin julkinen kanava, ei varausta): ennen kalenterin
+ * avaamista ei yhtään pyyntöä Bókunille; avattaessa Bókunin skripti asettaa sivuston omaan domainiin evästeen
+ * bokunSessionId_<kanava> (satunnainen istuntotunnus, voimassa 20 minuuttia) eikä jätä merkintöjä localStorageen tai
+ * sessionStorageen. Kalenteri, ostoskori ja kassa ovat kehyksiä osoitteessa widgets.bokun.io, jonne Bókun voi tallentaa omia
+ * tietojaan: ne kuvataan Bókunin omana asiana, nimiä ei luetella.
+ */
+interface BokunCookieCopy {
+  badge: string;
+  note: string;
+  body: string;
+  purpose: string;
+  dur: string;
+}
+
+const BOKUN_COOKIES: Record<Lang, BokunCookieCopy> = {
+  en: {
+    badge: 'Booking system',
+    note: 'Necessary, only when you open a booking calendar',
+    body: "On an activity's booking page you can open the booking calendar of the company's own booking system, Bókun. Nothing is loaded from Bókun before you open it. When you do, Bókun's script stores the cookie bokunSessionId_* on this site's domain: a random session ID that keeps your cart and booking together for 20 minutes. The booking cannot work without it, so it needs no consent. The calendar, the cart and the checkout are Bókun frames on widgets.bokun.io, where Bókun may store information of its own under its own privacy policy. The details you enter for the booking go to the company and to Bókun, not to us.",
+    purpose: 'Bókun booking system (only when you open a booking calendar): keeps your cart and booking together',
+    dur: '20 minutes',
+  },
+  fi: {
+    badge: 'Varausjärjestelmä',
+    note: 'Välttämätön, vain kun avaat varauskalenterin',
+    body: 'Aktiviteetin varaussivulla voit avata yrityksen oman varausjärjestelmän, Bókunin, varauskalenterin. Bókunista ei ladata mitään ennen kuin avaat kalenterin. Kun avaat sen, Bókunin skripti tallentaa tämän sivuston domainiin evästeen bokunSessionId_*: satunnaisen istuntotunnuksen, joka pitää ostoskorisi ja varauksesi koossa 20 minuuttia. Varaus ei toimi ilman sitä, joten se ei vaadi suostumusta. Kalenteri, ostoskori ja kassa ovat Bókunin kehyksiä osoitteessa widgets.bokun.io, jonne Bókun voi tallentaa omia tietojaan oman tietosuojakäytäntönsä mukaan. Varaukseen antamasi tiedot menevät yritykselle ja Bókunille, eivät meille.',
+    purpose: 'Bókun-varausjärjestelmä (vain kun avaat varauskalenterin): pitää ostoskorin ja varauksen koossa',
+    dur: '20 minuuttia',
+  },
+  de: {
+    badge: 'Buchungssystem',
+    note: 'Erforderlich, nur wenn Sie einen Buchungskalender öffnen',
+    body: 'Auf der Buchungsseite einer Aktivität können Sie den Buchungskalender von Bókun öffnen, dem eigenen Buchungssystem des Unternehmens. Bevor Sie ihn öffnen, wird nichts von Bókun geladen. Wenn Sie ihn öffnen, speichert das Skript von Bókun auf der Domain dieser Website das Cookie bokunSessionId_*: eine zufällige Sitzungs-ID, die Ihren Warenkorb und Ihre Buchung 20 Minuten lang zusammenhält. Ohne dieses Cookie funktioniert die Buchung nicht, daher ist keine Einwilligung nötig. Kalender, Warenkorb und Kasse sind Bókun-Frames auf widgets.bokun.io, wo Bókun nach seiner eigenen Datenschutzrichtlinie eigene Informationen speichern kann. Ihre Angaben zur Buchung gehen an das Unternehmen und an Bókun, nicht an uns.',
+    purpose: 'Buchungssystem Bókun (nur wenn Sie einen Buchungskalender öffnen): hält Warenkorb und Buchung zusammen',
+    dur: '20 Minuten',
+  },
+  ja: {
+    badge: '予約システム',
+    note: '必須。予約カレンダーを開いたときのみ',
+    body: 'アクティビティの予約ページでは、事業者自身の予約システム「Bókun」の予約カレンダーを開くことができます。開くまでは Bókun から何も読み込みません。開くと、Bókun のスクリプトが本サイトのドメインにクッキー bokunSessionId_* を保存します。これはカートと予約を20分間まとめておくためのランダムなセッションIDです。これがないと予約が機能しないため、同意は必要ありません。カレンダー、カート、決済画面は widgets.bokun.io 上の Bókun のフレームで、Bókun は同社のプライバシーポリシーに基づき、そこに独自の情報を保存することがあります。予約時に入力した情報は事業者と Bókun に送られ、当サイトには送られません。',
+    purpose: 'Bókun 予約システム（予約カレンダーを開いたときのみ）：カートと予約をまとめておく',
+    dur: '20分',
+  },
+  es: {
+    badge: 'Sistema de reservas',
+    note: 'Necesaria, solo al abrir un calendario de reservas',
+    body: 'En la página de reserva de una actividad puede abrir el calendario de reservas del propio sistema de reservas de la empresa, Bókun. No se carga nada de Bókun antes de que lo abra. Al abrirlo, el script de Bókun guarda en el dominio de este sitio la cookie bokunSessionId_*: un identificador de sesión aleatorio que mantiene juntas su cesta y su reserva durante 20 minutos. La reserva no funciona sin ella, por lo que no requiere consentimiento. El calendario, la cesta y la caja son marcos de Bókun en widgets.bokun.io, donde Bókun puede guardar información propia conforme a su política de privacidad. Los datos que introduzca en la reserva van a la empresa y a Bókun, no a nosotros.',
+    purpose: 'Sistema de reservas Bókun (solo al abrir un calendario de reservas): mantiene juntas la cesta y la reserva',
+    dur: '20 minutos',
+  },
+  'pt-BR': {
+    badge: 'Sistema de reservas',
+    note: 'Necessário, só quando você abre um calendário de reservas',
+    body: 'Na página de reserva de uma atividade, você pode abrir o calendário de reservas do próprio sistema de reservas da empresa, o Bókun. Nada é carregado do Bókun antes de você abri-lo. Quando você abre, o script do Bókun salva no domínio deste site o cookie bokunSessionId_*: um identificador de sessão aleatório que mantém seu carrinho e sua reserva juntos por 20 minutos. A reserva não funciona sem ele, por isso ele não precisa de consentimento. O calendário, o carrinho e o caixa são quadros do Bókun em widgets.bokun.io, onde o Bókun pode salvar informações próprias segundo a política de privacidade dele. Os dados que você informa na reserva vão para a empresa e para o Bókun, não para nós.',
+    purpose: 'Sistema de reservas Bókun (só quando você abre um calendário de reservas): mantém o carrinho e a reserva juntos',
+    dur: '20 minutos',
+  },
+  'zh-CN': {
+    badge: '预订系统',
+    note: '必需，仅在您打开预订日历时',
+    body: '在活动的预订页面上，您可以打开商家自己的预订系统 Bókun 的预订日历。在您打开之前，不会从 Bókun 加载任何内容。打开后，Bókun 的脚本会在本网站的域名下保存 Cookie bokunSessionId_*：这是一个随机会话标识，用于在 20 分钟内保留您的购物车和预订。没有它预订无法进行，因此无需征得同意。日历、购物车和结账页面都是 widgets.bokun.io 上的 Bókun 框架，Bókun 可能会根据其隐私政策在那里保存自己的信息。您为预订填写的信息将发送给商家和 Bókun，而不是我们。',
+    purpose: 'Bókun 预订系统（仅在您打开预订日历时）：保留购物车和预订',
+    dur: '20 分钟',
+  },
+  ko: {
+    badge: '예약 시스템',
+    note: '필수, 예약 캘린더를 열 때에만',
+    body: '액티비티 예약 페이지에서는 업체 자체 예약 시스템인 Bókun의 예약 캘린더를 열 수 있습니다. 캘린더를 열기 전에는 Bókun에서 아무것도 불러오지 않습니다. 캘린더를 열면 Bókun의 스크립트가 이 사이트의 도메인에 쿠키 bokunSessionId_*를 저장합니다. 이는 장바구니와 예약을 20분 동안 유지하는 무작위 세션 ID입니다. 이 쿠키 없이는 예약이 작동하지 않으므로 동의가 필요하지 않습니다. 캘린더, 장바구니, 결제 화면은 widgets.bokun.io에 있는 Bókun의 프레임이며, Bókun은 자체 개인정보 처리방침에 따라 그곳에 자체 정보를 저장할 수 있습니다. 예약 시 입력한 정보는 저희가 아니라 업체와 Bókun에 전달됩니다.',
+    purpose: 'Bókun 예약 시스템(예약 캘린더를 열 때에만): 장바구니와 예약을 유지',
+    dur: '20분',
+  },
+  fr: {
+    badge: 'Système de réservation',
+    note: 'Nécessaire, uniquement lorsque vous ouvrez un calendrier de réservation',
+    body: 'Sur la page de réservation d’une activité, vous pouvez ouvrir le calendrier de réservation du système de réservation de l’entreprise, Bókun. Rien n’est chargé depuis Bókun avant que vous ne l’ouvriez. Lorsque vous l’ouvrez, le script de Bókun dépose sur le domaine de ce site le cookie bokunSessionId_* : un identifiant de session aléatoire qui conserve votre panier et votre réservation pendant 20 minutes. La réservation ne fonctionne pas sans lui, il ne nécessite donc pas de consentement. Le calendrier, le panier et la caisse sont des cadres Bókun sur widgets.bokun.io, où Bókun peut enregistrer ses propres informations selon sa politique de confidentialité. Les informations que vous saisissez pour la réservation vont à l’entreprise et à Bókun, pas à nous.',
+    purpose: 'Système de réservation Bókun (uniquement lorsque vous ouvrez un calendrier de réservation) : conserve le panier et la réservation',
+    dur: '20 minutes',
+  },
+  it: {
+    badge: 'Sistema di prenotazione',
+    note: 'Necessario, solo quando apre un calendario delle prenotazioni',
+    body: 'Nella pagina di prenotazione di un’attività può aprire il calendario delle prenotazioni del sistema di prenotazione dell’azienda, Bókun. Prima che lo apra, da Bókun non viene caricato nulla. Quando lo apre, lo script di Bókun salva sul dominio di questo sito il cookie bokunSessionId_*: un identificativo di sessione casuale che tiene insieme il carrello e la prenotazione per 20 minuti. Senza di esso la prenotazione non funziona, quindi non richiede consenso. Il calendario, il carrello e la cassa sono frame di Bókun su widgets.bokun.io, dove Bókun può salvare informazioni proprie secondo la sua informativa sulla privacy. I dati che inserisce per la prenotazione vanno all’azienda e a Bókun, non a noi.',
+    purpose: 'Sistema di prenotazione Bókun (solo quando apre un calendario delle prenotazioni): tiene insieme il carrello e la prenotazione',
+    dur: '20 minuti',
+  },
+  nl: {
+    badge: 'Boekingssysteem',
+    note: 'Noodzakelijk, alleen wanneer u een boekingskalender opent',
+    body: 'Op de boekingspagina van een activiteit kunt u de boekingskalender openen van het eigen boekingssysteem van het bedrijf, Bókun. Voordat u hem opent, wordt er niets van Bókun geladen. Wanneer u hem opent, plaatst het script van Bókun op het domein van deze site de cookie bokunSessionId_*: een willekeurige sessie-ID die uw winkelmandje en uw boeking 20 minuten bij elkaar houdt. Zonder deze cookie werkt de boeking niet, dus is er geen toestemming voor nodig. De kalender, het winkelmandje en de kassa zijn frames van Bókun op widgets.bokun.io, waar Bókun volgens zijn eigen privacybeleid eigen gegevens kan opslaan. De gegevens die u voor de boeking invult, gaan naar het bedrijf en naar Bókun, niet naar ons.',
+    purpose: 'Boekingssysteem Bókun (alleen wanneer u een boekingskalender opent): houdt winkelmandje en boeking bij elkaar',
+    dur: '20 minuten',
+  },
+  sv: {
+    badge: 'Bokningssystem',
+    note: 'Nödvändig, bara när du öppnar en bokningskalender',
+    body: 'På en aktivitets bokningssida kan du öppna bokningskalendern i företagets eget bokningssystem, Bókun. Inget laddas från Bókun innan du öppnar den. När du öppnar den sparar Bókuns skript cookien bokunSessionId_* på den här webbplatsens domän: ett slumpmässigt sessions-id som håller ihop din varukorg och din bokning i 20 minuter. Bokningen fungerar inte utan den, så den kräver inget samtycke. Kalendern, varukorgen och kassan är Bókun-ramar på widgets.bokun.io, där Bókun kan spara egna uppgifter enligt sin egen integritetspolicy. Uppgifterna du fyller i för bokningen går till företaget och till Bókun, inte till oss.',
+    purpose: 'Bokningssystemet Bókun (bara när du öppnar en bokningskalender): håller ihop varukorg och bokning',
+    dur: '20 minuter',
+  },
+};
+
+/**
+ * Yrityksen oman varausjärjestelmän (FareHarbor) varauskalenteri, vain `fareharborBooking`-propilla (laplandactivities.fi:n
+ * varaussivu /varaa/<id>, 9.12.2026). Sivulla ei ajeta FareHarborin skriptiä: kalenterin avaaminen lisää sivulle kehyksen, jonka
+ * osoite on FareHarborin oma sivu (fareharbor.com/embeds/book/<yritys>/…). Mitattu selaimessa 10.12.2026 (yrityksen kilpissafarit
+ * julkinen tuote, yksi lähtöaika avattu, ei varausta eikä syötteitä): ennen avaamista ei yhtään pyyntöä FareHarborille, eikä
+ * isäntäsivun domainiin tallennu evästeitä tai localStorage- ja sessionStorage-merkintöjä missään vaiheessa.
+ * - Chromium 151 oletusasetuksin (kolmannen osapuolen evästeet sallittu, ei osiointia): fareharbor.com-istuntoevästeet
+ *   fh-sticking-routing, fh-target-language, fh-units-language ja fh-content-language sekä m.stripe.com-eväste m (otsakkeessa
+ *   2 vuotta, selain tallensi 400 vrk); localStorage persistentStorageIdentifier (satunnainen UUID) ja
+ *   fh-lfm-cart-disabled:<yritys>, sessionStorage fh-web-telemetry.session ja contact.details.isSubscribed. Palvelin lähettää
+ *   myös csrftoken-evästeen (SameSite=Strict), jota selain ei tallenna toisen sivuston kehyksessä.
+ * - WebKit 26.5: ei yhtään evästettä; tallennustilan merkinnät syntyvät ja kalenteri toimii.
+ * - Chromium asetuksella "estä kolmannen osapuolen evästeet": ei evästeitä, tallennustila estetty ja kehys jää tyhjäksi.
+ * Analytiikka- tai mainosevästeitä ei asetettu yhdessäkään ajossa. Tarkoitukset ovat FareHarborin omasta luettelosta
+ * (fareharbor.com/legal/end-user-cookie-list/): kolme -language-evästettä muistavat kieli- ja yksikkövalinnat ja m on Stripen
+ * petostentorjuntaeväste. fh-sticking-routing ei ole luettelossa, joten teksti nimeää sen eikä väitä sille tarkoitusta.
+ * FareHarborin muut mahdolliset tallenteet kuvataan FareHarborin omana asiana (sen tietosuoja- ja evästeseloste).
+ */
+const FAREHARBOR_SESSION_COOKIES = 'fh-target-language, fh-content-language, fh-units-language, fh-sticking-routing';
+
+/**
+ * FareHarborin evästeiden ja tallenteiden nimet sekä sitovalla välilyönnillä sidotut sanat pysyvät rivillä kokonaisina.
+ * Selain katkaisisi rivin muuten nimen sisältä tavuviivan kohdalta ("fh-" ja "content-language" eri riveille), ja koreassa
+ * rivi saa katketa tavujen välistä, joten sidotun parin ensimmäinen sana jakautui kahdelle riville. Pätkä kääritään
+ * rivittymättömään spaniin eikä sen merkkejä muuteta, koska kävijä voi kopioida nimen. Teksti, jossa ei ole nimeä eikä
+ * sidottua paria, palautuu sellaisenaan. Sidotun parin sanat rajataan 24 merkkiin, koska kiinassa ja japanissa ei ole
+ * sanavälejä ja rajaton pätkä olisi kokonainen virke.
+ */
+const FAREHARBOR_KOKONAISET = /(fh-[a-z]+(?:-[a-z]+)*(?:\.[a-z]+)?(?::\*)?|persistentStorageIdentifier|contact\.details\.isSubscribed|[^\s]{1,24}(?:\u00a0[^\s]{1,24})+)/;
+function nimetKokonaisina(teksti: string): React.ReactNode {
+  const osat = teksti.split(FAREHARBOR_KOKONAISET);
+  if (osat.length === 1) return teksti;
+  return osat.map((osa, k) => (k % 2 ? <span key={k} className="whitespace-nowrap">{osa}</span> : osa));
+}
+
+interface FareharborCookieCopy {
+  badge: string;
+  note: string;
+  body: string;
+  pCookies: string;
+  pLocal: string;
+  pSession: string;
+  pStripe: string;
+  dSession: string;
+  dLocal: string;
+  dStripe: string;
+}
+
+const FAREHARBOR_COOKIES: Record<Lang, FareharborCookieCopy> = {
+  en: {
+    badge: 'Booking system',
+    note: 'Only when you open a booking calendar',
+    body: "When a company takes its bookings through FareHarbor, the booking calendar on the activity's booking page is FareHarbor's own page, shown in a frame. Nothing is loaded from FareHarbor before you open the calendar. When you do, FareHarbor may store session cookies in your browser under its own domain, fareharbor.com: fh-target-language, fh-content-language and fh-units-language, which remember your language and unit choices, and fh-sticking-routing. They are all removed when you close the browser. FareHarbor may also write entries to your browser's localStorage and sessionStorage, for example the random identifier persistentStorageIdentifier, which stays until you clear it. FareHarbor's payment provider Stripe may set the fraud-prevention cookie m on m.stripe.com for up to 2 years. Nothing is stored on this site's domain. What is stored depends on your browser: a browser that blocks third-party cookies stores none of these cookies. FareHarbor decides what is stored and for how long, under its own privacy and cookie statement. The details you enter for the booking go to the company and to FareHarbor, not to us.",
+    pCookies: "FareHarbor booking system (fareharbor.com, third party, only when you open a booking calendar): FareHarbor's own session cookies, 3 of which remember your language and unit choices",
+    pLocal: "FareHarbor booking system (fareharbor.com, localStorage, only when you open a booking calendar): FareHarbor's identifiers and the calendar's own working data",
+    pSession: "FareHarbor booking system (fareharbor.com, sessionStorage, only when you open a booking calendar): FareHarbor's identifiers and the calendar's own working data",
+    pStripe: "Stripe, FareHarbor's payment provider (m.stripe.com, third party, only when you open a booking calendar): fraud prevention",
+    dSession: 'Session',
+    dLocal: 'Until cleared',
+    dStripe: 'Up to 2 years',
+  },
+  fi: {
+    badge: 'Varausjärjestelmä',
+    note: 'Vain kun avaat varauskalenterin',
+    body: 'Kun yritys ottaa varaukset vastaan FareHarborilla, aktiviteetin varaussivulla avautuva varauskalenteri on FareHarborin oma sivu, joka näytetään kehyksessä. FareHarborista ei ladata mitään ennen kuin avaat kalenterin. Kun avaat sen, FareHarbor voi tallentaa selaimeesi omaan domainiinsa fareharbor.com istuntoevästeitä: fh-target-language, fh-content-language ja fh-units-language, jotka muistavat kieli- ja yksikkövalintasi, sekä fh-sticking-routing. Ne kaikki poistuvat, kun suljet selaimen. FareHarbor voi kirjoittaa merkintöjä myös selaimesi localStorage- ja sessionStorage-tallenteisiin, esimerkiksi satunnaisen tunnisteen persistentStorageIdentifier, joka säilyy, kunnes tyhjennät sen. FareHarborin maksunvälittäjä Stripe voi asettaa domainiin m.stripe.com petostentorjuntaan käytettävän evästeen m enintään 2 vuodeksi. Tämän sivuston domainiin ei tallenneta mitään. Se, mitä tallentuu, riippuu selaimestasi: selain, joka estää kolmannen osapuolen evästeet, ei tallenna näistä evästeistä yhtäkään. FareHarbor päättää oman tietosuoja- ja evästeselosteensa mukaan, mitä tallennetaan ja kuinka kauan. Varaukseen antamasi tiedot menevät yritykselle ja FareHarborille, eivät meille.',
+    pCookies: 'FareHarbor-varausjärjestelmä (fareharbor.com, kolmas osapuoli, vain kun avaat varauskalenterin): FareHarborin omat istuntoevästeet, joista 3 muistaa kieli- ja yksikkövalintasi',
+    pLocal: 'FareHarbor-varausjärjestelmä (fareharbor.com, localStorage, vain kun avaat varauskalenterin): FareHarborin tunnisteet ja kalenterin omat työtiedot',
+    pSession: 'FareHarbor-varausjärjestelmä (fareharbor.com, sessionStorage, vain kun avaat varauskalenterin): FareHarborin tunnisteet ja kalenterin omat työtiedot',
+    pStripe: 'Stripe, FareHarborin maksunvälittäjä (m.stripe.com, kolmas osapuoli, vain kun avaat varauskalenterin): petostentorjunta',
+    dSession: 'Istunto',
+    dLocal: 'Kunnes tyhjennetään',
+    dStripe: 'Enintään 2 vuotta',
+  },
+  de: {
+    badge: 'Buchungssystem',
+    note: 'Nur wenn Sie einen Buchungskalender öffnen',
+    body: 'Wenn ein Unternehmen seine Buchungen über FareHarbor annimmt, ist der Buchungskalender auf der Buchungsseite der Aktivität eine Seite von FareHarbor selbst, die in einem Frame angezeigt wird. Bevor Sie den Kalender öffnen, wird nichts von FareHarbor geladen. Wenn Sie ihn öffnen, kann FareHarbor in Ihrem Browser auf seiner eigenen Domain fareharbor.com Sitzungscookies speichern: fh-target-language, fh-content-language und fh-units-language, die sich Ihre Auswahl von Sprache und Maßeinheiten merken, sowie fh-sticking-routing. Alle diese Cookies werden gelöscht, wenn Sie den Browser schließen. Außerdem kann FareHarbor Einträge im localStorage und im sessionStorage Ihres Browsers anlegen, zum Beispiel die zufällige Kennung persistentStorageIdentifier, die bestehen bleibt, bis Sie sie löschen. Stripe, der Zahlungsdienstleister von FareHarbor, kann auf m.stripe.com das Cookie m zur Betrugsprävention für bis zu 2 Jahre setzen. Auf der Domain dieser Website wird nichts gespeichert. Was gespeichert wird, hängt von Ihrem Browser ab: Ein Browser, der Drittanbieter-Cookies blockiert, speichert keines dieser Cookies. Was gespeichert wird und wie lange, entscheidet FareHarbor nach seiner eigenen Datenschutz- und Cookie-Erklärung. Ihre Angaben zur Buchung gehen an das Unternehmen und an FareHarbor, nicht an uns.',
+    pCookies: 'Buchungssystem FareHarbor (fareharbor.com, Drittanbieter, nur wenn Sie einen Buchungskalender öffnen): eigene Sitzungscookies von FareHarbor, von denen sich 3 Ihre Auswahl von Sprache und Maßeinheiten merken',
+    pLocal: 'Buchungssystem FareHarbor (fareharbor.com, localStorage, nur wenn Sie einen Buchungskalender öffnen): Kennungen von FareHarbor und Arbeitsdaten des Kalenders',
+    pSession: 'Buchungssystem FareHarbor (fareharbor.com, sessionStorage, nur wenn Sie einen Buchungskalender öffnen): Kennungen von FareHarbor und Arbeitsdaten des Kalenders',
+    pStripe: 'Stripe, Zahlungsdienstleister von FareHarbor (m.stripe.com, Drittanbieter, nur wenn Sie einen Buchungskalender öffnen): Betrugsprävention',
+    dSession: 'Sitzung',
+    dLocal: 'Bis zum Löschen',
+    dStripe: 'Bis zu 2 Jahre',
+  },
+  ja: {
+    badge: '予約システム',
+    note: '予約カレンダーを開いたときのみ',
+    body: '事業者が FareHarbor で予約を受け付けている場合、アクティビティの予約ページにある予約カレンダーは、フレーム内に表示される FareHarbor 自身のページです。カレンダーを開くまでは FareHarbor から何も読み込みません。開くと、FareHarbor は自社のドメイン fareharbor.com で、お客様のブラウザにセッションクッキーを保存することがあります。fh-target-language、fh-content-language、fh-units-language（言語や単位の選択を記憶します）と、fh-sticking-routing です。いずれもブラウザを閉じると削除されます。また、ブラウザの localStorage や sessionStorage に情報を書き込むこともあります。たとえばランダムな識別子 persistentStorageIdentifier は、お客様が削除するまで残ります。FareHarbor の決済事業者 Stripe は、不正防止のためのクッキー m を m.stripe.com に最長2年間設定することがあります。本サイトのドメインには何も保存されません。実際に何が保存されるかはお使いのブラウザによって異なり、サードパーティクッキーをブロックするブラウザでは、これらのクッキーは一切保存されません。何をどれだけの期間保存するかは、FareHarbor が同社のプライバシーポリシーおよびクッキーポリシーに基づいて決定します。予約時に入力した情報は事業者と FareHarbor に送られ、当サイトには送られません。',
+    pCookies: 'FareHarbor 予約システム（fareharbor.com、サードパーティ、予約カレンダーを開いたときのみ）：FareHarbor 自身のセッションクッキー。うち3つは言語や単位の選択を記憶します',
+    pLocal: 'FareHarbor 予約システム（fareharbor.com、localStorage、予約カレンダーを開いたときのみ）：FareHarbor の識別子とカレンダーの動作に使われるデータ',
+    pSession: 'FareHarbor 予約システム（fareharbor.com、sessionStorage、予約カレンダーを開いたときのみ）：FareHarbor の識別子とカレンダーの動作に使われるデータ',
+    pStripe: 'Stripe（FareHarbor の決済事業者。m.stripe.com、サードパーティ、予約カレンダーを開いたときのみ）：不正防止',
+    dSession: 'セッション',
+    dLocal: '削除するまで',
+    dStripe: '最長2年',
+  },
+  es: {
+    badge: 'Sistema de reservas',
+    note: 'Solo al abrir un calendario de reservas',
+    body: 'Cuando una empresa recibe las reservas a través de FareHarbor, el calendario de reservas de la página de reserva de la actividad es una página del propio FareHarbor que se muestra en un marco. No se carga nada de FareHarbor antes de que usted abra el calendario. Al abrirlo, FareHarbor puede guardar en su navegador cookies de sesión del dominio fareharbor.com, que pertenece a FareHarbor: fh-target-language, fh-content-language y fh-units-language, que recuerdan el idioma y las unidades que usted elige, y fh-sticking-routing. Todas se eliminan cuando cierra el navegador. También puede guardar datos en el localStorage y el sessionStorage de su navegador, por ejemplo el identificador aleatorio persistentStorageIdentifier, que permanece hasta que usted lo borre. Stripe, el proveedor de pagos de FareHarbor, puede establecer en m.stripe.com la cookie m, de prevención del fraude, durante un máximo de 2 años. En el dominio de este sitio no se guarda nada. Lo que se guarda depende de su navegador: un navegador que bloquea las cookies de terceros no guarda ninguna de estas cookies. FareHarbor decide qué se guarda y durante cuánto tiempo, conforme a su propia política de privacidad y de cookies. Los datos que introduzca en la reserva van a la empresa y a FareHarbor, no a nosotros.',
+    pCookies: 'Sistema de reservas FareHarbor (fareharbor.com, terceros, solo al abrir un calendario de reservas): cookies de sesión propias de FareHarbor, 3 de las cuales recuerdan el idioma y las unidades elegidos',
+    pLocal: 'Sistema de reservas FareHarbor (fareharbor.com, localStorage, solo al abrir un calendario de reservas): identificadores de FareHarbor y datos de funcionamiento del calendario',
+    pSession: 'Sistema de reservas FareHarbor (fareharbor.com, sessionStorage, solo al abrir un calendario de reservas): identificadores de FareHarbor y datos de funcionamiento del calendario',
+    pStripe: 'Stripe, proveedor de pagos de FareHarbor (m.stripe.com, terceros, solo al abrir un calendario de reservas): prevención del fraude',
+    dSession: 'Sesión',
+    dLocal: 'Hasta que se borre',
+    dStripe: 'Hasta 2 años',
+  },
+  'pt-BR': {
+    badge: 'Sistema de reservas',
+    note: 'Só quando você abre um calendário de reservas',
+    body: 'Quando uma empresa recebe as reservas pelo FareHarbor, o calendário de reservas na página de reserva da atividade é uma página do próprio FareHarbor, exibida em um quadro. Nada é carregado do FareHarbor antes de você abrir o calendário. Quando você abre, o FareHarbor pode salvar no seu navegador cookies de sessão do domínio fareharbor.com, que pertence ao FareHarbor: fh-target-language, fh-content-language e fh-units-language, que lembram o idioma e as unidades que você escolhe, e fh-sticking-routing. Todos são removidos quando você fecha o navegador. Ele também pode gravar dados no localStorage e no sessionStorage do seu navegador, por exemplo o identificador aleatório persistentStorageIdentifier, que permanece até você limpá-lo. A Stripe, provedora de pagamentos do FareHarbor, pode definir em m.stripe.com o cookie m, de prevenção de fraudes, por até 2 anos. Nada é salvo no domínio deste site. O que é salvo depende do seu navegador: um navegador que bloqueia cookies de terceiros não salva nenhum desses cookies. O FareHarbor decide o que é salvo e por quanto tempo, conforme a política de privacidade e de cookies dele. Os dados que você informa na reserva vão para a empresa e para o FareHarbor, não para nós.',
+    pCookies: 'Sistema de reservas FareHarbor (fareharbor.com, terceiros, só quando você abre um calendário de reservas): cookies de sessão do próprio FareHarbor, 3 dos quais lembram o idioma e as unidades escolhidos',
+    pLocal: 'Sistema de reservas FareHarbor (fareharbor.com, localStorage, só quando você abre um calendário de reservas): identificadores do FareHarbor e dados de funcionamento do calendário',
+    pSession: 'Sistema de reservas FareHarbor (fareharbor.com, sessionStorage, só quando você abre um calendário de reservas): identificadores do FareHarbor e dados de funcionamento do calendário',
+    pStripe: 'Stripe, provedora de pagamentos do FareHarbor (m.stripe.com, terceiros, só quando você abre um calendário de reservas): prevenção de fraudes',
+    dSession: 'Sessão',
+    dLocal: 'Até ser limpo',
+    dStripe: 'Até 2 anos',
+  },
+  'zh-CN': {
+    badge: '预订系统',
+    note: '仅在您打开预订日历时',
+    body: '如果商家通过 FareHarbor 接受预订，活动预订页面上的预订日历就是 FareHarbor 自己的页面，以框架形式显示。在您打开日历之前，不会从 FareHarbor 加载任何内容。打开后，FareHarbor 可能会在其自有域名 fareharbor.com 下向您的浏览器设置会话 Cookie：用于记住您所选语言和单位的 fh-target-language、fh-content-language 和 fh-units-language，以及 fh-sticking-routing。它们都会在您关闭浏览器时被删除。它还可能在您浏览器的 localStorage 和 sessionStorage 中写入数据，例如随机标识符 persistentStorageIdentifier，该标识符会一直保留到您将其清除为止。FareHarbor 的支付服务商 Stripe 可能会在 m.stripe.com 上设置用于防范欺诈、名为 m 的 Cookie，最长保留 2 年。本网站的域名下不会保存任何内容。实际保存哪些内容取决于您的浏览器：阻止第三方 Cookie 的浏览器不会保存上述任何 Cookie。保存什么以及保存多久，由 FareHarbor 根据其自身的隐私和 Cookie 声明决定。您为预订填写的信息将发送给商家和 FareHarbor，而不是我们。',
+    pCookies: 'FareHarbor 预订系统（fareharbor.com，第三方，仅在您打开预订日历时）：FareHarbor 自己的会话 Cookie，其中 3 个用于记住您选择的语言和单位',
+    pLocal: 'FareHarbor 预订系统（fareharbor.com，localStorage，仅在您打开预订日历时）：FareHarbor 的标识符和日历的运行数据',
+    pSession: 'FareHarbor 预订系统（fareharbor.com，sessionStorage，仅在您打开预订日历时）：FareHarbor 的标识符和日历的运行数据',
+    pStripe: 'Stripe，FareHarbor 的支付服务商（m.stripe.com，第三方，仅在您打开预订日历时）：防范欺诈',
+    dSession: '会话期间',
+    dLocal: '直到被清除',
+    dStripe: '最长 2 年',
+  },
+  ko: {
+    badge: '예약 시스템',
+    note: '예약 캘린더를 열 때에만',
+    body: '업체가 FareHarbor를 통해 예약을 받는 경우, 액티비티 예약 페이지의 예약 캘린더는 프레임 안에 표시되는 FareHarbor 자체 페이지입니다. 캘린더를 열기 전에는 FareHarbor에서 아무것도 불러오지 않습니다. 캘린더를 열면 FareHarbor는 자체 도메인인 fareharbor.com에서 브라우저에 세션 쿠키를 저장할 수 있습니다. 해당 쿠키는 fh-target-language, fh-content-language, fh-units-language, fh-sticking-routing이며, 이 중 앞의 세 개는 선택하신 언어와 단위를 기억합니다. 모두 브라우저를 닫으면 삭제됩니다. 또한 브라우저의 localStorage와 sessionStorage에 정보를 기록할 수 있으며, 예를 들어 무작위 식별자인 persistentStorageIdentifier는 삭제하실 때까지 남아 있습니다. FareHarbor의 결제 서비스 제공업체인 Stripe는 m.stripe.com에 사기 방지용 쿠키 m을 최대 2년 동안 설정할 수 있습니다. 이 사이트의 도메인에는 아무것도 저장되지 않습니다. 실제로 무엇이 저장되는지는 사용하시는 브라우저에 따라 다르며, 제3자 쿠키를 차단하는 브라우저는 이 쿠키를 전혀 저장하지 않습니다. 무엇을 얼마 동안 저장할지는 FareHarbor가 자체 개인정보 및 쿠키 정책에 따라 결정합니다. 예약 시 입력한 정보는 저희가 아니라 업체와 FareHarbor에 전달됩니다.',
+    pCookies: 'FareHarbor 예약 시스템(fareharbor.com, 제3자, 예약 캘린더를 열 때에만): FareHarbor 자체 세션 쿠키, 그중 3개는 선택하신 언어와 단위를 기억',
+    pLocal: 'FareHarbor 예약 시스템(fareharbor.com, localStorage, 예약 캘린더를 열 때에만): FareHarbor의 식별자 및 캘린더 작동에 쓰이는 데이터',
+    pSession: 'FareHarbor 예약 시스템(fareharbor.com, sessionStorage, 예약 캘린더를 열 때에만): FareHarbor의 식별자 및 캘린더 작동에 쓰이는 데이터',
+    pStripe: 'Stripe, FareHarbor의 결제 서비스 제공업체(m.stripe.com, 제3자, 예약 캘린더를 열 때에만): 사기 방지',
+    dSession: '세션',
+    dLocal: '삭제할 때까지',
+    dStripe: '최대 2년',
+  },
+  fr: {
+    badge: 'Système de réservation',
+    note: 'Uniquement lorsque vous ouvrez un calendrier de réservation',
+    body: 'Lorsqu’une entreprise reçoit ses réservations via FareHarbor, le calendrier affiché sur la page de réservation de l’activité est une page de FareHarbor, présentée dans un cadre. Rien n’est chargé depuis FareHarbor avant que vous n’ouvriez le calendrier. Lorsque vous l’ouvrez, FareHarbor peut déposer dans votre navigateur, sur son propre domaine fareharbor.com, des cookies de session : fh-target-language, fh-content-language et fh-units-language, qui retiennent vos choix de langue et d’unités, ainsi que fh-sticking-routing. Tous sont supprimés à la fermeture du navigateur. FareHarbor peut aussi écrire des données dans le localStorage et le sessionStorage de votre navigateur, par exemple l’identifiant aléatoire persistentStorageIdentifier, qui y reste jusqu’à ce que vous l’effaciez. Stripe, le prestataire de paiement de FareHarbor, peut déposer sur m.stripe.com le cookie m, destiné à la prévention de la fraude, pour une durée maximale de 2 ans. Rien n’est enregistré sur le domaine de ce site. Ce qui est enregistré dépend de votre navigateur : un navigateur qui bloque les cookies tiers n’enregistre aucun de ces cookies. FareHarbor décide de ce qui est enregistré et pour combien de temps, selon sa propre politique de confidentialité et de cookies. Les informations que vous saisissez pour la réservation vont à l’entreprise et à FareHarbor, pas à nous.',
+    pCookies: 'Système de réservation FareHarbor (fareharbor.com, tiers, uniquement lorsque vous ouvrez un calendrier de réservation) : cookies de session propres à FareHarbor, dont 3 retiennent vos choix de langue et d’unités',
+    pLocal: 'Système de réservation FareHarbor (fareharbor.com, localStorage, uniquement lorsque vous ouvrez un calendrier de réservation) : identifiants de FareHarbor et données de fonctionnement du calendrier',
+    pSession: 'Système de réservation FareHarbor (fareharbor.com, sessionStorage, uniquement lorsque vous ouvrez un calendrier de réservation) : identifiants de FareHarbor et données de fonctionnement du calendrier',
+    pStripe: 'Stripe, prestataire de paiement de FareHarbor (m.stripe.com, tiers, uniquement lorsque vous ouvrez un calendrier de réservation) : prévention de la fraude',
+    dSession: 'Session',
+    dLocal: 'Jusqu’à effacement',
+    dStripe: 'Jusqu’à 2 ans',
+  },
+  it: {
+    badge: 'Sistema di prenotazione',
+    note: 'Solo quando apre un calendario delle prenotazioni',
+    body: 'Quando un’azienda riceve le prenotazioni tramite FareHarbor, il calendario delle prenotazioni nella pagina di prenotazione dell’attività è una pagina di FareHarbor, mostrata in un frame. Prima che apra il calendario, da FareHarbor non viene caricato nulla. Quando lo apre, FareHarbor può salvare nel Suo browser, sul proprio dominio fareharbor.com, dei cookie di sessione: fh-target-language, fh-content-language e fh-units-language, che ricordano la lingua e le unità di misura che ha scelto, e fh-sticking-routing. Vengono tutti eliminati alla chiusura del browser. FareHarbor può inoltre scrivere dati nel localStorage e nel sessionStorage del Suo browser, ad esempio l’identificativo casuale persistentStorageIdentifier, che resta finché non lo cancella. Stripe, il fornitore di servizi di pagamento di FareHarbor, può impostare su m.stripe.com il cookie m, per la prevenzione delle frodi, per un massimo di 2 anni. Sul dominio di questo sito non viene salvato nulla. Ciò che viene salvato dipende dal Suo browser: un browser che blocca i cookie di terze parti non salva nessuno di questi cookie. FareHarbor decide che cosa viene salvato e per quanto tempo, secondo la propria informativa sulla privacy e sui cookie. I dati che inserisce per la prenotazione vanno all’azienda e a FareHarbor, non a noi.',
+    pCookies: 'Sistema di prenotazione FareHarbor (fareharbor.com, terze parti, solo quando apre un calendario delle prenotazioni): cookie di sessione di FareHarbor, 3 dei quali ricordano la lingua e le unità di misura scelte',
+    pLocal: 'Sistema di prenotazione FareHarbor (fareharbor.com, localStorage, solo quando apre un calendario delle prenotazioni): identificativi di FareHarbor e dati di funzionamento del calendario',
+    pSession: 'Sistema di prenotazione FareHarbor (fareharbor.com, sessionStorage, solo quando apre un calendario delle prenotazioni): identificativi di FareHarbor e dati di funzionamento del calendario',
+    pStripe: 'Stripe, fornitore di servizi di pagamento di FareHarbor (m.stripe.com, terze parti, solo quando apre un calendario delle prenotazioni): prevenzione delle frodi',
+    dSession: 'Sessione',
+    dLocal: 'Fino alla cancellazione',
+    dStripe: 'Fino a 2 anni',
+  },
+  nl: {
+    badge: 'Boekingssysteem',
+    note: 'Alleen wanneer u een boekingskalender opent',
+    body: 'Wanneer een bedrijf zijn boekingen via FareHarbor aanneemt, is de boekingskalender op de boekingspagina van de activiteit een pagina van FareHarbor zelf, die in een frame wordt getoond. Voordat u de kalender opent, wordt er niets van FareHarbor geladen. Wanneer u hem opent, kan FareHarbor in uw browser sessiecookies opslaan op zijn eigen domein fareharbor.com: fh-target-language, fh-content-language en fh-units-language, die uw keuze van taal en maateenheden onthouden, en daarnaast fh-sticking-routing. Ze verdwijnen allemaal wanneer u de browser sluit. FareHarbor kan ook gegevens in de localStorage en de sessionStorage van uw browser schrijven, bijvoorbeeld de willekeurige code persistentStorageIdentifier, die bewaard blijft totdat u hem wist. Stripe, de betaaldienstverlener van FareHarbor, kan op m.stripe.com de cookie m voor fraudepreventie plaatsen, voor maximaal 2 jaar. Op het domein van deze site wordt niets opgeslagen. Wat er wordt opgeslagen, hangt af van uw browser: een browser die cookies van derden blokkeert, slaat geen van deze cookies op. FareHarbor bepaalt wat er wordt opgeslagen en hoe lang, volgens zijn eigen privacy- en cookieverklaring. De gegevens die u voor de boeking invult, gaan naar het bedrijf en naar FareHarbor, niet naar ons.',
+    pCookies: 'Boekingssysteem FareHarbor (fareharbor.com, derde partij, alleen wanneer u een boekingskalender opent): eigen sessiecookies van FareHarbor, waarvan er 3 uw keuze van taal en maateenheden onthouden',
+    pLocal: 'Boekingssysteem FareHarbor (fareharbor.com, localStorage, alleen wanneer u een boekingskalender opent): codes van FareHarbor en werkgegevens van de kalender',
+    pSession: 'Boekingssysteem FareHarbor (fareharbor.com, sessionStorage, alleen wanneer u een boekingskalender opent): codes van FareHarbor en werkgegevens van de kalender',
+    pStripe: 'Stripe, betaaldienstverlener van FareHarbor (m.stripe.com, derde partij, alleen wanneer u een boekingskalender opent): fraudepreventie',
+    dSession: 'Sessie',
+    dLocal: 'Tot u ze wist',
+    dStripe: 'Maximaal 2 jaar',
+  },
+  sv: {
+    badge: 'Bokningssystem',
+    note: 'Bara när du öppnar en bokningskalender',
+    body: 'När ett företag tar emot sina bokningar via FareHarbor är bokningskalendern på aktivitetens bokningssida FareHarbors egen sida, som visas i en ram. Inget laddas från FareHarbor innan du öppnar kalendern. När du öppnar den kan FareHarbor spara sessionscookies i din webbläsare på sin egen domän fareharbor.com: fh-target-language, fh-content-language och fh-units-language, som alla kommer ihåg dina val av språk och måttenheter, samt fh-sticking-routing. Samtliga tas bort när du stänger webbläsaren. FareHarbor kan också skriva uppgifter i webbläsarens localStorage och sessionStorage, till exempel den slumpmässiga identifieraren persistentStorageIdentifier, som ligger kvar tills du rensar den. Stripe, FareHarbors betaltjänstleverantör, kan sätta cookien m på m.stripe.com för att förebygga bedrägerier, i upp till 2 år. Ingenting sparas på den här webbplatsens domän. Vad som sparas beror på din webbläsare: en webbläsare som blockerar tredjepartscookies sparar ingen av dessa cookies. FareHarbor avgör vad som sparas och hur länge, enligt sin egen integritets- och cookiepolicy. Uppgifterna du fyller i för bokningen går till företaget och till FareHarbor, inte till oss.',
+    pCookies: 'Bokningssystemet FareHarbor (fareharbor.com, tredje part, bara när du öppnar en bokningskalender): FareHarbors egna sessionscookies, varav 3 kommer ihåg dina val av språk och måttenheter',
+    pLocal: 'Bokningssystemet FareHarbor (fareharbor.com, localStorage, bara när du öppnar en bokningskalender): FareHarbors identifierare och kalenderns egna arbetsdata',
+    pSession: 'Bokningssystemet FareHarbor (fareharbor.com, sessionStorage, bara när du öppnar en bokningskalender): FareHarbors identifierare och kalenderns egna arbetsdata',
+    pStripe: 'Stripe, FareHarbors betaltjänstleverantör (m.stripe.com, tredje part, bara när du öppnar en bokningskalender): förebygger bedrägerier',
+    dSession: 'Session',
+    dLocal: 'Tills den rensas',
+    dStripe: 'Upp till 2 år',
   },
 };
