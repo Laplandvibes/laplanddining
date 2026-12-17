@@ -73,11 +73,15 @@
     "reason": "ravintolasivu muotkanruoktu.fi/fi/ravintola/ linkittaa ruokalistat kuvina tallennettuina PDF-tiedostoina (lisatty 2024/10); ajantasaisuutta ei voi lukea, sivu kehottaa soittamaan paivan ruoista"
   },
   "inari-restaurant-aanaar": {
-    "url": "https://www.restaurantaanaar.fi/a-la-carte/",
+    "url": "https://www.restaurantaanaar.fi/fi/menu/",
     "kind": "page",
-    "title": "À la carte | Restaurant Aanaar, Inari, Lapland",
-    "evidence": 13,
-    "checkedAt": "2026-08-10"
+    "title": "Menu | Ravintola Aanaar, Inari",
+    "evidence": 12,
+    "checkedAt": "2026-12-17",
+    "urlEn": "https://www.restaurantaanaar.fi/our-menu/",
+    "kindEn": "page",
+    "titleEn": "Our Menus | Restaurant Aanaar, Inari, Lapland",
+    "evidenceEn": 12
   },
   "inari-restaurant-and-night-club-kultahippu": {
     "status": "none",
@@ -576,15 +580,15 @@
     "evidenceEn": 32
   },
   "yllas-restaurant-yllaskota": {
-    "url": "https://www.yllaskota.fi/menu/",
+    "url": "https://yllaskota.fi/fi/menu",
     "kind": "page",
-    "title": "Ylläskota menu - Yll&auml;skota",
-    "evidence": 26,
-    "checkedAt": "2026-08-10",
-    "urlEn": "https://www.yllaskota.fi/en/lunch-alacarte/",
+    "title": "Menu & Maistelumenu Ylläsjärvellä, Ylläs | Ylläskota Gastronomic",
+    "evidence": 40,
+    "checkedAt": "2026-12-17",
+    "urlEn": "https://yllaskota.fi/menu",
     "kindEn": "page",
-    "titleEn": "Ylläskota lunch and á la carte - Yll&auml;skota",
-    "evidenceEn": 26
+    "titleEn": "Menu & Tasting Menu in Ylläsjärvi, Ylläs | Ylläskota Gastronomic",
+    "evidenceEn": 40
   },
   "yllas-velhon-kota": {
     "status": "none",
@@ -638,11 +642,10 @@
     "kind": "pdf",
     "title": "Menu talvi 26-27 | Ravintola Kaltiokivi",
     "evidence": 1,
-    "checkedAt": "2026-10-20",
-    "urlEn": "https://menu.scandichotels.com/RestaurantMenuService/GetMenufile?hotelId=691&restId=rest0&fileId=94723",
-    "kindEn": "pdf",
+    "checkedAt": "2026-12-17",
     "contentType": "application/pdf",
-    "note": "Scandicin ruokalistapalvelu antaa PDF:n ilman .pdf-paatetta (Content-Type application/pdf); fileId vaihtuu kun lista vaihtuu, kuukausivahti seuraa."
+    "note": "Scandicin ruokalistapalvelu antaa PDF:n ilman .pdf-paatetta. PDF on kaksikielinen (fi+en, luettu 17.12.2026), ja sivusto antaa saman linkin myos englanniksi; erillinen fileId=94723 ei enaa avaudu.",
+    "validUntil": "2027-02-24"
   },
   "ruka-talonpoyta-cafe-pinseria": {
     "url": "https://talonpoyta.fi/ruka/ruokalista/",
