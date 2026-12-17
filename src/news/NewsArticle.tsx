@@ -115,8 +115,8 @@ function ArticleView({ meta }: { meta: NewsMeta }) {
         </p>
         <section className="nw-sources" aria-labelledby="nw-sources-h">
           <h2 id="nw-sources-h" className="nw-sources-h">{ui.ui.sources}</h2>
-          <ol>
-            {meta.sources.map((s, i) => {
+          {(() => {
+            const rows = meta.sources.map((s, i) => {
               const loc = s.localized?.[lang];
               const when = s.date ? formatDate(s.date, lang) : s.read ? `${ui.ui.read} ${formatDate(s.read, lang)}` : '';
               return (
@@ -127,8 +127,25 @@ function ArticleView({ meta }: { meta: NewsMeta }) {
                   <a href={loc?.url ?? s.url} target="_blank" rel="noopener"><cite lang={loc ? undefined : s.lang}>{loc?.title ?? s.title}</cite></a>
                 </li>
               );
-            })}
-          </ol>
+            });
+            // Pitkästä luettelosta kolme ensimmäistä (tärkein ensin meta.jsonissa), loput napin takana. <details>
+            // pitää kaikki linkit sivulla myös hakukoneelle ja toimii ilman tilaa.
+            const shown = rows.length > 4 ? 3 : rows.length;
+            return (
+              <>
+                <ol>{rows.slice(0, shown)}</ol>
+                {rows.length > shown && (
+                  <details className="nw-src-more">
+                    <summary>
+                      <span className="nw-src-more-open">{ui.ui.allSources} ({rows.length})</span>
+                      <span className="nw-src-more-close">{ui.ui.fewerSources}</span>
+                    </summary>
+                    <ol start={shown + 1}>{rows.slice(shown)}</ol>
+                  </details>
+                )}
+              </>
+            );
+          })()}
         </section>
       </article>
 
