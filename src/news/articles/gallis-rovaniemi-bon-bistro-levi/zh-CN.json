@@ -1,14 +1,14 @@
 {
-  "title": "罗瓦涅米的Gallis想请本地人上桌，莱维将开一家法式小酒馆",
+  "title": "罗瓦涅米的Gallis想请本地人上桌，莱维的法式小酒馆已开业",
   "seoTitle": "拉普兰新餐厅，Gallis与莱维Bon Bistro",
-  "description": "罗瓦涅米圣诞老人村的Gallis希望住店客人之外，也有本地客人来用餐；莱维市中心的Bon Bistro将于2026年11月开业。这里整理了菜单、价格和订位时间。",
-  "dek": "圣诞老人村的Gallis希望不只住店客人，罗瓦涅米本地人也来用餐。莱维的Bon Bistro将于11月开业，餐位从12月起可以预订。",
+  "description": "罗瓦涅米圣诞老人村的Gallis希望住店客人之外，也有本地客人来用餐；莱维市中心的Bon Bistro已经开业。这里整理了菜单、价格和订位信息。",
+  "dek": "圣诞老人村的Gallis希望不只住店客人，罗瓦涅米本地人也来用餐。莱维的Bon Bistro也已经开门迎客。",
   "heroAlt": "夏日光线下，莱维中心主街两侧的餐厅与公寓楼。",
   "heroCaption": "2026年7月的莱维中心。照片里既没有Gallis，也没有Bon Bistro。",
   "body": [
     {
       "t": "p",
-      "text": "罗瓦涅米Glass Resort的餐厅Gallis希望不住店的客人也来用餐，而在莱维，Bon Group将于11月开出Bon Bistro。两条消息都在2026年9月23日发布。"
+      "text": "罗瓦涅米Glass Resort的餐厅Gallis希望不住店的客人也来用餐，而在莱维，Bon Group开出的Bon Bistro已经营业。两家店早在2026年9月23日就见诸报道。"
     },
     {
       "t": "embed",
@@ -18,8 +18,8 @@
         "Gallis餐厅：位于罗瓦涅米圣诞老人村，不住店也可以用餐",
         "Gallis价格：4道菜套餐79欧元，单点主菜从28欧元起",
         "Bon Bistro地址：莱维中心Levinraitti 1号",
-        "Bon Bistro开业时间：2026年11月，确切日期待定",
-        "Bon Bistro订位：在订位平台TableOnline预订，预订日历原定9月28日那一周开放，餐位从12月起可订",
+        "Bon Bistro：已开业，Bon Group 2026年12月8日公告",
+        "Bon Bistro订位：在订位平台TableOnline预订",
         "莱维回转世界杯：2026年11月14日和15日"
       ]
     },
@@ -51,15 +51,11 @@
     },
     {
       "t": "h2",
-      "text": "Bon Bistro落户莱维中心"
+      "text": "莱维中心的Bon Bistro"
     },
     {
       "t": "p",
-      "text": "Bon Bistro正在莱维中心Levinraitti 1号的一层施工，地点是原Levin Pub & À la Carte的店面。Bon Group表示餐厅将于2026年11月开业，若施工与收尾按计划推进，目标是赶在莱维世界杯期间开始营业。确切开业日期稍后公布。"
-    },
-    {
-      "t": "p",
-      "text": "莱维回转世界杯在2026年11月14日和15日举行。如果你是为比赛而来，不要指望Bon Bistro，赶在比赛前开业只是目标，不是确定的日期。预订日历原定在9月28日那一周于TableOnline开放，餐位从12月起可订。"
+      "text": "Bon Bistro位于莱维中心Levinraitti 1号的一层，原Levin Pub & À la Carte的店面。Bon Group于2026年12月8日表示餐厅已经开业，客人可以来吃晚餐，也可以顺路进来喝一杯。"
     },
     {
       "t": "p",
@@ -77,7 +73,7 @@
       "t": "ul",
       "items": [
         "不住Glass Resort也可以在Gallis用餐。当天的营业时间请向餐厅确认。",
-        "Bon Bistro的开业日期、营业时间、价格和菜单都还没有公布。在日期确定之前，不要围绕这家餐厅安排莱维行程。",
+        "出行前请向餐厅确认Bon Bistro的营业时间和菜单。",
         "Avecmedia还点名了拉普兰同等水准的其他厨房，伊纳里的Aanaar，莱维的Kekäle和Utsu，罗瓦涅米的Sky Kitchen & View，萨里塞尔卡的Kaltio，于拉斯的Miilu。"
       ]
     },

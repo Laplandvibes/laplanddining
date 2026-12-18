@@ -1,14 +1,14 @@
 {
-  "title": "Gallis houkuttelee rovaniemeläisiä, Leville avautuu Bon Bistro",
+  "title": "Gallis houkuttelee rovaniemeläisiä, Leville avautui Bon Bistro",
   "seoTitle": "Ravintolat Rovaniemellä ja Levillä. Kaksi uutista",
-  "description": "Rovaniemen Gallis haluaa hotellivieraiden lisäksi paikallisia asiakkaita, ja Levin keskustaan avautuu marraskuussa 2026 Bon Bistro. Menu, hinnat ja pöytävaraus.",
-  "dek": "Joulupukin Pajakylän Gallis haluaa pöytiinsä myös rovaniemeläisiä, ei vain hotellin vieraita. Levillä Bon Bistro avautuu marraskuussa, ja pöytiä voi varata joulukuusta alkaen.",
+  "description": "Rovaniemen Gallis haluaa hotellivieraiden lisäksi paikallisia asiakkaita, ja Levin keskustaan on avattu Bon Bistro. Menu, hinnat ja pöytävaraus.",
+  "dek": "Joulupukin Pajakylän Gallis haluaa pöytiinsä myös rovaniemeläisiä, ei vain hotellin vieraita. Levillä Bon Bistro on jo avannut ovensa.",
   "heroAlt": "Levin keskustan raitin ravintola- ja majoitusrakennuksia kesävalossa.",
   "heroCaption": "Levin keskusta heinäkuussa 2026. Kuvassa eivät näy Gallis eikä Bon Bistro.",
   "body": [
     {
       "t": "p",
-      "text": "Rovaniemellä Glass Resortin ravintola Gallis haluaa asiakkaikseen myös muita kuin hotellin vieraita, ja Leville Bon Group avaa marraskuussa Bon Bistron. Molemmat uutiset julkaistiin 23.9.2026."
+      "text": "Rovaniemellä Glass Resortin ravintola Gallis haluaa asiakkaikseen myös muita kuin hotellin vieraita, ja Leville Bon Group on avannut Bon Bistron. Molemmista uutisoitiin jo 23.9.2026."
     },
     {
       "t": "embed",
@@ -18,8 +18,8 @@
         "Ravintola Gallis: Joulupukin Pajakylässä Rovaniemellä, avoin muillekin kuin hotellin vieraille",
         "Galliksen hinnat: 4 ruokalajin menu 79 euroa, à la carte -pääruoat alkaen 28 eurosta",
         "Bon Bistron osoite: Levinraitti 1, Levin keskusta",
-        "Bon Bistro avautuu: marraskuussa 2026, päivä vahvistamatta",
-        "Bon Bistron pöytävaraus: TableOnline-varauspalvelussa, kalenterin oli määrä avautua 28.9. alkavalla viikolla, pöytiä joulukuusta alkaen",
+        "Bon Bistro: avattu, Bon Groupin tiedote 8. joulukuuta 2026",
+        "Bon Bistron pöytävaraus: TableOnline-varauspalvelussa",
         "Pujottelun maailmancup Levillä: 14.–15. marraskuuta 2026"
       ]
     },
@@ -51,15 +51,11 @@
     },
     {
       "t": "h2",
-      "text": "Bon Bistro avautuu Levin keskustaan"
+      "text": "Bon Bistro Levin keskustassa"
     },
     {
       "t": "p",
-      "text": "Bon Bistroa rakennetaan Levin keskustaan osoitteeseen Levinraitti 1, rakennuksen alakertaan entisen Levin Pub & À la Carte -ravintolan tiloihin. Bon Group kertoo ravintolan avautuvan marraskuussa 2026 ja tavoitteena olevan avata jo Levin maailmancupin aikaan, jos rakennus- ja viimeistelytyöt etenevät suunnitellusti. Tarkka avajaispäivä vahvistetaan myöhemmin."
-    },
-    {
-      "t": "p",
-      "text": "Levin pujottelun maailmancup ajetaan 14.–15. marraskuuta 2026. Kisoihin matkustavan ei kannata laskea Bon Bistron varaan, sillä avaaminen kisojen aikaan on tavoite eikä vahvistettu päivä. Varauskalenterin oli määrä avautua TableOnlinessa 28.9. alkavalla viikolla, ja pöytiä voi varata joulukuusta alkaen."
+      "text": "Bon Bistro toimii Levin keskustassa osoitteessa Levinraitti 1, rakennuksen alakerrassa entisen Levin Pub & À la Carte -ravintolan tiloissa. Bon Group kertoi 8. joulukuuta 2026, että ravintola on avattu ja että sinne voi tulla illalliselle tai poiketa lasilliselle."
     },
     {
       "t": "p",
@@ -77,7 +73,7 @@
       "t": "ul",
       "items": [
         "Galliksessa voi syödä, vaikka ei yöpyisi Glass Resortissa. Tarkista päivän aukioloajat ravintolasta.",
-        "Bon Bistron avajaispäivää, aukioloaikoja, hintoja ja ruokalistaa ei ole vielä julkaistu. Älä rakenna Levin matkaa ravintolan varaan ennen kuin päivä on vahvistettu.",
+        "Tarkista Bon Bistron aukioloajat ja ruokalista ravintolasta ennen matkaa.",
         "Avecmedia nimeää Lapista muitakin saman tason keittiöitä. Inarissa Aanaar, Levillä Kekäle ja Utsu, Rovaniemellä Sky Kitchen & View, Saariselällä Kaltio ja Ylläksellä Miilu."
       ]
     },

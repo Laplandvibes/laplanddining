@@ -1,14 +1,14 @@
 {
-  "title": "Gallis vill ha Rovaniemiborna vid bordet, och Levi får en fransk bistro",
+  "title": "Gallis vill ha Rovaniemiborna vid bordet, och Levi har fått en fransk bistro",
   "seoTitle": "Nya restauranger. Gallis och Bon Bistro i Levi",
-  "description": "Gallis i Rovaniemi vill ha lokala gäster och inte bara hotellgäster, och Bon Bistro öppnar i Levis centrum i november 2026. Meny, priser och bordsbokning.",
-  "dek": "Gallis i Tomtens by vill ha Rovaniemibor vid borden, inte bara hotellgäster. I Levi öppnar Bon Bistro i november, och bord går att boka från december.",
+  "description": "Gallis i Rovaniemi vill ha lokala gäster och inte bara hotellgäster, och Bon Bistro har öppnat i Levis centrum. Meny, priser och bordsbokning.",
+  "dek": "Gallis i Tomtens by vill ha Rovaniemibor vid borden, inte bara hotellgäster. I Levi har Bon Bistro redan slagit upp portarna.",
   "heroAlt": "Restaurang- och lägenhetshus längs huvudgatan i Levis centrum i sommarljus.",
   "heroCaption": "Levis centrum i juli 2026. Varken Gallis eller Bon Bistro syns på bilden.",
   "body": [
     {
       "t": "p",
-      "text": "Gallis, restaurangen på Glass Resort i Rovaniemi, vill ha gäster som inte bor på hotellet, och i Levi öppnar Bon Group Bon Bistro i november. Båda nyheterna kom den 23 september 2026."
+      "text": "Gallis, restaurangen på Glass Resort i Rovaniemi, vill ha gäster som inte bor på hotellet, och i Levi har Bon Group öppnat Bon Bistro. Båda uppmärksammades i nyheterna redan den 23 september 2026."
     },
     {
       "t": "embed",
@@ -18,8 +18,8 @@
         "Restaurang Gallis: i Tomtens by i Rovaniemi, öppen även för gäster som inte bor på hotellet",
         "Priser på Gallis: meny på 4 rätter 79 euro, huvudrätter à la carte från 28 euro",
         "Bon Bistros adress: Levinraitti 1, centrala Levi",
-        "Bon Bistro öppnar: i november 2026, dagen är inte bekräftad",
-        "Bordsbokning på Bon Bistro: i bokningstjänsten TableOnline, kalendern skulle öppna veckan som börjar den 28 september, bord från december",
+        "Bon Bistro: öppet, pressmeddelande från Bon Group den 8 december 2026",
+        "Bordsbokning på Bon Bistro: i bokningstjänsten TableOnline",
         "Slalomvärldscupen i Levi: den 14 och 15 november 2026"
       ]
     },
@@ -51,15 +51,11 @@
     },
     {
       "t": "h2",
-      "text": "Bon Bistro öppnar i centrala Levi"
+      "text": "Bon Bistro i centrala Levi"
     },
     {
       "t": "p",
-      "text": "Bon Bistro byggs i bottenvåningen på Levinraitti 1 i centrala Levi, i lokalerna efter tidigare Levin Pub & À la Carte. Bon Group uppger att restaurangen öppnar i november 2026 och att målet är att servera redan under världscupen i Levi, om bygg- och slutarbetena går enligt plan. Den exakta öppningsdagen bekräftas senare."
-    },
-    {
-      "t": "p",
-      "text": "Världscupen i slalom i Levi körs den 14 och 15 november 2026. Reser du till tävlingarna ska du inte räkna med Bon Bistro, att öppna till dem är ett mål, inte ett bekräftat datum. Bokningskalendern skulle öppna i TableOnline veckan som börjar den 28 september, och bord går att boka från december."
+      "text": "Bon Bistro finns i centrala Levi på Levinraitti 1, i bottenvåningen, i lokalerna efter tidigare Levin Pub & À la Carte. Den 8 december 2026 meddelade Bon Group att restaurangen har öppnat och att man kan komma på middag eller titta in på ett glas."
     },
     {
       "t": "p",
@@ -77,7 +73,7 @@
       "t": "ul",
       "items": [
         "Du kan äta på Gallis utan att bo på Glass Resort. Kontrollera dagens öppettider med restaurangen.",
-        "Bon Bistros öppningsdag, öppettider, priser och meny är ännu inte publicerade. Bygg inte en Leviresa kring restaurangen förrän dagen är bekräftad.",
+        "Kontrollera Bon Bistros öppettider och meny hos restaurangen före resan.",
         "Avecmedia nämner fler kök i samma klass i Lappland. Aanaar i Enare, Kekäle och Utsu i Levi, Sky Kitchen & View i Rovaniemi, Kaltio i Saariselkä och Miilu i Ylläs."
       ]
     },

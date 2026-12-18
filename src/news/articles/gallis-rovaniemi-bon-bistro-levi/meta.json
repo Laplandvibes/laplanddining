@@ -27,6 +27,13 @@
     },
     {
       "publisher": "Bon Group Oy",
+      "title": "Bon Bistro on avattu Levin keskustaan",
+      "lang": "fi",
+      "url": "https://www.epressi.com/tiedotteet/matkailu/bon-bistro-on-avattu-levin-keskustaan.html",
+      "date": "2026-12-08"
+    },
+    {
+      "publisher": "Bon Group Oy",
       "title": "Bon Bistro avautuu Leville – ranskalainen ruokakulttuuri kohtaa pohjoisen sesongit",
       "lang": "fi",
       "url": "https://www.epressi.com/tiedotteet/vapaa-aika/bon-bistro-avautuu-leville-ranskalainen-ruokakulttuuri-kohtaa-pohjoisen-sesongit.html",
@@ -60,5 +67,6 @@
       "href": "https://go.laplandvibes.com/go/hotels?sid=news_gallis_rovaniemi_stay&ss=Rovaniemi",
       "secondaryHref": "https://go.laplandvibes.com/go/hotels?sid=news_bonbistro_levi_stay&ss=Levi"
     }
-  }
+  },
+  "updated": "2026-12-18"
 }

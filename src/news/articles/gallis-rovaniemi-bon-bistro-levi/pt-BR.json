@@ -1,14 +1,14 @@
 {
-  "title": "Gallis quer os moradores de Rovaniemi à mesa, e Levi ganha um bistrô francês",
+  "title": "Gallis quer os moradores de Rovaniemi à mesa, e Levi já tem um bistrô francês",
   "seoTitle": "Novos restaurantes. Gallis e Bon Bistro em Levi",
-  "description": "O Gallis, em Rovaniemi, quer também clientes da cidade e não só hóspedes, e o Bon Bistro abre no centro de Levi em novembro de 2026. Menu, preços e reservas.",
-  "dek": "O Gallis, na Vila do Papai Noel, quer à mesa também os moradores de Rovaniemi, não só os hóspedes do hotel. Em Levi, o Bon Bistro abre em novembro, com reservas a partir de dezembro.",
+  "description": "O Gallis, em Rovaniemi, quer também clientes da cidade e não só hóspedes, e o Bon Bistro já abriu no centro de Levi. Menu, preços e reservas.",
+  "dek": "O Gallis, na Vila do Papai Noel, quer à mesa também os moradores de Rovaniemi, não só os hóspedes do hotel. Em Levi, o Bon Bistro já abriu as portas.",
   "heroAlt": "Prédios de restaurantes e apartamentos ao longo da rua principal do centro de Levi sob a luz do verão.",
   "heroCaption": "O centro de Levi em julho de 2026. Nem o Gallis nem o Bon Bistro aparecem na foto.",
   "body": [
     {
       "t": "p",
-      "text": "O Gallis, restaurante do Glass Resort em Rovaniemi, quer também clientes que não estão hospedados no hotel, e em Levi a Bon Group abre o Bon Bistro em novembro. As duas notícias saíram em 23 de setembro de 2026."
+      "text": "O Gallis, restaurante do Glass Resort em Rovaniemi, quer também clientes que não estão hospedados no hotel, e em Levi a Bon Group já abriu o Bon Bistro. Os dois viraram notícia em 23 de setembro de 2026."
     },
     {
       "t": "embed",
@@ -18,8 +18,8 @@
         "Restaurante Gallis: na Vila do Papai Noel, em Rovaniemi, aberto também a quem não está hospedado no hotel",
         "Preços do Gallis: menu de 4 etapas por 79 euros, pratos principais à la carte a partir de 28 euros",
         "Endereço do Bon Bistro: Levinraitti 1, no centro de Levi",
-        "Abertura do Bon Bistro: em novembro de 2026, dia ainda não confirmado",
-        "Reservas no Bon Bistro: no serviço de reservas TableOnline, o calendário estava previsto para abrir na semana de 28 de setembro, mesas a partir de dezembro",
+        "Bon Bistro: aberto, comunicado da Bon Group de 8 de dezembro de 2026",
+        "Reservas no Bon Bistro: no serviço de reservas TableOnline",
         "Copa do Mundo de slalom: em Levi, em 14 e 15 de novembro de 2026"
       ]
     },
@@ -51,15 +51,11 @@
     },
     {
       "t": "h2",
-      "text": "O Bon Bistro abre no centro de Levi"
+      "text": "Bon Bistro no centro de Levi"
     },
     {
       "t": "p",
-      "text": "O Bon Bistro está sendo construído no térreo da Levinraitti 1, no centro de Levi, no espaço do antigo Levin Pub & À la Carte. A Bon Group informa que o restaurante abre em novembro de 2026 e que a meta é servir já durante a Copa do Mundo de Levi, se as obras e os acabamentos avançarem conforme o planejado. O dia exato da abertura será confirmado depois."
-    },
-    {
-      "t": "p",
-      "text": "A Copa do Mundo de slalom de Levi acontece em 14 e 15 de novembro de 2026. Se você for para as provas, não conte com o Bon Bistro, abrir a tempo é uma meta, não uma data confirmada. O calendário de reservas estava previsto para abrir no TableOnline na semana de 28 de setembro, com mesas disponíveis a partir de dezembro."
+      "text": "O Bon Bistro funciona no centro de Levi, na Levinraitti 1, no térreo, no espaço do antigo Levin Pub & À la Carte. Em 8 de dezembro de 2026, a Bon Group informou que o restaurante já abriu e que dá para ir jantar ou passar para tomar uma taça."
     },
     {
       "t": "p",
@@ -77,7 +73,7 @@
       "t": "ul",
       "items": [
         "Você pode jantar no Gallis sem estar hospedado no Glass Resort. Confirme o horário do dia com o restaurante.",
-        "O dia de abertura, o horário, os preços e o cardápio do Bon Bistro ainda não foram divulgados. Não monte uma viagem a Levi em torno do restaurante antes de a data ser confirmada.",
+        "Confira o horário e o cardápio do Bon Bistro com o restaurante antes de viajar.",
         "A Avecmedia cita outras cozinhas da Lapônia do mesmo nível. Aanaar em Inari, Kekäle e Utsu em Levi, Sky Kitchen & View em Rovaniemi, Kaltio em Saariselkä e Miilu em Ylläs."
       ]
     },
