@@ -81,7 +81,7 @@ export default function Cities() {
         <div className="absolute inset-0 bg-gradient-to-b from-night/80 via-night/72 to-night" />
         {!isSummerSeason() && <PhotoCredit src={PHOTO.kemiLumikkiWinter} locale={locale} />}
         <div className="relative z-10 max-w-4xl mx-auto px-5 py-20 text-center">
-          <p className="inline-flex items-center gap-2 text-amber text-[11px] font-bold uppercase tracking-[0.25em] mb-4">
+          <p className="inline-flex items-center gap-2 rounded-full bg-night/80 px-3 py-1 text-amber text-[11px] font-bold uppercase tracking-[0.25em] mb-4">
             <MapPin size={13} /> {t('cities.shared.kicker', { defaultValue: 'Where to eat' })}
           </p>
           <h1 className="font-heading text-4xl sm:text-5xl md:text-6xl tracking-wide text-white leading-[1.05]">
