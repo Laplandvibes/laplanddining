@@ -1,0 +1,92 @@
+{
+  "slug": "kemi-snowcastle-moomin-cafe-opens",
+  "date": "2026-12-18",
+  "hero": {
+    "src": "/images/news/kemi-lumilinna-snow-chapel-2013-1600.webp",
+    "srcSmall": "/images/news/kemi-lumilinna-snow-chapel-2013-800.webp",
+    "width": 1600,
+    "height": 1236,
+    "position": "50% 50%",
+    "credit": {
+      "author": "Christine Zenino",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Snow_chapel.jpg",
+      "sourceName": "Wikimedia Commons",
+      "assetId": "Snow chapel.jpg",
+      "title": "Snow chapel.jpg",
+      "place": "Kemi",
+      "taken": "2013-03-23",
+      "retrieved": "2026-12-17"
+    }
+  },
+  "sources": [
+    {
+      "publisher": "Lapin Kansa",
+      "title": "Kemin matkailuyhtiö odottaa paljon lumilinnan uudelta Muumi-kahvilalta",
+      "lang": "fi",
+      "url": "https://www.lapinkansa.fi/kemin-matkailuyhtio-odottaa-paljon-lumilinnan-uude/13809613",
+      "date": "2026-12-16"
+    },
+    {
+      "publisher": "The Icebreaking Company",
+      "title": "CUPP x Moomin Café avautuu Kemin LumiLinnalla",
+      "lang": "fi",
+      "url": "https://www.icebreaking.com/fi/uutiset-ja-tiedotteet/cupp-x-moomin-cafe-avautuu-kemin-lumilinnalla/",
+      "date": "2026-12-09"
+    },
+    {
+      "publisher": "The Icebreaking Company",
+      "title": "CUPP x Moomin Café Kemi",
+      "lang": "en",
+      "url": "https://www.icebreaking.com/cupp-x-moomin-cafe-kemi/",
+      "read": "2026-12-18"
+    },
+    {
+      "publisher": "The Icebreaking Company",
+      "title": "Opening Hours",
+      "lang": "en",
+      "url": "https://www.icebreaking.com/opening-hours/",
+      "read": "2026-12-17"
+    },
+    {
+      "publisher": "The Icebreaking Company",
+      "title": "SnowExperience",
+      "lang": "en",
+      "url": "https://www.icebreaking.com/snowexperience-in-kemi/",
+      "read": "2026-12-17"
+    },
+    {
+      "publisher": "The Icebreaking Company",
+      "title": "SnowCastle Winter Park",
+      "lang": "en",
+      "url": "https://www.icebreaking.com/snowcastle-winter-park/",
+      "read": "2026-12-17"
+    },
+    {
+      "publisher": "The Icebreaking Company",
+      "title": "SnowCastle of Kemi",
+      "lang": "en",
+      "url": "https://www.icebreaking.com/snowcastle-of-kemi/",
+      "read": "2026-12-17"
+    },
+    {
+      "publisher": "Cupp X Moomin",
+      "title": "Location",
+      "lang": "en",
+      "url": "https://cuppxmoomin.com/location",
+      "read": "2026-12-17"
+    }
+  ],
+  "embeds": {
+    "action-stay": {
+      "type": "action",
+      "kind": "stay",
+      "href": "https://go.laplandvibes.com/go/hotels?sid=news_kemi_moomin_cafe_stay&ss=Kemi"
+    }
+  },
+  "ogCard": {
+    "line": "Moomin boba arrives at Kemi SnowCastle",
+    "focus": "50% 50%"
+  }
+}

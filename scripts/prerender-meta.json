@@ -98,5 +98,55 @@
       "title": "Nya restauranger. Gallis och Bon Bistro i Levi",
       "description": "Gallis i Rovaniemi vill ha lokala gäster och inte bara hotellgäster, och Bon Bistro har öppnat i Levis centrum. Meny, priser och bordsbokning."
     }
+  },
+  "/news/kemi-snowcastle-moomin-cafe-opens": {
+    "en": {
+      "title": "Moomin café at Kemi SnowCastle. Hours and drinks",
+      "description": "CUPP x Moomin Café opened in the SnowCastle lobby in Kemi on 15 December 2026. Open daily 7:30 to 20:00 over Christmas. Drinks, food and what else is open."
+    },
+    "fi": {
+      "title": "Muumi-kahvila Kemin LumiLinnassa. Aukiolot ja juomat",
+      "description": "CUPP x Moomin Café avautui Kemin LumiLinnan aulaan 15.12.2026. Auki joka päivä klo 7.30–20, myös jouluna. Juomat, ruokalista ja mikä alueella on auki."
+    },
+    "de": {
+      "title": "Mumin-Café im SnowCastle Kemi. Öffnungszeiten, Getränke",
+      "description": "CUPP x Moomin Café eröffnete am 15. Dezember 2026 in der SnowCastle-Lobby in Kemi. Über Weihnachten täglich 7:30 bis 20:00 Uhr. Getränke, Essen, was offen ist."
+    },
+    "ja": {
+      "title": "ケミのスノーキャッスルにムーミンカフェ。営業時間と飲み物",
+      "description": "CUPP x Moomin Caféが2026年12月15日、ケミのスノーキャッスルのロビーに開店。クリスマスも毎日7:30から20:00まで営業します。"
+    },
+    "es": {
+      "title": "Cafetería Moomin en el SnowCastle de Kemi. Horarios",
+      "description": "CUPP x Moomin Café abrió en el vestíbulo del SnowCastle de Kemi el 15 de diciembre de 2026. Abre a diario de 7:30 a 20:00 por Navidad. Bebidas y comida."
+    },
+    "pt-BR": {
+      "title": "Café Moomin no SnowCastle de Kemi. Horários e bebidas",
+      "description": "O CUPP x Moomin Café abriu no saguão do SnowCastle, em Kemi, em 15 de dezembro de 2026. Aberto todos os dias das 7:30 às 20:00 no Natal. Bebidas e comida."
+    },
+    "zh-CN": {
+      "title": "凯米SnowCastle姆明咖啡馆：营业时间与饮品",
+      "description": "CUPP x Moomin Café于2026年12月15日在凯米SnowCastle大堂开业。圣诞期间也每天7:30至20:00营业。饮品、餐食与开放信息。"
+    },
+    "ko": {
+      "title": "케미 스노우캐슬 무민 카페. 영업시간과 음료",
+      "description": "CUPP x Moomin Café가 2026년 12월 15일 케미 스노우캐슬에 문을 열었습니다. 크리스마스에도 매일 7:30~20:00 엽니다."
+    },
+    "fr": {
+      "title": "Café Moomin au SnowCastle de Kemi. Horaires et boissons",
+      "description": "Le CUPP x Moomin Café a ouvert dans le hall du SnowCastle à Kemi le 15 décembre 2026. Ouvert tous les jours de 7:30 à 20:00 pendant Noël. Boissons et plats."
+    },
+    "it": {
+      "title": "Caffè Moomin allo SnowCastle di Kemi. Orari e bevande",
+      "description": "CUPP x Moomin Café ha aperto nella hall dello SnowCastle di Kemi il 15 dicembre 2026. Aperto ogni giorno dalle 7:30 alle 20:00, anche a Natale. Bevande e menu."
+    },
+    "nl": {
+      "title": "Moemin-café in SnowCastle Kemi. Openingstijden en drankjes",
+      "description": "CUPP x Moomin Café opende op 15 december 2026 in de lobby van SnowCastle in Kemi. Rond kerst dagelijks open van 7.30 tot 20.00 uur. Drankjes en eten."
+    },
+    "sv": {
+      "title": "Muminkafé i SnowCastle i Kemi. Öppettider och drycker",
+      "description": "CUPP x Moomin Café öppnade i SnowCastles lobby i Kemi den 15 december 2026. Öppet varje dag 7.30–20.00 under julhelgen. Drycker, mat och vad mer som är öppet."
+    }
   }
 }
