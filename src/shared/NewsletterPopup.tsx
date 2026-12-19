@@ -1,6 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
 import { useLocation } from 'react-router-dom';
-import { Send, AlertCircle, Loader2, X } from 'lucide-react';
 
 // Uutiskirjeen kieliohje sivun kielestä (ei <html lang>:sta, joka on esirenderöinnissä aina 'en').
 // Kirjeitä lähtee vain suomeksi ja englanniksi, joten fi/en-sivulla ohje toistaisi itsestäänselvää
@@ -131,16 +130,6 @@ function barePath(path: string): string {
 }
 // ─── POPUP-KIELI LOPPU ─────────────────────────────────────────────────────────────────────────
 
-/**
- * Network wordmark font. The `#LAPLAND<brand>` lockup is ALWAYS Bebas Neue, on
- * every site, including the variant-font sites where `font-heading` resolves to
- * a serif (Cormorant Garamond on weddings/luxuryvillas, Playfair on
- * carrental/gifts/store/stayinlapland). Kept in sync with the same constant in
- * `EcosystemMenu.tsx`. Degrades to the host site's own heading font if Bebas
- * Neue is not loaded there.
- */
-const WORDMARK_FONT = "'Bebas Neue', var(--font-heading, 'Arial Narrow'), sans-serif";
-
 /** Official network profiles — single source of truth for the success view. */
 const SOCIAL_LINKS = {
   tiktok: 'https://www.tiktok.com/@laplandvibes',
@@ -189,11 +178,7 @@ export interface NewsletterPopupDict {
 
 type SupportedLang = 'en' | 'fi' | 'de' | 'ja' | 'es' | 'pt-BR' | 'zh-CN' | 'ko' | 'fr' | 'it' | 'nl' | 'sv';
 
-/**
- * Per-site colour dress. Every value is a hex colour taken from the site's own
- * homepage (measured 2026-09-23), never invented. Omitted keys fall back to the
- * network pink, so a site that passes nothing renders exactly as before.
- */
+/** Ei vaikuta enää: ikkuna on sama joka sivustolla (Vesa 19.12.2026). Tyyppi säilyy, koska sivustojen omat tiedostot käyttävät sitä. */
 export interface NewsletterPopupTheme {
   /** Card background. Network default: deep-night #0F172A. */
   surface?: string;
@@ -205,27 +190,14 @@ export interface NewsletterPopupTheme {
   onCta?: string;
 }
 
-/**
- * Site-specific founder note per language (Vesa 2026-09-23). A missing
- * language falls back to the built-in network note in THAT language, never to
- * English, so a partial map cannot put English on /fi.
- */
+/** Ei vaikuta enää (19.12.2026), ks. NewsletterPopupTheme. Oman aiheen sivustot käyttävät NewsletterPopupLetteriä. */
 export type NewsletterPopupCopy = Partial<Record<SupportedLang, { headline?: string; description: string; /** Button label; default the network's own. */ submit?: string }>>;
 
-const DEFAULT_THEME: Required<NewsletterPopupTheme> = {
-  surface: '#0F172A',
-  accent: '#BAE6FD',
-  cta: '#DB2777',
-  onCta: '#FFFFFF',
-};
-
-/** `#RRGGBB` + alpha → `rgba()`; any other value is returned as-is. */
-function withAlpha(hex: string, alpha: number): string {
-  const m = /^#([0-9a-f]{6})$/i.exec(hex);
-  if (!m) return hex;
-  const n = parseInt(m[1], 16);
-  return `rgba(${n >> 16},${(n >> 8) & 255},${n & 255},${alpha})`;
-}
+/**
+ * Oman aiheen kirje: LaplandWork, LaplandWeddings ja LaplandGifts (Vesa 19.12.2026). Asettelu on sama kuin muilla, mutta lause, kolme
+ * aihetta ja niiden kuvat ovat sivuston omasta kirjeestä. Kieli, joka puuttuu, saa verkoston yhteisen tekstin sillä kielellä.
+ */
+export type NewsletterPopupLetter = Partial<Record<SupportedLang, { text: string; topics: readonly [string, string, string]; images?: readonly [string, string, string] }>>;
 
 interface NewsletterPopupProps {
   /**
@@ -240,7 +212,7 @@ interface NewsletterPopupProps {
    * Defaults to 'VIBES'. Examples: 'STAYS', 'HUSKYSAFARIS', 'SKIRESORTS'.
    */
   brandWord?: string;
-  /** Optional headline override. */
+    /** Ei vaikuta enää (19.12.2026): otsikko, esittely, teema ja copy ovat kaikille samat, ks. LETTER ja `letter`. */
   headline?: string;
   /** Optional supporting paragraph override (rendered as-is, plain text). */
   description?: string;
@@ -253,6 +225,8 @@ interface NewsletterPopupProps {
    * `headline`/`description` are not passed; those two still win if given.
    */
   copy?: NewsletterPopupCopy;
+  /** Sivuston oma kirje, jos se ei ole verkoston yhteinen matkailukirje. Ks. NewsletterPopupLetter. */
+  letter?: NewsletterPopupLetter;
   /**
    * Current site locale. If provided AND `headline`/`description` are NOT
    * overridden, the popup picks built-in localized copy + dict.
@@ -384,57 +358,106 @@ function useNetworkMemory(storageKey: string, sessionShownKey: string) {
   }, [storageKey]);
 }
 
-// Built-in locale defaults. Founder note (2026-08-09) — Vesa speaking in first
-// person on every locale. Frequency promises are banned (VOICE-RULES.md): the
-// cadence truth lives in the `trust` line, not here.
-const LOCALE_HEADLINES: Record<SupportedLang, { headline: string; description: string }> = {
+/**
+ * Ikkunan tekstit (Vesa hyväksyi 19.12.2026): minä-muoto, ei kirjeiden ajankohtia eikä lähetystahtia. `unsubscribe` on sama lause kuin
+ * aiemmassa luottamusrivissä. Suostumus (`consent`) on LOCALE_DICTS-taulussa ja pysyy sanasta sanaan.
+ */
+const LETTER: Record<SupportedLang, { headline: string; intro: string; text: string; submit: string; photo: string; topics: readonly [string, string, string]; unsubscribe: string }> = {
   en: {
-    headline: 'Hi, Vesa here 👋',
-    description: 'Founder of LaplandVibes. Auroras, autumn colours, the Christmas season and the midnight sun. I travel Lapland and tell you where to start, what to book and when, and which places genuinely surprise you.',
+    headline: 'May I write to you about Lapland?',
+    intro: 'I’m Vesa, the founder of LaplandVibes.',
+    text: 'In my letters I tell you what is at its best in Lapland and what is worth booking early.',
+    submit: 'Write to me', photo: 'Vesa Pesola by a lake',
+    topics: ['Northern lights', 'Slopes', 'Autumn colours'],
+    unsubscribe: 'Unsubscribe any time.',
   },
   fi: {
-    headline: 'Moro! Vesa tässä 👋',
-    description: 'LaplandVibesin perustaja. Revontulet, ruska, joulun sesonki ja yötön yö. Reissaan Lapissa ja kerron sinulle, mistä kannattaa aloittaa, mitä varata milloinkin ja mitkä paikat oikeasti yllättävät.',
+    headline: 'Saanko kirjoittaa sinulle Lapista?',
+    intro: 'Olen Vesa, LaplandVibesin perustaja.',
+    text: 'Kerron kirjeissäni, mikä Lapissa on parhaimmillaan ja mitä kannattaa varata ajoissa.',
+    submit: 'Kirjoita minulle', photo: 'Vesa Pesola järven rannalla',
+    topics: ['Revontulet', 'Rinteet', 'Ruska'],
+    unsubscribe: 'Tilauksen voi perua koska tahansa.',
   },
   de: {
-    headline: 'Hallo, hier ist Vesa 👋',
-    description: 'Gründer von LaplandVibes. Polarlichter, Herbstfarben, die Weihnachtssaison und die Mitternachtssonne. Ich reise durch Lappland und erzähle Ihnen, womit Sie anfangen sollten, was Sie wann buchen und welche Orte wirklich überraschen.',
+    headline: 'Darf ich Ihnen über Lappland schreiben?',
+    intro: 'Ich bin Vesa und habe LaplandVibes gegründet.',
+    text: 'In meinen Briefen erzähle ich Ihnen, was in Lappland gerade am schönsten ist und was Sie besser früh buchen.',
+    submit: 'Schreiben Sie mir', photo: 'Vesa Pesola an einem See',
+    topics: ['Polarlichter', 'Pisten', 'Herbstfarben'],
+    unsubscribe: 'Jederzeit kündbar.',
   },
   ja: {
-    headline: 'こんにちは、ヴェサです 👋',
-    description: 'LaplandVibes創業者。オーロラ、紅葉、クリスマスシーズン、白夜。ラップランドを旅しながら、どこから始めるか、何をいつ予約するか、本当に驚かされる場所はどこかをお伝えします。',
+    headline: 'ラップランドの便りをお届けしてもいいですか？',
+    intro: 'LaplandVibesを立ち上げたヴェサです。',
+    text: 'ラップランドの今いちばんの見どころと、早めに予約しておきたいものをお便りでお伝えします。',
+    submit: 'お便りを受け取る', photo: '湖畔のヴェサ・ペソラ',
+    topics: ['オーロラ', 'ゲレンデ', '紅葉'],
+    unsubscribe: 'いつでも解除可能。',
   },
   es: {
-    headline: '¡Hola! Soy Vesa 👋',
-    description: 'Fundador de LaplandVibes. Auroras, colores de otoño, la temporada navideña y el sol de medianoche: viajo por Laponia y le cuento por dónde empezar, qué reservar y cuándo, y qué lugares de verdad sorprenden.',
+    headline: '¿Puedo escribirle sobre Laponia?',
+    intro: 'Soy Vesa y fundé LaplandVibes.',
+    text: 'En mis cartas le cuento qué está en su mejor momento en Laponia y qué conviene reservar con tiempo.',
+    submit: 'Escríbame', photo: 'Vesa Pesola a la orilla de un lago',
+    topics: ['Auroras', 'Pistas', 'Otoño'],
+    unsubscribe: 'Cancele cuando quiera.',
   },
   'pt-BR': {
-    headline: 'Oi, aqui é o Vesa 👋',
-    description: 'Fundador do LaplandVibes. Auroras, cores de outono, a temporada de Natal e o sol da meia-noite. Viajo pela Lapônia e conto para você por onde começar, o que reservar e quando, e quais lugares realmente surpreendem.',
+    headline: 'Posso escrever para você sobre a Lapônia?',
+    intro: 'Eu sou Vesa e fundei o LaplandVibes.',
+    text: 'Nas minhas cartas, conto o que está no auge na Lapônia e o que vale a pena reservar com antecedência.',
+    submit: 'Escreva para mim', photo: 'Vesa Pesola à beira de um lago',
+    topics: ['Auroras', 'Pistas', 'Outono'],
+    unsubscribe: 'Cancele a qualquer momento.',
   },
   'zh-CN': {
-    headline: '你好，我是Vesa 👋',
-    description: 'LaplandVibes创始人。极光、秋色、圣诞季、极昼。我行遍拉普兰，告诉你从哪里开始、何时预订什么、哪些地方真正令人惊喜。',
+    headline: '可以给你写信聊聊拉普兰吗？',
+    intro: '我是Vesa，LaplandVibes的创始人。',
+    text: '我会在信里告诉你，拉普兰此时最美的是什么，哪些值得提前预订。',
+    submit: '给我写信', photo: '湖边的Vesa Pesola',
+    topics: ['极光', '雪道', '秋色'],
+    unsubscribe: '随时可取消。',
   },
   ko: {
-    headline: '안녕하세요, 베사입니다 👋',
-    description: 'LaplandVibes 창립자. 오로라, 가을 단풍, 크리스마스 시즌, 백야. 라플란드를 여행하며 어디서 시작할지, 무엇을 언제 예약할지, 어떤 곳이 정말 놀라운지 알려드립니다.',
+    headline: '라플란드 소식을 보내드려도 될까요?',
+    intro: '저는 LaplandVibes를 만든 베사입니다.',
+    text: '지금 라플란드에서 가장 빛나는 것과 미리 예약해 두면 좋은 것을 편지로 알려드립니다.',
+    submit: '편지 받기', photo: '호숫가의 베사 페솔라',
+    topics: ['오로라', '슬로프', '단풍'],
+    unsubscribe: '언제든 해지 가능.',
   },
   fr: {
-    headline: 'Bonjour, c\'est Vesa 👋',
-    description: 'Fondateur de LaplandVibes. Aurores, couleurs d\'automne, saison de Noël et soleil de minuit. Je sillonne la Laponie et je vous dis par où commencer, quoi réserver et quand, et quels endroits surprennent vraiment.',
+    headline: 'Puis-je vous écrire au sujet de la Laponie ?',
+    intro: 'Je suis Vesa, j’ai fondé LaplandVibes.',
+    text: 'Dans mes lettres, je vous dis ce que la Laponie offre de plus beau en ce moment et ce qu’il vaut mieux réserver à l’avance.',
+    submit: 'Écrivez-moi', photo: 'Vesa Pesola au bord d’un lac',
+    topics: ['Aurores', 'Pistes', 'Automne'],
+    unsubscribe: 'Désabonnement à tout moment.',
   },
   it: {
-    headline: 'Ciao, sono Vesa 👋',
-    description: 'Fondatore di LaplandVibes. Aurore, colori d\'autunno, la stagione di Natale e il sole di mezzanotte. Giro la Lapponia e Le racconto da dove iniziare, cosa prenotare e quando, e quali posti sorprendono davvero.',
+    headline: 'Posso scriverLe della Lapponia?',
+    intro: 'Sono Vesa e ho fondato LaplandVibes.',
+    text: 'Nelle mie lettere Le racconto che cosa offre di meglio la Lapponia e che cosa conviene prenotare per tempo.',
+    submit: 'Mi scriva', photo: 'Vesa Pesola in riva a un lago',
+    topics: ['Aurore', 'Piste', 'Autunno'],
+    unsubscribe: 'Disiscrizione in qualsiasi momento.',
   },
   nl: {
-    headline: 'Hoi, Vesa hier 👋',
-    description: 'Oprichter van LaplandVibes. Noorderlicht, herfstkleuren, het kerstseizoen en de middernachtzon. Ik reis door Lapland en vertel u waar u begint, wat u wanneer boekt en welke plekken echt verrassen.',
+    headline: 'Mag ik u schrijven over Lapland?',
+    intro: 'Ik ben Vesa, de oprichter van LaplandVibes.',
+    text: 'In mijn brieven vertel ik u wat in Lapland op zijn mooist is en wat u beter op tijd boekt.',
+    submit: 'Schrijf mij', photo: 'Vesa Pesola aan een meer',
+    topics: ['Noorderlicht', 'Pistes', 'Herfstkleuren'],
+    unsubscribe: 'Op elk moment opzegbaar.',
   },
   sv: {
-    headline: 'Hej! Vesa här 👋',
-    description: 'Grundare av LaplandVibes. Norrsken, höstfärger, julsäsongen och midnattssolen. Jag reser runt i Lappland och berättar var du ska börja, vad du ska boka och när, och vilka platser som verkligen överraskar.',
+    headline: 'Får jag skriva till dig om Lappland?',
+    intro: 'Jag heter Vesa och har grundat LaplandVibes.',
+    text: 'I mina brev berättar jag vad som är som bäst i Lappland och vad som är värt att boka i god tid.',
+    submit: 'Skriv till mig', photo: 'Vesa Pesola vid en sjö',
+    topics: ['Norrsken', 'Backar', 'Höstfärger'],
+    unsubscribe: 'Avsluta när du vill.',
   },
 };
 
@@ -667,7 +690,7 @@ void DEFAULT_DICT;
  * releases dropped the Instagram/Facebook brand icons entirely, so all three
  * live here — sites pin different lucide versions and imports would break.
  */
-function TikTokIcon({ size = 18 }: { size?: number }) {
+function TikTokIcon({ size = 20 }: { size?: number }) {
   return (
     <svg width={size} height={size} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
       <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z" />
@@ -675,7 +698,7 @@ function TikTokIcon({ size = 18 }: { size?: number }) {
   );
 }
 
-function InstagramIcon({ size = 18 }: { size?: number }) {
+function InstagramIcon({ size = 20 }: { size?: number }) {
   return (
     <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
@@ -685,7 +708,7 @@ function InstagramIcon({ size = 18 }: { size?: number }) {
   );
 }
 
-function FacebookIcon({ size = 18 }: { size?: number }) {
+function FacebookIcon({ size = 20 }: { size?: number }) {
   return (
     <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
@@ -694,94 +717,124 @@ function FacebookIcon({ size = 18 }: { size?: number }) {
 }
 
 /**
- * One-time spiral entrance for the founder avatar. The translate offset shrinks
- * to zero while the rotation unwinds, so the photo swirls inward and settles —
- * runs once per popup open, never loops (a permanently spinning face is a
- * credibility killer). Under prefers-reduced-motion it becomes a plain fade.
+ * Ulkoasu: Vesan hyväksymä malli 2 (19.12.2026), sama joka sivustolla. Kaikki säännöt alkavat tuplaluokalla `.lvk.lvk`, jotta ne voittavat
+ * sivuston omat otsikko- ja kenttätyylit ilman !importantia. Fontti haetaan omalta palvelimelta vasta, kun ikkuna avataan, ja vain jos sivulla
+ * ei jo ole Schibsted Groteskia. Kuvat, sanamerkki ja fontti: public/kirje/.
+ * Puhelin: alhaalta nouseva arkki, jossa lähetysnappi näkyy ilman vieritystä. Vaakapuhelin: kaksi palstaa, ei aihekuvia (LV-NL-VAAKA 8.10.2026).
  */
-const FOUNDER_STYLES = `
-@keyframes lv-founder-spiral {
-  0%   { transform: rotate(-660deg) scale(0.05) translate(0, -150px); opacity: 0; }
-  55%  { opacity: 1; }
-  86%  { transform: rotate(6deg) scale(1.06) translate(0, 0); }
-  100% { transform: rotate(0deg) scale(1) translate(0, 0); opacity: 1; }
+const KIRJE_KUVAT = ['/kirje/aihe-1.webp', '/kirje/aihe-2.webp', '/kirje/aihe-3.webp'] as const;
+const KIRJE_FONT = "@font-face{font-family:'Schibsted Grotesk';font-weight:400 900;font-display:swap;src:url(/kirje/schibsted-grotesk-latin.woff2) format('woff2')}";
+const KIRJE_STYLES = `
+@keyframes lvk-nousu { from { transform: translateY(100%); } to { transform: none; } }
+@keyframes lvk-esiin { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+@keyframes lvk-haalea { from { opacity: 0; } to { opacity: 1; } }
+.lvk.lvk { position: fixed; inset: 0; z-index: 9990; display: flex; align-items: center; justify-content: center; padding: 24px; box-sizing: border-box; font-family: 'Schibsted Grotesk', system-ui, sans-serif; color: #0F172A; text-align: left; }
+.lvk.lvk *, .lvk.lvk *::before { box-sizing: border-box; font-family: inherit; text-transform: none; letter-spacing: normal; }
+.lvk.lvk .lvk-tausta { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; padding: 0; border: 0; border-radius: 0; background: rgb(0 27 64 / .46); -webkit-backdrop-filter: blur(5px); backdrop-filter: blur(5px); cursor: default; animation: lvk-haalea .25s ease-out both; }
+.lvk.lvk .lvk-kortti { position: relative; width: min(640px, 100%); max-height: calc(100vh - 32px); max-height: calc(100dvh - 32px); overflow: auto; overscroll-behavior: contain; padding: 41px 40px 30px; border: 0; border-radius: 24px; background: #fffdf8; box-shadow: 0 40px 90px -20px rgb(0 20 55 / .55); outline: none; animation: lvk-esiin .35s cubic-bezier(.22, 1, .36, 1) both; }
+.lvk.lvk .lvk-kortti::before { content: ''; position: absolute; inset: 0 0 auto; height: 9px; background: repeating-linear-gradient(115deg, #002F6C 0 22px, #fff 22px 36px, #DB2777 36px 58px, #fff 58px 72px); }
+.lvk.lvk .lvk-alku { display: grid; grid-template-columns: 148px minmax(0, 1fr); gap: 26px; align-items: center; }
+.lvk.lvk .lvk-vesa { display: block; width: 148px; height: 172px; max-width: none; margin: 0; border: 0; border-radius: 18px; object-fit: cover; box-shadow: 0 12px 26px -12px rgb(0 20 55 / .55); }
+.lvk.lvk .lvk-logo { display: block; width: auto; height: 19.6px; max-width: 100%; margin: 0; border-radius: 0; object-fit: contain; object-position: left center; font-size: 15px; font-weight: 800; }
+.lvk.lvk .lvk-otsikko { margin: 14px 0 0; padding: 0; color: #0F172A; font-size: 33px; font-weight: 800; line-height: 1.08; letter-spacing: -.025em; text-align: left; text-shadow: none; text-wrap: balance; overflow-wrap: break-word; }
+.lvk.lvk .lvk-teksti { margin: 22px 0 18px; padding: 0; max-width: none; color: #24324a; font-size: 17px; font-weight: 400; line-height: 1.48; text-align: left; text-wrap: pretty; }
+.lvk.lvk .lvk-aiheet { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 0 0 22px; padding: 0; list-style: none; }
+.lvk.lvk .lvk-aiheet li { display: flex; flex-direction: column; margin: 0; padding: 0; overflow: hidden; border-radius: 14px; background: #eaf0f8; color: #002F6C; font-size: 15px; font-weight: 700; line-height: 1.25; text-align: center; }
+.lvk.lvk .lvk-aiheet li::before, .lvk.lvk .lvk-aiheet li::marker { content: none; }
+.lvk.lvk .lvk-aiheet img { display: block; width: 100%; height: 92px; max-width: none; margin: 0; border-radius: 0; object-fit: cover; object-position: 50% 55%; }
+.lvk.lvk .lvk-aiheet span { display: flex; flex: 1; align-items: center; justify-content: center; padding: 8px 6px 9px; color: inherit; font-size: inherit; hyphens: auto; overflow-wrap: anywhere; }
+.lvk.lvk .lvk-lomake { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 10px; margin: 0; padding: 0; background: none; border: 0; }
+.lvk.lvk .lvk-nimi { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 10px; margin: 0 0 6px; color: #0F172A; font-size: 15px; font-weight: 700; line-height: 1.4; }
+.lvk.lvk .lvk-nimi label { margin: 0; color: inherit; font-size: inherit; font-weight: inherit; }
+.lvk.lvk .lvk-nimi span { color: #33425a; font-size: 13.5px; font-weight: 400; }
+.lvk.lvk .lvk-posti { grid-column: 1; width: 100%; min-width: 0; height: 52px; margin: 0; padding: 0 16px; border: 1.5px solid #7388a4; border-radius: 14px; background: #fff; color: #0F172A; -webkit-text-fill-color: #0F172A; font-size: 16px; font-weight: 500; line-height: 1.3; box-shadow: none; appearance: none; }
+.lvk.lvk .lvk-posti::placeholder { color: #5d6b80; -webkit-text-fill-color: #5d6b80; opacity: 1; }
+.lvk.lvk .lvk-posti:focus { outline: 3px solid #9cc2f5; outline-offset: 0; border-color: #002F6C; box-shadow: none; }
+.lvk.lvk .lvk-nappi { display: inline-flex; align-items: center; justify-content: center; height: 52px; margin: 0; padding: 0 26px; border: 0; border-radius: 999px; background: #DB2777; color: #fff; font-size: 16px; font-weight: 750; line-height: 1.2; white-space: nowrap; box-shadow: 0 10px 20px -10px #DB2777; cursor: pointer; transition: background-color .15s; }
+.lvk.lvk .lvk-nappi:hover { background: #BE185D; color: #fff; }
+.lvk.lvk .lvk-nappi:disabled { opacity: .7; cursor: progress; }
+.lvk.lvk .lvk-lomake .lvk-nappi { grid-column: 2; grid-row: 2; }
+.lvk.lvk .lvk-lupa { grid-column: 1 / -1; display: flex; align-items: flex-start; gap: 11px; margin: 14px 0 0; padding: 0; color: #33425a; font-size: 13.5px; font-weight: 400; line-height: 1.42; text-align: left; cursor: pointer; }
+.lvk.lvk .lvk-lupa input { flex: none; width: 22px; height: 22px; min-width: 22px; margin: 0; padding: 0; accent-color: #002F6C; cursor: pointer; }
+.lvk.lvk .lvk-lupa span { min-width: 0; text-wrap: pretty; color: inherit; font-size: inherit; line-height: inherit; }
+.lvk.lvk .lvk-lupa a { color: #002F6C; font-size: inherit; font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+.lvk.lvk .lvk-virhe { margin: 12px 0 0; padding: 0; color: #B91C1C; font-size: 14px; font-weight: 600; line-height: 1.4; }
+.lvk.lvk .lvk-kiinni { position: absolute; right: 14px; top: 22px; z-index: 2; display: grid; place-items: center; width: 44px; height: 44px; min-width: 44px; margin: 0; padding: 0; border: 0; border-radius: 50%; background: #eaf0f8; color: #002F6C; cursor: pointer; transition: background-color .15s; }
+.lvk.lvk .lvk-kiinni:hover { background: #d5e1f1; color: #002F6C; }
+.lvk.lvk :is(.lvk-nappi, .lvk-kiinni, .lvk-some a, .lvk-lupa a, .lvk-lupa input):focus-visible { outline: 3px solid #002F6C; outline-offset: 3px; }
+.lvk.lvk .lvk-ansa { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.lvk.lvk .lvk-kiitos .lvk-otsikko { margin: 0; padding-right: 30px; }
+.lvk.lvk .lvk-kiitos .lvk-teksti { margin: 10px 0 0; }
+.lvk.lvk .lvk-kiitos .lvk-some { margin-top: 24px; }
+.lvk.lvk .lvk-some { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 0 0 22px; padding: 0; color: #24324a; font-size: 15px; font-weight: 600; line-height: 1.4; }
+.lvk.lvk .lvk-some p { flex: 1 1 100%; margin: 0; color: inherit; font-size: inherit; font-weight: inherit; }
+.lvk.lvk .lvk-some a { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; color: #fff; text-decoration: none; }
+.lvk.lvk .lvk-some a:hover { color: #fff; filter: brightness(1.08); }
+.lvk.lvk .lvk-some .lvk-tt { background: #000; }
+.lvk.lvk .lvk-some .lvk-tt svg { filter: drop-shadow(-1px -1px 0 #25F4EE) drop-shadow(1px 1px 0 #FE2C55); }
+.lvk.lvk .lvk-some .lvk-ig { background: radial-gradient(circle at 30% 107%, #fdf497 0, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%); }
+.lvk.lvk .lvk-some .lvk-fb { background: #0866FF; }
+.lvk.lvk .lvk-otsikko:lang(ja), .lvk.lvk .lvk-teksti:lang(ja) { word-break: auto-phrase; }
+.lvk.lvk .lvk-otsikko:lang(ko), .lvk.lvk .lvk-teksti:lang(ko), .lvk.lvk .lvk-lupa:lang(ko) { word-break: keep-all; }
+.lvk.lvk .lvk-otsikko:is(:lang(ja), :lang(ko), :lang(zh)) { line-height: 1.22; letter-spacing: 0; }
+@media (max-width: 700px) and (orientation: portrait), (max-width: 559px) {
+  .lvk.lvk { align-items: flex-end; padding: 0; }
+  .lvk.lvk .lvk-kortti { width: 100%; max-height: calc(100vh - 20px); max-height: calc(100dvh - 20px); padding: 27px 18px calc(18px + env(safe-area-inset-bottom)); border-radius: 24px 24px 0 0; animation: lvk-nousu .36s cubic-bezier(.22, 1, .36, 1) both; }
+  .lvk.lvk .lvk-alku { grid-template-columns: 92px minmax(0, 1fr); gap: 15px; padding-right: 40px; }
+  .lvk.lvk .lvk-vesa { width: 92px; height: 106px; border-radius: 16px; }
+  .lvk.lvk .lvk-logo { height: 15.4px; }
+  .lvk.lvk .lvk-otsikko { margin-top: 9px; font-size: 23px; }
+  .lvk.lvk .lvk-teksti { margin: 15px 0 14px; font-size: 16px; }
+  .lvk.lvk .lvk-aiheet { gap: 8px; margin-bottom: 15px; }
+  .lvk.lvk .lvk-aiheet img { height: 64px; }
+  .lvk.lvk .lvk-aiheet li { border-radius: 12px; font-size: 14px; }
+  .lvk.lvk .lvk-aiheet span { padding: 6px 4px 7px; }
+  .lvk.lvk .lvk-lomake { grid-template-columns: minmax(0, 1fr); }
+  .lvk.lvk .lvk-posti { height: 50px; }
+  .lvk.lvk .lvk-lupa { margin: 11px 0 13px; font-size: 13px; }
+  .lvk.lvk .lvk-nappi { width: 100%; height: 50px; }
+  .lvk.lvk .lvk-lomake .lvk-nappi { grid-column: 1; grid-row: auto; }
+  .lvk.lvk .lvk-kiinni { right: 12px; top: 19px; }
+  .lvk.lvk .lvk-virhe { margin: 0 0 12px; }
+  .lvk.lvk .lvk-kiitos .lvk-otsikko { padding-right: 0; }
+  .lvk.lvk .lvk-kiitos .lvk-teksti { margin: 7px 0 0; }
+  .lvk.lvk .lvk-kiitos .lvk-some { margin-top: 18px; }
+  }
+@media (max-width: 700px) and (orientation: portrait) and (max-height: 700px) {
+  .lvk.lvk .lvk-aiheet img { height: 40px; }
+  .lvk.lvk .lvk-teksti { margin: 11px 0 10px; font-size: 15px; line-height: 1.4; }
+  .lvk.lvk .lvk-aiheet { margin-bottom: 10px; }
+  .lvk.lvk .lvk-vesa { width: 78px; height: 90px; }
+  .lvk.lvk .lvk-alku { grid-template-columns: 78px minmax(0, 1fr); }
+  .lvk.lvk .lvk-aiheet li { font-size: 13px; }
+  .lvk.lvk .lvk-aiheet span { padding: 5px 3px 6px; }
+  .lvk.lvk .lvk-lupa { margin: 9px 0 11px; font-size: 12.5px; line-height: 1.36; }
 }
-@keyframes lv-founder-fade {
-  from { opacity: 0; }
-  to   { opacity: 1; }
+@media (max-width: 700px) and (orientation: portrait) and (max-height: 650px) {
+  .lvk.lvk .lvk-aiheet img { display: none; }
 }
-.lv-founder-avatar {
-  animation: lv-founder-spiral 1.15s cubic-bezier(0.22, 1, 0.36, 1) both;
-  will-change: transform, opacity;
+@media (max-width: 700px) and (orientation: portrait) and (max-height: 600px) {
+  .lvk.lvk .lvk-aiheet { display: none; }
 }
-@media (prefers-reduced-motion: reduce) {
-  .lv-founder-avatar { animation: lv-founder-fade 0.4s ease-out both; }
+@media (max-height: 600px) and (min-width: 560px) and (orientation: landscape) {
+  .lvk.lvk { padding: 10px 16px; }
+  .lvk.lvk .lvk-kortti { width: min(820px, 100%); max-height: calc(100dvh - 20px); padding: 25px 24px 16px; }
+  .lvk.lvk .lvk-kirje { display: grid; grid-template-columns: minmax(0, 10fr) minmax(0, 11fr); gap: 0 26px; align-items: center; }
+  .lvk.lvk .lvk-alku { grid-template-columns: 84px minmax(0, 1fr); gap: 14px; }
+  .lvk.lvk .lvk-vesa { width: 84px; height: 98px; border-radius: 14px; }
+  .lvk.lvk .lvk-logo { height: 14px; }
+  .lvk.lvk .lvk-otsikko { margin-top: 7px; font-size: 20px; }
+  .lvk.lvk .lvk-teksti { margin: 12px 0 0; font-size: 14.5px; line-height: 1.42; }
+  .lvk.lvk .lvk-aiheet { display: none; }
+  .lvk.lvk .lvk-lomake { grid-column: 2; grid-row: 1 / span 2; grid-template-columns: minmax(0, 1fr); padding-right: 44px; }
+  .lvk.lvk .lvk-posti, .lvk.lvk .lvk-nappi { height: 46px; }
+  .lvk.lvk .lvk-lupa { margin: 9px 0 10px; font-size: 12.5px; line-height: 1.36; }
+  .lvk.lvk .lvk-lomake .lvk-nappi { grid-column: 1; grid-row: auto; }
+  .lvk.lvk .lvk-kiinni { right: 10px; top: 17px; }
+    .lvk.lvk .lvk-kiitos .lvk-teksti { margin: 6px 0 0; }
+  .lvk.lvk .lvk-kiitos .lvk-some { margin: 14px 0; }
 }
-.lv-nl-email:focus {
-  outline: none;
-  border-color: var(--lv-nl-focus-border);
-  box-shadow: 0 0 0 2px var(--lv-nl-focus-ring);
-}
-@media (max-height: 600px) and (min-width: 560px) {
-  .lv-nl-overlay.lv-nl-overlay { padding: 12px 16px; align-items: center; }
-  .lv-nl-card.lv-nl-card { max-width: 44rem; }
-  .lv-nl-body.lv-nl-body { padding: 20px 24px 16px; }
-  .lv-nl-body--media.lv-nl-body--media { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr); column-gap: 24px; align-items: center; text-align: left; }
-  .lv-nl-media.lv-nl-media { text-align: center; }
-  .lv-nl-card .lv-founder-avatar { width: 104px !important; height: 104px !important; margin-bottom: 10px; }
-  .lv-nl-wm.lv-nl-wm { font-size: 1.25rem; margin-bottom: 0; }
-  .lv-nl-thanks.lv-nl-thanks { height: 156px !important; margin-bottom: 0; }
-  .lv-nl-title.lv-nl-title { font-size: 1.5rem; line-height: 1.15; margin-bottom: 6px; padding-right: 36px; }
-  .lv-nl-desc.lv-nl-desc { font-size: 0.875rem; line-height: 1.45; margin-bottom: 10px; text-align: left; }
-  .lv-nl-form.lv-nl-form { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px 10px; }
-  .lv-nl-form > label:not(.lv-nl-consent) { grid-column: 1; grid-row: 1; }
-  .lv-nl-form .lv-nl-submit { grid-column: 2; grid-row: 1; width: auto; padding-left: 20px; padding-right: 20px; }
-  .lv-nl-form .lv-nl-consent { grid-column: 1 / -1; grid-row: 2; }
-  .lv-nl-later.lv-nl-later { margin-top: 6px; text-align: left; }
-  .lv-nl-body--form .lv-nl-later { display: none; }
-  .lv-nl-trust.lv-nl-trust { margin-top: 4px; text-align: left; }
-  .lv-nl-body--media .lv-nl-social { justify-content: flex-start !important; }
-}
-@media not all and (max-height: 600px) and (min-width: 560px) {
-  .lv-nl-body--form.lv-nl-body--form { display: grid; grid-template-columns: 64px minmax(0, 1fr); column-gap: 16px; text-align: left; }
-  .lv-nl-body--form .lv-nl-media, .lv-nl-body--form .lv-nl-main { display: contents; }
-  .lv-nl-body--form > *, .lv-nl-body--form .lv-nl-main > * { grid-column: 1 / -1; }
-  .lv-nl-body--form .lv-founder-avatar { grid-column: 1; grid-row: 1; align-self: center; width: 64px !important; height: 64px !important; margin: 0; box-shadow: 0 0 0 2px var(--lv-nl-accent, #BAE6FD) !important; }
-  .lv-nl-body--form .lv-nl-wm.lv-nl-wm { grid-column: 2; grid-row: 1; align-self: center; font-size: 1.125rem; margin: 0; padding-right: 36px; text-align: left; }
-  .lv-nl-body--form .lv-nl-title.lv-nl-title { grid-column: 1 / -1; grid-row: 2; align-self: start; font-size: 1.875rem; line-height: 1.1; margin: 16px 0 0; padding-right: 0; text-align: left; }
-  .lv-nl-body--form .lv-nl-title.lv-nl-title:lang(ja) { font-size: 1.625rem; }
-  .lv-nl-body--form .lv-nl-desc.lv-nl-desc { margin: 18px 0 20px; font-size: 1rem; line-height: 1.55; text-align: left; }
-  .lv-nl-body--form .lv-nl-consent span { font-size: 0.8125rem; line-height: 1.45; }
-  .lv-nl-body--form .lv-nl-consent input { width: 20px; height: 20px; margin-top: 0; }
-  .lv-nl-body--form .lv-nl-email, .lv-nl-body--form .lv-nl-submit { min-height: 48px; }
-  .lv-nl-body--form .lv-nl-error { justify-content: flex-start; }
-  .lv-nl-body--form .lv-nl-later { display: none; }
-  .lv-nl-body--form .lv-nl-trust.lv-nl-trust { margin-top: 14px; font-size: 0.75rem; line-height: 1.5; text-align: left; }
-}
-@keyframes lv-nl-sheet-in {
-  from { transform: translateY(100%); }
-  to   { transform: translateY(0); }
-}
-@media (max-width: 559px) {
-  .lv-nl-overlay.lv-nl-overlay { padding: 0; align-items: flex-end; overflow: hidden; }
-  .lv-nl-overlay .lv-nl-backdrop { background: rgba(15, 23, 42, 0.62); }
-  .lv-nl-card.lv-nl-card { max-width: none; margin: 0; border-radius: 20px 20px 0 0; border-bottom: 0; max-height: calc(100vh - 16px); overflow-y: auto; overscroll-behavior: contain; animation: lv-nl-sheet-in 0.36s cubic-bezier(0.22, 1, 0.36, 1) both; }
-  @supports (height: 100dvh) { .lv-nl-card.lv-nl-card { max-height: calc(100dvh - 16px); } }
-  .lv-nl-card .lv-nl-strip { border-radius: 0; }
-  .lv-nl-card .lv-nl-close { top: 6px; right: 6px; }
-  .lv-nl-body.lv-nl-body { padding: 20px 20px calc(16px + env(safe-area-inset-bottom)); }
-  .lv-nl-body--form.lv-nl-body--form { grid-template-columns: 56px minmax(0, 1fr); column-gap: 14px; }
-  .lv-nl-body--form .lv-founder-avatar { width: 56px !important; height: 56px !important; }
-  .lv-nl-body--form .lv-nl-wm.lv-nl-wm { font-size: 1.0625rem; }
-  .lv-nl-body--form .lv-nl-title.lv-nl-title { font-size: 1.625rem; }
-  .lv-nl-body--form .lv-nl-title.lv-nl-title:lang(ja) { font-size: 1.375rem; }
-  .lv-nl-body--form .lv-nl-title.lv-nl-title:lang(ko) { font-size: 1.375rem; }
-  .lv-nl-body--form .lv-nl-desc.lv-nl-desc { margin: 14px 0 16px; font-size: 0.9375rem; line-height: 1.5; }
-  .lv-nl-body--form .lv-nl-trust.lv-nl-trust { margin-top: 12px; }
-}
-@media (max-width: 559px) and (prefers-reduced-motion: reduce) {
-  .lv-nl-card.lv-nl-card { animation: lv-founder-fade 0.2s ease-out both; }
-}
+@media (prefers-reduced-motion: reduce) { .lvk.lvk .lvk-kortti { animation: lvk-haalea .2s ease-out both; } }
 `;
 
 /**
@@ -805,13 +858,9 @@ export default function NewsletterPopup({
   // App.tsx:n reiteistä 14.8.). 🔴 Älä todenna curlilla: SPA-kuori antaa
   // 200 mille tahansa polulle, joten se ei todista reitin olemassaoloa.
   privacyHref = '/privacy',
-  brandWord = 'VIBES',
-  headline,
-  description,
   dict,
   lang,
-  theme,
-  copy,
+  letter,
   onSubscribed,
   delaySeconds = 90,
   scrollPercent = 75,
@@ -819,33 +868,15 @@ export default function NewsletterPopup({
   endpoint,
   supabaseUrl,
   supabaseAnonKey,
-  founderImage = '/vesa-founder.webp',
-  thanksImage = '/vesa-lapland.webp',
+  founderImage = '/kirje/vesa.webp',
+  thanksImage = '/kirje/kiitos.webp',
 }: NewsletterPopupProps) {
-  // 2026-05-23: pick localized defaults when `lang` is supplied + caller
-  // didn't override headline/description. Prevents EN copy on /fi /cn etc.
-  const safeLang: SupportedLang = (lang && LOCALE_HEADLINES[lang]) ? lang : 'en';
-  const localized = LOCALE_HEADLINES[safeLang];
-  const siteCopy = copy?.[safeLang];
-  const resolvedHeadline = headline ?? siteCopy?.headline ?? localized.headline;
-  const resolvedDescription = description ?? siteCopy?.description ?? localized.description;
-  // Per-site dress (2026-09-23). Without `theme` the card is the network's calm default (16.11.2026):
-  // neutral strip, ice ring and focus, pink only in the wordmark and the subscribe button. No coloured glows
-  // in any theme: the photo ring and the button cast a dark shadow.
-  const T = { ...DEFAULT_THEME, ...(theme ?? {}) };
-  const stripBg = theme
-    ? `linear-gradient(90deg, ${T.accent} 0%, ${T.cta} 100%)`
-    : 'linear-gradient(90deg, rgba(255,255,255,0.55) 0%, rgba(255,255,255,0.14) 100%)';
-  const socialHoverBg = theme ? T.cta : '#F9FAFB';
-  const socialHoverFg = theme ? T.onCta : '#0F172A';
-  const ctaShadow = 'rgba(2,6,23,0.45)';
-  const cardStyle = {
-    background: T.surface,
-    border: `1px solid ${withAlpha(T.accent, 0.4)}`,
-    '--lv-nl-focus-border': withAlpha(T.accent, 0.6),
-    '--lv-nl-focus-ring': withAlpha(T.accent, 0.25),
-    '--lv-nl-accent': T.accent,
-  } as React.CSSProperties;
+  // Kieli: annettu `lang`, muuten englanti. Esittely on aina lukijan kielellä.
+  const safeLang: SupportedLang = (lang && LETTER[lang]) ? lang : 'en';
+  const K = LETTER[safeLang];
+  const own = letter?.[safeLang];
+  const topics = own?.topics ?? K.topics;
+  const images = own?.images ?? KIRJE_KUVAT;
   const D = { ...LOCALE_DICTS[safeLang], ...(dict ?? {}) };
   const storageKey = `${siteId}_newsletter_popup`;
   // Per-session "already shown" guard (sessionStorage). Once the popup has
@@ -869,9 +900,10 @@ export default function NewsletterPopup({
   const [website, setWebsite] = useState(''); // honeypot, humans leave blank
   const [consented, setConsented] = useState(false); // [LV-CONSENT-V2] pakollinen
   const [errorMsg, setErrorMsg] = useState('');
-  const [avatarBroken, setAvatarBroken] = useState(false);
   const [thanksBroken, setThanksBroken] = useState(false);
   const location = useLocation();
+  const cardRef = useRef<HTMLDivElement>(null);
+  const [ownFont] = useState(() => typeof document !== 'undefined' && [...(document.fonts ?? [])].some((f) => /Schibsted Grotesk/.test(f.family)));
   // [LV-FUNNEL] view/start kerran per mount; blocked kerran per submit-yritys
   // (natiivi invalid laukeaa per kenttä — ensimmäinen kertoo pysäyttäjän).
   const funnelData = { surface: 'popup', lang: resolvedLang };
@@ -946,11 +978,28 @@ export default function NewsletterPopup({
     };
   }, [location.pathname, privacyHref, storageKey, sessionShownKey, defaultOpen, delaySeconds, scrollPercent]);
 
-  // Esc to dismiss when visible
+  // Kohdistus ikkunaan sen avautuessa ja takaisin sen sulkeutuessa. Kohde on ikkuna eikä sähköpostikenttä: kenttä avaisi puhelimen
+  // näppäimistön ja kirjaisi nl_startin, vaikka lukija ei ole tehnyt mitään.
+  const open = status !== 'hidden';
+  useEffect(() => {
+    if (!open) return;
+    const before = document.activeElement as HTMLElement | null;
+    cardRef.current?.focus({ preventScroll: true });
+    return () => { if (before && before !== document.body && before.isConnected) before.focus({ preventScroll: true }); };
+  }, [open]);
+
+  // Esc sulkee, Tab kiertää ikkunan sisällä.
   useEffect(() => {
     if (status === 'hidden') return;
     const onKey = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') dismiss();
+      if (e.key === 'Escape') { dismiss(); return; }
+      const card = cardRef.current;
+      if (e.key !== 'Tab' || !card) return;
+      const stops = [...card.querySelectorAll<HTMLElement>('button:not([disabled]),a[href],input:not([disabled]):not([tabindex="-1"])')];
+      if (!stops.length) return;
+      const first = stops[0], last = stops[stops.length - 1], now = document.activeElement;
+      if (e.shiftKey ? now === first || now === card : now === last) { e.preventDefault(); (e.shiftKey ? last : first).focus(); }
+      else if (!card.contains(now)) { e.preventDefault(); first.focus(); }
     };
     document.addEventListener('keydown', onKey);
     return () => document.removeEventListener('keydown', onKey);
@@ -1039,304 +1088,94 @@ export default function NewsletterPopup({
   if (status === 'hidden') return null;
 
   const isSuccess = status === 'success' || status === 'already';
-  // LV-NL-VAAKA (8.10.2026, Vesa: "kun uutiskirje popup tuli puhelin sivuttain, se oli aivan liian iso ja ei saanut
-  // mitään selvää"). Pinottu kortti on ~680 px korkea; vaakapuhelimessa näkyvää korkeutta on 320–380 px, joten
-  // kerralla näkyi 42–51 % kortista eikä lähetysnappi näkynyt (mitattu livestä 5 laitteella). FOUNDER_STYLESin
-  // @media (max-height: 600px) and (min-width: 560px) vie kuvan ja sanamerkin vasempaan palstaan ja tekstin +
-  // lomakkeen oikeaan. Kaksinkertainen luokka voittaa Tailwindin apuluokat myös v3-sivustoilla; !important vain
-  // inline-tyylin (kuvan koko) ohitukseen. 🔴 Ei kommenttia CSS-merkkijonoon: se päätyy julkiseen bundleen
-  // (gate:kommentit). Vasen palsta on olemassa, kun siinä on jotain näytettävää (sanamerkki on lomakkeessa aina).
-  // LV-NL-ARKKI (17.10.2026, Vesa laplandstaysissa puhelimella: "eikö tuo uutiskirje ole mobiilissa turhan iso?"
-  // ja "balanssissa vaan vasemmalla, muutenkin onko tuo huippufirman tekemän näköinen?"). Mitattu livestä ennen:
-  // kortti 81–126 % puhelimen näkyvästä korkeudesta (iPhone SE:llä lähetysnappi ruudun alla), tietokoneella 95 %
-  // 720 px ruudusta; esittely ja suostumus vasemmalla kun kuva, otsikko ja napit keskellä; pienet tekstit 11 px.
-  // Lomaketilassa (lv-nl-body--form) kuva on otsikon vieressä ja kaikki teksti samassa vasemmassa reunassa, ja
-  // puhelimen pystyasennossa (< 560 px) kortti on alhaalta nouseva arkki. "Ehkä myöhemmin" on piilossa: ruksi,
-  // tausta ja Esc kutsuvat samaa dismiss()-funktiota, joten nl_dismiss ei muutu. Vaakapuhelimen LV-NL-VAAKA
-  // jää voimaan: siellä lomakeruudukko on rajattu pois mediaehdolla. Jakelu: scripts/rollout_popup_arkki.mjs.
-  const hasMedia = isSuccess ? !thanksBroken : true;
-
-  const socialButtonStyle: React.CSSProperties = {
-    display: 'inline-flex',
-    alignItems: 'center',
-    justifyContent: 'center',
-    width: '44px',
-    height: '44px',
-    borderRadius: '9999px',
-    background: 'rgba(255,255,255,0.10)',
-    color: '#F9FAFB',
-    transition: 'background-color 0.2s ease, color 0.2s ease',
-  };
+  const langNotice = NL_LANG_NOTICE[nlLang(safeLang)];
+  const gap = safeLang === 'ja' || safeLang === 'zh-CN' ? '' : ' '; // virkkeiden väli: ei japanissa eikä kiinassa
 
   return (
-    // overflow-y-auto + items-start on mobile: a card taller than the phone
-    // viewport (long FI/DE copy + short mobile viewport) must stay scrollable so
-    // the close button is always reachable. Without this the centred card pushed
-    // the ✕ off-screen and — body scroll being locked — trapped mobile users
-    // under a dark overlay (Vesa 2026-07-10). Desktop stays centred.
-    <div className="lv-nl-overlay fixed inset-0 z-[9990] flex items-start sm:items-center justify-center px-4 py-8 overflow-y-auto overscroll-contain">
-      <style>{FOUNDER_STYLES}</style>
-      {/* Backdrop */}
-      <button
-        type="button"
-        aria-label={D.closeAria}
-        onClick={dismiss}
-        className="lv-nl-backdrop fixed inset-0 bg-deep-night/85 backdrop-blur-sm cursor-default"
-      />
-
-      {/* Card */}
-      <div
-        role="dialog"
-        aria-modal="true"
-        aria-labelledby="lv-newsletter-popup-title"
-        className="lv-nl-card relative my-auto max-w-md w-full rounded-2xl shadow-2xl"
-        style={cardStyle}
-      >
-        {/* Accent strip: the site's own colours, a neutral hairline by default */}
-        <div
-          className="lv-nl-strip h-1 w-full rounded-t-2xl"
-          style={{ background: stripBg }}
-          aria-hidden="true"
-        />
-
-        <button
-          type="button"
-          onClick={dismiss}
-          aria-label={D.closeAria}
-          className="lv-nl-close absolute top-3 right-3 w-11 h-11 flex items-center justify-center rounded-full text-snow/60 hover:text-snow hover:bg-white/10 transition-colors cursor-pointer"
-        >
-          <X className="w-4 h-4" />
+    <div className="lvk">
+      <style>{(ownFont ? '' : KIRJE_FONT) + KIRJE_STYLES}</style>
+      <button type="button" className="lvk-tausta" aria-label={D.closeAria} tabIndex={-1} onClick={dismiss} />
+      <div ref={cardRef} className="lvk-kortti" role="dialog" aria-modal="true" aria-labelledby="lv-newsletter-popup-title" tabIndex={-1}>
+        <button type="button" className="lvk-kiinni" aria-label={D.closeAria} onClick={dismiss}>
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" aria-hidden="true"><path d="M3 3l12 12M15 3L3 15" /></svg>
         </button>
 
-        <div className={`lv-nl-body${hasMedia ? ' lv-nl-body--media' : ''}${isSuccess ? '' : ' lv-nl-body--form'} p-6 sm:p-8 text-center`}>
-          {isSuccess ? (
-            <>
-              {/* Trip photo — the Suomi-helmet shot. Playful counterpart to the
-                  trust-face avatar: email captured first, personality after. */}
-              {!thanksBroken && (
-                <div className="lv-nl-media">
-                  <img
-                    src={thanksImage}
-                    alt={D.founderAlt}
-                    onError={() => setThanksBroken(true)}
-                    className="lv-nl-thanks w-full rounded-xl mb-4 object-cover"
-                    style={{ height: '132px', objectPosition: 'center 32%' }}
-                  />
-                </div>
-              )}
-              <div className="lv-nl-main">
-              <h2
-                id="lv-newsletter-popup-title"
-                className="lv-nl-title font-heading text-2xl sm:text-3xl text-snow tracking-wide leading-tight mb-2"
-              >
-                {status === 'success' ? D.successHeadline : D.alreadyHeadline}
-              </h2>
-              <p className="lv-nl-desc text-snow/75 text-sm sm:text-base leading-relaxed mb-5">
-                {status === 'success' ? D.successBody : D.alreadyBody}
-              </p>
-
-              <p className="text-snow/85 text-sm font-medium mb-3">{D.socialLead}</p>
-              <div className="lv-nl-social" style={{ display: 'flex', gap: '12px', justifyContent: 'center', marginBottom: '20px' }}>
-                <a
-                  href={SOCIAL_LINKS.tiktok}
-                  target="_blank"
-                  rel="noopener"
-                  aria-label="TikTok: @laplandvibes"
-                  style={socialButtonStyle}
-                  onMouseEnter={(e) => { e.currentTarget.style.background = socialHoverBg; e.currentTarget.style.color = socialHoverFg; }}
-                  onMouseLeave={(e) => { e.currentTarget.style.background = 'rgba(255,255,255,0.10)'; e.currentTarget.style.color = '#F9FAFB'; }}
-                >
-                  <TikTokIcon />
-                </a>
-                <a
-                  href={SOCIAL_LINKS.instagram}
-                  target="_blank"
-                  rel="noopener"
-                  aria-label="Instagram: @laplandvibesofficial"
-                  style={socialButtonStyle}
-                  onMouseEnter={(e) => { e.currentTarget.style.background = socialHoverBg; e.currentTarget.style.color = socialHoverFg; }}
-                  onMouseLeave={(e) => { e.currentTarget.style.background = 'rgba(255,255,255,0.10)'; e.currentTarget.style.color = '#F9FAFB'; }}
-                >
-                  <InstagramIcon />
-                </a>
-                <a
-                  href={SOCIAL_LINKS.facebook}
-                  target="_blank"
-                  rel="noopener"
-                  aria-label="Facebook: LaplandVibes"
-                  style={socialButtonStyle}
-                  onMouseEnter={(e) => { e.currentTarget.style.background = socialHoverBg; e.currentTarget.style.color = socialHoverFg; }}
-                  onMouseLeave={(e) => { e.currentTarget.style.background = 'rgba(255,255,255,0.10)'; e.currentTarget.style.color = '#F9FAFB'; }}
-                >
-                  <FacebookIcon />
-                </a>
+        {isSuccess ? (
+          <div className="lvk-kiitos">
+            <div className={thanksBroken ? undefined : 'lvk-alku'}>
+              {!thanksBroken && <img className="lvk-vesa" src={thanksImage} alt={D.founderAlt} width={148} height={172} onError={() => setThanksBroken(true)} />}
+              <div>
+                <h2 id="lv-newsletter-popup-title" className="lvk-otsikko">{status === 'success' ? D.successHeadline : D.alreadyHeadline}</h2>
+                <p className="lvk-teksti">{status === 'success' ? D.successBody : D.alreadyBody}</p>
               </div>
-
-              <button
-                type="button"
-                onClick={dismiss}
-                className="w-full px-6 py-3 rounded-full bg-white/10 hover:bg-white/20 text-snow font-medium text-sm transition-colors cursor-pointer"
-              >
-                {D.closeLabel}
-              </button>
+            </div>
+            <div className="lvk-some">
+              <p>{D.socialLead}</p>
+              <a className="lvk-tt" href={SOCIAL_LINKS.tiktok} target="_blank" rel="noopener" aria-label="TikTok: @laplandvibes"><TikTokIcon /></a>
+              <a className="lvk-ig" href={SOCIAL_LINKS.instagram} target="_blank" rel="noopener" aria-label="Instagram: @laplandvibesofficial"><InstagramIcon /></a>
+              <a className="lvk-fb" href={SOCIAL_LINKS.facebook} target="_blank" rel="noopener" aria-label="Facebook: LaplandVibes"><FacebookIcon /></a>
+            </div>
+            <button type="button" className="lvk-nappi" onClick={dismiss}>{D.closeLabel}</button>
+          </div>
+        ) : (
+          <div className="lvk-kirje">
+            <div className="lvk-alku">
+              <img className="lvk-vesa" src={founderImage} alt={K.photo} width={148} height={172} />
+              <div>
+                <img className="lvk-logo notranslate" translate="no" src="/kirje/logo.svg" alt={`#${siteId.toUpperCase()}`} />
+                <h2 id="lv-newsletter-popup-title" className="lvk-otsikko">{K.headline}</h2>
               </div>
-            </>
-          ) : (
-            <>
-              <div className="lv-nl-media">
-              {/* Founder avatar — spirals in once, then holds still. */}
-              {!avatarBroken && (
-                <div
-                  className="lv-founder-avatar mx-auto mb-4"
-                  style={{
-                    width: '128px',
-                    height: '128px',
-                    borderRadius: '9999px',
-                    overflow: 'hidden',
-                    boxShadow: `0 0 0 3px ${T.accent}, 0 14px 34px rgba(2,6,23,0.55)`,
-                  }}
-                >
-                  <img
-                    src={founderImage}
-                    alt={D.founderAlt}
-                    onError={() => setAvatarBroken(true)}
-                    style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }}
-                  />
-                </div>
-              )}
-
-              {/* Brand mark, adapts to current site. The wordmark is ALWAYS Bebas
-                  Neue, never the host site's heading font: see WORDMARK_FONT. */}
-              <p translate="no" className="lv-nl-wm notranslate font-heading tracking-wide text-xl sm:text-2xl mb-3 leading-none" style={{ fontFamily: WORDMARK_FONT }}>
-                <span className="text-vibe-pink">#</span>
-                <span className="text-snow">LAPLAND</span>
-                <span className="text-vibe-pink">{brandWord}</span>
-              </p>
+            </div>
+            <p className="lvk-teksti">{K.intro}{gap}{own?.text ?? K.text}</p>
+            <ul className="lvk-aiheet">
+              {topics.map((topic, i) => <li key={topic}><img src={images[i]} alt="" width={420} height={280} /><span>{topic}</span></li>)}
+            </ul>
+            <form
+              className="lvk-lomake"
+              onSubmit={handleSubmit}
+              // [LV-FUNNEL] required-kentät estävät submitin natiivisti ennen
+              // handleSubmitia — invalid-capture kertoo MIKÄ kenttä pysäytti.
+              onInvalidCapture={(e) => {
+                if (blockedTracked.current) return;
+                blockedTracked.current = true;
+                window.setTimeout(() => { blockedTracked.current = false; }, 400);
+                const t = e.target as HTMLInputElement;
+                track('nl_blocked', { ...funnelData, reason: t.type === 'checkbox' ? 'consent' : 'email' });
+              }}
+            >
+              {/* Honeypot: off-screen, not focusable, hidden from a11y tree. Bots fill it; humans never see it. */}
+              <input className="lvk-ansa" type="text" name="website" value={website} onChange={(e) => setWebsite(e.target.value)} tabIndex={-1} autoComplete="off" aria-hidden="true" />
+              <div className="lvk-nimi">
+                <label htmlFor="lv-nl-popup-email">{NL_EMAIL_LABEL[nlLang(safeLang)] ?? NL_EMAIL_LABEL.en}</label>
+                {langNotice && <span id="lv-nl-popup-email-lang">{langNotice}</span>}
               </div>
-
-              <div className="lv-nl-main">
-              <h2
-                id="lv-newsletter-popup-title"
-                className="lv-nl-title font-heading text-2xl sm:text-3xl text-snow tracking-wide leading-tight mb-3"
-              >
-                {resolvedHeadline}
-              </h2>
-              <p className="lv-nl-desc text-snow/75 text-sm sm:text-base leading-relaxed mb-5 text-left sm:text-center">
-                {resolvedDescription}
-              </p>
-
-              {/* 4.11.2026 (Vesa laplandworkissa: kenttä "leijuu" eikä "anna esimerkkiä taustalle"): Codexin 28.10.
-                  kontrastipaikan tumma laatikko pois. Kortin pohja on joka teemassa tumma (mitattu 31 sivustoa:
-                  #001233 … #1F1612), joten valkoinen otsikko riittää ilman laatikkoa. Kenttään esimerkkiosoite. */}
-              <form onSubmit={handleSubmit}
-                // [LV-FUNNEL] required-kentät estävät submitin natiivisti ennen
-                // handleSubmitia — invalid-capture kertoo MIKÄ kenttä pysäytti.
-                onInvalidCapture={(e) => {
-                  if (blockedTracked.current) return;
-                  blockedTracked.current = true;
-                  window.setTimeout(() => { blockedTracked.current = false; }, 400);
-                  const t = e.target as HTMLInputElement;
-                  track('nl_blocked', { ...funnelData, reason: t.type === 'checkbox' ? 'consent' : 'email' });
-                }}
-                className="lv-nl-form flex flex-col gap-3"
-              >
-                {/* Honeypot: off-screen, not focusable, hidden from a11y tree. Bots fill it; humans never see it. */}
-                <input
-                  type="text"
-                  name="website"
-                  value={website}
-                  onChange={(e) => setWebsite(e.target.value)}
-                  tabIndex={-1}
-                  autoComplete="off"
-                  aria-hidden="true"
-                  style={{ position: 'absolute', left: '-9999px', width: '1px', height: '1px', opacity: 0 }}
-                />
-                <div style={{display:'flex',flexDirection:'column',gap:8,flex:'1 1 0%',minWidth:0,textAlign:'left',fontSize:14,color:'#F9FAFB'}}><label htmlFor="lv-nl-popup-email">{NL_EMAIL_LABEL[nlLang(safeLang)] ?? NL_EMAIL_LABEL.en}</label>{NL_LANG_NOTICE[nlLang(safeLang)] && <span id="lv-nl-popup-email-lang" style={{fontSize:13,lineHeight:1.5}}>{NL_LANG_NOTICE[nlLang(safeLang)]}</span>}<input
-                  id="lv-nl-popup-email"
-                  aria-describedby={NL_LANG_NOTICE[nlLang(safeLang)] ? 'lv-nl-popup-email-lang' : undefined}
-                  type="email"
-                  value={email}
-                  onFocus={trackStart}
-                  onChange={(e) => setEmail(e.target.value)}
-                  required
-                  disabled={status === 'loading'}
-                  autoComplete="email"
-                  placeholder={NL_EMAIL_EXAMPLE[nlLang(safeLang)] ?? NL_EMAIL_EXAMPLE.en}
-                  // 2026-05-12: switched from Tailwind `bg-white/8 text-snow` to
-                  // explicit inline style, not every LV site (e.g. laplandvisit)
-                  // defines the `snow` colour token in tailwind.config, which
-                  // made the input render as pure white-on-white and invisible.
-                  style={{ background: '#FFFFFF', color: '#1F2937', WebkitTextFillColor: '#1F2937', border: '1px solid #64748B' }}
-                  className="lv-nl-email w-full px-5 py-3 rounded-full border border-white/15 disabled:opacity-50 placeholder:text-slate-500"
-                /></div>
-                {/* [LV-CONSENT-V2 2026-08-14] Pakollinen suostumus + ikävahvistus.
-                    Esivalitsematon: GDPR:n mukaan esivalittu ruutu ei ole suostumus. */}
-                <label style={{color:"#F9FAFB"}} className="lv-nl-consent flex items-start gap-2.5 text-left cursor-pointer">
-                  <input
-                    type="checkbox"
-                    checked={consented}
-                    onChange={(e) => setConsented(e.target.checked)}
-                    required
-                    disabled={status === 'loading'}
-                    className="mt-0.5 w-4 h-4 shrink-0 cursor-pointer"
-                    style={{ accentColor: T.accent }}
-                  />
-                  <span style={{color:"#F9FAFB"}} className="text-white/70 text-xs leading-relaxed">
-                    {D.consent}{' '}
-                    <a style={{color:"#BAE6FD",textDecoration:"underline"}} 
-                      href={withSlash(localizedPrivacyHref(privacyHref, location.pathname))}
-                      target="_blank"
-                      rel="noopener"
-                      onClick={(e) => e.stopPropagation()}
-                      className="underline hover:text-white"
-                    >
-                      {D.privacy}
-                    </a>
-                  </span>
-                </label>
-                <button
-                  type="submit"
-                  disabled={status === 'loading'}
-                  className="lv-nl-submit w-full px-6 py-3 rounded-full font-semibold text-sm transition-all flex items-center justify-center gap-2 disabled:opacity-70 disabled:cursor-not-allowed cursor-pointer"
-                  style={{
-                    backgroundColor: T.cta,
-                    color: T.onCta,
-                    boxShadow: `0 10px 15px -3px ${ctaShadow}, 0 4px 6px -4px ${ctaShadow}`,
-                  }}
-                >
-                  {status === 'loading' ? (
-                    <>
-                      <Loader2 className="w-4 h-4 animate-spin" /> {D.loading}
-                    </>
-                  ) : (
-                    <>
-                      <Send className="w-4 h-4" /> {siteCopy?.submit ?? D.submit}
-                    </>
-                  )}
-                </button>
-              </form>
-
-              {status === 'error' && (
-                <p className="lv-nl-error mt-3 text-xs flex items-center justify-center gap-1.5 text-rose-400">
-                  <AlertCircle className="w-3.5 h-3.5" /> {errorMsg}
-                </p>
-              )}
-
-              <button
-                type="button"
-                onClick={dismiss}
-                className="lv-nl-later mt-4 w-full text-center text-snow/60 hover:text-snow/75 text-xs transition-colors cursor-pointer"
-              >
-                {D.later}
-              </button>
-
-              <p className="lv-nl-trust mt-4 text-xs text-snow/60 text-center leading-relaxed">
-                {D.trust}
-              </p>
-              </div>
-            </>
-          )}
-        </div>
+              <input
+                id="lv-nl-popup-email"
+                className="lvk-posti"
+                aria-describedby={langNotice ? 'lv-nl-popup-email-lang' : undefined}
+                type="email"
+                value={email}
+                onFocus={trackStart}
+                onChange={(e) => setEmail(e.target.value)}
+                required
+                disabled={status === 'loading'}
+                autoComplete="email"
+                placeholder={NL_EMAIL_EXAMPLE[nlLang(safeLang)] ?? NL_EMAIL_EXAMPLE.en}
+              />
+              {/* [LV-CONSENT-V2 2026-08-14] Pakollinen suostumus + ikävahvistus. Esivalitsematon: GDPR:n mukaan esivalittu ruutu ei ole
+                  suostumus. Peruutusoikeus kerrotaan ennen suostumusta (GDPR 7 art. 3 kohta), mutta se ei kuulu hyväksyttävään tekstiin. */}
+              <label className="lvk-lupa">
+                <input type="checkbox" checked={consented} onChange={(e) => setConsented(e.target.checked)} required disabled={status === 'loading'} />
+                <span>
+                  {D.consent}{gap}{K.unsubscribe}{' '}
+                  <a href={withSlash(localizedPrivacyHref(privacyHref, location.pathname))} target="_blank" rel="noopener" onClick={(e) => e.stopPropagation()}>{D.privacy}</a>
+                </span>
+              </label>
+              <button type="submit" className="lvk-nappi" disabled={status === 'loading'}>{status === 'loading' ? D.loading : K.submit}</button>
+            </form>
+            {status === 'error' && <p className="lvk-virhe" role="alert">{errorMsg}</p>}
+          </div>
+        )}
       </div>
     </div>
   );
