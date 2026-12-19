@@ -763,9 +763,6 @@ const KIRJE_STYLES = `
 .lvk.lvk .lvk-kiinni:hover { background: #d5e1f1; color: #002F6C; }
 .lvk.lvk :is(.lvk-nappi, .lvk-kiinni, .lvk-some a, .lvk-lupa a, .lvk-lupa input):focus-visible { outline: 3px solid #002F6C; outline-offset: 3px; }
 .lvk.lvk .lvk-ansa { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
-.lvk.lvk .lvk-kiitos .lvk-otsikko { margin: 0; padding-right: 30px; }
-.lvk.lvk .lvk-kiitos .lvk-teksti { margin: 10px 0 0; }
-.lvk.lvk .lvk-kiitos .lvk-some { margin-top: 24px; }
 .lvk.lvk .lvk-some { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 0 0 22px; padding: 0; color: #24324a; font-size: 15px; font-weight: 600; line-height: 1.4; }
 .lvk.lvk .lvk-some p { flex: 1 1 100%; margin: 0; color: inherit; font-size: inherit; font-weight: inherit; }
 .lvk.lvk .lvk-some a { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; color: #fff; text-decoration: none; }
@@ -796,9 +793,6 @@ const KIRJE_STYLES = `
   .lvk.lvk .lvk-lomake .lvk-nappi { grid-column: 1; grid-row: auto; }
   .lvk.lvk .lvk-kiinni { right: 12px; top: 19px; }
   .lvk.lvk .lvk-virhe { margin: 0 0 12px; }
-  .lvk.lvk .lvk-kiitos .lvk-otsikko { padding-right: 0; }
-  .lvk.lvk .lvk-kiitos .lvk-teksti { margin: 7px 0 0; }
-  .lvk.lvk .lvk-kiitos .lvk-some { margin-top: 18px; }
   }
 @media (max-width: 700px) and (orientation: portrait) and (max-height: 700px) {
   .lvk.lvk .lvk-aiheet img { height: 40px; }
@@ -831,9 +825,44 @@ const KIRJE_STYLES = `
   .lvk.lvk .lvk-lupa { margin: 9px 0 10px; font-size: 12.5px; line-height: 1.36; }
   .lvk.lvk .lvk-lomake .lvk-nappi { grid-column: 1; grid-row: auto; }
   .lvk.lvk .lvk-kiinni { right: 10px; top: 17px; }
-    .lvk.lvk .lvk-kiitos .lvk-teksti { margin: 6px 0 0; }
-  .lvk.lvk .lvk-kiitos .lvk-some { margin: 14px 0; }
 }
+.lvk.lvk .lvk-kortti-kiitos { width: min(600px, 100%); padding: 9px 0 0; overflow: hidden auto; }
+.lvk.lvk .lvk-kortti-kiitos::before { z-index: 1; }
+.lvk.lvk .lvk-kansi { display: block; width: 100%; height: 284px; max-width: none; margin: 0; border: 0; border-radius: 0; object-fit: cover; object-position: 50% 60%; }
+.lvk.lvk .lvk-kiitos-sisus { padding: 24px 32px 30px; }
+.lvk.lvk .lvk-kiitos .lvk-otsikko { margin: 0; padding: 0; font-size: 34px; }
+.lvk.lvk .lvk-kiitos .lvk-teksti { margin: 8px 0 0; font-size: 18px; text-wrap: balance; }
+.lvk.lvk .lvk-kiitos .lvk-some { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 20px 0 0; padding: 18px 0 0; border-top: 1px solid #dfe7f1; }
+.lvk.lvk .lvk-kiitos .lvk-some p { grid-column: 1 / -1; text-wrap: balance; }
+.lvk.lvk .lvk-kiitos .lvk-some a { display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; height: 50px; border-radius: 999px; font-size: 16px; font-weight: 700; }
+.lvk.lvk .lvk-kiitos .lvk-some .lvk-ig { background: linear-gradient(90deg, #d6246e, #a52bb0 55%, #5a4fd0); }
+.lvk.lvk .lvk-kortti-kiitos .lvk-kiinni { background: #fffdf8; box-shadow: 0 6px 16px -6px rgb(0 20 55 / .5); }
+@media (max-width: 700px) and (orientation: portrait), (max-width: 559px) {
+  .lvk.lvk .lvk-kortti-kiitos { width: 100%; padding: 9px 0 0; }
+  .lvk.lvk .lvk-kansi { height: 196px; object-position: 42% 24%; }
+  .lvk.lvk .lvk-kiitos-sisus { padding: 18px 18px calc(20px + env(safe-area-inset-bottom)); }
+  .lvk.lvk .lvk-kiitos .lvk-otsikko { font-size: 28px; }
+  .lvk.lvk .lvk-kiitos .lvk-teksti { margin: 6px 0 0; font-size: 16.5px; }
+  .lvk.lvk .lvk-kiitos .lvk-some { gap: 8px; margin: 16px 0 0; padding: 15px 0 0; }
+  .lvk.lvk .lvk-kiitos .lvk-some a { height: 48px; gap: 6px; font-size: 14.5px; }
+}
+@media (max-width: 379px) {
+  .lvk.lvk .lvk-kiitos .lvk-some { gap: 6px; }
+  .lvk.lvk .lvk-kiitos .lvk-some a { gap: 4px; font-size: 13px; }
+  .lvk.lvk .lvk-kiitos .lvk-some svg { width: 17px; height: 17px; }
+}
+@media (max-height: 600px) and (min-width: 560px) and (orientation: landscape) {
+  .lvk.lvk .lvk-kortti-kiitos { width: min(760px, 100%); padding: 9px 0 0; }
+  .lvk.lvk .lvk-kortti-kiitos .lvk-kiitos { display: grid; grid-template-columns: minmax(0, 9fr) minmax(0, 11fr); }
+  .lvk.lvk .lvk-kansi { height: 100%; min-height: 240px; object-position: 36% 30%; }
+  .lvk.lvk .lvk-kiitos-sisus { padding: 22px 24px 22px; }
+  .lvk.lvk .lvk-kiitos .lvk-otsikko { padding-right: 44px; font-size: 25px; }
+  .lvk.lvk .lvk-kiitos .lvk-teksti { font-size: 15.5px; }
+  .lvk.lvk .lvk-kiitos .lvk-some { gap: 8px; margin: 14px 0 0; padding: 13px 0 0; }
+  .lvk.lvk .lvk-kiitos .lvk-some a { height: 44px; font-size: 13.5px; gap: 5px; }
+}
+.lvk.lvk .lvk-kiitos-kuvaton { padding-right: 64px; }
+@media (max-height: 600px) and (min-width: 560px) and (orientation: landscape) { .lvk.lvk .lvk-kortti-kiitos .lvk-kiitos:has(> .lvk-kiitos-kuvaton) { grid-template-columns: minmax(0, 1fr); } }
 @media (prefers-reduced-motion: reduce) { .lvk.lvk .lvk-kortti { animation: lvk-haalea .2s ease-out both; } }
 `;
 
@@ -869,7 +898,7 @@ export default function NewsletterPopup({
   supabaseUrl,
   supabaseAnonKey,
   founderImage = '/kirje/vesa.webp',
-  thanksImage = '/kirje/kiitos.webp',
+  thanksImage = '/kirje/kiitos-kansi.webp',
 }: NewsletterPopupProps) {
   // Kieli: annettu `lang`, muuten englanti. Esittely on aina lukijan kielellä.
   const safeLang: SupportedLang = (lang && LETTER[lang]) ? lang : 'en';
@@ -1095,27 +1124,24 @@ export default function NewsletterPopup({
     <div className="lvk">
       <style>{(ownFont ? '' : KIRJE_FONT) + KIRJE_STYLES}</style>
       <button type="button" className="lvk-tausta" aria-label={D.closeAria} tabIndex={-1} onClick={dismiss} />
-      <div ref={cardRef} className="lvk-kortti" role="dialog" aria-modal="true" aria-labelledby="lv-newsletter-popup-title" tabIndex={-1}>
+      <div ref={cardRef} className={isSuccess ? 'lvk-kortti lvk-kortti-kiitos' : 'lvk-kortti'} role="dialog" aria-modal="true" aria-labelledby="lv-newsletter-popup-title" tabIndex={-1}>
         <button type="button" className="lvk-kiinni" aria-label={D.closeAria} onClick={dismiss}>
           <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" aria-hidden="true"><path d="M3 3l12 12M15 3L3 15" /></svg>
         </button>
 
         {isSuccess ? (
           <div className="lvk-kiitos">
-            <div className={thanksBroken ? undefined : 'lvk-alku'}>
-              {!thanksBroken && <img className="lvk-vesa" src={thanksImage} alt={D.founderAlt} width={148} height={172} onError={() => setThanksBroken(true)} />}
-              <div>
-                <h2 id="lv-newsletter-popup-title" className="lvk-otsikko">{status === 'success' ? D.successHeadline : D.alreadyHeadline}</h2>
-                <p className="lvk-teksti">{status === 'success' ? D.successBody : D.alreadyBody}</p>
+            {!thanksBroken && <img className="lvk-kansi" src={thanksImage} alt={D.founderAlt} width={1180} height={580} onError={() => setThanksBroken(true)} />}
+            <div className={thanksBroken ? 'lvk-kiitos-sisus lvk-kiitos-kuvaton' : 'lvk-kiitos-sisus'}>
+              <h2 id="lv-newsletter-popup-title" className="lvk-otsikko">{status === 'success' ? D.successHeadline : D.alreadyHeadline}</h2>
+              <p className="lvk-teksti">{(status === 'success' ? D.successBody : D.alreadyBody).replace(/\be-(?=mail)/gi, (m) => `${m[0]}\u2060-\u2060`)}</p>
+              <div className="lvk-some">
+                <p>{D.socialLead}</p>
+                <a className="lvk-tt" href={SOCIAL_LINKS.tiktok} target="_blank" rel="noopener" aria-label="TikTok: @laplandvibes"><TikTokIcon />TikTok</a>
+                <a className="lvk-ig" href={SOCIAL_LINKS.instagram} target="_blank" rel="noopener" aria-label="Instagram: @laplandvibesofficial"><InstagramIcon />Instagram</a>
+                <a className="lvk-fb" href={SOCIAL_LINKS.facebook} target="_blank" rel="noopener" aria-label="Facebook: LaplandVibes"><FacebookIcon />Facebook</a>
               </div>
             </div>
-            <div className="lvk-some">
-              <p>{D.socialLead}</p>
-              <a className="lvk-tt" href={SOCIAL_LINKS.tiktok} target="_blank" rel="noopener" aria-label="TikTok: @laplandvibes"><TikTokIcon /></a>
-              <a className="lvk-ig" href={SOCIAL_LINKS.instagram} target="_blank" rel="noopener" aria-label="Instagram: @laplandvibesofficial"><InstagramIcon /></a>
-              <a className="lvk-fb" href={SOCIAL_LINKS.facebook} target="_blank" rel="noopener" aria-label="Facebook: LaplandVibes"><FacebookIcon /></a>
-            </div>
-            <button type="button" className="lvk-nappi" onClick={dismiss}>{D.closeLabel}</button>
           </div>
         ) : (
           <div className="lvk-kirje">
