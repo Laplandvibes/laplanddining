@@ -4,7 +4,6 @@ import Hreflang from '../i18n/Hreflang';
 import { Link, useLocation } from 'react-router-dom';
 import { useLocale } from '../i18n/useLocale';
 import { MapPin, Flame, Snowflake, Sun, UtensilsCrossed, TreePine } from 'lucide-react';
-import AffiliateCTA from '../components/AffiliateCTA';
 import { gygCategoryLink } from '../lib/gyg';
 import PartnerSlot from '../shared/PartnerSlot';
 import RestaurantCard, { type CardI18n } from '../components/RestaurantCard';
@@ -65,10 +64,6 @@ const FEATURED_SLOT_CITIES = new Set(['Rovaniemi', 'Levi', 'Ylläs', 'Saariselk�
  *  koska etusivun ja kärkilistan linkit osoittavat niihin. */
 function paikkaSlug(city: string) {
   return city.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^a-z]/g, '');
-}
-
-function hotelsSid(city: string) {
-  return `restaurants_stay_${city.toLowerCase().replace(/[^a-z]/g, '_')}`;
 }
 
 export default function Restaurants() {
@@ -503,39 +498,24 @@ export default function Restaurants() {
                   );
                 })()}
 
-                <div className="mt-8 rounded-3xl border border-white/8 bg-gradient-to-br from-vibe-pink/8 via-night to-night p-6 sm:p-7">
-                  <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-5">
-                    <div>
-                      <p className="text-vibe-pink text-[10px] font-semibold tracking-[0.25em] uppercase mb-1.5">
-                        {t('restaurants.stayKicker')}
-                      </p>
+                {/* restaurants_stay_* poistettu 22.12.2026 (106 näyttöä, 0 klikkiä). */}
+                {gyg && (
+                  <div className="mt-8 rounded-3xl border border-white/8 bg-gradient-to-br from-arctic-cyan/8 via-night to-night p-6 sm:p-7">
+                    <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-5">
                       <p className="font-heading text-xl sm:text-2xl text-white tracking-wide">
-                        {t('restaurants.stayHeadlineTemplate', { city })}
+                        {t('restaurants.foodToursBtnTemplate', { city })}
                       </p>
-                    </div>
-                    {/* Puhelimella (alle 640 px) napit pinossa saman levyisinä (gate:tabletti laaja 9.11.2026). */}
-                    <div className="flex flex-col gap-2 sm:flex-row sm:flex-wrap">
-                      <AffiliateCTA
-                        partner="hotels"
-                        sid={hotelsSid(city)}
-                        destination={`${city === 'Ylläs' ? 'Äkäslompolo' : city}, Finland`}
-                        className="inline-flex items-center justify-center gap-1.5 bg-[#DB2777] hover:bg-[#BE185D] text-white text-sm font-bold px-5 py-2.5 rounded-full transition-all duration-200 no-underline shadow-md shadow-black/30 min-h-[44px]"
+                      <a
+                        href={gygCategoryLink(gyg.citySlug, 'food-and-drink', gyg.sid, locale)}
+                        target="_blank"
+                        rel="sponsored nofollow noopener"
+                        className="inline-flex items-center justify-center gap-1.5 bg-arctic-cyan/15 hover:bg-arctic-cyan/25 border border-arctic-cyan/40 text-arctic-cyan hover:text-white text-sm font-semibold px-5 py-2.5 rounded-full transition-all duration-200 no-underline min-h-[44px]"
                       >
-                        {t('restaurants.stayBtnTemplate', { city })}
-                      </AffiliateCTA>
-                      {gyg && (
-                        <a
-                          href={gygCategoryLink(gyg.citySlug, 'food-and-drink', gyg.sid, locale)}
-                          target="_blank"
-                          rel="sponsored nofollow noopener"
-                          className="inline-flex items-center justify-center gap-1.5 bg-arctic-cyan/15 hover:bg-arctic-cyan/25 border border-arctic-cyan/40 text-arctic-cyan hover:text-white text-sm font-semibold px-5 py-2.5 rounded-full transition-all duration-200 no-underline min-h-[44px]"
-                        >
-                          {t('restaurants.foodToursBtnTemplate', { city })}
-                        </a>
-                      )}
+                        {t('restaurants.foodToursBtnTemplate', { city })}
+                      </a>
                     </div>
                   </div>
-                </div>
+                )}
               </div>
             );
           })}

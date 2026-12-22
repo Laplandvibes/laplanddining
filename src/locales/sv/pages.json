@@ -238,14 +238,14 @@
     "inari": {
       "name": "Enare",
       "title": "Restauranger i Enare: var man äter",
-      "description": "Fyra restauranger i Enare kommun: en samiskt inspirerad fine dining-sal vid vattnet och tre andra som ligger långt ifrån varandra.",
+      "description": "Restauranger i Enare kommun: Aanaar och Restaurant Aurora i Enare by, två restauranger vid älven i Ivalo och Muotkan Ruoktu längs vägen mot Karigasniemi.",
       "h1": "Restauranger i Enare",
       "tagline": "Finlands största kommun. Fyra kök, och mycket väg emellan.",
-      "intro": "Enare är större än flera europeiska länder, och den här sidan visar det: restaurangerna ligger utspridda över tiotals kilometer i stället för i ett bycentrum. Restaurant Aanaar vid vattnet på Saarikoskentie är fine dining-salen. Kultahippu ligger 35 km söderut i Ivalo, Muotkan Ruoktu 39 km längs vägen mot Karigasniemi, och Arctic River Resort däremellan. Ingen av dem ligger inom gångavstånd från en annan.",
+      "intro": "Enare är Finlands största kommun, och restaurangerna fördelar sig mellan olika byar. I själva Enare by ligger fine dining-restaurangen Aanaar vid vattnet på Saarikoskentie och Restaurant Aurora på Hotel Inari på Inarintie 40, på gångavstånd från varandra. Omkring 40 km söderut i Ivalo ligger både Kultahippu och Arctic River Resort vid Ivalo älv, medan Muotkan Ruoktu ligger 55 km norr om Enare by längs vägen mot Karigasniemi.",
       "know": [
-        "Aanaar är den enda i själva Enare by. För de övriga behöver du bil.",
-        "Kultahippu ligger 35 km söderut i Ivalo, orten med flygplatsen.",
-        "Muotkan Ruoktu ligger 39 km längs vägen mot Karigasniemi: en medveten körning, ingen avstickare."
+        "I Enare by ligger Aanaar och Hotel Inaris Restaurant Aurora på gångavstånd från varandra. Till Ivalo och Muotkan Ruoktu behöver du bil eller buss.",
+        "Kultahippu och Arctic River Resort ligger i Ivalo vid Ivalo älv, cirka 40 km söder om Enare by.",
+        "Muotkan Ruoktu ligger 55 km norr om Enare by längs vägen mot Karigasniemi, ungefär 40 minuter med bil."
       ],
       "at": "Enare"
     },

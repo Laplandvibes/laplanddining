@@ -236,14 +236,14 @@
     "inari": {
       "name": "Inari",
       "title": "Ravintolat Inarissa: missä syödä",
-      "description": "Neljä ravintolaa Inarin kunnassa: saamelaisvaikutteinen fine dining -sali rannalla ja kolme muuta pitkän ajomatkan päässä toisistaan.",
+      "description": "Ravintolat Inarin kunnassa: saamelaisvaikutteinen Aanaar ja Ravintola Aurora Inarin kylässä, kaksi ravintolaa Ivalossa ja Muotkan Ruoktu Karigasniementiellä.",
       "h1": "Ravintolat Inarissa",
       "tagline": "Suomen suurin kunta. Neljä keittiötä, ja paljon tietä niiden välissä.",
-      "intro": "Inari on suurempi kuin moni Euroopan valtio, ja tämä sivu näyttää sen: ravintolat ovat hajallaan kymmenien kilometrien päässä toisistaan, eivät kylän keskustassa. Restaurant Aanaar veden äärellä Saarikoskentiellä on fine dining -sali. Kultahippu on 35 km etelässä Ivalossa, Muotkan Ruoktu 39 km Karigasniementietä, ja Arctic River Resort niiden välissä. Yksikään ei ole kävelymatkan päässä toisesta.",
+      "intro": "Inari on Suomen suurin kunta, ja ravintolat jakautuvat eri kylien välille. Itse Inarin kylässä toimivat veden äärellä Saarikoskentiellä sijaitseva fine dining -ravintola Aanaar ja keskustan Inarintie 40:ssä oleva Hotelli Inarin Ravintola Aurora, jotka ovat kävelymatkan päässä toisistaan. Noin 40 kilometriä etelämpänä Ivalossa Ivalojoen varrella toimivat Kultahippu ja Arctic River Resort, ja Muotkan Ruoktu sijaitsee 55 kilometriä Inarin kylästä pohjoiseen Karigasniementiellä.",
       "know": [
-        "Aanaar on ainoa itse Inarin kylässä. Muihin tarvitset auton.",
-        "Kultahippu on 35 km etelässä Ivalossa, lentoaseman kylässä.",
-        "Muotkan Ruoktu on 39 km Karigasniementietä: harkittu ajomatka, ei poikkeama."
+        "Inarin kylässä Aanaar ja Hotelli Inarin Ravintola Aurora ovat kävelymatkan päässä toisistaan. Ivalon ja Muotkan Ruoktun ravintoloihin tarvitset auton tai bussin.",
+        "Kultahippu ja Arctic River Resort sijaitsevat Ivalossa Ivalojoen varrella, noin 40 kilometriä Inarin kylästä etelään.",
+        "Muotkan Ruoktu on 55 kilometriä Inarin kylästä pohjoiseen Karigasniementiellä, noin 40 minuutin ajomatkan päässä."
       ],
       "at": "Inarissa"
     },

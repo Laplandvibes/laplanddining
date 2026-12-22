@@ -236,14 +236,14 @@
     "inari": {
       "name": "Inari",
       "title": "Restaurants in Inari: waar u eet",
-      "description": "Vier restaurants in de gemeente Inari: een Samisch geïnspireerde fine-diningzaal aan het water en drie andere die ver uit elkaar liggen.",
+      "description": "Restaurants in de gemeente Inari: Aanaar en Restaurant Aurora in het dorp Inari, twee zaken aan de rivier in Ivalo en Muotkan Ruoktu aan de weg naar Karigasniemi.",
       "h1": "Restaurants in Inari",
       "tagline": "De grootste gemeente van Finland. Vier keukens, en veel weg ertussen.",
-      "intro": "Inari is groter dan menig Europees land, en deze pagina laat dat zien: de restaurants liggen verspreid over tientallen kilometers in plaats van in een dorpskern. Restaurant Aanaar, aan het water aan de Saarikoskentie, is de fine-dining zaal. Kultahippu ligt 35 km zuidelijker in Ivalo, Muotkan Ruoktu 39 km aan de weg naar Karigasniemi, en Arctic River Resort daartussen. Geen ervan is te voet vanaf een andere te bereiken.",
+      "intro": "Inari is de grootste gemeente van Finland en de restaurants liggen verspreid over verschillende dorpen. In het dorp Inari zelf liggen het fine-diningrestaurant Aanaar aan de Saarikoskentie en Restaurant Aurora van Hotel Inari aan de Inarintie 40 op loopafstand van elkaar. Ongeveer 40 km zuidelijker in Ivalo liggen zowel Kultahippu als Arctic River Resort aan de Ivalorivier, terwijl Muotkan Ruoktu 55 km ten noorden van het dorp Inari aan de weg naar Karigasniemi ligt.",
       "know": [
-        "Aanaar is de enige in het dorp Inari zelf. Voor de rest hebt u een auto nodig.",
-        "Kultahippu ligt 35 km zuidelijker in Ivalo, het dorp met de luchthaven.",
-        "Muotkan Ruoktu ligt 39 km aan de weg naar Karigasniemi. Dat is een bewuste rit, geen omweg."
+        "In het dorp Inari liggen Restaurant Aanaar en Restaurant Aurora van Hotel Inari op loopafstand van elkaar. Voor Ivalo en Muotkan Ruoktu hebt u een auto of de bus nodig.",
+        "Kultahippu en Arctic River Resort liggen in Ivalo, het dorp met de luchthaven, ongeveer 40 km ten zuiden van het dorp Inari.",
+        "Muotkan Ruoktu ligt 55 km ten noorden van het dorp Inari aan de weg naar Karigasniemi, op ongeveer 40 minuten rijden."
       ],
       "at": "Inari"
     },

@@ -238,14 +238,14 @@
     "inari": {
       "name": "Inari",
       "title": "Ristoranti a Inari: dove mangiare",
-      "description": "Quattro ristoranti nel comune di Inari, tra cui una sala di alta cucina di ispirazione sami sull'acqua, e tre separati da lunghe distanze.",
+      "description": "Ristoranti nel comune di Inari: Aanaar e Restaurant Aurora nel paese di Inari, due indirizzi sul fiume a Ivalo e Muotkan Ruoktu sulla strada per Karigasniemi.",
       "h1": "Ristoranti a Inari",
       "tagline": "Il comune più grande della Finlandia. Quattro cucine, e molta strada in mezzo.",
-      "intro": "Inari è più esteso di parecchi paesi europei, e questa pagina lo mostra: i ristoranti sono sparsi su decine di chilometri anziché in un centro abitato. Restaurant Aanaar, sull'acqua in Saarikoskentie, è la sala di alta cucina. Kultahippu sta 35 km più a sud, a Ivalo; Muotkan Ruoktu a 39 km sulla strada per Karigasniemi, e Arctic River Resort in mezzo ai due. Nessuno è raggiungibile a piedi da un altro.",
+      "intro": "Inari è il comune più esteso della Finlandia e i ristoranti sono distribuiti tra diversi centri abitati. Nel paese di Inari stesso, il ristorante fine dining Aanaar in Saarikoskentie e il Restaurant Aurora dell'Hotel Inari in Inarintie 40 sono raggiungibili a piedi l'uno dall'altro. Circa 40 km più a sud, a Ivalo, sia Kultahippu sia Arctic River Resort si trovano lungo il fiume Ivalojoki, mentre Muotkan Ruoktu dista 55 km a nord del paese di Inari lungo la strada per Karigasniemi.",
       "know": [
-        "Aanaar è l'unico nel paese di Inari vero e proprio. Per gli altri serve l'auto.",
-        "Kultahippu è a Ivalo, 35 km a sud: il paese dell'aeroporto.",
-        "Muotkan Ruoktu è a 39 km sulla strada per Karigasniemi: un viaggio scelto, non una deviazione."
+        "Nel paese di Inari, il Restaurant Aanaar e il Restaurant Aurora dell'Hotel Inari sono raggiungibili a piedi. Per Ivalo e Muotkan Ruoktu servono l'auto o l'autobus.",
+        "Kultahippu e Arctic River Resort si trovano a Ivalo, il paese dell'aeroporto, a circa 40 km a sud del paese di Inari.",
+        "Muotkan Ruoktu è a 55 km a nord del paese di Inari sulla strada per Karigasniemi, a circa 40 minuti di auto."
       ],
       "at": "Inari"
     },

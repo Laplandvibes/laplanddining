@@ -237,14 +237,14 @@
     "inari": {
       "name": "伊纳里",
       "title": "伊纳里餐厅：去哪儿吃",
-      "description": "4家伊纳里市镇的餐厅，其中包括一家水边、以萨米饮食为灵感的精致餐厅，另外三家彼此相隔甚远。芬兰面积最大的市镇。四个厨房，中间是很长的路。",
+      "description": "伊纳里市镇餐厅指南：伊纳里村内的Aanaar与Restaurant Aurora、伊瓦洛河畔的两家餐厅，以及卡里加斯尼耶米公路沿线的Muotkan Ruoktu。",
       "h1": "伊纳里餐厅",
       "tagline": "芬兰面积最大的市镇。四个厨房，中间是很长的路。",
-      "intro": "伊纳里比欧洲好几个国家还大，这一页把这件事直接摊开：餐厅散布在数十公里之间，而不是聚在一个村中心。萨里科斯肯蒂路水边的Restaurant Aanaar是精致餐饮的那家。Kultahippu在南面35公里的伊瓦洛，Muotkan Ruoktu在通往卡里加斯尼耶米的路上39公里处，Arctic River Resort在两者之间。它们彼此都不在步行距离内。",
+      "intro": "伊纳里是芬兰面积最大的市镇，餐厅分布在几处村镇。在伊纳里村内，萨里科斯肯蒂路水边的精致餐厅Restaurant Aanaar与Inarintie 40号Hotel Inari内的Restaurant Aurora彼此在步行距离之内。向南约40公里的伊瓦洛镇上，Kultahippu与Arctic River Resort都位于伊瓦洛河畔；而Muotkan Ruoktu则在伊纳里村以北55公里的卡里加斯尼耶米公路旁。",
       "know": [
-        "只有Aanaar在伊纳里村内，其余都需要开车。",
-        "Kultahippu在南面35公里的伊瓦洛，也就是有机场的那个镇。",
-        "Muotkan Ruoktu在卡里加斯尼耶米公路39公里处，是专程要去的距离，不是顺路。"
+        "在伊纳里村内，Restaurant Aanaar与Hotel Inari的Restaurant Aurora之间可以步行到达。前往伊瓦洛或Muotkan Ruoktu需要驾车或乘巴士。",
+        "Kultahippu与Arctic River Resort都位于有机场的伊瓦洛镇伊瓦洛河畔，距伊纳里村向南约40公里。",
+        "Muotkan Ruoktu位于伊纳里村以北55公里的卡里加斯尼耶米公路沿线，车程约40分钟。"
       ],
       "at": "伊纳里"
     },

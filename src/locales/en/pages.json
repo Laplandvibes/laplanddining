@@ -236,14 +236,14 @@
     "inari": {
       "name": "Inari",
       "title": "Restaurants in Inari: Where to Eat",
-      "description": "Four restaurants in Inari municipality: a Sámi-inspired fine-dining room by the water and three others that are a long drive apart. Ratings and menu links.",
+      "description": "Restaurants in Inari municipality: Aanaar and Restaurant Aurora in Inari village, two riverside places in Ivalo, and Muotkan Ruoktu along Highway 92. Ratings and menu links.",
       "h1": "Restaurants in Inari",
       "tagline": "Finland's largest municipality. Four kitchens, and a lot of road between them.",
-      "intro": "Inari is bigger than several European countries, and this page reflects it: its restaurants are spread across tens of kilometres rather than a village centre. Restaurant Aanaar, by the water on Saarikoskentie, is the fine-dining room. Kultahippu is 35 km south in Ivalo, Muotkan Ruoktu 39 km out along the Karigasniemi road, and Arctic River Resort sits between them. None of these is a walk from another.",
+      "intro": "Inari is Finland's largest municipality, and its restaurants are split across villages. In Inari village itself, fine-dining room Restaurant Aanaar on Saarikoskentie and Restaurant Aurora at Hotel Inari on Inarintie 40 are within walking distance of each other. Around 40 km south in Ivalo, Kultahippu and Arctic River Resort both sit by the Ivalo River, while Muotkan Ruoktu lies 55 km north of Inari village along the Karigasniemi road.",
       "know": [
-        "Aanaar is the only one in Inari village itself. Plan a car for the rest.",
-        "Kultahippu is in Ivalo, the airport town, 35 km south.",
-        "Muotkan Ruoktu is 39 km out along the Karigasniemi road: a deliberate drive, not a detour."
+        "In Inari village, Restaurant Aanaar and Hotel Inari's Restaurant Aurora are within walking distance of each other. Plan a car or bus for Ivalo and Muotkan Ruoktu.",
+        "Kultahippu and Arctic River Resort are in Ivalo, the airport town, about 40 km south of Inari village.",
+        "Muotkan Ruoktu is 55 km north of Inari village along the Karigasniemi road, about a 40-minute drive."
       ],
       "at": "Inari"
     },

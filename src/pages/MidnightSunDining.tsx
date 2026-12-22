@@ -6,7 +6,7 @@ import { Sun, Sunset, MapPin, Flame } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import AffiliateCTA from '../components/AffiliateCTA';
 import { gygSearchLink } from '../lib/gyg';
-import { PHOTO, photoSrcSet } from '../data/images';
+import { PHOTO, photoSrcSet , isSummerSeason } from '../data/images';
 import PhotoCredit from '../components/PhotoCredit';
 import { imageAlt } from '../data/imageAlts';
 import PageBreadcrumb from '../components/PageBreadcrumb';
@@ -117,15 +117,17 @@ export default function MidnightSunDining() {
               {t('midnightSunDining.heroCtaWhere')}
               <Sunset size={18} />
             </a>
-            <AffiliateCTA
-              partner="hotels-seasonal"
-              sid="midnight_sun_hero_hotels"
-              destination="Lapland, Finland"
-              query={stay}
-              className="inline-flex items-center justify-center gap-2 bg-night/60 backdrop-blur-sm border border-white/30 hover:border-yellow-300/60 text-white px-7 py-3.5 rounded-full font-semibold text-base transition-colors duration-300 no-underline"
-            >
-              {t('midnightSunDining.heroCtaStays')}
-            </AffiliateCTA>
+            {isSummerSeason() && (
+              <AffiliateCTA
+                partner="hotels-seasonal"
+                sid="midnight_sun_hero_hotels"
+                destination="Lapland, Finland"
+                query={stay}
+                className="inline-flex items-center justify-center gap-2 bg-night/60 backdrop-blur-sm border border-white/30 hover:border-yellow-300/60 text-white px-7 py-3.5 rounded-full font-semibold text-base transition-colors duration-300 no-underline"
+              >
+                {t('midnightSunDining.heroCtaStays')}
+              </AffiliateCTA>
+            )}
           </div>
         </div>
       </section>
@@ -179,26 +181,28 @@ export default function MidnightSunDining() {
                       </div>
                     </div>
                     <p className="text-[15px] text-white/85 leading-relaxed mb-6">{c.body}</p>
-                    {/* Puhelimella (alle 640 px) napit pinossa saman levyisinä. */}
-                    <div className="mt-auto flex flex-col gap-2 sm:flex-row sm:flex-wrap">
-                      <AffiliateCTA
-                        partner="hotels-seasonal"
-                        sid={meta.hotelsSid}
-                        destination={meta.hotelsQuery}
-                        query={stay}
-                        className="inline-flex items-center justify-center gap-1.5 bg-amber hover:bg-amber-warm text-night text-sm font-bold px-5 py-2.5 min-h-[44px] rounded-full transition-colors duration-200 no-underline shadow-md shadow-black/30"
-                      >
-                        {t('midnightSunDining.stayInTemplate', { city: c.name })}
-                      </AffiliateCTA>
-                      <a
-                        href={gygSearchLink(`${meta.hotelsQuery.split(',')[0]} food tour summer`, `midnight_sun_${meta.hotelsSid.replace('midnight_sun_', '')}`, locale)}
-                        target="_blank"
-                        rel="sponsored nofollow noopener"
-                        className="inline-flex items-center justify-center gap-1.5 bg-white/8 hover:bg-white/15 border border-white/20 text-white text-sm font-semibold px-5 py-2.5 min-h-[44px] rounded-full transition-colors duration-200 no-underline"
-                      >
-                        {t('midnightSunDining.summerFoodTours')}
-                      </a>
-                    </div>
+                    {/* Kesämainonta piilotetaan talvikaudella (kausisuodatus 22.12.2026). */}
+                    {isSummerSeason() && (
+                      <div className="mt-auto flex flex-col gap-2 sm:flex-row sm:flex-wrap">
+                        <AffiliateCTA
+                          partner="hotels-seasonal"
+                          sid={meta.hotelsSid}
+                          destination={meta.hotelsQuery}
+                          query={stay}
+                          className="inline-flex items-center justify-center gap-1.5 bg-amber hover:bg-amber-warm text-night text-sm font-bold px-5 py-2.5 min-h-[44px] rounded-full transition-colors duration-200 no-underline shadow-md shadow-black/30"
+                        >
+                          {t('midnightSunDining.stayInTemplate', { city: c.name })}
+                        </AffiliateCTA>
+                        <a
+                          href={gygSearchLink(`${meta.hotelsQuery.split(',')[0]} food tour summer`, `midnight_sun_${meta.hotelsSid.replace('midnight_sun_', '')}`, locale)}
+                          target="_blank"
+                          rel="sponsored nofollow noopener"
+                          className="inline-flex items-center justify-center gap-1.5 bg-white/8 hover:bg-white/15 border border-white/20 text-white text-sm font-semibold px-5 py-2.5 min-h-[44px] rounded-full transition-colors duration-200 no-underline"
+                        >
+                          {t('midnightSunDining.summerFoodTours')}
+                        </a>
+                      </div>
+                    )}
                   </div>
                 </article>
               );

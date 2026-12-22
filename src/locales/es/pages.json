@@ -238,14 +238,14 @@
     "inari": {
       "name": "Inari",
       "title": "Restaurantes en Inari: dónde comer",
-      "description": "Cuatro restaurantes en el municipio de Inari, entre ellos una sala de alta cocina de inspiración sami junto al agua, y tres separados por largas distancias.",
+      "description": "Restaurantes en el municipio de Inari: Aanaar y Restaurant Aurora en el pueblo de Inari, dos locales junto al río en Ivalo y Muotkan Ruoktu en la carretera de Karigasniemi.",
       "h1": "Restaurantes en Inari",
       "tagline": "El municipio más grande de Finlandia. Cuatro cocinas y mucha carretera entre ellas.",
-      "intro": "Inari es más grande que varios países europeos, y esta página lo refleja: los restaurantes se reparten por decenas de kilómetros en lugar de por un centro. Restaurant Aanaar, junto al agua en Saarikoskentie, es la sala de alta cocina. Kultahippu está 35 km al sur, en Ivalo; Muotkan Ruoktu, a 39 km por la carretera de Karigasniemi, y Arctic River Resort entre los dos. Ninguno está a distancia de paseo de otro.",
+      "intro": "Inari es el municipio más grande de Finlandia y sus restaurantes se reparten entre varias localidades. En el propio pueblo de Inari, el restaurante gastronómico Aanaar en Saarikoskentie y el Restaurant Aurora del Hotel Inari en Inarintie 40 están a poca distancia a pie entre sí. A unos 40 km al sur, en Ivalo, tanto Kultahippu como Arctic River Resort se encuentran junto al río Ivalo, mientras que Muotkan Ruoktu está a 55 km al norte del pueblo de Inari por la carretera de Karigasniemi.",
       "know": [
-        "Aanaar es el único en el pueblo de Inari propiamente dicho. Para el resto, cuente con coche.",
-        "Kultahippu está en Ivalo, 35 km al sur: la localidad del aeropuerto.",
-        "Muotkan Ruoktu está a 39 km por la carretera de Karigasniemi: un trayecto decidido, no un desvío."
+        "En el pueblo de Inari, el Restaurant Aanaar y el Restaurant Aurora del Hotel Inari están a distancia de paseo entre sí. Para Ivalo y Muotkan Ruoktu necesitará coche o autobús.",
+        "Kultahippu y Arctic River Resort están en Ivalo, la localidad del aeropuerto, a unos 40 km al sur del pueblo de Inari.",
+        "Muotkan Ruoktu está a 55 km al norte del pueblo de Inari por la carretera de Karigasniemi, a unos 40 minutos en coche."
       ],
       "at": "Inari"
     },

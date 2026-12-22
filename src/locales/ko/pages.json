@@ -237,14 +237,14 @@
     "inari": {
       "name": "이나리",
       "title": "이나리 레스토랑: 어디서 먹을까",
-      "description": "4곳의 이나리 지자체 레스토랑. 물가에 자리한 사미 음식 문화 기반의 파인다이닝과, 서로 멀리 떨어진 세 곳. 평점과 메뉴 링크.",
+      "description": "이나리 지자체 레스토랑 안내. 이나리 마을의 Aanaar와 Restaurant Aurora, 이발로 강변의 두 곳, 카리가스니에미 도로의 Muotkan Ruoktu를 모았습니다.",
       "h1": "이나리 레스토랑",
       "tagline": "핀란드에서 가장 큰 지자체. 네 개의 주방과 그 사이의 긴 도로.",
-      "intro": "이나리는 유럽의 몇몇 나라보다 넓고, 이 페이지가 그 사실을 그대로 보여 줍니다. 식당들은 마을 중심이 아니라 수십 킬로미터에 걸쳐 흩어져 있습니다. 사리코스켄티에의 물가에 있는 Restaurant Aanaar가 파인다이닝입니다. Kultahippu는 남쪽으로 35km 떨어진 이발로에, Muotkan Ruoktu는 카리가스니에미 방면 도로로 39km 지점에, Arctic River Resort는 그 사이에 있습니다. 어느 곳도 다른 곳에서 걸어갈 거리가 아닙니다.",
+      "intro": "이나리는 핀란드에서 가장 넓은 지자체로, 식당들이 여러 마을에 나뉘어 있습니다. 이나리 마을 안에는 사리코스켄티에 물가의 파인다이닝 Restaurant Aanaar와 Inarintie 40의 Hotel Inari에 있는 Restaurant Aurora가 서로 걸어갈 수 있는 거리에 자리합니다. 남쪽으로 약 40km 떨어진 이발로에서는 Kultahippu와 Arctic River Resort가 모두 이발로강 변에 있으며, Muotkan Ruoktu는 이나리 마을에서 카리가스니에미 방면 도로로 북쪽 55km 지점에 있습니다.",
       "know": [
-        "이나리 마을 안에 있는 곳은 Aanaar뿐입니다. 나머지는 차가 필요합니다.",
-        "Kultahippu는 남쪽 35km의 이발로, 공항이 있는 마을에 있습니다.",
-        "Muotkan Ruoktu는 카리가스니에미 도로로 39km 지점입니다. 들르는 길이 아니라 작정하고 가는 거리입니다."
+        "이나리 마을에서는 Restaurant Aanaar와 Hotel Inari의 Restaurant Aurora를 걸어서 오갈 수 있습니다. 이발로와 Muotkan Ruoktu로 가려면 차나 버스가 필요합니다.",
+        "Kultahippu와 Arctic River Resort는 공항이 있는 이발로의 이발로강 변에 있으며, 이나리 마을에서 남쪽으로 약 40km 떨어져 있습니다.",
+        "Muotkan Ruoktu는 이나리 마을에서 카리가스니에미 도로를 따라 북쪽으로 55km, 차로 약 40분 거리에 있습니다."
       ],
       "at": "이나리"
     },

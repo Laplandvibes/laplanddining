@@ -2,7 +2,6 @@ import { Link } from 'react-router-dom';
 import { Star, MapPin, Award, Quote, UtensilsCrossed } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { useLocale } from '../i18n/useLocale';
-import AffiliateCTA from './AffiliateCTA';
 import IllustrationNote from './IllustrationNote';
 import GridPhotoCredits from './GridPhotoCredits';
 import MenuLink from './MenuLink';
@@ -182,18 +181,7 @@ export function CityCard({ r, labels, to, locale }: { r: Restaurant; labels: Car
               {labels.mapsLabel} →
             </a>
           </div>
-          {/* Kosketusalue 45 px negatiivisella marginaalilla, pilleri 29 px --
-              sama kuvio ja samat perustelut kuin FineDining.tsx:ssa. */}
-          <AffiliateCTA
-            partner="hotels"
-            sid={`top_picks_stay_${r.city.toLowerCase().replace(/[^a-z]/g, '_')}`}
-            destination={`${r.city === 'Ylläs' ? 'Äkäslompolo' : r.city}, ${r.country}`}
-            className="group/stay shrink-0 -my-2 py-2 inline-flex items-center rounded-full no-underline"
-          >
-            <span className="inline-flex items-center gap-1 bg-[#DB2777] group-hover/stay:bg-pink-600 text-white text-[11px] font-bold uppercase tracking-wider px-3 py-1.5 rounded-full transition-all shadow-sm shadow-black/30">
-              {labels.stayNearby}
-            </span>
-          </AffiliateCTA>
+          {/* top_picks_stay_* poistettu 22.12.2026 (174 näyttöä, 0 klikkiä). */}
         </div>
       </div>
     </article>

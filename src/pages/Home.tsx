@@ -1,7 +1,4 @@
 
-import ProductRail, { type RailLang } from '../shared/ads/ProductRail'
-import suomikauppaRail from '../shared/ads/rails/suomikauppa'
-import suomikauppaPicks from '../shared/ads/data/suomikauppaPicks'
 import { useTranslation } from 'react-i18next';
 import Hreflang from '../i18n/Hreflang';
 import { useLocale } from '../i18n/useLocale';
@@ -11,7 +8,7 @@ import AffiliateCTA from '../components/AffiliateCTA';
 import EditorsPicks from '../components/EditorsPicks';
 import NewsletterInline from '../shared/NewsletterInline';
 import FAQ from '../components/FAQ';
-import { DINING, PHOTO, photoSrcSet } from '../data/images';
+import { DINING, PHOTO, photoSrcSet , isSummerSeason } from '../data/images';
 import PhotoCredit, { CreditRow } from '../components/PhotoCredit';
 import { imageAlt } from '../data/imageAlts';
 import { restaurants, cities } from '../data/restaurants';
@@ -212,15 +209,17 @@ export default function Home() {
                   {t('home.midnightCtaGuide')}
                   <Sun size={16} />
                 </Link>
-                <AffiliateCTA
-                  partner="hotels-seasonal"
-                  sid="home_midnight_sun_hotels"
-                  destination="Lapland, Finland"
-                  query={midsummerStay()}
-                  className="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/15 border border-white/25 text-white px-6 py-3 rounded-full font-semibold text-sm transition-all duration-300 no-underline"
-                >
-                  {t('home.midnightCtaStays')}
-                </AffiliateCTA>
+                {isSummerSeason() && (
+                  <AffiliateCTA
+                    partner="hotels-seasonal"
+                    sid="home_midnight_sun_hotels"
+                    destination="Lapland, Finland"
+                    query={midsummerStay()}
+                    className="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/15 border border-white/25 text-white px-6 py-3 rounded-full font-semibold text-sm transition-all duration-300 no-underline"
+                  >
+                    {t('home.midnightCtaStays')}
+                  </AffiliateCTA>
+                )}
               </div>
             </div>
           </div>
@@ -232,10 +231,7 @@ export default function Home() {
           myyty kortti näkyy yhä etusivulla, mutta tyhjä house-ad ei enää
           omista näyttöä 2–3 ennen ensimmäistäkään ravintolaa. */}
       <HomeAdSlots config={AD_SLOTS} locale={locale} className="bg-night" />
-      {/* Oikea tuoterivi tyhjän house-ad-kortin tilalle (Vesa 4.9.). */}
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 py-8">
-        <ProductRail partner={suomikauppaRail} snapshot={suomikauppaPicks} lang={locale as RailLang} sid="home_finnish_pantry" variant="dark" />
-      </div>
+      {/* home_finnish_pantry poistettu 22.12.2026 (72 näyttöä, 0 klikkiä). */}
 
       {/* ── By Destination — kaupunki-indeksi (18 kohdetta) ────────── */}
       <section className="relative py-24 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-night via-night-light/45 to-night overflow-hidden">

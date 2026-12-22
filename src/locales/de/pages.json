@@ -236,14 +236,14 @@
     "inari": {
       "name": "Inari",
       "title": "Restaurants in Inari: wo man isst",
-      "description": "Vier Restaurants in der Gemeinde Inari: ein samisch inspirierter Fine-Dining-Saal am Wasser und drei weitere, die weit auseinanderliegen.",
+      "description": "Restaurants in der Gemeinde Inari: Aanaar und Restaurant Aurora im Dorf Inari, zwei Küchen am Fluss in Ivalo und Muotkan Ruoktu an der Straße nach Karigasniemi.",
       "h1": "Restaurants in Inari",
       "tagline": "Finnlands größte Gemeinde. Vier Küchen und viel Straße dazwischen.",
-      "intro": "Inari ist größer als manches europäische Land, und diese Seite zeigt das: die Restaurants verteilen sich über Dutzende Kilometer statt über ein Dorfzentrum. Restaurant Aanaar am Wasser an der Saarikoskentie ist der Fine-Dining-Saal. Kultahippu liegt 35 km südlich in Ivalo, Muotkan Ruoktu 39 km an der Straße nach Karigasniemi, und Arctic River Resort dazwischen. Keines davon ist von einem anderen zu Fuß erreichbar.",
+      "intro": "Inari ist die größte Gemeinde Finnlands, und die Restaurants verteilen sich auf mehrere Orte. Im Dorf Inari selbst liegen das Fine-Dining-Restaurant Aanaar an der Saarikoskentie und das Restaurant Aurora im Hotel Inari an der Inarintie 40 in Gehweite voneinander. Rund 40 km südlich in Ivalo liegen sowohl Kultahippu als auch Arctic River Resort am Fluss Ivalojoki, während Muotkan Ruoktu 55 km nördlich des Dorfes Inari an der Straße nach Karigasniemi liegt.",
       "know": [
-        "Aanaar ist das einzige im Dorf Inari selbst. Für die übrigen brauchen Sie ein Auto.",
-        "Kultahippu liegt 35 km südlich in Ivalo, dem Ort mit dem Flughafen.",
-        "Muotkan Ruoktu liegt 39 km an der Straße nach Karigasniemi: eine bewusste Fahrt, kein Abstecher."
+        "Im Dorf Inari sind das Restaurant Aanaar und das Restaurant Aurora im Hotel Inari zu Fuß voneinander erreichbar. Für Ivalo und Muotkan Ruoktu brauchen Sie ein Auto oder den Bus.",
+        "Kultahippu und Arctic River Resort liegen in Ivalo am Fluss Ivalojoki, rund 40 km südlich des Dorfes Inari.",
+        "Muotkan Ruoktu liegt 55 km nördlich des Dorfes Inari an der Straße nach Karigasniemi, etwa 40 Minuten mit dem Auto."
       ],
       "at": "Inari"
     },
