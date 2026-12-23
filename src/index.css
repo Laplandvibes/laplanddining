@@ -335,6 +335,15 @@ h1 > span, h2 > span, h3 > span, h4 > span, button > span, summary > span {
 }
 /* LV-NAV-SANAMERKKI:loppu */
 
+/* LV-LOGO:alku  Uusi logo (Vesa 20.12.2026 "logo kyllä"). Sama korkeus kaikilla sivustoilla: puhelin 19 px, 768 px:stä 22,3 px,
+   linkkirivin kanssa 18,6 px (ei leveämpi kuin entinen merkki) ja 1720 px:stä 22,3 px. --lv-wm-s = kuvan leveys / korkeus.
+   Kuvan alareunassa on p-kirjaimen häntä, joten L-kirjain siirretään nappien keskilinjalle. */
+.lv-wm.lv-wm { display: inline-flex; align-items: center; gap: 0; --lv-wm-k: calc(var(--lv-wm-s) * .679); }
+.lv-wm .lv-merkki { width: calc(var(--lv-wm-k) * 1em); max-width: none; height: auto; transform: translateY(6.3%); }
+@media (min-width: 768px) { .lv-wm.lv-wm { --lv-wm-k: calc(var(--lv-wm-s) * .7433); --lv-wm-max-md: 30px; } }
+@media (min-width: 1280px) and (max-width: 1719.98px) { .lv-wm.lv-wm { --lv-wm-k: calc(var(--lv-wm-s) * .62); } }
+/* LV-LOGO:loppu */
+
 /* Evästelipun fontti (src/shared/evasteet). Haetaan vasta, kun lippu tulee näkyviin. */
 @font-face {
   font-family: 'Schibsted Grotesk';
