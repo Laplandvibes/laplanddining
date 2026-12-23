@@ -6,7 +6,8 @@ import LocaleAutoRedirect from './i18n/LocaleAutoRedirect';
 import Navbar from './components/Navbar';
 import SharedFooter from './components/Footer';
 import type { FooterDict } from './shared/Footer';
-import SharedCookieBanner from './shared/CookieBanner';
+import Evastelippu from './shared/evasteet/Evastelippu';
+import { EVASTEET } from './evasteasetukset';
 import NewsletterPopup from './components/NewsletterPopup';
 import SponsorStrip from './shared/SponsorStrip';
 import { AD_SLOTS } from './data/partners';
@@ -140,7 +141,7 @@ function ScrollToTop() {
 function LocaleSync() { useLocale(); return null; }
 
 function AppLayout() {
-  const { i18n } = useTranslation('common');
+  useTranslation('common');
   const { locale } = useLocale();
   const pillarLinks = useFooterPillarLinks();
   const dict = useFooterDict();
@@ -193,7 +194,7 @@ function AppLayout() {
         </Suspense>
       </MainOrDiv>
       <SharedFooter pillarLinks={pillarLinks} dict={dict} />
-      <SharedCookieBanner consentKey="laplanddining_cookie_consent" lang={i18n.language} />
+      <Evastelippu asetukset={EVASTEET} />
       <NewsletterPopup />
     </div>
   );

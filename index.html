@@ -121,40 +121,9 @@
     <!-- Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet" />
 
-    <!-- GetYourGuide Integration Analyzer (partner ID VRMKD7N). Piirtaa GYG-widgetit ja kohdistaa
-         varaukset sivustolle, mutta asettaa GetYourGuiden evasteet (visitor_id, session_id), joten se
-         ladataan vasta kun lukija on hyvaksynyt evasteet. Ilman suostumusta widgetit nayttavat oman
-         varapaneelinsa ja aktiviteettilinkit toimivat Workerin kautta. -->
-    <script>
-      (function () {
-        var KEY = 'laplanddining_cookie_consent';
-        var loaded = false;
-        window.lvLoadGyg = function () {
-          if (loaded) return;
-          loaded = true;
-          var s = document.createElement('script');
-          s.async = true;
-          s.src = 'https://widget.getyourguide.com/dist/pa.umd.production.min.js';
-          s.setAttribute('data-gyg-partner-id', 'VRMKD7N');
-          document.head.appendChild(s);
-        };
-        function choice() {
-          try { return localStorage.getItem(KEY); } catch (e) { return null; }
-        }
-        var first = choice();
-        if (first === 'accepted') { window.lvLoadGyg(); return; }
-        if (first) return;
-        /* Evastebanneri ei kerro valinnasta tapahtumalla, joten valintaa odotetaan
-           kevyella kyselylla. Kysely loppuu heti kun lukija on valinnut. */
-        var t = setInterval(function () {
-          var v = choice();
-          if (!v) return;
-          clearInterval(t);
-          if (v === 'accepted') window.lvLoadGyg();
-          try { window.dispatchEvent(new Event('lv-consent-change')); } catch (e) { /* vanha selain */ }
-        }, 500);
-      })();
-    </script>
+    <!-- Evästelupa ja sen takana olevat mittaukset. Rakennus kirjoittaa ne seuraavan merkin kohdalle tiedostoista src/evasteasetukset.ts
+         ja src/shared/evasteet/lupa.ts. Mitään niistä ei ladata ennen lupaa. -->
+    <!-- LV-EVASTEET -->
 
 
     <!-- Open Graph / WhatsApp / Social -->
@@ -169,109 +138,6 @@
     <meta name="twitter:description" content="Hand-picked restaurants across Finnish Lapland: kota fires, Sámi kitchens and fine dining in Rovaniemi, Levi and Inari, with review quotes and menu links." />
     <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
 
-    <!-- Google Analytics Consent Mode v2 — default denied until user accepts cookie banner -->
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('consent', 'default', {
-        analytics_storage: 'denied',
-        ad_storage: 'denied',
-        /* Consent Mode v2: ETA-alueella kaikki nelja oletuksena denied,
-           myos ad_user_data ja ad_personalization. */
-        ad_user_data: 'denied',
-        ad_personalization: 'denied',
-        wait_for_update: 500
-      });
-      if (localStorage.getItem('laplanddining_cookie_consent') === 'accepted') {
-        gtag('consent', 'update', { analytics_storage: 'granted' });
-      }
-    </script>
-    <!-- Google Analytics (gtag.js) ladataan vasta kun lukija on hyvaksynyt evasteet. Ilman lupaa
-         skripti ei lataudu lainkaan, joten Googlelle ei lahde evasteettomiakaan signaaleja. gtag()-kutsut
-         jonoutuvat dataLayeriin ja kontti toistaa ne saapuessaan. -->
-    <script>
-      (function () {
-        var KEY = 'laplanddining_cookie_consent';
-        var loaded = false;
-        function load() {
-          if (loaded) return;
-          loaded = true;
-          var s = document.createElement('script');
-          s.async = true;
-          s.src = 'https://www.googletagmanager.com/gtag/js?id=G-YBTJJJDJTV';
-          document.head.appendChild(s);
-        }
-        function choice() {
-          try { return localStorage.getItem(KEY); } catch (e) { return null; }
-        }
-        var first = choice();
-        if (first === 'accepted') { load(); return; }
-        if (first) return;
-        var t = setInterval(function () {
-          var v = choice();
-          if (!v) return;
-          clearInterval(t);
-          if (v === 'accepted') load();
-        }, 500);
-      })();
-    </script>
-    <script>
-      gtag('js', new Date());
-      /* Kehityskone (localhost) ja Cloudflaren esikatselubuildit (*.pages.dev) eivat
-         mittaa tuotanto-propertyyn. Umamilla sama rajaus on data-domains-attribuutti. */
-      /* QA-liikenne pois mittareista: ?w=qa asettaa selaimeen lipun, jolla GA ja Umami
-         ovat pois paalta; ?w=live palauttaa. Automaatioselain (navigator.webdriver)
-         ohitetaan samoin, paitsi kun localStorage lv_measure=1. */
-      var lvQa = false;
-      try {
-        var lvW = new URLSearchParams(location.search).get('w');
-        if (lvW === 'qa') localStorage.setItem('lv_qa', '1');
-        if (lvW === 'live') { localStorage.removeItem('lv_qa'); localStorage.removeItem('umami.disabled'); }
-        lvQa = localStorage.getItem('lv_qa') === '1' ||
-          (navigator.webdriver === true && localStorage.getItem('lv_measure') !== '1');
-        if (lvQa) localStorage.setItem('umami.disabled', '1');
-      } catch (e) {}
-      var lvHost = location.hostname;
-      if (lvQa || lvHost === 'localhost' || lvHost === '127.0.0.1' || lvHost === '[::1]' || lvHost.indexOf('.pages.dev') !== -1) {
-        /* GA:n virallinen opt-out. Pelkka gtagin neutralointi ei riita, koska
-           gtag/js?id=... lataa kontin joka tapauksessa. */
-        window['ga-disable-G-YBTJJJDJTV'] = true;
-        gtag = function () {};
-      }
-      gtag('config', 'G-YBTJJJDJTV', {
-        linker: {
-          domains: [
-            'laplandvibes.com',
-            'lapland.blog',
-            'laplandactivities.fi',
-            'laplandbars.com',
-            'laplandcarrental.com',
-            'laplandchristmas.com',
-            'laplanddeals.com',
-            'laplanddining.com',
-            'laplandfood.com',
-            'laplandgifts.com',
-            'laplandhoteldeals.com',
-            'laplandhuskysafaris.com',
-            'laplandkids.com',
-            'laplandluxuryvillas.com',
-            'laplandnature.com',
-            'laplandnightlife.com',
-            'laplandskiresorts.com',
-            'laplandsnowmobile.com',
-            'laplandstays.com',
-            'laplandstore.fi',
-            'laplandtours.online',
-            'laplandtransport.com',
-            'laplandvisit.com',
-            'laplandweddings.fi',
-            'laplandwellness.com',
-            'laplandwork.com',
-            'stayinlapland.com'
-          ]
-        }
-      });
-    </script>
 
     <!-- JSON-LD: Organization + WebSite (home-level structured data) -->
     <script type="application/ld+json">
