@@ -157,7 +157,7 @@ export default function HeroRavintolat() {
   }, [kuva, now]);
 
   const loading = !kuva && !failed;
-  const partner = SEMBO_LANGS.includes(lang) ? 'Sembo' : 'Trip.com';
+  const partner = lang === 'en' ? 'Sembo or Trip.com' : SEMBO_LANGS.includes(lang) ? 'Sembo' : 'Trip.com';
   const name = (s: RavintolaKyla) => t(`cities.${s}.name`) as string;
   const at = (s: RavintolaKyla) => t(`cities.${s}.at`) as string;
   const aukiMaara = (s: RavintolaKyla) => (tilat[s] ?? []).filter((x) => x.tila.auki).length;
