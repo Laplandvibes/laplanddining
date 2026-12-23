@@ -1512,22 +1512,21 @@ export default function SharedFooter({ pillarLinks = defaultPillarLinks, onPilla
               Ruudukko: tabletista ylöspäin rivi 1 = logo | napit, rivi 2 = iskulause, rivi 3 = sovellusnappi.
               Puhelimella järjestys on DOM-järjestys: logo, iskulause, sovellusnappi, napit. */}
           <div className="grid grid-cols-1 md:grid-cols-[1fr_auto] md:items-center gap-x-8 mb-7 sm:mb-8">
-              {/* Koko 16.11.2026 (Vesa: "miten footerin logo on noin iso että hajottaa muut osiot").
-                  15.11. vaihdettu virallinen tekstilogo (1392 × 182) on tiukemmin rajattu ja paksumpi kuin
-                  edeltäjänsä, joten vanhalla korkeudella (56 px) se oli 428 px leveä: 51 % tabletin
-                  näytöstä, ja kuusi somenappia rivittyi kahdelle riville sen vieressä. Korkeus 28/32/36 px
-                  = leveys 214/245/275 px. width/height varaavat tilan ennen kuvan latautumista. */}
+              {/* Viimeistelty tunturilogo ja keskitys (Vesa 23.12.2026 klo 20.11: "miksi footer ei ole ihan keskellä ja vanha
+                  logo"). Alle 768 px:n näytöllä logo, esittely, nappi ja somen merkit ovat keskellä, leveämmällä palsta on
+                  vasemmalla ja napit logon rivillä. Logo on 300 px leveä kaikilla leveyksillä. Kuva on sama tiedosto kuin
+                  uuden ilmeen alaosassa (brandi/iso/laplandvibes-iso-tummalle, reunat leikattu, 900 x 120 px). */}
               <img
-                src="/lv-footer-logo.webp"
+                src="/lv-footer-iso.webp"
                 alt="#LaplandVibes"
-                width={1392}
-                height={182}
-                className="h-7 sm:h-8 md:h-9 w-auto max-w-full justify-self-start md:col-start-1 md:row-start-1"
+                width={900}
+                height={120}
+                className="w-[300px] h-auto max-w-full justify-self-center md:justify-self-start md:col-start-1 md:row-start-1"
                 loading="lazy"
                 decoding="async"
               />
               <p
-                className="text-[13px] sm:text-sm font-normal mt-2 tracking-wide md:col-span-2 md:row-start-2"
+                className="text-[13px] sm:text-sm font-normal mt-3 md:mt-2 tracking-wide text-center text-balance md:text-left md:col-span-2 md:row-start-2"
                 style={{ color: 'rgba(248,250,252,0.75)' }}
               >
                 {d.tagline}
@@ -1540,7 +1539,7 @@ export default function SharedFooter({ pillarLinks = defaultPillarLinks, onPilla
                 rel="noopener"
                 data-umami-event="app_cta"
                 data-umami-event-surface="footer"
-                className="inline-flex items-center gap-1.5 mt-3 px-3.5 py-2 rounded-full text-[13px] font-semibold transition-colors duration-200 min-h-[44px] lg:min-h-0 justify-self-start md:col-start-1 md:row-start-3"
+                className="inline-flex items-center gap-1.5 mt-3 px-3.5 py-2 rounded-full text-[13px] font-semibold transition-colors duration-200 min-h-[44px] lg:min-h-0 justify-self-center md:justify-self-start md:col-start-1 md:row-start-3"
                 // #FFFFFF, ei #F9FAFB: lumenvalkoinen jaa 4,40:1 -- juuri alle rajan.
                 style={{ background: PINK_FILL, color: '#FFFFFF' }}
                 onMouseEnter={e => { (e.currentTarget as HTMLElement).style.background = PINK_FILL_HOVER; }}
@@ -1552,7 +1551,7 @@ export default function SharedFooter({ pillarLinks = defaultPillarLinks, onPilla
 
             {/* gap-2 puhelimella: kuusi 44 px:n nappia + 10 px välit = 314 px ei mahtunut 360 px:n
                 puhelimen 312 px:iin ja X putosi yksin toiselle riville. md+ ei rivity koskaan. */}
-            <div className="flex items-center gap-2 sm:gap-3 flex-wrap md:flex-nowrap mt-6 md:mt-0 md:col-start-2 md:row-start-1 md:justify-self-end">
+            <div className="flex items-center justify-center gap-2 sm:gap-3 flex-wrap md:flex-nowrap mt-6 md:mt-0 md:col-start-2 md:row-start-1 md:justify-self-end">
               {socials.map((s) => (
                 <a
                   key={s.label}
