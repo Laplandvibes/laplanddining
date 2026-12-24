@@ -1,0 +1,32 @@
+[
+ {
+  "nimi": "m-etusivu",
+  "osoite": "/fi/",
+  "leveydet": [
+   390,
+   1280
+  ],
+  "vainMittari": true,
+  "oma": true,
+  "saaOlla404": true
+ },
+ {
+  "nimi": "t-kortti",
+  "osoite": "/fi/",
+  "leveydet": [
+   390,
+   1280,
+   2560
+  ],
+  "css": ".lvuk"
+ },
+ {
+  "nimi": "t-yla",
+  "osoite": "/fi/",
+  "leveydet": [
+   390,
+   1280
+  ],
+  "css": "*:has(+ .lvuk)"
+ }
+]

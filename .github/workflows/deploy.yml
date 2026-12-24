@@ -1,9 +1,8 @@
-name: Deploy to Cloudflare Pages
+name: Esikatselu (ei julkaise)
 
 on:
   push:
-    branches:
-      - main
+    branches: [esikatselu-kirje]
 
 # One deploy at a time per branch. A push that arrives while a deploy is
 # running waits for it; if a newer push arrives meanwhile, the older waiting
@@ -30,7 +29,9 @@ jobs:
 
       - run: npm ci
 
-      - run: npm run build
+      - name: Rakennus
+        id: rakennus
+        run: npm run build
 
       # ─── LV-PORTIT-CI (13.11.2026) ──────────────────────────────────────────────────────
       # lv-opsin dist-portit ennen julkaisua, sama ajuri ja samat portit kuin deploy-safe.sh:ssa
@@ -61,6 +62,7 @@ jobs:
           node-version: "24"
 
       - name: LV-portit — dist
+        continue-on-error: true
         if: ${{ vars.LV_PORTIT_POIS != '1' && steps.lvops.outcome == 'success' }}
         env:
           SIVUSTO_DIR: laplanddining-new
@@ -89,4 +91,25 @@ jobs:
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: pages deploy dist --project-name=laplanddining --branch=main
+          command: pages deploy dist --project-name=laplanddining --branch=kirje
+
+      # ─── KUVAT (kuvat-github.py): vain esikatseluhaarassa. Ei salaisuuksia eikä vientiä. ───
+      - name: Kuvat
+        id: kuvat
+        if: ${{ !cancelled() && steps.rakennus.outcome == 'success' }}
+        continue-on-error: true
+        timeout-minutes: 9
+        run: |
+          mkdir -p "$RUNNER_TEMP/kuvat" && cp .github/kuvat/* "$RUNNER_TEMP/kuvat/" && cd "$RUNNER_TEMP/kuvat"
+          npm install --no-audit --no-fund --silent playwright@1.62.1 & npm=$!
+          fc-list :lang=ja | grep -q . || sudo apt-get install -y -qq --no-install-recommends fonts-noto-cjk > /dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends fonts-noto-cjk > /dev/null; }
+          wait $npm && npx playwright install --only-shell chromium
+          node kuvat.mjs "$GITHUB_WORKSPACE/dist" "$RUNNER_TEMP/kuvat/tulos"
+      - name: Kuvat talteen
+        if: ${{ !cancelled() && steps.kuvat.outcome != 'skipped' }}
+        continue-on-error: true
+        uses: actions/upload-artifact@v4
+        with:
+          name: kuvat
+          path: ${{ runner.temp }}/kuvat/tulos/
+          retention-days: 2
