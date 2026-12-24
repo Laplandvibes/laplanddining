@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, type FormEvent } from 'react';
+import { useEffect, useRef, useState, type CSSProperties, type FormEvent } from 'react';
 import { fraasiLapset } from '../cjk/otsikko';
 import { OPAS, TEKSTIT, type Kieli } from './tekstit';
 import { KORTIN_FONTTI, KORTIN_TYYLIT } from './tyylit';
@@ -12,7 +12,9 @@ import { KORTIN_FONTTI, KORTIN_TYYLIT } from './tyylit';
  *   guide    vain laplandtransport.com, jossa tilaaja saa liikenneoppaan ja kortilla on oppaan otsikko.
  *   guides   vain laplandgifts.com, jossa tilaajalle on luvattu kaksi opasta. Otsikko on sama kuin muilla, ja lupaus on johdannossa.
  *            Oppaat ladataan napeista tilauksen jälkeen, myös silloin, kun osoite oli jo listalla.
- * Otsikko, nappi, logo, pinkki viiva, Vesan kuva, mitat, värit ja suostumus ovat kaikilla samat, eikä niille ole valitsinta.
+ *   topColor osion yläväri, kun yllä oleva osio on tumma: sama väri kuin sen alareunassa, esimerkiksi "#0F172A". Tausta alkaa siitä
+ *            ja liukuu suoraan alaosan siniseen. Väri voi vaihdella sivuittain. Vaalean osion alla kenttää ei anneta.
+ * Otsikko, nappi, logo, pinkki viiva, Vesan kuva, mitat, kortin värit ja suostumus ovat kaikilla samat, eikä niille ole valitsinta.
  *
  *   <UutiskirjeKortti siteId="laplandactivities" source="laplandactivities-inline" lang={lang} intro={JOHDANTO}
  *     supabaseUrl={SUPABASE_URL} supabaseAnonKey={SUPABASE_ANON_KEY} onSubscribed={trackNewsletterSignup} />
@@ -34,6 +36,8 @@ export interface UutiskirjeKorttiProps {
   guide?: { href: string };
   /** `label` on oppaan nimi sivun kielellä. */
   guides?: readonly { href: string; label: string }[];
+  /** Yllä olevan tumman osion väri. Ilman tätä osion tausta alkaa vaaleansinisestä. */
+  topColor?: string;
   /** Tietosuojaselosteen polku ilman kielietuliitettä. */
   privacyHref?: string;
   /** Uusi tilaus onnistui (ei silloin, kun osoite oli jo listalla). */
@@ -95,7 +99,7 @@ export function KortinKiitos({ tila, kieli, guide, guides }: { tila: 'success' |
   );
 }
 
-export default function UutiskirjeKortti({ siteId, lang, supabaseUrl, supabaseAnonKey, source = `${siteId}-inline`, intro, guide, guides, privacyHref = '/privacy', onSubscribed }: UutiskirjeKorttiProps) {
+export default function UutiskirjeKortti({ siteId, lang, supabaseUrl, supabaseAnonKey, source = `${siteId}-inline`, intro, guide, guides, topColor, privacyHref = '/privacy', onSubscribed }: UutiskirjeKorttiProps) {
   const kieli = kortinKieli(lang);
   const t = TEKSTIT[kieli];
   const opas = guide ? OPAS[kieli] : null;
@@ -173,7 +177,7 @@ export default function UutiskirjeKortti({ siteId, lang, supabaseUrl, supabaseAn
   };
 
   return (
-    <section ref={osio} id="newsletter" className={`lvuk${cjk ? ' lvuk-cjk' : ''}${kieli === 'ko' ? ' lvuk-ko' : ''}`}>
+    <section ref={osio} id="newsletter" className={`lvuk${cjk ? ' lvuk-cjk' : ''}${kieli === 'ko' ? ' lvuk-ko' : ''}${topColor ? ' lvuk-ylavari' : ''}`} style={topColor ? ({ '--lvuk-yla': topColor } as CSSProperties) : undefined}>
       <style>{(omaFontti ? '' : KORTIN_FONTTI) + KORTIN_TYYLIT}</style>
       <div className="lvuk-kortti">
         <div className="lvuk-vasen">
