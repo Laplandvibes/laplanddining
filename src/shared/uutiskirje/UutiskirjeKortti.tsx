@@ -171,8 +171,10 @@ export default function UutiskirjeKortti({ siteId, lang, supabaseUrl, supabaseAn
       setEmail('');
     } catch (err) {
       setTila('error');
-      setVirhe((err instanceof Error && err.message) || t.error);
-      track('nl_error', mittaus);
+      // Lukija saa virheen omalla kielellään. Palvelimen ja selaimen omat lauseet ("Failed to fetch") ovat englantia, joten ne
+      // menevät vain mittaukseen (25.12.2026).
+      setVirhe(t.error);
+      track('nl_error', { ...mittaus, reason: err instanceof Error ? err.message.slice(0, 60) : '' });
     }
   };
 

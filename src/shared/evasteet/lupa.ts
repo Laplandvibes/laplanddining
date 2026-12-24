@@ -138,9 +138,9 @@ export function lupaskripti(A: Skriptiasetukset): void {
     if (!mitataan) { w['ga-disable-' + GA.id] = true; w.gtag = function () { /* ei mittausta */ }; }
     w.gtag('config', GA.id, { send_page_view: !A.omatSivunaytot, linker: { domains: [
       'laplandvibes.com', 'lapland.blog', 'laplandactivities.fi', 'laplandbars.com', 'laplandcarrental.com', 'laplandchristmas.com', 'laplanddeals.com',
-      'laplanddining.com', 'laplandflights.fi', 'laplandfood.com', 'laplandgifts.com', 'laplandhoteldeals.com', 'laplandhuskysafaris.com', 'laplandkids.com',
+      'laplanddining.com', 'laplandflights.fi', 'laplandfood.com', 'laplandgifts.com', 'laplandhuskysafaris.com', 'laplandkids.com',
       'laplandluxuryvillas.com', 'laplandnature.com', 'laplandnightlife.com', 'laplandskiresorts.com', 'laplandsnowmobile.com', 'laplandstays.com',
-      'laplandstore.fi', 'laplandtours.online', 'laplandtransport.com', 'laplandvisit.com', 'laplandweddings.fi', 'laplandwellness.com', 'laplandwork.com',
+      'laplandstore.fi', 'laplandtransport.com', 'laplandvisit.com', 'laplandweddings.fi', 'laplandwellness.com', 'laplandwork.com',
       'stayinlapland.com',
     ] } });
     if (mitataan) kun('analytics', function () { lataa(GA.src); });

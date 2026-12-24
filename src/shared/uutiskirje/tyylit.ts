@@ -8,11 +8,10 @@ export const KORTIN_FONTTI = "@font-face{font-family:'Schibsted Grotesk';font-we
 const FONTTI = "var(--font-body,'Schibsted Grotesk'),system-ui,sans-serif";
 
 export const KORTIN_TYYLIT = `
-.lvuk.lvuk { --lvuk-max: 1472px; --lvuk-reuna: 16px; --lvuk-vali: 64px; --lvuk-varjo: 0 2px 4px rgb(15 23 42 / .05), 0 18px 32px -20px rgb(0 47 108 / .5); position: relative; box-sizing: border-box; width: auto; max-width: none; margin: 0; padding: calc(var(--lvuk-vali) / 2) 0 calc(var(--lvuk-vali) * .8); border: 0; background: linear-gradient(180deg, #DCE9F7 0, #B7CDE6 22%, #5C81B4 48%, #14437F 74%, #002F6C 92%); color: #0F172A; font-family: ${FONTTI}; font-size: 16px; font-weight: 450; font-style: normal; line-height: 1.5; letter-spacing: normal; text-align: left; text-transform: none; text-shadow: none; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+.lvuk.lvuk { --lvuk-max: var(--ev-max, 1472px); --lvuk-reuna: 16px; --lvuk-vali: 64px; --lvuk-varjo: 0 2px 4px rgb(15 23 42 / .05), 0 18px 32px -20px rgb(0 47 108 / .5); position: relative; box-sizing: border-box; width: auto; max-width: none; margin: 0; padding: calc(var(--lvuk-vali) / 2) 0 calc(var(--lvuk-vali) * .8); border: 0; background: linear-gradient(180deg, #DCE9F7 0, #B7CDE6 22%, #5C81B4 48%, #14437F 74%, #002F6C 92%); color: #0F172A; font-family: ${FONTTI}; font-size: 16px; font-weight: 450; font-style: normal; line-height: 1.5; letter-spacing: normal; text-align: left; text-transform: none; text-shadow: none; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
 .lvuk.lvuk.lvuk-ylavari { background: linear-gradient(180deg, var(--lvuk-yla) 0, #002F6C 92%); }
 @media (min-width: 640px) { .lvuk.lvuk { --lvuk-reuna: 32px; --lvuk-vali: 84px; } }
 @media (min-width: 1024px) { .lvuk.lvuk { --lvuk-vali: 108px; --lvuk-varjo: 0 2px 4px rgb(15 23 42 / .05), 0 26px 50px -30px rgb(0 47 108 / .6); } }
-@media (min-width: 1720px) and (max-width: 2079.98px) { .lvuk.lvuk { --lvuk-max: 1280px; } }
 @media (min-width: 2080px) { .lvuk.lvuk { --lvuk-vali: 124px; } }
 .lvuk.lvuk *, .lvuk.lvuk *::before, .lvuk.lvuk *::after { box-sizing: border-box; letter-spacing: normal; text-transform: none; text-shadow: none; }
 .lvuk.lvuk .lvuk-kortti { display: grid; width: min(100% - 2 * var(--lvuk-reuna), var(--lvuk-max)); margin: 0 auto; padding: 0; overflow: hidden; border: 1px solid #B4C7DD; border-radius: 24px; background: #fff; box-shadow: var(--lvuk-varjo); }
