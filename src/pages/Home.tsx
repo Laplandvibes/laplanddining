@@ -6,7 +6,7 @@ import { MapPin, Star, UtensilsCrossed, Flame, Sun } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import AffiliateCTA from '../components/AffiliateCTA';
 import EditorsPicks from '../components/EditorsPicks';
-import NewsletterInline from '../shared/NewsletterInline';
+import Newsletter from '../components/Newsletter';
 import FAQ from '../components/FAQ';
 import { DINING, PHOTO, photoSrcSet , isSummerSeason } from '../data/images';
 import PhotoCredit, { CreditRow } from '../components/PhotoCredit';
@@ -340,17 +340,7 @@ export default function Home() {
       {/* ── FAQ (visible accordion backing the FAQPage JSON-LD) ──── */}
       <FAQ />
 
-      {/* [LV-CONSENT-KIELI 2026-08-16] lang eksplisiittisesti URL:sta: ilman
-          proppia komponentti lukee document.documentElement.lang render-hetkellä,
-          joka asetetaan vasta effectissä → suostumus renderöityi englanniksi.
-          privacyHref lokaaliprefiksillä samasta syystä (hubin 0bf517d-malli). */}
-      <NewsletterInline
-        siteId="laplanddining"
-        lang={locale}
-        privacyHref={to('/privacy')}
-        supabaseUrl={import.meta.env.VITE_SUPABASE_URL}
-        supabaseAnonKey={import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY}
-      />
+      <Newsletter />
 
     </>  );
 }

@@ -1473,10 +1473,12 @@ export default function SharedFooter({ pillarLinks = defaultPillarLinks, onPilla
   return (
     <footer data-fv="20260830">
 
-      {/* Soft transition from page content above into the blue band below */}
+      {/* Soft transition from page content above into the blue band below. It is lifted over the last 48 px of the section
+          above, so it always starts from that section's own colour (24.12.2026: a white or dark stripe showed here when the
+          page background differed from the last section, e.g. under the shared newsletter card, which ends in this blue). */}
       <div
         aria-hidden="true"
-        style={{ height: '48px', background: `linear-gradient(to bottom, transparent, ${BLUE})` }}
+        style={{ position: 'relative', height: '48px', marginTop: '-48px', pointerEvents: 'none', background: `linear-gradient(to bottom, transparent, ${BLUE})` }}
       />
 
       {/* ═══ BAND A: BLUE, Network badge, Logo + socials, full site network ═══ */}

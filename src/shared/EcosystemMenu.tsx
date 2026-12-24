@@ -329,6 +329,15 @@ const HINT_OUT_MS = 180;     // matches lvEcoOut
 const HINT_TOP_PX = 8;       // "at the top of the page"
 const HINT_SCROLL_PX = 24;   // scrolling further than this closes the bubble
 function storeHintSeen() { try { window.localStorage.setItem(HINT_KEY, '1'); } catch { /* private mode */ } }
+/** Would the bubble lie on the page heading or the breadcrumb? */
+function hintCovers(el: HTMLElement): boolean {
+  const b = el.getBoundingClientRect();
+  return Array.from(document.querySelectorAll(HINT_CLEAR_OF)).some((n) => {
+    if (n.closest('.lv-eco-wrap')) return false;
+    const r = n.getBoundingClientRect();
+    return r.width > 0 && r.height > 0 && r.left < b.right + 4 && r.right > b.left - 4 && r.top < b.bottom + HINT_CLEAR_PX && r.bottom > b.top - 4;
+  });
+}
 const useIsoLayoutEffect = typeof window !== 'undefined' ? useLayoutEffect : useEffect;
 
 /**
@@ -588,19 +597,17 @@ export default function EcosystemMenu({ currentDomain = HUB, lang, variant = 'da
       range.selectNodeContents(txt);
       txt.style.width = `${Math.ceil(range.getBoundingClientRect().width) + 1}px`;
     }
-    const b = el.getBoundingClientRect();
-    const covers = Array.from(document.querySelectorAll(HINT_CLEAR_OF)).some((n) => {
-      if (n.closest('.lv-eco-wrap')) return false;
-      const r = n.getBoundingClientRect();
-      return r.width > 0 && r.height > 0 && r.left < b.right + 4 && r.right > b.left - 4 && r.top < b.bottom + HINT_CLEAR_PX && r.bottom > b.top - 4;
-    });
-    if (covers) setBubble('off');
+    if (hintCovers(el)) setBubble('off');
   }, [bubble]);
   useEffect(() => {
     if (bubble !== 'in') return;
-    const id = window.setInterval(() => { if (document.querySelector(COOKIE_PROMPT)) waitForCookies.current(); }, HINT_POLL_MS / 2);
+    const id = window.setInterval(() => {
+      if (document.querySelector(COOKIE_PROMPT)) { waitForCookies.current(); return; }
+      // On a slow connection the page content, and its heading, can arrive after the bubble: it then steps aside uncounted.
+      if (hintRef.current && hintCovers(hintRef.current)) { keepFocus(); setBubble('off'); }
+    }, HINT_POLL_MS / 2);
     return () => window.clearInterval(id);
-  }, [bubble]);
+  }, [bubble, keepFocus]);
   useEffect(() => {
     if (bubble !== 'in') return;
     // Not actually drawn (a site may hide the bubble in its own CSS): nothing

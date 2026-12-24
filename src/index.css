@@ -351,3 +351,9 @@ h1 > span, h2 > span, h3 > span, h4 > span, button > span, summary > span {
   font-display: swap;
   src: url('/kirje/schibsted-grotesk-latin.woff2') format('woff2');
 }
+
+/* LV-KIRJE:alku  Uutiskirjekortin yläreuna: tumma sivu vaalenee samoilla sinisillä, joilla kortin tausta tummuu alaosaan (24.12.2026).
+   Liukuma on kortin ulkoreunuksessa, joten se ei peitä yllä olevaa tekstiä. Kortti itse on yhteinen (src/shared/uutiskirje), eikä sitä muuteta täällä. */
+section.lvuk.lvuk.lvuk { margin-top: 88px; }
+.lvuk::before { content: ""; position: absolute; left: 0; right: 0; bottom: 100%; height: 88px; background: linear-gradient(180deg, rgb(20 67 127 / 0), rgb(20 67 127 / .7) 34%, #5C81B4 66%, #DCE9F7); pointer-events: none; }
+/* LV-KIRJE:loppu */
