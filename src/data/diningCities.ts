@@ -47,6 +47,8 @@ export interface DiningCity {
   kohta?: string;
   /** Oman kuvan kuvauspaikka (cities-slug tai OTHER_PHOTO_PLACES) ja kuukausi. Vain LaplandVibesin omille kuville. */
   photoCredit?: { place: string; month: string };
+  /** Jakokortin kuva, kun se on eri kuin sivun kuva ja sen tekijä pitää mainita (CC BY). Tekijä tulee sivun lopun riville. */
+  jakokuva?: string;
   /** Sitemapin prioriteetti: iso keskus 0.8, pieni kylä 0.6. */
   priority: number;
 }
@@ -70,7 +72,7 @@ export const DINING_CITIES: DiningCity[] = [
   // ja yhteinen sivu sai Ruka-haut vain sijoille 30–70 kun Kuusamo-haut olivat 11–25 (GSC 16.7.–16.10.).
   // Ruka ja Kuusamon keskusta ovat 22 km:n päässä toisistaan; kortti kuuluu sille sivulle, jonka kylässä se on.
   { slug: 'ruka',        city: 'Ruka',        name: 'Ruka',        kuva: 'cities/ruka', photoCredit: { place: 'ruka', month: '2026-10' }, priority: 0.8 },
-  { slug: 'kuusamo',     city: 'Kuusamo',     name: 'Kuusamo',     kuva: seasonal('commons/kuusamo-church-winter', 'commons/kuusamo-keskusta-summer'), priority: 0.7 },
+  { slug: 'kuusamo',     city: 'Kuusamo',     name: 'Kuusamo',     kuva: seasonal('commons/kuusamo-church-winter', 'commons/kuusamo-keskusta-summer'), jakokuva: seasonal(undefined, 'commons/kuusamo-cloudberry'), priority: 0.7 },
   { slug: 'kemijarvi',   city: 'Kemijärvi',   name: 'Kemijärvi',   kuva: 'cities/kemijarvi', kohta: 'center 58%', photoCredit: { place: 'kemijarvi', month: '2026-10' }, priority: 0.6 },
 ];
 

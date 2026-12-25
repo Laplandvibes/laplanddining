@@ -39,7 +39,7 @@
 .ev-osio h3 { hyphens: auto; hyphenate-limit-chars: 10 4 4; min-width: 0; }
 /* Japani: rivi ei ala merkillä ー tai ュ, ja se katkeaa sanaliiton välistä. Perityy, joten osan oma sääntö (esim. keep-all) voittaa. */
 html:lang(ja) { line-break: strict; word-break: auto-phrase; }
-html:lang(ja) :is(li, p, dd, h3, h4) { overflow-wrap: anywhere; }
+html:lang(ja) :is(li, p, dd, h3, h4) { overflow-wrap: break-word; }
 
 /* ── Osion otsikko: aina sama ── */
 .ev-ots { display: flex; flex-direction: column; align-items: center; gap: 18px; margin-bottom: 26px; text-align: center; }

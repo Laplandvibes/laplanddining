@@ -147,7 +147,7 @@ export default function CityPage() {
         </div>
       </section>
 
-      <KuvienTekijat kumppanit kuvat={[city.kuva]} ravintolat={lista} />
+      <KuvienTekijat kumppanit kuvat={[city.kuva, ...(city.jakokuva ? [city.jakokuva] : [])]} ravintolat={lista} />
       <Newsletter />
     </>
   );
