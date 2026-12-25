@@ -3,8 +3,8 @@
   "seoTitle": "Nieuwe restaurants. Gallis en Bon Bistro in Levi",
   "description": "Gallis in Rovaniemi wil ook gasten uit de stad, niet alleen hotelgasten, en Bon Bistro is geopend in Levi. Menu, prijzen en reserveren.",
   "dek": "Gallis in het Kerstmandorp wil ook inwoners van Rovaniemi aan tafel, niet alleen hotelgasten. In Levi heeft Bon Bistro de deuren al geopend.",
-  "heroAlt": "Restaurant- en appartementsgebouwen langs de hoofdstraat in het centrum van Levi in zomerlicht.",
-  "heroCaption": "Het centrum van Levi in juli 2026. Gallis en Bon Bistro staan geen van beide op de foto.",
+  "heroAlt": "Een kok in het wit maakt een bord op in een restaurantkeuken.",
+  "heroCaption": "Een kok legt de laatste hand aan een gerecht. Foto ter illustratie.",
   "body": [
     {
       "t": "p",
@@ -76,6 +76,12 @@
         "Controleer vóór uw reis de openingstijden en de kaart van Bon Bistro bij het restaurant.",
         "Avecmedia noemt nog meer keukens van dat niveau in Lapland. Aanaar in Inari, Kekäle en Utsu in Levi, Sky Kitchen & View in Rovaniemi, Kaltio in Saariselkä en Miilu in Ylläs."
       ]
+    },
+    {
+      "t": "embed",
+      "id": "kuva-s17",
+      "title": "Kleine porties zalm, vlees, paddenstoelen en rode biet op een bord.",
+      "text": "Een bord met Laplandse voorgerechten in Saariselkä in oktober 2026. Foto ter illustratie."
     },
     {
       "t": "link",

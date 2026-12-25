@@ -3,8 +3,8 @@
   "seoTitle": "Bon Bistro Levi ja Gallis Rovaniemi. Menu ja pöytävaraus",
   "description": "Rovaniemen Gallis haluaa hotellivieraiden lisäksi paikallisia asiakkaita, ja Levin keskustaan on avattu Bon Bistro. Menu, hinnat ja pöytävaraus.",
   "dek": "Joulupukin Pajakylän Gallis haluaa pöytiinsä myös rovaniemeläisiä, ei vain hotellin vieraita. Levillä Bon Bistro on jo avannut ovensa.",
-  "heroAlt": "Levin keskustan raitin ravintola- ja majoitusrakennuksia kesävalossa.",
-  "heroCaption": "Levin keskusta heinäkuussa 2026. Kuvassa eivät näy Gallis eikä Bon Bistro.",
+  "heroAlt": "Valkotakkinen kokki viimeistelee annosta ravintolan keittiössä.",
+  "heroCaption": "Kokki viimeistelee annosta. Kuvituskuva.",
   "body": [
     {
       "t": "p",
@@ -76,6 +76,12 @@
         "Tarkista Bon Bistron aukioloajat ja ruokalista ravintolasta ennen matkaa.",
         "Avecmedia nimeää Lapista muitakin saman tason keittiöitä. Inarissa Aanaar, Levillä Kekäle ja Utsu, Rovaniemellä Sky Kitchen & View, Saariselällä Kaltio ja Ylläksellä Miilu."
       ]
+    },
+    {
+      "t": "embed",
+      "id": "kuva-s17",
+      "title": "Lautasella on lohta, lihaa, sieniä ja punajuurta pieninä annoksina.",
+      "text": "Lappilainen alkupalalautanen Saariselällä lokakuussa 2026. Kuvituskuva."
     },
     {
       "t": "link",

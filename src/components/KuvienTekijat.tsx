@@ -7,6 +7,7 @@ import { creditFor } from '../data/photoCredits';
 import { OMAT_KUVAT, OTHER_PHOTO_PLACES, omaKuvaTeksti } from '../data/photoCredit';
 import { DINING_CITIES } from '../data/diningCities';
 import type { Restaurant } from '../data/restaurants';
+import type { PhotoCredit } from '../news/types';
 import { licenseLabel } from '../lib/a11yNimet';
 import { oikeaKuva } from './RavintolaKortti';
 
@@ -35,11 +36,13 @@ export function KumppaniLause() {
   return <p>{t('home.stayAffiliateNote')} <Link to={to('/about')}>{t('home.stayAffiliateLink')}</Link></p>;
 }
 
-export default function KuvienTekijat({ kuvat, ravintolat = [], kumppanit = false, pohja = '#DCE9F7' }: {
+export default function KuvienTekijat({ kuvat, ravintolat = [], uutiskuvat = [], kumppanit = false, pohja = '#DCE9F7' }: {
   /** Sivulla näkyvien kuvien nimet (images.ts). */
   kuvat: string[];
   /** Ravintolat, joiden kuva on sivulla. */
   ravintolat?: Restaurant[];
+  /** Sivulla näkyvien uutiskorttien pääkuvien tekijät (jutun meta.json). */
+  uutiskuvat?: PhotoCredit[];
   /** Sivulla on kumppanilinkkejä: niistä kertova lause on sivun lopussa (SAANNOT 63). */
   kumppanit?: boolean;
   pohja?: string;
@@ -83,6 +86,19 @@ export default function KuvienTekijat({ kuvat, ravintolat = [], kumppanit = fals
           <a href={c.sourceUrl} {...ulos} translate="no">Wikimedia Commons</a>
         </>
       ) : <span translate="no">{r.name}{vali}{r.photoCredit}</span>,
+    });
+  }
+
+  for (const c of uutiskuvat) {
+    const oma = c.license.replace(/^©\s*/, '') === c.author;
+    rivit.push({
+      avain: c.assetId,
+      sisalto: oma ? <span translate="no">{c.author}</span> : (
+        <>
+          <span translate="no">{c.author}</span>{vali}<a href={c.licenseUrl} target="_blank" rel="license noopener">{licenseLabel(c.license, locale)}</a>{vali}
+          <a href={c.sourceUrl} {...ulos} translate="no">{c.sourceName}</a>
+        </>
+      ),
     });
   }
 

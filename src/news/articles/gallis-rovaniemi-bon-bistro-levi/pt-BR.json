@@ -3,8 +3,8 @@
   "seoTitle": "Novos restaurantes. Gallis e Bon Bistro em Levi",
   "description": "O Gallis, em Rovaniemi, quer também clientes da cidade e não só hóspedes, e o Bon Bistro já abriu no centro de Levi. Menu, preços e reservas.",
   "dek": "O Gallis, na Vila do Papai Noel, quer à mesa também os moradores de Rovaniemi, não só os hóspedes do hotel. Em Levi, o Bon Bistro já abriu as portas.",
-  "heroAlt": "Prédios de restaurantes e apartamentos ao longo da rua principal do centro de Levi sob a luz do verão.",
-  "heroCaption": "O centro de Levi em julho de 2026. Nem o Gallis nem o Bon Bistro aparecem na foto.",
+  "heroAlt": "Um chef de branco finaliza um prato na cozinha de um restaurante.",
+  "heroCaption": "Um chef finaliza um prato. Foto ilustrativa.",
   "body": [
     {
       "t": "p",
@@ -76,6 +76,12 @@
         "Confira o horário e o cardápio do Bon Bistro com o restaurante antes de viajar.",
         "A Avecmedia cita outras cozinhas da Lapônia do mesmo nível. Aanaar em Inari, Kekäle e Utsu em Levi, Sky Kitchen & View em Rovaniemi, Kaltio em Saariselkä e Miilu em Ylläs."
       ]
+    },
+    {
+      "t": "embed",
+      "id": "kuva-s17",
+      "title": "Pequenas porções de salmão, carne, cogumelos e beterraba em um prato.",
+      "text": "Um prato de entradas da Lapônia em Saariselkä em outubro de 2026. Foto ilustrativa."
     },
     {
       "t": "link",

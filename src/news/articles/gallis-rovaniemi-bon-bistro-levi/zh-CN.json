@@ -3,8 +3,8 @@
   "seoTitle": "拉普兰新餐厅，Gallis与莱维Bon Bistro",
   "description": "罗瓦涅米圣诞老人村的Gallis希望住店客人之外，也有本地客人来用餐；莱维市中心的Bon Bistro已经开业。这里整理了菜单、价格和订位信息。",
   "dek": "圣诞老人村的Gallis希望不只住店客人，罗瓦涅米本地人也来用餐。莱维的Bon Bistro也已经开门迎客。",
-  "heroAlt": "夏日光线下，莱维中心主街两侧的餐厅与公寓楼。",
-  "heroCaption": "2026年7月的莱维中心。照片里既没有Gallis，也没有Bon Bistro。",
+  "heroAlt": "身穿白衣的厨师在餐厅厨房里为菜品摆盘。",
+  "heroCaption": "厨师正在完成一道菜。图片仅供示意。",
   "body": [
     {
       "t": "p",
@@ -76,6 +76,12 @@
         "出行前请向餐厅确认Bon Bistro的营业时间和菜单。",
         "Avecmedia还点名了拉普兰同等水准的其他厨房，伊纳里的Aanaar，莱维的Kekäle和Utsu，罗瓦涅米的Sky Kitchen & View，萨里塞尔卡的Kaltio，于拉斯的Miilu。"
       ]
+    },
+    {
+      "t": "embed",
+      "id": "kuva-s17",
+      "title": "盘中摆着小份的三文鱼、肉、蘑菇和甜菜根。",
+      "text": "2026年10月，萨利色尔卡的一盘拉普兰前菜。图片仅供示意。"
     },
     {
       "t": "link",

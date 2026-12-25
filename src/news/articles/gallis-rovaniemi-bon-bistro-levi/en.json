@@ -3,8 +3,8 @@
   "seoTitle": "Bon Bistro Levi and Gallis Rovaniemi. Menu and Booking",
   "description": "Rovaniemi’s Gallis wants local diners as well as hotel guests, and Bon Bistro has opened in the centre of Levi. Menu, prices and booking.",
   "dek": "Gallis at Santa Claus Village wants Rovaniemi locals at its tables, not only hotel guests. In Levi, Bon Bistro has already opened its doors.",
-  "heroAlt": "Restaurant and apartment buildings along the main street in the centre of Levi in summer light.",
-  "heroCaption": "The centre of Levi in July 2026. Neither Gallis nor Bon Bistro is in the picture.",
+  "heroAlt": "A chef in white finishes a plated dish in a restaurant kitchen.",
+  "heroCaption": "A chef finishing a dish. Illustrative photo.",
   "body": [
     {
       "t": "p",
@@ -76,6 +76,12 @@
         "Check Bon Bistro’s opening hours and menu with the restaurant before you travel.",
         "Avecmedia names other Lapland kitchens in the same class. Aanaar in Inari, Kekäle and Utsu in Levi, Sky Kitchen & View in Rovaniemi, Kaltio in Saariselkä and Miilu in Ylläs."
       ]
+    },
+    {
+      "t": "embed",
+      "id": "kuva-s17",
+      "title": "Small servings of salmon, meat, mushrooms and beetroot on a plate.",
+      "text": "A plate of starters from Lapland in Saariselkä in October 2026. Illustrative photo."
     },
     {
       "t": "link",

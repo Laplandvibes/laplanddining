@@ -61,7 +61,7 @@ export const DINING_CITIES: DiningCity[] = [
   { slug: 'yllas',       city: 'Ylläs',       name: 'Ylläs',       kuva: seasonal('commons/yllas-ski-lodge-winter', 'commons/yllas-fell-lake-summer'), kohta: seasonal('62% 60%', 'center 35%'), priority: 0.8 },
   { slug: 'saariselka',  city: 'Saariselkä',  name: 'Saariselkä',  kuva: seasonal('commons/saariselka-huippu-winter', 'commons/saariselka-kaunispaa-summer'), priority: 0.8 },
   { slug: 'inari',       city: 'Inari',       name: 'Inari',       kuva: seasonal('commons/inari-sajos-winter', 'commons/inari-juutua-river-summer'), priority: 0.7 },
-  { slug: 'kemi',        city: 'Kemi',        name: 'Kemi',        kuva: seasonal('commons/kemi-lumilinna-entrance-winter', 'commons/kemi-meripuisto-pavilion-summer'), priority: 0.7 },
+  { slug: 'kemi',        city: 'Kemi',        name: 'Kemi',        kuva: seasonal('commons/kemi-lumikki-winter', 'commons/kemi-meripuisto-pavilion-summer'), priority: 0.7 },
   { slug: 'tornio',      city: 'Tornio',      name: 'Tornio',      ...(TALVI ? { kuva: 'commons/tornio-railway-bridge-winter' } : { kuva: 'cities/tornio', kohta: 'center 35%', photoCredit: { place: 'tornio', month: '2026-07' } }), priority: 0.7 },
   { slug: 'haparanda',   city: 'Haparanda',   name: 'Haparanda',   kuva: seasonal('commons/haparanda-stadshotell-winter', 'commons/haparanda-stadshotell-summer'), priority: 0.6 },
   { slug: 'sodankyla',   city: 'Sodankylä',   name: 'Sodankylä',   kuva: seasonal('commons/sodankyla-old-church-winter', 'commons/sodankyla-old-church-summer'), priority: 0.6 },

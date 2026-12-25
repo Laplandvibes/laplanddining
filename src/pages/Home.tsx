@@ -22,6 +22,12 @@ import { DINING_CITIES, restaurantsForCity, slugForCity } from '../data/diningCi
 import { AD_SLOTS } from '../data/partners';
 import HomeAdSlots from '../shared/HomeAdSlots';
 import { midsummerStay } from '../lib/midnightSun';
+import type { NewsHero } from '../news/types';
+
+/** Etusivun kahden uusimman uutiskortin kuvien tekijät: vain päivä ja pääkuvan tiedot, ei juttujen tekstejä. Järjestys kuten news/registry.ts. */
+const UUTISPAIVAT = import.meta.glob<string>('../news/articles/*/meta.json', { eager: true, import: 'date' });
+const UUTISKUVAT = import.meta.glob<NewsHero>('../news/articles/*/meta.json', { eager: true, import: 'hero' });
+const UUTISTEN_TEKIJAT = Object.keys(UUTISKUVAT).sort((a, b) => UUTISPAIVAT[b].localeCompare(UUTISPAIVAT[a]) || a.localeCompare(b)).slice(0, 2).map((k) => UUTISKUVAT[k].credit);
 
 /** Uutisnosto ladataan laiskasti, jotta etusivun nippu ei kanna uutisosion koodia eikä 12 kielen tekstejä. */
 const LatestNews = lazy(() => import('../news/LatestNews'));
@@ -254,7 +260,7 @@ export default function Home() {
         </div>
       </section>
 
-      <KuvienTekijat kumppanit kuvat={[HERO, ...DINING_CITIES.map((c) => c.kuva), ...KEITTIO.map((x) => x.kuva), ...(kesa ? [KESAKUVA] : []), YOKUVA]} ravintolat={valinnat} />
+      <KuvienTekijat kumppanit kuvat={[HERO, ...DINING_CITIES.map((c) => c.kuva), ...KEITTIO.map((x) => x.kuva), ...(kesa ? [KESAKUVA] : []), YOKUVA]} ravintolat={valinnat} uutiskuvat={UUTISTEN_TEKIJAT} />
       <Newsletter />
     </>
   );

@@ -773,7 +773,7 @@
     "fallbackDescription": "Rovaniemi’s Gallis wants local diners as well as hotel guests, and Bon Bistro has opened in the centre of Levi. Menu, prices and booking.",
     "ogImage": "/og/news-gallis-rovaniemi-bon-bistro-levi.jpg",
     "ogCard": {
-      "hero": "/images/news/levi-village-centre-2026.webp",
+      "hero": "/images/news/chef-finishing-dish-1600.webp",
       "line": "Gallis wants Rovaniemi locals at the table, and Levi has a new French bistro",
       "lineFi": "Gallis houkuttelee rovaniemeläisiä, Leville avautui Bon Bistro",
       "lines": {
@@ -788,7 +788,7 @@
         "ko": "로바니에미 갈리스는 현지 손님을, 레비에는 프랑스식 비스트로 개업",
         "zh-CN": "罗瓦涅米的Gallis想请本地人上桌，莱维的法式小酒馆已开业"
       },
-      "focus": "50% 55%"
+      "focus": "50% 90%"
     },
     "harvestRecord": {
       "file": "node_modules/.cache/lv-news/gallis-rovaniemi-bon-bistro-levi/{lang}.json",
