@@ -15,8 +15,8 @@ import { midsummerStay } from '../lib/midnightSun';
 import JsonLd from '../components/JsonLd';
 
 /**
- * Midnight Sun Dining — the 32-day window June 6 → July 7 when the sun
- * never sets above the Arctic Circle. The under-marketed half of LV's
+ * Midnight Sun Dining: the weeks when the sun does not set (Rovaniemi June 6 to July 7,
+ * Inari about May 22 to July 22). The under-marketed half of LV's
  * year. Per lv_summer_marketing_gap.md: every site needs a visible
  * summer story.
  */
@@ -52,7 +52,7 @@ export default function MidnightSunDining() {
           mainEntityOfPage: 'https://laplanddining.com/midnight-sun-dining',
           headline: 'Midnight Sun Dining in Finnish Lapland',
           description:
-            'Where to eat outdoors during the 32-day midnight sun window in Finnish Lapland: terraces, kota fires and lake-side tables that stay open while the sun loops above the horizon.',
+            'Where to eat outdoors under the midnight sun in Finnish Lapland, on terraces, by kota fires and at lakeside tables in Rovaniemi, Levi, Inari and Saariselkä.',
           publisher: {
             '@type': 'Organization',
             name: 'LaplandDining',

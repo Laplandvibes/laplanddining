@@ -36,8 +36,8 @@
     "midnightKicker": "El verano de Laponia",
     "midnightHeadline1": "Cena a la 1 de la madrugada.",
     "midnightHeadline2": "El sol sigue en lo alto.",
-    "midnightBadge": "6 jun → 7 jul",
-    "midnightBody": "Durante treinta y dos días, el sol no desciende por debajo del horizonte al norte del Círculo Polar Ártico. Terrazas a orillas del río en Rovaniemi, fuegos de kota en Saariselkä, el menú degustación con vistas al lago, en Aanaar, todo se come bajo una luz dorada continua. La mitad más tranquila, y mejor, del año gastronómico de Laponia.",
+    "midnightBadge": "Rovaniemi, del 6 jun al 7 jul",
+    "midnightBody": "En verano, el sol permanece sobre el horizonte 32 días en Rovaniemi y dos meses en Inari. Terrazas a orillas del río en Rovaniemi, fuegos de kota en Saariselkä, el menú degustación con vistas al lago, en Aanaar, todo se come bajo una luz dorada continua. La mitad más tranquila, y mejor, del año gastronómico de Laponia.",
     "midnightCtaGuide": "Lea la guía del sol de medianoche",
     "midnightCtaStays": "Buscar alojamiento de verano",
     "cuisineHeadline": "Lo más destacado de la cocina",
@@ -97,7 +97,7 @@
         },
         {
           "question": "¿Cuándo es la mejor época para comer al aire libre en Laponia?",
-          "answer": "La ventana de sol de medianoche de 32 días, del 6 de junio al 7 de julio, cuando el sol nunca se pone al norte del Círculo Polar Ártico. Las terrazas permanecen abiertas hasta la medianoche, los fuegos de kota siguen encendidos y las mesas junto al lago en Inari y Saariselkä se bañan en una luz dorada continua."
+          "answer": "En pleno verano, cuando el sol no se pone. En Rovaniemi es del 6 de junio al 7 de julio y en Inari, aproximadamente del 22 de mayo al 22 de julio. Las terrazas permanecen abiertas hasta la medianoche, los fuegos de kota siguen encendidos y las mesas junto al lago en Inari y Saariselkä se bañan en una luz dorada continua."
         },
         {
           "question": "¿Sobre qué ingredientes locales se construye la cocina de Laponia?",
@@ -196,9 +196,9 @@
     "levi": {
       "name": "Levi",
       "title": "Restaurantes en Levi: dónde comer",
-      "description": "Ocho restaurantes en Levi, la mayor estación de esquí de Finlandia: la sala panorámica, italiano junto a las pistas y las salas del pueblo de Sirkka.",
+      "description": "Ocho restaurantes en Levi. El comedor panorámico en el monte, un italiano junto a las pistas y los locales del pueblo de Sirkka.",
       "h1": "Restaurantes en Levi",
-      "tagline": "La mayor estación de Finlandia come en consecuencia: salas llenas, terrazas y una mesa arriba en el fell.",
+      "tagline": "Salas llenas, terrazas y una mesa arriba en el fell.",
       "intro": "El pueblo al pie del fell se llama oficialmente Sirkka, y casi todas las direcciones lo dicen. Panoramic Restaurant TUIKKU está arriba en el fell, a 2,4 km del centro. Ämmilä y Wanha Hullu Poro son vecinos en Rakkavaarantie, Ristorante Renna hace italiano una calle más allá, y Saamen Kammi, Boneless y Kekäle completan el centro.",
       "know": [
         "En las direcciones postales de Levi pone Sirkka o Kittilä. Es la misma estación: el pueblo es Sirkka, el municipio Kittilä.",
@@ -392,18 +392,18 @@
   },
   "midnightSunDining": {
     "title": "Cenas bajo el sol de medianoche en Laponia",
-    "description": "Dónde comer bajo el sol de medianoche: terrazas, fuegos de kota y cenas tardías en Rovaniemi, Levi, Inari y Saariselkä durante 32 días sin puesta de sol.",
-    "heroBadge": "6 jun → 7 jul · 32 días",
+    "description": "Dónde comer bajo el sol de medianoche. Terrazas, fuegos de kota y cenas tardías en Rovaniemi, Levi, Inari y Saariselkä cuando el sol no se pone.",
+    "heroBadge": "Rovaniemi, del 6 jun al 7 jul",
     "heroH1Line1": "Un plato al aire libre,",
     "heroH1Line2": "el sol en lo alto.",
-    "heroLead": "Durante un mes, el sol nunca se hunde bajo el horizonte al norte del Círculo Polar Ártico. Las terrazas siguen abiertas. Los fuegos de kota siguen encendidos. Los restaurantes pasan, sin alharacas, a una paleta veraniega de lago y río y Laponia se convierte en el destino gastronómico de verano más infravalorado de Europa.",
+    "heroLead": "En Rovaniemi el sol no baja del horizonte durante un mes, y en Inari durante dos. Las terrazas siguen abiertas. Los fuegos de kota siguen encendidos. Los restaurantes pasan, sin alharacas, a una paleta veraniega de lago y río y Laponia se convierte en el destino gastronómico de verano más infravalorado de Europa.",
     "heroCtaWhere": "Dónde comer bajo el sol de medianoche",
     "heroCtaStays": "Buscar alojamientos con sol de medianoche",
     "whyKicker": "Qué cambia",
     "whyHeadline": "Cuando el sol nunca se pone",
     "whyParagraphs": [
       "Aurora, nieve y renos en la oscuridad: así es Laponia nueve meses al año. Los otros tres son algo completamente distinto y la cultura gastronómica está a la altura.",
-      "De principios de junio a principios de julio, el sol sobre el Círculo Polar Ártico no se pone. Incluso al sur de la línea, en Rovaniemi, el crepúsculo sustituye a la noche: a la 1 de la madrugada usted puede leer un menú al aire libre sin linterna. Las terrazas que en invierno cierran a las 9 de la noche siguen abiertas hasta medianoche. Las tiendas kota sirven cenas de verano a horas que parecen imposibles.",
+      "En Rovaniemi el sol no se pone entre el 6 de junio y el 7 de julio, y en Inari las noches blancas van de finales de mayo a finales de julio. A la 1 de la madrugada usted puede leer un menú al aire libre sin linterna. Las terrazas que en invierno cierran a las 9 de la noche siguen abiertas hasta medianoche. Las tiendas kota sirven cenas de verano a horas que parecen imposibles.",
       "Los ingredientes también cambian. Las hierbas silvestres hacen la fotosíntesis las 24 horas. Los peces de lago se alimentan en aguas someras y templadas. Las setas del bosque aún no han salido, pero las moras de los pantanos maduran al final de la ventana. Los restaurantes que se hicieron un nombre con la caza de invierno pasan, discretamente, a una paleta más ligera de lago y río."
     ],
     "citiesHeadline": "Cuatro ciudades, cuatro maneras de comerse el sol",
@@ -512,7 +512,7 @@
         "paragraphs": [
           "El arándano azul, el arándano rojo, la mora de los pantanos y el espino amarillo crecen silvestres. Rebozuelos, boletus y el preciado matsutake brotan entre el musgo. Hierbas silvestres, angélica, reina de los prados, tomillo ártico, perfuman el aire.",
           "La mora de los pantanos ocupa un lugar especial. Llamada <strong>lakka</strong> en finlandés, crece solo en las turberas árticas y subárticas, madura durante un par de semanas en julio y no puede cultivarse comercialmente. Su color ámbar, su dulzor de miel y su rareza la convierten en el \"oro del Ártico\". La encontrará en postres, licores y como guarnición en casi todos los restaurantes de alta cocina de Laponia.",
-          "Lo que hace extraordinarios a estos ingredientes no es solo su sabor, es su entorno. Las condiciones árticas, las 24 horas de luz veraniega, el aire puro y algunas de las aguas más limpias de la Tierra producen bayas con mayores concentraciones de vitaminas, antioxidantes y flavonoides que sus homólogas del sur."
+          "Lo que hace extraordinarios a estos ingredientes no es solo su sabor, es su entorno. Las condiciones árticas y las 24 horas de luz veraniega producen bayas con mayores concentraciones de vitaminas, antioxidantes y flavonoides que sus homólogas del sur."
         ],
         "quote": "Camine por un bosque de Laponia a finales de verano y estará caminando por un supermercado."
       },

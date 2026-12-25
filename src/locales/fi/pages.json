@@ -34,8 +34,8 @@
     "midnightKicker": "Kesän Lappi",
     "midnightHeadline1": "Illallinen kello yhdeltä yöllä.",
     "midnightHeadline2": "Aurinko ei laske.",
-    "midnightBadge": "6.6. → 7.7.",
-    "midnightBody": "Reilun kuukauden ajan napapiirin pohjoispuolella aurinko ei laske horisontin alapuolelle. Rovaniemen jokirannan terassit, Saariselän kotanuotiot, Aanaarin järvelle avautuva tasting-menu: kaikki syödään yhtäjaksoisessa kultaisessa valossa. Lapin ruokavuoden hiljaisin ja paras puoli.",
+    "midnightBadge": "Rovaniemi 6.6.–7.7.",
+    "midnightBody": "Kesällä aurinko pysyy horisontin yläpuolella Rovaniemellä 32 vuorokautta ja Inarissa kaksi kuukautta. Rovaniemen jokirannan terassit, Saariselän kotanuotiot, Aanaarin järvelle avautuva tasting-menu: kaikki syödään yhtäjaksoisessa kultaisessa valossa. Lapin ruokavuoden hiljaisin ja paras puoli.",
     "midnightCtaGuide": "Lue keskiyön auringon opas",
     "midnightCtaStays": "Etsi kesän yöpaikat",
     "cuisineHeadline": "Keittiön kohokohdat",
@@ -95,7 +95,7 @@
         },
         {
           "question": "Milloin Lapissa kannattaa syödä ulkona?",
-          "answer": "32 päivän mittaisena yöttömän yön jaksona 6.6.–7.7., jolloin aurinko ei laske napapiirin pohjoispuolella. Terassit ovat auki keskiyöhön, kotanuotiot palavat ja Inarin ja Saariselän järvenrantapöydät kylpevät yhtäjaksoisessa kultaisessa valossa."
+          "answer": "Keskikesällä, kun aurinko ei laske. Rovaniemellä jakso on 6.6.–7.7. ja Inarissa noin 22.5.–22.7. Terassit ovat auki keskiyöhön, kotanuotiot palavat ja Inarin ja Saariselän järvenrantapöydät kylpevät yhtäjaksoisessa kultaisessa valossa."
         },
         {
           "question": "Mistä raaka-aineista Lapin ruoka rakentuu?",
@@ -194,9 +194,9 @@
     "levi": {
       "name": "Levi",
       "title": "Ravintolat Levillä: missä syödä",
-      "description": "Kahdeksan ravintolaa Levillä, Suomen suurimmassa hiihtokeskuksessa: panoraamasali, italialainen rinteiden kupeessa ja Sirkan kylän omat paikat.",
+      "description": "Kahdeksan ravintolaa Levillä. Panoraamasali tunturissa, italialainen rinteiden kupeessa ja Sirkan kylän omat paikat.",
       "h1": "Ravintolat Levillä",
-      "tagline": "Suomen suurin hiihtokeskus syö sen mukaisesti: vilkkaita ravintolasaleja, terasseja ja pöytä ylhäällä tunturissa.",
+      "tagline": "Vilkkaita ravintolasaleja, terasseja ja pöytä ylhäällä tunturissa.",
       "intro": "Tunturin juurella oleva kylä on virallisesti Sirkka, ja lähes jokainen osoite kertoo sen. Panoramic Restaurant TUIKKU on ylhäällä tunturissa, 2,4 km keskustasta. Ämmilä ja Wanha Hullu Poro ovat naapureita Rakkavaarantiellä, Ristorante Renna tekee italialaista kadun päässä, ja Saamen Kammi, Boneless ja Kekäle täyttävät keskustan.",
       "know": [
         "Levin postiosoitteissa lukee Sirkka tai Kittilä. Kyse on samasta keskuksesta: kylä on Sirkka, kunta Kittilä.",
@@ -390,18 +390,18 @@
   },
   "midnightSunDining": {
     "title": "Illallinen yöttömän yön aikaan Lapissa",
-    "description": "Missä syöt keskiyön auringon alla: terassit, kotatulet ja myöhäiset illalliset Rovaniemellä, Levillä, Inarissa ja Saariselällä yöttömän yön 32 päivänä.",
-    "heroBadge": "6.6. → 7.7. · 32 päivää",
+    "description": "Missä syöt yöttömän yön aikaan. Terassit, kotatulet ja myöhäiset illalliset Rovaniemellä, Levillä, Inarissa ja Saariselällä, kun aurinko ei laske.",
+    "heroBadge": "Rovaniemi 6.6.–7.7.",
     "heroH1Line1": "Lautanen ulkona,",
     "heroH1Line2": "aurinko korkealla.",
-    "heroLead": "Kuukauden ajan aurinko ei käy horisontin alapuolella napapiirin pohjoispuolella. Terassit pysyvät auki. Kotanuotiot palavat. Ravintolat siirtyvät hiljaisesti kesän järvi- ja jokipalettiin, ja Lapista tulee Euroopan aliarvostetuin kesän ruokakohde.",
+    "heroLead": "Rovaniemellä aurinko pysyy horisontin yläpuolella kuukauden ja Inarissa kaksi. Terassit pysyvät auki. Kotanuotiot palavat. Ravintolat siirtyvät hiljaisesti kesän järvi- ja jokipalettiin, ja Lapista tulee Euroopan aliarvostetuin kesän ruokakohde.",
     "heroCtaWhere": "Missä syöt keskiyön auringon alla",
     "heroCtaStays": "Etsi kesäkuun yöpaikat",
     "whyKicker": "Mikä muuttuu",
     "whyHeadline": "Kun aurinko ei laske",
     "whyParagraphs": [
       "Revontulet, lumi ja pimeässä liikkuvat porot: sellainen Lappi on yhdeksän kuukautta vuodesta. Jäljelle jää kolme kuukautta, jolloin maa muuttuu täysin ja ruokakulttuuri muuttuu sen mukana.",
-      "Kesäkuun alusta heinäkuun alkuun aurinko ei käy napapiirin pohjoispuolella koskaan horisontin alla. Rajan eteläpuolellakin, Rovaniemellä, hämärä korvaa pimeyden, ja kello yhdeltä yöllä menun voi lukea ulkona ilman taskulamppua. Terassit, jotka talvella sulkeutuvat yhdeksältä, ovat nyt auki keskiyöhön. Kodassa syödään kesäillallisia aikoina, jotka tuntuvat järjettömiltä.",
+      "Rovaniemellä aurinko ei laske 6.6.–7.7., ja Inarissa yötön yö kestää toukokuun lopulta heinäkuun loppupuolelle. Kello yhdeltä yöllä menun voi lukea ulkona ilman taskulamppua. Terassit, jotka talvella sulkeutuvat yhdeksältä, ovat nyt auki keskiyöhön. Kodassa syödään kesäillallisia aikoina, jotka tuntuvat järjettömiltä.",
       "Raaka-aineet vaihtuvat samalla. Villiyrtit yhteyttävät vuorokauden ympäri. Järvikalat ruokailevat matalassa lämpimässä vedessä. Metsäsienet eivät ole vielä liikkeellä, mutta hillat kypsyvät soilla jakson lopussa. Talven riistamenuihin tottuneet ravintolat siirtyvät vähitellen keveämpään, järvi- ja jokipainotteiseen palettiin."
     ],
     "citiesHeadline": "Neljä kaupunkia, neljä tapaa syödä auringon alla",
@@ -510,7 +510,7 @@
         "paragraphs": [
           "Mustikkaa, puolukkaa, hillaa ja tyrniä kasvaa villinä. Sieniä nousee maasta: kantarelleja, herkkutatteja, suppilo­vahveroita ja matsutakea. Villiyrtit, kuten väinönputki, mesiangervo ja kangasajuruoho, tuoksuvat ilmassa.",
           "Hillalla on oma erityinen paikkansa lappilaisessa ruokakulttuurissa. <strong>Lakka</strong> kasvaa vain arktisilla ja subarktisilla soilla, kypsyy parin viikon ajan heinäkuussa, eikä sitä voi viljellä kaupallisesti. Sen meripihkanvärinen sävy, hunajainen makeus ja harvinaisuus tekevät siitä \"arktisen kullan\". Sitä löytyy jälkiruoista, likööreistä ja koristeena lähes joka fine dining -ravintolasta.",
-          "Villi raaka-aine on poikkeuksellinen myös ympäristönsä takia. Arktinen ilmasto, 24 tunnin kesävalo, puhdas ilma ja maailman puhtaimpiin kuuluva vesi tuottavat marjoja, joissa on enemmän vitamiineja, antioksidantteja ja flavonoideja kuin etelämpänä."
+          "Villi raaka-aine on poikkeuksellinen myös ympäristönsä takia. Arktinen ilmasto ja kesän ympärivuorokautinen valo tuottavat marjoja, joissa on enemmän vitamiineja, antioksidantteja ja flavonoideja kuin etelämpänä."
         ],
         "quote": "Käy lappilaisessa metsässä loppukesästä, niin kävelet ruokakaupassa."
       },

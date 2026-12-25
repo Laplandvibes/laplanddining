@@ -36,8 +36,8 @@
     "midnightKicker": "L'estate in Lapponia",
     "midnightHeadline1": "Cena all'una di notte.",
     "midnightHeadline2": "Il sole è ancora alto.",
-    "midnightBadge": "6 giugno → 7 luglio",
-    "midnightBody": "Per trentadue giorni il sole non scende mai sotto l'orizzonte a nord del Circolo polare artico. Terrazze sul fiume a Rovaniemi, fuochi di kota a Saariselkä, menù degustazione con vista sul lago ad Aanaar, tutto consumato in una luce dorata ininterrotta. La metà più silenziosa e più bella dell'anno gastronomico in Lapponia.",
+    "midnightBadge": "Rovaniemi, dal 6 giugno al 7 luglio",
+    "midnightBody": "D'estate il sole resta sopra l'orizzonte per 32 giorni a Rovaniemi e per due mesi a Inari. Terrazze sul fiume a Rovaniemi, fuochi di kota a Saariselkä, menù degustazione con vista sul lago ad Aanaar, tutto consumato in una luce dorata ininterrotta. La metà più silenziosa e più bella dell'anno gastronomico in Lapponia.",
     "midnightCtaGuide": "Leggi la guida al sole di mezzanotte",
     "midnightCtaStays": "Trova alloggi estivi",
     "cuisineHeadline": "I pilastri della cucina della Lapponia",
@@ -97,7 +97,7 @@
         },
         {
           "question": "Qual è il periodo migliore per mangiare all'aperto in Lapponia?",
-          "answer": "La finestra di 32 giorni del sole di mezzanotte, dal 6 giugno al 7 luglio, quando il sole non tramonta mai a nord del Circolo Polare. Le terrazze restano aperte fino a mezzanotte, i fuochi di kota continuano ad ardere e i tavoli in riva al lago a Inari e Saariselkä restano immersi in una luce dorata continua."
+          "answer": "In piena estate, quando il sole non tramonta. A Rovaniemi va dal 6 giugno al 7 luglio, a Inari all'incirca dal 22 maggio al 22 luglio. Le terrazze restano aperte fino a mezzanotte, i fuochi di kota continuano ad ardere e i tavoli in riva al lago a Inari e Saariselkä restano immersi in una luce dorata continua."
         },
         {
           "question": "Su quali ingredienti locali si fonda la cucina della Lapponia?",
@@ -196,9 +196,9 @@
     "levi": {
       "name": "Levi",
       "title": "Ristoranti a Levi: dove mangiare",
-      "description": "Otto ristoranti a Levi, la maggiore stazione sciistica della Finlandia: la sala panoramica, l'italiano accanto alle piste e le sale del paese di Sirkka.",
+      "description": "Otto ristoranti a Levi. La sala panoramica sul monte, l’italiano accanto alle piste e i locali del paese di Sirkka.",
       "h1": "Ristoranti a Levi",
-      "tagline": "La più grande stazione della Finlandia mangia di conseguenza: sale piene, terrazze e un tavolo in cima al fjäll.",
+      "tagline": "Sale piene, terrazze e un tavolo in cima al fjäll.",
       "intro": "Il paese ai piedi del fjäll si chiama ufficialmente Sirkka, e quasi ogni indirizzo lo dice. Panoramic Restaurant TUIKKU sta in cima al fjäll, a 2,4 km dal centro. Ämmilä e Wanha Hullu Poro sono vicini in Rakkavaarantie, Ristorante Renna fa italiano una via più in là, e Saamen Kammi, Boneless e Kekäle completano il centro.",
       "know": [
         "Negli indirizzi postali di Levi compare Sirkka o Kittilä. È la stessa stazione: il paese è Sirkka, il comune Kittilä.",
@@ -392,18 +392,18 @@
   },
   "midnightSunDining": {
     "title": "Cena sotto il sole di mezzanotte in Lapponia",
-    "description": "Dove mangiare sotto il sole di mezzanotte: terrazze, fuochi di kota e cene tardive a Rovaniemi, Levi, Inari e Saariselkä nei 32 giorni senza tramonto.",
-    "heroBadge": "6 giugno → 7 luglio · 32 giorni",
+    "description": "Dove mangiare sotto il sole di mezzanotte. Terrazze, fuochi di kota e cene tardive a Rovaniemi, Levi, Inari e Saariselkä quando il sole non tramonta.",
+    "heroBadge": "Rovaniemi, dal 6 giugno al 7 luglio",
     "heroH1Line1": "Un piatto all'aperto,",
     "heroH1Line2": "il sole sopra di Lei.",
-    "heroLead": "Per un mese, il sole non scende mai sotto l'orizzonte a nord del Circolo polare artico. Le terrazze restano aperte. I fuochi di kota restano accesi. I ristoranti si spostano in silenzio verso una tavolozza estiva di lago e fiume e la Lapponia diventa la destinazione gastronomica estiva più sottovalutata d'Europa.",
+    "heroLead": "A Rovaniemi il sole resta sopra l'orizzonte per un mese, a Inari per due. Le terrazze restano aperte. I fuochi di kota restano accesi. I ristoranti si spostano in silenzio verso una tavolozza estiva di lago e fiume e la Lapponia diventa la destinazione gastronomica estiva più sottovalutata d'Europa.",
     "heroCtaWhere": "Dove mangiare sotto il sole di mezzanotte",
     "heroCtaStays": "Trova alloggi sole di mezzanotte",
     "whyKicker": "Cosa cambia",
     "whyHeadline": "Quando il sole non tramonta",
     "whyParagraphs": [
       "Aurora, neve e renne nel buio: così è la Lapponia per nove mesi all'anno. Gli altri tre mesi sono qualcosa di completamente diverso e la cultura del cibo si solleva per incontrarli.",
-      "Dall'inizio di giugno all'inizio di luglio, il sole sopra il Circolo Polare non tramonta. Anche a sud della linea, a Rovaniemi, il crepuscolo sostituisce l'oscurità, all'una di notte si può leggere un menù all'aperto senza torcia. Terrazze che in inverno chiudono alle 21 restano aperte fino a mezzanotte. Le tende-kota organizzano turni di cena estivi a orari che sembrano impossibili.",
+      "A Rovaniemi il sole non tramonta dal 6 giugno al 7 luglio, e a Inari questo periodo va da fine maggio a fine luglio. All'una di notte si può leggere un menù all'aperto senza torcia. Terrazze che in inverno chiudono alle 21 restano aperte fino a mezzanotte. Le tende-kota organizzano turni di cena estivi a orari che sembrano impossibili.",
       "Cambiano anche gli ingredienti. Le erbe selvatiche fanno fotosintesi ventiquattr'ore su ventiquattro. I pesci di lago si nutrono in acque basse e tiepide. I funghi del bosco non sono ancora iniziati, ma le more artiche maturano nelle torbiere alla fine della finestra. I ristoranti che hanno costruito la loro fama sulla selvaggina invernale si spostano, in silenzio, verso una tavolozza più leggera di lago e fiume."
     ],
     "citiesHeadline": "Quattro città, quattro modi di mangiare il sole",
@@ -512,7 +512,7 @@
         "paragraphs": [
           "Mirtilli, mirtilli rossi, more artiche e olivello spinoso crescono spontanei. Galletti, porcini e il prezioso matsutake spuntano tra il muschio. Le erbe selvatiche, angelica, olmaria, timo artico, profumano l'aria.",
           "La mora artica occupa un posto speciale. Chiamata <strong>lakka</strong> in finlandese, cresce solo nelle torbiere artiche e subartiche, matura per un paio di settimane a luglio e non può essere coltivata commercialmente. Il colore ambrato, la dolcezza di miele e la rarità ne fanno l'\"oro dell'Artico\". La si trova in dessert, liquori e come guarnizione in quasi tutti i ristoranti di alta cucina della Lapponia.",
-          "Ciò che rende straordinari questi ingredienti non è solo il loro gusto, è il loro ambiente. Le condizioni artiche, la luce estiva di 24 ore, l'aria pura e alcune delle acque più pulite della Terra producono bacche con concentrazioni di vitamine, antiossidanti e flavonoidi superiori a quelle delle loro cugine meridionali."
+          "Ciò che rende straordinari questi ingredienti non è solo il loro gusto, è il loro ambiente. Le condizioni artiche e la luce estiva di 24 ore producono bacche con concentrazioni di vitamine, antiossidanti e flavonoidi superiori a quelle delle loro cugine meridionali."
         ],
         "quote": "Camminare in una foresta della Lapponia a fine estate è come camminare in un supermercato."
       },

@@ -34,8 +34,8 @@
     "midnightKicker": "Lapland's summer",
     "midnightHeadline1": "Dinner at 1 a.m.",
     "midnightHeadline2": "The sun is still up.",
-    "midnightBadge": "Jun 6 → Jul 7",
-    "midnightBody": "For thirty-two days north of the Arctic Circle, the sun never drops below the horizon. Riverside terraces in Rovaniemi, kota fires in Saariselkä, Aanaar's lake-facing tasting menu, all eaten in continuous gold light. The quietest, best half of Lapland's food year.",
+    "midnightBadge": "Rovaniemi, June 6 to July 7",
+    "midnightBody": "In summer the sun stays above the horizon for 32 days in Rovaniemi and for two months in Inari. Riverside terraces in Rovaniemi, kota fires in Saariselkä, Aanaar's lake-facing tasting menu, all eaten in continuous gold light. The quietest, best half of Lapland's food year.",
     "midnightCtaGuide": "Read the midnight-sun guide",
     "midnightCtaStays": "Find summer stays",
     "cuisineHeadline": "Cuisine Highlights",
@@ -95,7 +95,7 @@
         },
         {
           "question": "When is the best time to dine outdoors in Lapland?",
-          "answer": "The 32-day midnight-sun window from 6 June to 7 July, when the sun never sets above the Arctic Circle. Terraces stay open until midnight, kota fires stay lit, and lake-side tables in Inari and Saariselkä sit in continuous gold light."
+          "answer": "In midsummer, when the sun does not set. In Rovaniemi that lasts from 6 June to 7 July, in Inari from about 22 May to 22 July. Terraces stay open until midnight, kota fires stay lit, and lake-side tables in Inari and Saariselkä sit in continuous gold light."
         },
         {
           "question": "What local ingredients is Lapland food built on?",
@@ -194,9 +194,9 @@
     "levi": {
       "name": "Levi",
       "title": "Restaurants in Levi: Where to Eat",
-      "description": "Eight restaurants at Levi, Finland's biggest ski resort: the panoramic dining room, Italian by the slopes, and the local rooms in Sirkka village.",
+      "description": "Eight restaurants in Levi. The panoramic dining room on the fell, Italian by the slopes and the local rooms in Sirkka village.",
       "h1": "Restaurants in Levi",
-      "tagline": "Finland's biggest ski resort eats like one: busy dining rooms, terraces and a table up on the fell.",
+      "tagline": "Busy dining rooms, terraces and a table up on the fell.",
       "intro": "The village at the foot of the fell is officially Sirkka, and almost every address here says so. Panoramic Restaurant TUIKKU is up on the fell, 2.4 km from the centre. Ämmilä and Wanha Hullu Poro are next door to each other on Rakkavaarantie, Ristorante Renna does Italian a street away, and Saamen Kammi, Boneless and Kekäle fill in around the centre.",
       "know": [
         "Levi's postal addresses say Sirkka or Kittilä. It is the same resort: the village is Sirkka and the municipality is Kittilä.",
@@ -390,18 +390,18 @@
   },
   "midnightSunDining": {
     "title": "Midnight Sun Dining in Lapland",
-    "description": "Where to eat under the midnight sun: terraces, kota fires and late dinners in Rovaniemi, Levi, Inari and Saariselkä through the 32-day window of no sunset.",
-    "heroBadge": "June 6 → July 7 · 32 days",
+    "description": "Where to eat under the midnight sun. Terraces, kota fires and late dinners in Rovaniemi, Levi, Inari and Saariselkä while the sun stays up.",
+    "heroBadge": "Rovaniemi, June 6 to July 7",
     "heroH1Line1": "A plate outside,",
     "heroH1Line2": "the sun overhead.",
-    "heroLead": "For one month, the sun never sinks below the horizon north of the Arctic Circle. Terraces stay open. Kota fires stay lit. Restaurants quietly shift to a lake-and-river summer palette and Lapland becomes the most underrated summer dining destination in Europe.",
+    "heroLead": "In Rovaniemi the sun stays above the horizon for a month, in Inari for two. Terraces stay open. Kota fires stay lit. Restaurants quietly shift to a lake-and-river summer palette and Lapland becomes the most underrated summer dining destination in Europe.",
     "heroCtaWhere": "Where to eat under the midnight sun",
     "heroCtaStays": "Find midnight-sun stays",
     "whyKicker": "What changes",
     "whyHeadline": "When the sun never sets",
     "whyParagraphs": [
       "Aurora, snow and reindeer in the dark: that is Lapland for nine months of the year. The other three months are something else entirely and the food culture rises to meet it.",
-      "From early June to early July, the sun above the Arctic Circle never sets. Even south of the line, in Rovaniemi, twilight replaces darkness: at 1 a.m. you can read a menu outside without a torch. Terraces that close at 9 p.m. in winter stay open until midnight. Kota tents do summer dinner sittings at hours that feel impossible.",
+      "In Rovaniemi the sun does not set between 6 June and 7 July, and in Inari the nightless period runs from late May to late July. At 1 a.m. you can read a menu outside without a torch. Terraces that close at 9 p.m. in winter stay open until midnight. Kota tents do summer dinner sittings at hours that feel impossible.",
       "The ingredients change too. Wild herbs photosynthesise around the clock. Lake fish feed in shallow warm water. Forest mushrooms haven't started yet, but cloudberries are ripening on the bogs by the end of the window. Restaurants that built their reputation on winter game shift, quietly, to a lighter, lake-and-river palette."
     ],
     "citiesHeadline": "Four cities, four ways to eat the sun",
@@ -510,7 +510,7 @@
         "paragraphs": [
           "Bilberries, lingonberries, cloudberries and sea buckthorn grow wild. Chanterelles, ceps and the prized matsutake push through the moss. Wild herbs, angelica, meadowsweet, Arctic thyme, scent the air.",
           "The cloudberry holds a special place. Called <strong>lakka</strong> in Finnish, it grows only in Arctic and subarctic bogs, ripens for a couple of weeks in July, and cannot be commercially farmed. Its amber colour, honey sweetness and rarity make it the \"gold of the Arctic.\" You'll find it in desserts, liqueurs and as a garnish in almost every fine dining restaurant in Lapland.",
-          "What makes these ingredients extraordinary isn't just their taste, it's their environment. Arctic conditions, 24-hour summer light, pristine air and some of the cleanest water on Earth produce berries with higher concentrations of vitamins, antioxidants and flavonoids than their southern counterparts."
+          "What makes these ingredients extraordinary isn't just their taste, it's their environment. Arctic conditions and 24-hour summer light produce berries with higher concentrations of vitamins, antioxidants and flavonoids than their southern counterparts."
         ],
         "quote": "Walk through a Lappish forest in late summer and you're walking through a supermarket."
       },
