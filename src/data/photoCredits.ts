@@ -68,6 +68,18 @@ export const PHOTO_CREDITS: Record<string, PhotoCreditEntry> = {
     fetched: '2026-12-25',
     cost: '0 €',
   },
+  '/images/commons/pyhatunturi-slopes-winter': {
+    author: "Trainthh",
+    license: "CC BY-SA 3.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Pyhatunturi.JPG",
+    title: "Pyhatunturi.JPG",
+    taken: "2006-03-28",
+    changes: "Vain pienennys, ei rajausta (BY-SA), WebP 800/1280/1920 px. Sama kuva laplandskiresorts.comissa (resorts/pyha).",
+    sha1: "be1758ed2a939ef1771b25e8696278ee815f930c",
+    fetched: '2026-12-25',
+    cost: '0 €',
+  },
   '/images/commons/luosto-slope-winter': {
     author: "bmgnrs",
     license: "CC BY-SA 2.0",

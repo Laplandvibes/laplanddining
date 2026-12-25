@@ -10,6 +10,7 @@
  * 24 tunnin kellolla, koska lukija menee syömään sinne ja ravintolan ovessa lukee sama aika.
  */
 import { dayDiff, openNowFromSnapshot, plusDays, SNAPSHOT_MAX_AGE_DAYS, type Snapshot, type SnapshotEntry } from '../../shared/openNow/openNow';
+import { juhlapyha } from '../../shared/openNow/juhlapyhat';
 
 export type Tila =
   | { auki: true; /** Sulkeutumisen seinäkellominuutti, null = ympäri vuorokauden. */ kiinni: number | null }
@@ -20,15 +21,19 @@ export type PaivanAjat = 'ympari' | [number, number][];
 
 type Kehys = Pick<Snapshot, 'base' | 'days'>;
 
-/** Helsingin päivä ja minuutti nyt. */
+const HELSINKI = new Intl.DateTimeFormat('en-GB', {
+  timeZone: 'Europe/Helsinki', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hour12: false,
+});
+let edellinen: { ms: number; pvm: string; min: number } | null = null;
+
+/** Helsingin päivä ja minuutti nyt. Sama hetki lasketaan kerran, vaikka sivulla on sata ravintolaa. */
 function helsinki(now: Date): { pvm: string; min: number } {
-  const f = new Intl.DateTimeFormat('en-GB', {
-    timeZone: 'Europe/Helsinki', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hour12: false,
-  });
+  if (edellinen?.ms === now.getTime()) return edellinen;
   const o: Record<string, string> = {};
-  for (const x of f.formatToParts(now)) if (x.type !== 'literal') o[x.type] = x.value;
+  for (const x of HELSINKI.formatToParts(now)) if (x.type !== 'literal') o[x.type] = x.value;
   const hh = o.hour === '24' ? 0 : Number(o.hour);
-  return { pvm: `${o.year}-${o.month}-${o.day}`, min: hh * 60 + Number(o.minute) };
+  edellinen = { ms: now.getTime(), pvm: `${o.year}-${o.month}-${o.day}`, min: hh * 60 + Number(o.minute) };
+  return edellinen;
 }
 
 /** Viikonpäivä (0 = sunnuntai) päivälle `YYYY-MM-DD`. */
@@ -64,6 +69,15 @@ const tuore = (snap: Kehys, pvm: string): boolean => {
  */
 export function tilaNyt(entry: SnapshotEntry | undefined, snap: Kehys, now: Date = new Date()): Tila | null {
   if (!entry) return null;
+  let m = MUISTI.get(entry);
+  if (!m || m.ms !== now.getTime()) { m = { ms: now.getTime(), tila: laskeTila(entry, snap, now) }; MUISTI.set(entry, m); }
+  return m.tila;
+}
+
+/** Sama ravintola on valikossa, laatoissa, listassa ja kortissa: tila lasketaan kerran minuutissa. */
+const MUISTI = new WeakMap<SnapshotEntry, { ms: number; tila: Tila | null }>();
+
+function laskeTila(entry: SnapshotEntry, snap: Kehys, now: Date): Tila | null {
   const auki = openNowFromSnapshot(entry, snap, now);
   if (auki === null) return null;
   if (entry.a === 1) return { auki: true, kiinni: null };
@@ -75,6 +89,8 @@ export function tilaNyt(entry: SnapshotEntry | undefined, snap: Kehys, now: Date
     return { auki: true, kiinni: j ? j[1] % 1440 : null };
   }
   const seuraava = js.filter(([a]) => a > min).sort((x, y) => x[0] - y[0])[0];
+  // Juhlapyhänä tavallinen aika ei pidä paikkaansa, joten sitä ei luvata edes seuraavaksi avautumiseksi.
+  if (seuraava && juhlapyha(plusDays(pvm, Math.floor(seuraava[0] / 1440)))) return { auki: false, avautuu: null };
   return { auki: false, avautuu: seuraava ? { paiva: Math.floor(seuraava[0] / 1440), min: ((seuraava[0] % 1440) + 1440) % 1440 } : null };
 }
 
@@ -94,10 +110,8 @@ export function kello(min: number, lang: string): string {
   return `${String(h).padStart(2, '0')}${lang === 'fi' ? '.' : ':'}${String(min % 60).padStart(2, '0')}`;
 }
 
-/** Sanaliitin merkkikoodina: rivi ei katkea ajatusviivan kohdalta (12.00–23.00). */
-const WJ = String.fromCharCode(0x2060);
-
-export const kellovali = ([a, b]: [number, number], lang: string): string => `${kello(a, lang)}${WJ}–${WJ}${kello(b % 1440, lang)}`;
+/** Aikaväli: 12.00–23.00. Rivi ei katkea sen keskeltä (dining.css .ld-aikavali). */
+export const kellovali = ([a, b]: [number, number], lang: string): string => `${kello(a, lang)}–${kello(b % 1440, lang)}`;
 
 /** Viikonpäivän nimi `paiva` päivän päästä (Helsingin päivästä) lukijan kielellä. */
 export function viikonpaivanNimi(paiva: number, lang: string, now: Date = new Date()): string {

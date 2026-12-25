@@ -1,10 +1,12 @@
-import type { ReactNode } from 'react';
+import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
 import { useLocale } from '../i18n/useLocale';
 import type { Locale } from '../i18n/config';
-import { composeCardBody, cuisineLabel, googleReviewsUrl, type Restaurant } from '../data/restaurants';
+import { composeCardBody, googleReviewsUrl, KAVIMME, lajiTeksti, type Restaurant } from '../data/restaurants';
+import { monthYear } from '../data/photoCredit';
 import { withReferral } from '../lib/outbound';
 import { reviewsAria } from '../lib/a11yNimet';
+import { JUHLAPYHA_TEKSTI } from '../shared/openNow/juhlapyhat';
 import { Nuoli } from './evOsat';
 import { kellovali, paivanAjat, tilaNyt } from './aukiolo/aukiolo';
 import type { Aukiolot } from './aukiolo/useAukiolot';
@@ -13,12 +15,16 @@ import type { Aukiolot } from './aukiolo/useAukiolot';
  * Ravintolan kortti (SAANNOT 45, 107, 108): ylärivillä vasemmalla ruoka tai paikan tyyppi ja oikealla "Auki nyt", sitten nimi, Googlen
  * arvosana ja arvostelujen määrä, lyhyt kuvaus, omilla riveillään osoite ja tämän päivän ajat, alimpana napit. Sama järjestys jokaisessa
  * kortissa. Arvosana ja ajat näkyvät vain, kun ne ovat viikoittaisessa tilannekuvassa, ja niiden lukupäivä on listan otsikon alla
- * (AikojenLahde). Vanhaa toukokuun arvosanaa (restaurants-from-maps.json) ei näytetä missään.
+ * tai alla. Vanhaa toukokuun arvosanaa (restaurants-from-maps.json) ei näytetä missään. Juhlapyhänä ei näytetä auki tai kiinni -merkkiä
+ * eikä tavallista aikaa, vaan kehotus tarkistaa aukiolo.
  */
+
+/** Liian pieni kuva leveään korttiin: Luoston Skiknoolin kuva on 480 px, ja kortti on tietokoneella yli 700 px. */
+const LIIAN_PIENI = new Set(['luosto-skiknooli']);
 
 /** Kuva, joka esittää juuri tätä ravintolaa. Kuvituskuvaa ei näytetä (sääntö: vain aitoja kuvia). */
 export const oikeaKuva = (r: Restaurant): string | undefined =>
-  r.photo && (r.photoKind === 'partner' || r.photoKind === 'photo' || r.photoKind === 'commons') ? r.photo : undefined;
+  r.photo && !LIIAN_PIENI.has(r.slug) && (r.photoKind === 'partner' || r.photoKind === 'photo' || r.photoKind === 'commons') ? r.photo : undefined;
 
 /** Suomenkielinen kävijä saa ravintolan suomenkielisen listan, muut englanninkielisen, jos sellainen on. */
 export function ruokalista(r: Restaurant, locale: Locale): { url: string; pdf: boolean } | null {
@@ -35,23 +41,58 @@ const luku = (n: number, locale: Locale): string => new Intl.NumberFormat(locale
 /** Auki- tai kiinni-merkki. Tyhjä, kun ravintolan aukioloja ei tiedetä. */
 export function TilaMerkki({ r, aukiolot }: { r: Restaurant; aukiolot: Aukiolot }) {
   const { t } = useTranslation('pages');
-  const tila = aukiolot.kuva ? tilaNyt(aukiolot.kuva.places[r.googlePlaceId], aukiolot.kuva, aukiolot.nyt) : null;
+  const tila = aukiolot.kuva && !aukiolot.juhla ? tilaNyt(aukiolot.kuva.places[r.googlePlaceId], aukiolot.kuva, aukiolot.nyt) : null;
   if (!tila) return null;
   return tila.auki
     ? <span className="ld-merkki ld-merkki--vihrea">{t('home.heroCities.openNow')}</span>
     : <span className="ld-merkki">{t('kortti.kiinni')}</span>;
 }
 
-/** Tämän päivän ajat tekstinä, tai null kun tietoa ei ole. */
-export function useTanaan(): (r: Restaurant, a: Aukiolot) => string | null {
+/** Tämän päivän ajat, juhlapyhänä kehotus tarkistaa ne, tai null kun tietoa ei ole. */
+export function useTanaan(): (r: Restaurant, a: Aukiolot) => ReactNode {
   const { t } = useTranslation('pages');
   const { locale } = useLocale();
   return (r, a) => {
+    if (a.juhla) return <span className="ld-juhla">{JUHLAPYHA_TEKSTI[locale]}</span>;
     const ajat = a.kuva ? paivanAjat(a.kuva.places[r.googlePlaceId], a.kuva, a.nyt) : null;
     if (!ajat) return null;
     if (ajat === 'ympari') return t('kortti.ympariVuorokauden');
-    return ajat.length ? ajat.map((x) => kellovali(x, locale)).join(', ') : t('kortti.kiinniTanaan');
+    if (!ajat.length) return t('kortti.kiinniTanaan');
+    return ajat.map((x, i) => <span key={x[0]} className="ld-aikavali">{kellovali(x, locale)}{i < ajat.length - 1 && ','}</span>);
   };
+}
+
+/** Kuvaus enintään kolmella rivillä (SAANNOT 107). Pidemmän voi avata: teksti ei katkea ilman, että loppu löytyy (Vesa 19.10.2026). */
+function Kuvaus({ teksti }: { teksti: string | null }) {
+  const { t } = useTranslation('pages');
+  const ref = useRef<HTMLParagraphElement>(null);
+  const [auki, setAuki] = useState(false);
+  const [pitka, setPitka] = useState(false);
+  useEffect(() => {
+    const p = ref.current;
+    if (!p || auki) return;
+    const mittaa = () => setPitka(p.scrollHeight > p.clientHeight + 3);
+    mittaa();
+    const vahti = new ResizeObserver(mittaa);
+    vahti.observe(p);
+    return () => vahti.disconnect();
+  }, [auki, teksti]);
+  return (
+    <div className="ld-rk-kuvaus">
+      {teksti && <p ref={ref} className={auki ? undefined : 'ld-kolme-rivia'}>{teksti}</p>}
+      {pitka && !auki && <button type="button" onClick={() => setAuki(true)}>{t('kortti.lueLisaa')}</button>}
+    </div>
+  );
+}
+
+/** "Kävimme täällä 10/2026": vain ravintolat, joissa söimme itse. */
+function Kaynti({ r }: { r: Restaurant }) {
+  const { t } = useTranslation('pages');
+  const { locale } = useLocale();
+  const kk = KAVIMME[r.slug];
+  if (!kk) return null;
+  const cjk = locale === 'ja' || locale === 'ko' || locale === 'zh-CN';
+  return <span className="ld-kaynti">{t('kortti.kavimme', { kk: cjk ? monthYear(kk, locale) : kk.split('-').reverse().join('/') })}</span>;
 }
 
 function Arvio({ r, aukiolot }: { r: Restaurant; aukiolot: Aukiolot }) {
@@ -95,12 +136,10 @@ function Napit({ r, kampanja, lisa }: { r: Restaurant; kampanja: Kampanja; lisa?
   return <div className="ld-rk-napit">{napit}{lisa}</div>;
 }
 
-export function RavintolaKortti({ r, aukiolot, kampanja = 'restaurants', suositus = false, paikka, lisa }: {
+export function RavintolaKortti({ r, aukiolot, kampanja = 'restaurants', paikka, lisa }: {
   r: Restaurant;
   aukiolot: Aukiolot;
   kampanja?: Kampanja;
-  /** Paikkakunnan suosikki: pieni merkki kuvan kulmassa. */
-  suositus?: boolean;
   /** Paikkakunnan nimi, kun samassa listassa on monta paikkakuntaa. */
   paikka?: string;
   /** Rivi nappien alla, esimerkiksi majoitus samalla paikkakunnalla. */
@@ -109,15 +148,14 @@ export function RavintolaKortti({ r, aukiolot, kampanja = 'restaurants', suositu
   const { t } = useTranslation('pages');
   const { locale } = useLocale();
   const tanaan = useTanaan()(r, aukiolot);
-  const kuvaus = composeCardBody(r, locale);
   const kuva = oikeaKuva(r);
-  const laji = paikka ?? cuisineLabel(r, locale);
+  const laji = paikka ?? lajiTeksti(r, locale);
   return (
     <article id={r.slug} className="ld-rk">
       {kuva && (
         <div className="ld-rk-kuva">
           <img src={kuva} alt={r.name} width={800} height={533} loading="lazy" decoding="async" translate="no" />
-          {suositus && <span className="ld-suositus">{t('restaurants.editorsPick')}</span>}
+          <Kaynti r={r} />
         </div>
       )}
       <div className="ld-rk-yla">
@@ -126,7 +164,7 @@ export function RavintolaKortti({ r, aukiolot, kampanja = 'restaurants', suositu
       </div>
       <h3 translate="no">{r.name}</h3>
       <div className="ld-rk-arviorivi"><Arvio r={r} aukiolot={aukiolot} /></div>
-      <p className="ld-rk-kuvaus">{kuvaus}</p>
+      <Kuvaus teksti={composeCardBody(r, locale)} />
       <dl className="ld-rk-tiedot">
         <div>
           <dt>{t('kortti.osoite')}</dt>
@@ -155,15 +193,14 @@ export function RavintolaRivit({ lista, aukiolot, kampanja = 'restaurants', paik
     <ul className="ld-rivilista">
       {lista.map((r) => {
         const ajat = tanaan(r, aukiolot);
-        const teksti = composeCardBody(r, locale);
         return (
           <li key={r.slug} id={r.slug}>
             <div className="ld-rivilista-nimi">
               <h3 translate="no">{r.name}</h3>
-              <p className="ld-rk-laji">{paikka?.(r) ?? cuisineLabel(r, locale)}</p>
+              <p className="ld-rk-laji">{paikka?.(r) ?? lajiTeksti(r, locale)}</p>
             </div>
             <div className="ld-rivilista-teksti">
-              {teksti && <p>{teksti}</p>}
+              <Kuvaus teksti={composeCardBody(r, locale)} />
               <Arvio r={r} aukiolot={aukiolot} />
             </div>
             <dl className="ld-rk-tiedot">
@@ -182,12 +219,10 @@ export function RavintolaRivit({ lista, aukiolot, kampanja = 'restaurants', paik
 }
 
 /** Kuvalliset kortit ruudukossa ja kuvattomat riveinä niiden alla. */
-export function RavintolaLista({ lista, aukiolot, kampanja = 'restaurants', suosikki, rivina = false, lisaaOtsikko, paikka, lisa }: {
+export function RavintolaLista({ lista, aukiolot, kampanja = 'restaurants', rivina = false, lisaaOtsikko, paikka, lisa }: {
   lista: Restaurant[];
   aukiolot: Aukiolot;
   kampanja?: Kampanja;
-  /** Paikkakunnan suosikin slug. */
-  suosikki?: string;
   /** Puhelimella matalat rivikortit (pitkä luettelo). */
   rivina?: boolean;
   /** Väliotsikko kuvattomien rivien yläpuolelle. */
@@ -202,7 +237,7 @@ export function RavintolaLista({ lista, aukiolot, kampanja = 'restaurants', suos
     <>
       {kuvalliset.length > 0 && (
         <div className={`ld-rk-ruudukko${rivina ? ' ld-rk-ruudukko--rivit' : ''}`} data-maara={kuvalliset.length}>
-          {kuvalliset.map((r) => <RavintolaKortti key={r.slug} r={r} aukiolot={aukiolot} kampanja={kampanja} suositus={r.slug === suosikki} paikka={paikka?.(r)} lisa={lisa?.(r)} />)}
+          {kuvalliset.map((r) => <RavintolaKortti key={r.slug} r={r} aukiolot={aukiolot} kampanja={kampanja} paikka={paikka?.(r)} lisa={lisa?.(r)} />)}
         </div>
       )}
       {kuvattomat.length > 0 && kuvalliset.length > 0 && lisaaOtsikko && <h3 className="ld-valiotsikko">{lisaaOtsikko}</h3>}

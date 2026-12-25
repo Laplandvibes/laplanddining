@@ -22,11 +22,6 @@
     "picksHeadline": "Beginnen Sie mit diesen sechs",
     "picksLead": "Sechs Restaurants in verschiedenen Teilen Lapplands. Reservieren Sie rechtzeitig, denn viele Lokale sind klein.",
     "picksCtaAll": "Alle {{count}} Restaurants ansehen",
-    "midnightHeadline1": "Abendessen draußen,",
-    "midnightHeadline2": "wenn die Sonne nicht untergeht.",
-    "midnightBody": "In Rovaniemi geht die Sonne vom 6. Juni bis 7. Juli nicht unter. Weiter nördlich dauert es länger. Dann können Sie abends auf der Terrasse essen und die Speisekarte ohne Lampe lesen. Prüfen Sie die Öffnungszeiten, denn einige Restaurants haben im Sommer geschlossen.",
-    "midnightCtaGuide": "Zum Essensführer für den Sommer",
-    "midnightCtaStays": "Sommerunterkünfte finden",
     "cuisineHeadline": "Was man in Lappland isst",
     "cuisineLead": "Drei Arten, in Lappland zu essen.",
     "cuisineCards": [
@@ -54,7 +49,7 @@
       "lead": "Antworten, bevor Sie einen Tisch reservieren.",
       "stillWonderingKicker": "Noch Fragen?",
       "stillWonderingBodyPrefix": "Schreiben Sie an ",
-      "stillWonderingBodySuffix": ", wir antworten meist noch am selben Tag.",
+      "stillWonderingBodySuffix": ", wir antworten per E-Mail.",
       "items": [
         {
           "question": "Wo in Lappland gibt es Fine Dining?",
@@ -84,15 +79,15 @@
     "description": "Restaurants in Lappland nach Orten. Rovaniemi, Levi, Saariselkä, Inari, Ylläs und mehr. Google-Bewertungen, Menülinks und ein Hotel in der Nähe.",
     "heroH1": "Alle Restaurants in Lappland",
     "heroLeadTemplate": "Auf der Liste stehen {{restaurantCount}} Restaurants und {{cityCount}} Orte. Bei den meisten sehen Sie Öffnungszeiten, Google-Bewertung und einen Link zur Speisekarte.",
-    "filterAll": "Alle Städte",
+    "filterAll": "Alle Orte",
     "showAllInCity": "Alle {{count}} Restaurants in {{city}} anzeigen",
     "cityRestaurantsSingular": "Restaurant",
     "cityRestaurantsPlural": "Restaurants",
     "websiteLabel": "Webseite besuchen",
     "mapsLabel": "In Maps öffnen",
-    "foodToursBtnTemplate": "Food-Touren ({{city}})",
+    "foodToursBtnTemplate": "Food-Touren in {{at}}",
     "bottomHeadlineTemplate": "So haben wir {{count}} Restaurants ausgewählt",
-    "bottomLead": "Die Liste beruht auf den Google-Bewertungen und der Zahl der Rezensionen. Fast-Food-Ketten haben wir weggelassen. An jedem Ort haben wir einen Favoriten hervorgehoben. Stand {{date}}.",
+    "bottomLead": "Die Liste beruht auf den Google-Bewertungen und der Zahl der Rezensionen. Fast-Food-Ketten haben wir weggelassen. Stand {{date}}.",
     "bottomPartner": "Gehört Ihnen ein Restaurant? Als Partner erhalten Sie einen größeren Eintrag, eine eigene Vorstellung und Highlights aus der Speisekarte.",
     "cityVibes": {
       "Rovaniemi": "Lapplands größte Stadt mit den meisten Restaurants",
@@ -115,7 +110,6 @@
       "Salla": "Ein Fjälldorf nahe der Ostgrenze",
       "Posio": "Seen und Handwerk, nahe am Riisitunturi"
     },
-    "editorsPick": "Wir empfehlen",
     "menuLabel": "Speisekarte",
     "menuLabelPdf": "Speisekarte (PDF)",
     "introP1": "Die Bewertungen kommen von Google. Über den Link können Sie die Rezensionen selbst lesen.",
@@ -339,15 +333,15 @@
     "title": "Fine Dining in und um Lappland",
     "description": "Restaurants in Lappland mit den besten Google-Bewertungen. Speisesäle, Wildnisküchen und Kota-Tische, mit Links zu Rezensionen und Speisekarten.",
     "heroH1": "Fine Dining in und um Lappland",
-    "heroLeadTemplate": "Die besten Google-Bewertungen unter {{count}} Restaurants. Dabei sind Hotelrestaurants, kleine Küchen und Kotas.",
     "stayInTemplate": "In der Nähe übernachten ({{city}})",
     "introTitle": "Bevor Sie einen Tisch reservieren",
     "introP1": "Über den Stern kommen Sie zu den Google-Rezensionen. Sehen Sie sich auch die Speisekarte an, denn dieselbe Bewertung kann für ganz unterschiedliche Abende stehen.",
-    "introP2": "Die Speisekarte wechselt mit der Jahreszeit. Viele Restaurants sind klein, reservieren Sie also rechtzeitig und geben Sie Allergien an."
+    "introP2": "Die Speisekarte wechselt mit der Jahreszeit. Viele Restaurants sind klein, reservieren Sie also rechtzeitig und geben Sie Allergien an.",
+    "heroLead": "Abendessen mit mehreren Gängen, mit Rentier, Fisch und Beeren. Speisekarte und Preis finden Sie auf der Website des Restaurants."
   },
   "midnightSunDining": {
     "title": "Essen unter der Mitternachtssonne in Lappland",
-    "description": "Essen unter der Mitternachtssonne. Terrassen, Kota-Feuer und späte Abendessen in Rovaniemi, Levi, Inari und Saariselkä, wenn die Sonne nicht untergeht.",
+    "description": "Essen unter der Mitternachtssonne in Rovaniemi, Levi, Inari und Saariselkä. Was im Sommer auf der Karte steht und warum Sie die Öffnungszeiten prüfen sollten.",
     "heroLead": "Im Sommer können Sie bis spät am Abend draußen essen, weil es hell ist. In Rovaniemi geht die Sonne vom 6. Juni bis 7. Juli nicht unter. Weiter nördlich dauert es länger. Prüfen Sie die Sommerzeiten des Restaurants, bevor Sie losfahren.",
     "heroCtaWhere": "Restaurants ansehen",
     "heroCtaStays": "Unterkunft für den Sommer finden",
@@ -387,7 +381,13 @@
     "bottomLead": "Wählen Sie zuerst das Restaurant und buchen Sie dann eine Unterkunft in der Nähe.",
     "bottomCtaBrowse": "Alle Restaurants ansehen",
     "bottomCtaArctic": "Über arktische Zutaten lesen",
-    "heroH1": "Essen unter der Mitternachtssonne in Lappland"
+    "heroH1": "Essen unter der Mitternachtssonne in Lappland",
+    "nosto": {
+      "otsikko": "Abendessen im Freien, wenn die Sonne nicht untergeht",
+      "teksti": "In Rovaniemi geht die Sonne vom 6. Juni bis 7. Juli nicht unter. Weiter nördlich dauert es länger. Dann können Sie abends auf der Terrasse essen und die Speisekarte ohne Lampe lesen. Prüfen Sie die Öffnungszeiten, denn einige Restaurants haben im Sommer geschlossen.",
+      "opas": "Zum Essensführer für den Sommer",
+      "majoitus": "Sommerunterkünfte finden"
+    }
   },
   "foodHistory": {
     "title": "Lapplands Esskultur und samische Küche",
@@ -628,7 +628,9 @@
     "ympariVuorokauden": "Rund um die Uhr",
     "luettu": "Öffnungszeiten und Bewertungen von Google, Stand {{d}}. An Feiertagen können die Zeiten abweichen.",
     "lisaaListalla": "Mehr Restaurants in {{at}}",
-    "kumppanilinkki": "Partnerlink"
+    "kumppanilinkki": "Partnerlink",
+    "kavimme": "Wir waren hier {{kk}}",
+    "lueLisaa": "Weiter entdecken"
   },
   "valitsin": {
     "paikkakunta": "Ort",

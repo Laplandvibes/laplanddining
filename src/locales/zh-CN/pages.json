@@ -23,11 +23,6 @@
     "picksHeadline": "从这六家开始",
     "picksLead": "拉普兰各地的六家餐厅。许多餐厅很小，请尽早订座。",
     "picksCtaAll": "浏览全部 {{count}} 家餐厅",
-    "midnightHeadline1": "在户外吃晚餐，",
-    "midnightHeadline2": "太阳不落的季节。",
-    "midnightBody": "罗瓦涅米在6月6日至7月7日太阳不落山。再往北，持续时间更长。这时您可以晚上在露台用餐，不开灯也能看清菜单。有些餐厅夏季休息，请先查看营业时间。",
-    "midnightCtaGuide": "阅读夏季美食指南",
-    "midnightCtaStays": "寻找夏季住宿",
     "cuisineHeadline": "在拉普兰吃什么",
     "cuisineLead": "在拉普兰用餐的三种方式。",
     "cuisineCards": [
@@ -55,7 +50,7 @@
       "lead": "订座前可以先看看这些解答。",
       "stillWonderingKicker": "还有疑问？",
       "stillWonderingBodyPrefix": "写信到 ",
-      "stillWonderingBodySuffix": "，我们通常当天回复。",
+      "stillWonderingBodySuffix": "，我们会通过邮件回复。",
       "items": [
         {
           "question": "拉普兰哪里有高级餐厅（fine dining）？",
@@ -85,15 +80,15 @@
     "description": "按城镇查找拉普兰餐厅。罗瓦涅米、莱维、萨利色尔卡、伊纳里、于拉斯等地。附 Google 评分、菜单链接与附近酒店。",
     "heroH1": "拉普兰餐厅大全",
     "heroLeadTemplate": "清单上有{{cityCount}}个地点的{{restaurantCount}}家餐厅。大多数餐厅都能看到营业时间、Google评分和菜单链接。",
-    "filterAll": "所有城市",
+    "filterAll": "全部地点",
     "showAllInCity": "查看{{city}}的全部 {{count}} 家餐厅",
     "cityRestaurantsSingular": "家餐厅",
     "cityRestaurantsPlural": "家餐厅",
     "websiteLabel": "访问网站",
     "mapsLabel": "在地图中打开",
-    "foodToursBtnTemplate": "美食之旅（{{city}}）",
+    "foodToursBtnTemplate": "{{at}}美食之旅",
     "bottomHeadlineTemplate": "我们如何选出 {{count}} 家餐厅",
-    "bottomLead": "这份清单依据Google评分和评价数量。我们排除了快餐连锁店。我们在每个地点选出一家最喜欢的餐厅。更新于{{date}}。",
+    "bottomLead": "这份清单依据Google评分和评价数量。我们排除了快餐连锁店。更新于{{date}}。",
     "bottomPartner": "您是餐厅老板吗？成为合作伙伴后，您将获得更大的卡片、专属介绍和菜单亮点。",
     "cityVibes": {
       "Rovaniemi": "拉普兰最大的城市，餐厅最多",
@@ -116,7 +111,6 @@
       "Salla": "靠近东部边境的山村",
       "Posio": "湖泊与手工艺，靠近Riisitunturi"
     },
-    "editorsPick": "我们推荐",
     "menuLabel": "菜单",
     "menuLabelPdf": "菜单（PDF）",
     "introP1": "评分来自Google。点击链接可以自己阅读评价。",
@@ -340,15 +334,15 @@
     "title": "拉普兰及周边的高级餐饮",
     "description": "拉普兰 Google 评分最高的餐厅，按评分排序。从室内餐厅、野外厨房到柴火小屋（kota）餐厅，附评论与菜单链接。",
     "heroH1": "拉普兰及周边的高级餐饮",
-    "heroLeadTemplate": "{{count}}家餐厅中Google评分最高的几家。有酒店餐厅、小厨房和科塔帐篷（Kota）。",
     "stayInTemplate": "住在附近（{{city}}）",
     "introTitle": "订位之前",
     "introP1": "点击星标可以阅读Google评价。也请看看菜单，因为同样的评分可能意味着完全不同的夜晚。",
-    "introP2": "菜单随季节更换。许多餐厅很小，请尽早订座，并告知过敏情况。"
+    "introP2": "菜单随季节更换。许多餐厅很小，请尽早订座，并告知过敏情况。",
+    "heroLead": "有多道菜的晚餐，包括驯鹿肉、鱼和浆果。菜单和价格请看餐厅自己的网站。"
   },
   "midnightSunDining": {
     "title": "拉普兰午夜太阳下的用餐",
-    "description": "在拉普兰的午夜阳光下用餐。太阳不落的季节里，罗瓦涅米、莱维、伊纳里与萨利色尔卡的露台、科塔篝火与深夜晚餐。",
+    "description": "午夜太阳季节，在罗瓦涅米、莱维、伊纳里和萨利色尔卡去哪里用餐。介绍夏季菜单上的食材，以及为什么要提前确认营业时间。",
     "heroLead": "夏天天色明亮，很晚也能在户外用餐。罗瓦涅米在6月6日至7月7日太阳不落山。再往北，持续时间更长。出发前请查看餐厅的夏季营业时间。",
     "heroCtaWhere": "查看餐厅",
     "heroCtaStays": "寻找夏季住宿",
@@ -388,7 +382,13 @@
     "bottomLead": "先选餐厅，再在附近预订住宿。",
     "bottomCtaBrowse": "浏览全部餐厅",
     "bottomCtaArctic": "了解北极食材",
-    "heroH1": "拉普兰午夜太阳下的用餐"
+    "heroH1": "拉普兰午夜太阳下的用餐",
+    "nosto": {
+      "otsikko": "太阳不落时，在户外用晚餐",
+      "teksti": "罗瓦涅米在6月6日至7月7日太阳不落山。再往北，持续时间更长。这时您可以晚上在露台用餐，不开灯也能看清菜单。有些餐厅夏季休息，请先查看营业时间。",
+      "opas": "阅读夏季美食指南",
+      "majoitus": "寻找夏季住宿"
+    }
   },
   "foodHistory": {
     "title": "拉普兰美食史与萨米料理",
@@ -629,7 +629,9 @@
     "ympariVuorokauden": "24小时营业",
     "luettu": "营业时间和评分来自Google，读取日期为{{d}}。节假日营业时间可能不同。",
     "lisaaListalla": "{{at}}的更多餐厅",
-    "kumppanilinkki": "合作推广链接"
+    "kumppanilinkki": "合作推广链接",
+    "kavimme": "{{kk}}到访",
+    "lueLisaa": "继续探索"
   },
   "valitsin": {
     "paikkakunta": "地点",

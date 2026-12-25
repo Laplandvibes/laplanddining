@@ -35,6 +35,7 @@ type Override = Partial<Pick<Restaurant,
   | 'reservationPolicy'
   | 'website'
   | 'city'
+  | 'shortAddress'
 >> & {
   /**
    * Ravintola on lopettanut tai ilmoittaa olevansa suljettu toistaiseksi.
@@ -198,6 +199,8 @@ export const restaurantOverrides: Record<string, Override> = {
 
   // Panoramic Restaurant TUIKKU — Levi (top pick)
   'ChIJ7zWSIUxN0kUREMxPrEL0c40': {
+    // Mapsissa "Tuikuntie 11/ Tunturitie 421 Levi" (Hero 25.12.2026: osoite siistiksi).
+    shortAddress: 'Tunturitie 421, Levi',
     curatedDescription: {
       en: 'A restaurant up on Levi fell. Book a table and plan how you get down in the evening.',
       fi: 'Ravintola ylhäällä Levitunturilla. Varaa pöytä ja mieti, miten pääset illalla alas.',
@@ -576,6 +579,8 @@ export const restaurantOverrides: Record<string, Override> = {
 
   // Kekäle — Levin keskusta. Leville 0,0 km, Kittilään 17,2 km.
   'ChIJ15wJlt1N0kUR0NXQXtWz7qE': {
+    // Mapsissa vain "99130 Kittilä". Katuosoite ravintolan omalta sivulta kekale.levihotelspa.fi, luettu 25.12.2026.
+    shortAddress: 'Levintie 1590, Levi',
     curatedDescription: {
       en: 'A small kitchen in the centre of Levi that keeps the menu short.',
       fi: 'Pieni keittiö Levin keskustassa. Ruokalista on pidetty lyhyenä.',

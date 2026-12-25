@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import type { Snapshot } from '../../shared/openNow/openNow';
+import { juhlapyhaNyt } from '../../shared/openNow/juhlapyhat';
 
 /**
  * Ravintoloiden aukiolot, Googlen arvosana ja arvostelujen määrä yhtenä hakuna koko sivustolle. Sama tilannekuva palvelee etusivun valitsinta,
@@ -11,6 +12,8 @@ export interface Aukiolot {
   /** Haku on vielä kesken. */
   haetaan: boolean;
   nyt: Date;
+  /** Tänään on juhlapyhä: auki ja kiinni -merkkejä eikä tavallisia aikoja näytetä (shared/openNow/juhlapyhat.ts). */
+  juhla: boolean;
 }
 
 let kuva: Snapshot | null = null;
@@ -39,5 +42,5 @@ export function useAukiolot(): Aukiolot {
     const kellotus = window.setInterval(() => setNyt(new Date()), 60_000);
     return () => { kuulijat.delete(kuuntele); window.clearInterval(kellotus); };
   }, []);
-  return { kuva, haetaan: !valmis, nyt };
+  return { kuva, haetaan: !valmis, nyt, juhla: juhlapyhaNyt(nyt) };
 }

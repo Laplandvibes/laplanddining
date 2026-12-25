@@ -53,7 +53,7 @@ export default function FineDining() {
         image: 'https://laplanddining.com/images/commons/inari-wilderness-hotel-restaurant-1920.webp',
       }} />
 
-      <PageHero nimi={HERO} kohta="40% 60%" otsikko={t('fineDining.heroH1')} johdanto={t('fineDining.heroLeadTemplate', { count: restaurants.length })} matala />
+      <PageHero nimi={HERO} kohta="40% 60%" otsikko={t('fineDining.heroH1')} johdanto={t('fineDining.heroLead')} matala />
 
       <section className="ev-osio" style={taustat('jaa', 'lumi')}>
         <div className="ev-sisus">

@@ -22,11 +22,6 @@
     "picksHeadline": "Begin met deze zes",
     "picksLead": "Zes restaurants verspreid over Lapland. Reserveer op tijd een tafel, want veel zaken zijn klein.",
     "picksCtaAll": "Bekijk alle {{count}} restaurants",
-    "midnightHeadline1": "Buiten dineren,",
-    "midnightHeadline2": "als de zon niet ondergaat.",
-    "midnightBody": "In Rovaniemi gaat de zon van 6 juni tot en met 7 juli niet onder. Verder naar het noorden duurt het langer. U kunt dan ’s avonds op het terras eten en de menukaart zonder lamp lezen. Bekijk de openingstijden, want sommige restaurants zijn in de zomer dicht.",
-    "midnightCtaGuide": "Lees de culinaire zomergids",
-    "midnightCtaStays": "Vind zomerverblijven",
     "cuisineHeadline": "Wat u eet in Lapland",
     "cuisineLead": "Drie manieren om in Lapland te eten.",
     "cuisineCards": [
@@ -54,7 +49,7 @@
       "lead": "Antwoorden voordat u een tafel reserveert.",
       "stillWonderingKicker": "Nog vragen?",
       "stillWonderingBodyPrefix": "Mail ",
-      "stillWonderingBodySuffix": ", we antwoorden meestal dezelfde dag.",
+      "stillWonderingBodySuffix": ", we antwoorden per e-mail.",
       "items": [
         {
           "question": "Waar vindt u fine dining in Lapland?",
@@ -84,15 +79,15 @@
     "description": "Restaurants in Lapland per bestemming. Rovaniemi, Levi, Saariselkä, Inari, Ylläs en meer. Google-beoordelingen, menulinks en een hotel in de buurt.",
     "heroH1": "Alle restaurants in Lapland",
     "heroLeadTemplate": "Op de lijst staan {{restaurantCount}} restaurants in {{cityCount}} plaatsen. Van de meeste ziet u de openingstijden, de Google-beoordeling en een link naar de menukaart.",
-    "filterAll": "Alle steden",
+    "filterAll": "Alle plaatsen",
     "showAllInCity": "Bekijk alle {{count}} restaurants in {{city}}",
     "cityRestaurantsSingular": "restaurant",
     "cityRestaurantsPlural": "restaurants",
     "websiteLabel": "Bezoek website",
     "mapsLabel": "Openen in Maps",
-    "foodToursBtnTemplate": "Culinaire tours in {{city}}",
+    "foodToursBtnTemplate": "Culinaire tours in {{at}}",
     "bottomHeadlineTemplate": "Zo kozen wij {{count}} restaurants",
-    "bottomLead": "De lijst is gebaseerd op de beoordelingen op Google en het aantal recensies. Fastfoodketens hebben we weggelaten. In elke plaats kozen we één favoriet. Bijgewerkt op {{date}}.",
+    "bottomLead": "De lijst is gebaseerd op de beoordelingen op Google en het aantal recensies. Fastfoodketens hebben we weggelaten. Bijgewerkt op {{date}}.",
     "bottomPartner": "Hebt u een restaurant? Als partner krijgt u een uitgebreidere vermelding, een eigen beschrijving en gerechten van uw menukaart in beeld.",
     "cityVibes": {
       "Rovaniemi": "De grootste stad van Lapland, met de meeste restaurants",
@@ -115,7 +110,6 @@
       "Salla": "Een fjälldorp vlak bij de oostgrens",
       "Posio": "Meren en ambachten, vlak bij Riisitunturi"
     },
-    "editorsPick": "Onze aanrader",
     "menuLabel": "Menukaart",
     "menuLabelPdf": "Menukaart (PDF)",
     "introP1": "De beoordelingen komen van Google. Via de link leest u de recensies zelf.",
@@ -339,15 +333,15 @@
     "title": "Fine dining in en rond Lapland",
     "description": "De restaurants in Lapland met de hoogste Google-beoordeling. Eetzalen, wilderniskeukens en kotatafels, met links naar recensies en menu’s.",
     "heroH1": "Fine dining in en rond Lapland",
-    "heroLeadTemplate": "De beste Google-beoordelingen van {{count}} restaurants. Er zijn hotelrestaurants, kleine keukens en kota’s bij.",
     "stayInTemplate": "Overnachten in {{city}}",
     "introTitle": "Voordat u een tafel reserveert",
     "introP1": "Via de ster leest u de Google-recensies. Bekijk ook de menukaart, want dezelfde beoordeling kan een heel andere avond betekenen.",
-    "introP2": "De menukaart wisselt met de seizoenen. Veel restaurants zijn klein, dus reserveer op tijd een tafel en geef allergieën door."
+    "introP2": "De menukaart wisselt met de seizoenen. Veel restaurants zijn klein, dus reserveer op tijd een tafel en geef allergieën door.",
+    "heroLead": "Diners van meerdere gangen met rendier, vis en bessen. Het restaurant vermeldt het menu en de prijs op de eigen website."
   },
   "midnightSunDining": {
     "title": "Dineren onder de middernachtzon in Lapland",
-    "description": "Waar u eet onder de middernachtzon. Terrassen, kotavuren en late diners in Rovaniemi, Levi, Inari en Saariselkä als de zon niet ondergaat.",
+    "description": "Waar u eet onder de middernachtzon in Rovaniemi, Levi, Inari en Saariselkä. Wat er in de zomer op de kaart staat en waarom u de openingstijden checkt.",
     "heroLead": "In de zomer kunt u tot laat op de avond buiten eten, omdat het licht is. In Rovaniemi gaat de zon van 6 juni tot en met 7 juli niet onder. Verder naar het noorden duurt het langer. Bekijk de zomertijden van het restaurant voordat u gaat.",
     "heroCtaWhere": "Bekijk de adressen",
     "heroCtaStays": "Zoek een verblijf voor de zomer",
@@ -387,7 +381,13 @@
     "bottomLead": "Kies eerst een restaurant en boek daarna een verblijf in de buurt.",
     "bottomCtaBrowse": "Bekijk alle restaurants",
     "bottomCtaArctic": "Lees over Arctische ingrediënten",
-    "heroH1": "Dineren onder de middernachtzon in Lapland"
+    "heroH1": "Dineren onder de middernachtzon in Lapland",
+    "nosto": {
+      "otsikko": "Buiten dineren als de zon niet ondergaat",
+      "teksti": "In Rovaniemi gaat de zon van 6 juni tot en met 7 juli niet onder. Verder naar het noorden duurt het langer. U kunt dan ’s avonds op het terras eten en de menukaart zonder lamp lezen. Bekijk de openingstijden, want sommige restaurants zijn in de zomer dicht.",
+      "opas": "Lees de culinaire zomergids",
+      "majoitus": "Vind zomerverblijven"
+    }
   },
   "foodHistory": {
     "title": "Laplands eetgeschiedenis en Samische keuken",
@@ -628,7 +628,9 @@
     "ympariVuorokauden": "24 uur open",
     "luettu": "Openingstijden en beoordelingen van Google, bekeken op {{d}}. Op feestdagen kunnen de tijden afwijken.",
     "lisaaListalla": "Meer restaurants in {{at}}",
-    "kumppanilinkki": "Partnerlink"
+    "kumppanilinkki": "Partnerlink",
+    "kavimme": "Wij waren hier {{kk}}",
+    "lueLisaa": "Blijf ontdekken"
   },
   "valitsin": {
     "paikkakunta": "Plaats",

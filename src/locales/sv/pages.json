@@ -24,11 +24,6 @@
     "picksHeadline": "Börja med dessa sex",
     "picksLead": "Sex restauranger i olika delar av Lappland. Boka bord i god tid, för många ställen är små.",
     "picksCtaAll": "Se alla {{count}} restauranger",
-    "midnightHeadline1": "Middag utomhus,",
-    "midnightHeadline2": "när solen inte går ner.",
-    "midnightBody": "I Rovaniemi går solen inte ner från 6 juni till 7 juli. Längre norrut varar det längre. Då kan du äta på terrassen på kvällen och läsa menyn utan lampa. Kolla öppettiderna, för en del restauranger har stängt på sommaren.",
-    "midnightCtaGuide": "Läs sommarens matguide",
-    "midnightCtaStays": "Hitta sommarboenden",
     "cuisineHeadline": "Vad man äter i Lappland",
     "cuisineLead": "Tre sätt att äta i Lappland.",
     "cuisineCards": [
@@ -56,7 +51,7 @@
       "lead": "Svar innan du bokar bord.",
       "stillWonderingKicker": "Undrar du fortfarande?",
       "stillWonderingBodyPrefix": "Mejla ",
-      "stillWonderingBodySuffix": ", vi svarar oftast samma dag.",
+      "stillWonderingBodySuffix": ", vi svarar via mejl.",
       "items": [
         {
           "question": "Var i Lappland finns det fine dining?",
@@ -86,15 +81,15 @@
     "description": "Restauranger i Lappland ort för ort. Rovaniemi, Levi, Saariselkä, Inari, Ylläs med flera. Google-betyg, menylänkar och ett hotell i närheten.",
     "heroH1": "Alla restauranger i Lappland",
     "heroLeadTemplate": "Listan har {{restaurantCount}} restauranger och {{cityCount}} orter. För de flesta ser du öppettider, Google-betyg och en länk till menyn.",
-    "filterAll": "Alla städer",
+    "filterAll": "Alla orter",
     "showAllInCity": "Visa alla {{count}} restauranger i {{city}}",
     "cityRestaurantsSingular": "restaurang",
     "cityRestaurantsPlural": "restauranger",
     "websiteLabel": "Besök webbplatsen",
     "mapsLabel": "Öppna i Maps",
-    "foodToursBtnTemplate": "Matturer ({{city}})",
+    "foodToursBtnTemplate": "Matturer i {{at}}",
     "bottomHeadlineTemplate": "Så valde vi {{count}} restauranger",
-    "bottomLead": "Listan bygger på betygen på Google och antalet recensioner. Vi tog inte med snabbmatskedjor. På varje ort lyfte vi fram en favorit. Uppdaterad {{date}}.",
+    "bottomLead": "Listan bygger på betygen på Google och antalet recensioner. Vi tog inte med snabbmatskedjor. Uppdaterad {{date}}.",
     "bottomPartner": "Äger du en restaurang? Som partner får du ett större kort, en egen presentation och utvalda rätter ur menyn.",
     "cityVibes": {
       "Rovaniemi": "Lapplands största stad, flest restauranger",
@@ -117,7 +112,6 @@
       "Salla": "En fjällby nära östgränsen",
       "Posio": "Sjöar och hantverk, nära Riisitunturi"
     },
-    "editorsPick": "Vi rekommenderar",
     "menuLabel": "Meny",
     "menuLabelPdf": "Meny (PDF)",
     "introP1": "Betygen kommer från Google. Via länken kan du läsa recensionerna själv.",
@@ -341,15 +335,15 @@
     "title": "Fine dining i och kring Lappland",
     "description": "Restaurangerna i Lappland med högst Google-betyg. Matsalar, vildmarkskök och kåtabord, med länkar till recensioner och menyer.",
     "heroH1": "Fine dining i och kring Lappland",
-    "heroLeadTemplate": "De bästa Google-betygen bland {{count}} restauranger. Här finns hotellrestauranger, små kök och kåtor.",
     "stayInTemplate": "Bo i närheten ({{city}})",
     "introTitle": "Innan du bokar bord",
     "introP1": "Via stjärnan kommer du till recensionerna på Google. Titta också på menyn, för samma betyg kan betyda väldigt olika kvällar.",
-    "introP2": "Menyn ändras med årstiden. Många restauranger är små, så boka bord i god tid och meddela allergier."
+    "introP2": "Menyn ändras med årstiden. Många restauranger är små, så boka bord i god tid och meddela allergier.",
+    "heroLead": "Middagar i flera rätter med ren, fisk och bär. Restaurangen visar meny och pris på sin egen webbplats."
   },
   "midnightSunDining": {
     "title": "Middag i midnattssol i Lappland",
-    "description": "Var du äter under midnattssolen. Terrasser, kåtaeldar och sena middagar i Rovaniemi, Levi, Enare och Saariselkä när solen inte går ner.",
+    "description": "Var du äter under midnattssolen i Rovaniemi, Levi, Enare och Saariselkä. Sommarens råvaror och varför du bör kontrollera öppettiderna.",
     "heroLead": "På sommaren kan du äta ute långt in på kvällen, eftersom det är ljust. I Rovaniemi går solen inte ner från 6 juni till 7 juli. Längre norrut varar det längre. Kolla restaurangens sommartider innan du åker.",
     "heroCtaWhere": "Se ställena",
     "heroCtaStays": "Hitta boende för sommaren",
@@ -389,7 +383,13 @@
     "bottomLead": "Välj först restaurang och boka sedan boende i närheten.",
     "bottomCtaBrowse": "Bläddra bland alla restauranger",
     "bottomCtaArctic": "Läs om arktiska råvaror",
-    "heroH1": "Middag i midnattssol i Lappland"
+    "heroH1": "Middag i midnattssol i Lappland",
+    "nosto": {
+      "otsikko": "Middag utomhus när solen inte går ner",
+      "teksti": "I Rovaniemi går solen inte ner från 6 juni till 7 juli. Längre norrut varar det längre. Då kan du äta på terrassen på kvällen och läsa menyn utan lampa. Kolla öppettiderna, för en del restauranger har stängt på sommaren.",
+      "opas": "Läs sommarens matguide",
+      "majoitus": "Hitta sommarboenden"
+    }
   },
   "foodHistory": {
     "title": "Lapplands mathistoria och det samiska köket",
@@ -630,7 +630,9 @@
     "ympariVuorokauden": "Dygnet runt",
     "luettu": "Öppettider och betyg från Google, hämtade {{d}}. På helgdagar kan tiderna avvika.",
     "lisaaListalla": "Fler restauranger i {{at}}",
-    "kumppanilinkki": "Partnerlänk"
+    "kumppanilinkki": "Partnerlänk",
+    "kavimme": "Vi var här {{kk}}",
+    "lueLisaa": "Fortsätt utforska"
   },
   "valitsin": {
     "paikkakunta": "Ort",

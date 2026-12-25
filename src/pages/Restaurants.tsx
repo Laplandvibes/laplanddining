@@ -21,6 +21,7 @@ import { paivays } from '../components/aukiolo/aukiolo';
 import { useAukiolot } from '../components/aukiolo/useAukiolot';
 import { cities, cuisineLabel, restaurants, type Restaurant } from '../data/restaurants';
 import { slugForCity } from '../data/diningCities';
+import { JUHLAPYHA_TEKSTI } from '../shared/openNow/juhlapyhat';
 
 const HERO = 'own/ruka-riipinen-hearth';
 
@@ -42,7 +43,7 @@ const PAIKAT = cities.map((city) => {
   const lista = restaurants.filter((r) => r.city === city)
     // Suosikki ensin, sitten ne, joista on kuva.
     .sort((a, b) => Number(b.topPick) - Number(a.topPick) || Number(Boolean(oikeaKuva(b))) - Number(Boolean(oikeaKuva(a))));
-  return { city, id: tunnus(city), slug: slugForCity(city), lista, suosikki: lista.find((r) => r.topPick && oikeaKuva(r))?.slug };
+  return { city, id: tunnus(city), slug: slugForCity(city), lista };
 });
 
 /** Uusin päivä, jona jokin listan ravintola on tarkistettu. */
@@ -63,7 +64,8 @@ export default function Restaurants() {
   const [avatut, setAvatut] = useState<Set<string>>(new Set());
 
   const valittu = PAIKAT.find((p) => p.id === hash.slice(1).toLowerCase()) ?? null;
-  const vainAuki = haku.get('auki') === '1';
+  // Juhlapyhänä ei tiedetä, mikä on auki, joten rajausta ei käytetä.
+  const vainAuki = haku.get('auki') === '1' && !aukiolot.juhla;
   const vibes = (t('restaurants.cityVibes', { returnObjects: true }) as Record<string, string>) || {};
   const nimi = (p: { city: string; slug?: string }) => (p.slug ? (t(`cities.${p.slug}.name`) as string) : p.city);
   const taivutus = (p: { city: string; slug?: string }) => (p.slug ? (t(`cities.${p.slug}.at`) as string) : p.city);
@@ -118,7 +120,7 @@ export default function Restaurants() {
           item: {
             '@type': 'Restaurant',
             name: r.name,
-            servesCuisine: cuisineLabel(r) ?? 'Lappish',
+            ...(cuisineLabel(r) ? { servesCuisine: cuisineLabel(r) } : {}),
             priceRange: r.priceRange,
             ...(r.website ? { url: r.website } : {}),
             ...(r.menuUrl ? { hasMenu: r.menuUrl } : {}),
@@ -151,12 +153,14 @@ export default function Restaurants() {
                 {PAIKAT.map((p) => <option key={p.id} value={p.id}>{nimi(p)} ({p.lista.length})</option>)}
               </select>
             </span>
-            <label className="ld-kytkin">
-              <input type="checkbox" checked={vainAuki} onChange={(e) => vaihdaAuki(e.target.checked)} />
-              <span className="ld-vain-leveat">{t('valitsin.aukiNyt')}</span>
-              <span className="ld-vain-kapea">{t('home.heroCities.openNow')}</span>
-              {aukiYhteensa > 0 && <em className="ld-merkki ld-merkki--vihrea">{t('home.heroCities.openCount', { count: valittu ? aukiMaara(tilat(valittu.lista, aukiolot)) : aukiYhteensa })}</em>}
-            </label>
+            {aukiolot.juhla ? <p className="ld-suodatin-juhla">{JUHLAPYHA_TEKSTI[locale]}</p> : (
+              <label className="ld-kytkin">
+                <input type="checkbox" checked={vainAuki} onChange={(e) => vaihdaAuki(e.target.checked)} />
+                <span className="ld-vain-leveat">{t('valitsin.aukiNyt')}</span>
+                <span className="ld-vain-kapea">{t('home.heroCities.openNow')}</span>
+                {aukiYhteensa > 0 && <em className="ld-merkki ld-merkki--vihrea">{t('home.heroCities.openCount', { count: valittu ? aukiMaara(tilat(valittu.lista, aukiolot)) : aukiYhteensa })}</em>}
+              </label>
+            )}
           </div>
         </div>
 
@@ -183,8 +187,8 @@ export default function Restaurants() {
                     <Link to={to(`/city/${p.slug}`)} className="ev-linkki">{ilmanNuolta(t('cities.shared.cityPageCta', { at: taivutus(p) }))}<Nuoli /></Link>
                   )}
                 </header>
-                <CityFeaturedSlot city={nimi(p)} slug={paikkaSlug(p.city)} partner={PARTNERS.cityFeatured[p.city]} locale={locale} />
-                <RavintolaLista lista={lista} aukiolot={aukiolot} suosikki={p.suosikki} rivina />
+                <CityFeaturedSlot slug={paikkaSlug(p.city)} partner={PARTNERS.cityFeatured[p.city]} locale={locale} />
+                <RavintolaLista lista={lista} aukiolot={aukiolot} rivina />
                 {piilossa > 0 && (
                   <button type="button" className="ev-nappi ev-nappi--toinen ld-avaa" onClick={() => setAvatut((v) => new Set(v).add(p.id))}>
                     {t('restaurants.showAllInCity', { count: p.naytettavat.length, city: nimi(p) })}
@@ -193,7 +197,7 @@ export default function Restaurants() {
                 {retket && (
                   <div className="ld-linkkirivit">
                     <a href={gygCategoryLink(retket.citySlug, 'food-and-drink', retket.sid, locale)} target="_blank" rel="sponsored nofollow noopener">
-                      <span><b>{t('restaurants.foodToursBtnTemplate', { city: nimi(p) })}</b><small>{t('kortti.kumppanilinkki')}, GetYourGuide</small></span>
+                      <span><b>{t('restaurants.foodToursBtnTemplate', { at: taivutus(p) })}</b><small>{t('kortti.kumppanilinkki')}, GetYourGuide</small></span>
                       <Nuoli suunta="ulos" />
                     </a>
                   </div>

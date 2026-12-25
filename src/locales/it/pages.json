@@ -24,11 +24,6 @@
     "picksHeadline": "Inizi da questi sei",
     "picksLead": "Sei ristoranti in zone diverse della Lapponia. Prenoti un tavolo per tempo, perché molti locali sono piccoli.",
     "picksCtaAll": "Vedi tutti i {{count}} ristoranti",
-    "midnightHeadline1": "Cena all’aperto,",
-    "midnightHeadline2": "quando il sole non tramonta.",
-    "midnightBody": "A Rovaniemi il sole non tramonta dal 6 giugno al 7 luglio. Più a nord dura più a lungo. In quel periodo può cenare in terrazza e leggere il menù senza lampada. Controlli gli orari, perché alcuni ristoranti in estate sono chiusi.",
-    "midnightCtaGuide": "Legga la guida gastronomica dell’estate",
-    "midnightCtaStays": "Trova alloggi estivi",
     "cuisineHeadline": "Che cosa si mangia in Lapponia",
     "cuisineLead": "Tre modi di mangiare in Lapponia.",
     "cuisineCards": [
@@ -56,7 +51,7 @@
       "lead": "Risposte prima di prenotare un tavolo.",
       "stillWonderingKicker": "Ancora dubbi?",
       "stillWonderingBodyPrefix": "Scriva a ",
-      "stillWonderingBodySuffix": ", di solito rispondiamo in giornata.",
+      "stillWonderingBodySuffix": ", rispondiamo via e-mail.",
       "items": [
         {
           "question": "Dove trovare ristoranti di alta cucina in Lapponia?",
@@ -86,15 +81,15 @@
     "description": "Ristoranti della Lapponia per destinazione. Rovaniemi, Levi, Saariselkä, Inari, Ylläs e altre. Valutazioni Google, link ai menù e un hotel vicino.",
     "heroH1": "Tutti i ristoranti della Lapponia",
     "heroLeadTemplate": "L’elenco comprende {{restaurantCount}} ristoranti e {{cityCount}} località. Per la maggior parte dei ristoranti vede gli orari, la valutazione Google e un link al menù.",
-    "filterAll": "Tutte le città",
+    "filterAll": "Tutte le località",
     "showAllInCity": "Vedi tutti i {{count}} ristoranti di {{city}}",
     "cityRestaurantsSingular": "ristorante",
     "cityRestaurantsPlural": "ristoranti",
     "websiteLabel": "Visita il sito",
     "mapsLabel": "Apri in Maps",
-    "foodToursBtnTemplate": "Tour gastronomici ({{city}})",
+    "foodToursBtnTemplate": "Tour gastronomici a {{at}}",
     "bottomHeadlineTemplate": "Come abbiamo scelto {{count}} ristoranti",
-    "bottomLead": "L’elenco si basa sulle valutazioni Google e sul numero di recensioni. Abbiamo escluso le catene di fast food. Per ogni località abbiamo messo in evidenza un preferito. Aggiornato il {{date}}.",
+    "bottomLead": "L’elenco si basa sulle valutazioni Google e sul numero di recensioni. Abbiamo escluso le catene di fast food. Aggiornato il {{date}}.",
     "bottomPartner": "Ha un ristorante? Come partner ottiene una scheda più ampia, una presentazione propria e piatti del menù in evidenza.",
     "cityVibes": {
       "Rovaniemi": "La città più grande della Lapponia, con più ristoranti",
@@ -117,7 +112,6 @@
       "Salla": "Un villaggio di fjäll vicino al confine orientale",
       "Posio": "Laghi e artigianato, vicino a Riisitunturi"
     },
-    "editorsPick": "Consigliato da noi",
     "menuLabel": "Menù",
     "menuLabelPdf": "Menù (PDF)",
     "introP1": "Le valutazioni vengono da Google. Dal link può leggere direttamente le recensioni.",
@@ -341,15 +335,15 @@
     "title": "Alta cucina in Lapponia e dintorni",
     "description": "I ristoranti della Lapponia con le migliori valutazioni Google. Sale da pranzo, cucine nella natura e tavoli nella kota, con link a recensioni e menù.",
     "heroH1": "Alta cucina in Lapponia e dintorni",
-    "heroLeadTemplate": "Le migliori valutazioni Google tra {{count}} ristoranti. Ci sono ristoranti di hotel, piccole cucine e kota (tende tradizionali sami).",
     "stayInTemplate": "Dormire nelle vicinanze ({{city}})",
     "introTitle": "Prima di prenotare un tavolo",
     "introP1": "Dalla stella si arriva alle recensioni Google. Guardi anche il menù, perché la stessa valutazione può corrispondere a serate molto diverse.",
-    "introP2": "Il menù cambia con la stagione. Molti ristoranti sono piccoli, quindi prenoti un tavolo per tempo e segnali le allergie."
+    "introP2": "Il menù cambia con la stagione. Molti ristoranti sono piccoli, quindi prenoti un tavolo per tempo e segnali le allergie.",
+    "heroLead": "Cene di più portate con renna, pesce e bacche. Il ristorante indica il menù e il prezzo sul proprio sito."
   },
   "midnightSunDining": {
     "title": "Cena sotto il sole di mezzanotte in Lapponia",
-    "description": "Dove mangiare sotto il sole di mezzanotte. Terrazze, fuochi di kota e cene tardive a Rovaniemi, Levi, Inari e Saariselkä quando il sole non tramonta.",
+    "description": "Dove mangiare sotto il sole di mezzanotte a Rovaniemi, Levi, Inari e Saariselkä. Che cosa offre il menù in estate e perché controllare gli orari.",
     "heroLead": "In estate può mangiare all’aperto fino a tarda sera, perché c’è luce. A Rovaniemi il sole non tramonta dal 6 giugno al 7 luglio. Più a nord dura più a lungo. Controlli gli orari estivi del ristorante prima di partire.",
     "heroCtaWhere": "Vedere i locali",
     "heroCtaStays": "Trovare un alloggio per l’estate",
@@ -389,7 +383,13 @@
     "bottomLead": "Scelga prima il ristorante e poi prenoti un alloggio nelle vicinanze.",
     "bottomCtaBrowse": "Sfoglia tutti i ristoranti",
     "bottomCtaArctic": "Leggi sugli ingredienti artici",
-    "heroH1": "Cena sotto il sole di mezzanotte in Lapponia"
+    "heroH1": "Cena sotto il sole di mezzanotte in Lapponia",
+    "nosto": {
+      "otsikko": "Cena all’aperto quando il sole non tramonta",
+      "teksti": "A Rovaniemi il sole non tramonta dal 6 giugno al 7 luglio. Più a nord dura più a lungo. In quel periodo può cenare in terrazza e leggere il menù senza lampada. Controlli gli orari, perché alcuni ristoranti in estate sono chiusi.",
+      "opas": "Legga la guida gastronomica dell’estate",
+      "majoitus": "Trova alloggi estivi"
+    }
   },
   "foodHistory": {
     "title": "Storia gastronomica della Lapponia e cucina sami",
@@ -630,12 +630,14 @@
     "ympariVuorokauden": "Aperto 24 ore su 24",
     "luettu": "Orari e valutazioni da Google, rilevati il {{d}}. Nei giorni festivi gli orari possono cambiare.",
     "lisaaListalla": "Altri ristoranti a {{at}}",
-    "kumppanilinkki": "Link affiliato"
+    "kumppanilinkki": "Link affiliato",
+    "kavimme": "Ci siamo stati {{kk}}",
+    "lueLisaa": "Continui a esplorare"
   },
   "valitsin": {
     "paikkakunta": "Località",
     "aukiNyt": "Solo aperti ora",
     "eiAuki": "Nessuno dei ristoranti di cui conosciamo gli orari è aperto in questo momento.",
-    "naytaKaikki": "Vedere tutti"
+    "naytaKaikki": "Vedi tutti"
   }
 }

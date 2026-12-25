@@ -22,11 +22,6 @@
     "picksHeadline": "Start with these six",
     "picksLead": "Six restaurants in different parts of Lapland. Book early, because many places are small.",
     "picksCtaAll": "Browse all {{count}} restaurants",
-    "midnightHeadline1": "Dinner outside",
-    "midnightHeadline2": "when the sun does not set.",
-    "midnightBody": "In Rovaniemi the sun does not set from 6 June to 7 July. Further north it lasts longer. You can eat on a terrace in the evening and read the menu without a lamp. Check the opening hours, because some restaurants close in summer.",
-    "midnightCtaGuide": "Read the summer food guide",
-    "midnightCtaStays": "Find summer stays",
     "cuisineHeadline": "What to eat in Lapland",
     "cuisineLead": "Three ways to eat in Lapland.",
     "cuisineCards": [
@@ -54,7 +49,7 @@
       "lead": "Answers before you book a table.",
       "stillWonderingKicker": "Still wondering?",
       "stillWonderingBodyPrefix": "Email ",
-      "stillWonderingBodySuffix": ", we usually answer same day.",
+      "stillWonderingBodySuffix": ", we reply by email.",
       "items": [
         {
           "question": "Where is there fine dining in Lapland?",
@@ -84,15 +79,15 @@
     "description": "Restaurants in Lapland by destination. Rovaniemi, Levi, Saariselkä, Inari, Ylläs and more. Google ratings, menu links and a hotel nearby.",
     "heroH1": "All restaurants in Lapland",
     "heroLeadTemplate": "The list has {{restaurantCount}} restaurants in {{cityCount}} towns. For most of them you see opening hours, the Google rating and a link to the menu.",
-    "filterAll": "All Cities",
+    "filterAll": "All places",
     "showAllInCity": "Show all {{count}} restaurants in {{city}}",
     "cityRestaurantsSingular": "restaurant",
     "cityRestaurantsPlural": "restaurants",
     "websiteLabel": "Visit website",
     "mapsLabel": "Open in Maps",
-    "foodToursBtnTemplate": "{{city}} food tours",
+    "foodToursBtnTemplate": "Food tours in {{at}}",
     "bottomHeadlineTemplate": "How we chose {{count}} restaurants",
-    "bottomLead": "The list is based on Google ratings and the number of reviews. We left out fast food chains. We picked one favourite in each town. Updated {{date}}.",
+    "bottomLead": "The list is based on Google ratings and the number of reviews. We left out fast food chains. Updated {{date}}.",
     "bottomPartner": "Do you own a restaurant? As a partner you get a larger card, your own description and highlights from the menu.",
     "cityVibes": {
       "Rovaniemi": "Lapland's largest city, with the most restaurants",
@@ -115,7 +110,6 @@
       "Salla": "A fell village near the eastern border",
       "Posio": "Lakes and crafts, near Riisitunturi"
     },
-    "editorsPick": "We recommend",
     "menuLabel": "Menu",
     "menuLabelPdf": "Menu (PDF)",
     "introP1": "The ratings come from Google. Follow the link to read the reviews yourself.",
@@ -339,15 +333,15 @@
     "title": "Fine Dining in and around Lapland",
     "description": "Lapland restaurants with the highest Google ratings. Dining rooms, wilderness kitchens and kota tables, with links to reviews and menus.",
     "heroH1": "Fine dining in and around Lapland",
-    "heroLeadTemplate": "The best Google ratings among {{count}} restaurants. There are hotel restaurants, small kitchens and kotas.",
     "stayInTemplate": "Stay in {{city}}",
     "introTitle": "Before you book a table",
     "introP1": "The star takes you to the Google reviews. Look at the menu too, because the same rating can mean a very different evening.",
-    "introP2": "Menus change with the season. Many restaurants are small, so book early and mention allergies."
+    "introP2": "Menus change with the season. Many restaurants are small, so book early and mention allergies.",
+    "heroLead": "Dinners of several courses with reindeer, fish and berries. The restaurant shows the menu and price on its own website."
   },
   "midnightSunDining": {
     "title": "Midnight Sun Dining in Lapland",
-    "description": "Where to eat under the midnight sun. Terraces, kota fires and late dinners in Rovaniemi, Levi, Inari and Saariselkä while the sun stays up.",
+    "description": "Where to eat under the midnight sun in Rovaniemi, Levi, Inari and Saariselkä. What is on the menu in summer and why to check the opening hours.",
     "heroLead": "In summer you can eat outside late in the evening, because it is light. In Rovaniemi the sun does not set from 6 June to 7 July. Further north it lasts longer. Check the restaurant's summer hours before you go.",
     "heroCtaWhere": "See the places",
     "heroCtaStays": "Find a place to stay in summer",
@@ -387,7 +381,13 @@
     "bottomLead": "Choose the restaurant first and then book a place to stay nearby.",
     "bottomCtaBrowse": "Browse all restaurants",
     "bottomCtaArctic": "Read about Arctic ingredients",
-    "heroH1": "Midnight sun dining in Lapland"
+    "heroH1": "Midnight sun dining in Lapland",
+    "nosto": {
+      "otsikko": "Dinner outside when the sun does not set",
+      "teksti": "In Rovaniemi the sun does not set from 6 June to 7 July. Further north it lasts longer. You can eat on a terrace in the evening and read the menu without a lamp. Check the opening hours, because some restaurants close in summer.",
+      "opas": "Read the summer food guide",
+      "majoitus": "Find summer stays"
+    }
   },
   "foodHistory": {
     "title": "Lapland Food History and Sámi Cuisine",
@@ -628,7 +628,9 @@
     "ympariVuorokauden": "Open 24 hours",
     "luettu": "Opening hours and ratings from Google, read {{d}}. Hours may differ on public holidays.",
     "lisaaListalla": "More restaurants in {{at}}",
-    "kumppanilinkki": "Partner link"
+    "kumppanilinkki": "Partner link",
+    "kavimme": "We were here {{kk}}",
+    "lueLisaa": "Read more"
   },
   "valitsin": {
     "paikkakunta": "Town",

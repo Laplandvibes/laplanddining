@@ -9,6 +9,7 @@ import { paivays } from '../aukiolo/aukiolo';
 import { ilmanNuolta, Nuoli } from '../evOsat';
 import { kuva, seasonal } from '../../data/images';
 import { DINING_CITIES, restaurantsForCity } from '../../data/diningCities';
+import { JUHLAPYHA_TEKSTI } from '../../shared/openNow/juhlapyhat';
 
 /**
  * Etusivun aloitus "Minne syömään?": valitse paikkakunta ja näe, mitkä sen ravintoloista ovat auki juuri nyt. Valinta ja vastaus ovat
@@ -16,7 +17,8 @@ import { DINING_CITIES, restaurantsForCity } from '../../data/diningCities';
  *
  * Aukiolot tulevat osoitteesta /api/ravintolat-nyt (appin viikoittainen tilannekuva), eikä mitään haeta Googlesta kävijän avatessa sivun.
  * Ravintola, jonka aukioloja tilannekuva ei tunne, näkyy listassa ilman merkkiä: tietoa ei arvata. Valikossa on kaikki 14 paikkakuntasivua,
- * ja auki olevien määrä vain silloin, kun vähintään yksi tiedetty on auki.
+ * ja auki olevien määrä vain silloin, kun vähintään yksi tiedetty on auki. Juhlapyhänä auki ja kiinni -merkkejä ei näytetä, koska
+ * tavallinen aika ei silloin pidä paikkaansa (shared/openNow/juhlapyhat.ts).
  */
 export const HERO = seasonal('commons/kemi-meripuisto-pavilion-winter', 'own/ruka-terrace-july');
 
@@ -54,7 +56,7 @@ export default function HeroRavintolat() {
       <div className="ev-sisus ld-hero-jako">
         <div className="ld-levy">
           <h1>{t('home.heroH1')}</h1>
-          <p className="ld-levy-johdanto">{h('lead')}</p>
+          <p className="ld-levy-johdanto">{aukiolot.juhla ? t('home.destinationsLead') : h('lead')}</p>
           <p className="ld-hero-linkit">
             <Link to={to('/restaurants')} data-umami-event="hero_cities_kaikki">{ilmanNuolta(t('cities.shared.allRestaurants'))}<Nuoli /></Link>
             <Link to={to('/fine-dining')} data-umami-event="hero_cities_fine">{t('home.heroCtaFine')}<Nuoli /></Link>
@@ -75,8 +77,9 @@ export default function HeroRavintolat() {
               </select>
             </span>
           </div>
+          {aukiolot.juhla && <p className="ld-minne-juhla">{JUHLAPYHA_TEKSTI[locale]}</p>}
           {tiedossa && auki === 0 && <p className="ld-minne-huom">{t('valitsin.eiAuki')}</p>}
-          {!aukiolot.haetaan && !tiedossa && <p className="ld-minne-huom">{h('noHours')}</p>}
+          {!aukiolot.haetaan && !tiedossa && !aukiolot.juhla && <p className="ld-minne-huom">{h('noHours')}</p>}
           <AukiRivit rivit={rivit} polku={(r) => `${to(`/city/${kyla.slug}`)}#${r.slug}`} nimio={nimi(kyla.slug)} />
           <div className="ld-minne-napit">
             <Link to={to(`/city/${kyla.slug}`)} className="ev-nappi ev-nappi--teko" data-umami-event="hero_cities_opas" data-umami-event-kyla={kyla.slug}>

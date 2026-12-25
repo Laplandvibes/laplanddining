@@ -24,11 +24,6 @@
     "picksHeadline": "Commencez par ces six adresses",
     "picksLead": "Six restaurants dans différentes régions de la Laponie. Réservez votre table à temps, car beaucoup d’adresses sont petites.",
     "picksCtaAll": "Voir les {{count}} restaurants",
-    "midnightHeadline1": "Dîner dehors,",
-    "midnightHeadline2": "quand le soleil ne se couche pas.",
-    "midnightBody": "À Rovaniemi, le soleil ne se couche pas du 6 juin au 7 juillet. Plus au nord, cela dure plus longtemps. Vous pouvez alors dîner en terrasse et lire le menu sans lampe. Vérifiez les horaires, car certains restaurants ferment en été.",
-    "midnightCtaGuide": "Lire le guide gourmand de l’été",
-    "midnightCtaStays": "Trouver un hébergement d'été",
     "cuisineHeadline": "Que manger en Laponie",
     "cuisineLead": "Trois façons de manger en Laponie.",
     "cuisineCards": [
@@ -56,7 +51,7 @@
       "lead": "Des réponses avant de réserver une table.",
       "stillWonderingKicker": "Encore une question ?",
       "stillWonderingBodyPrefix": "Écrivez à ",
-      "stillWonderingBodySuffix": "Une question ? Écrivez-nous, nous répondons en général le jour même.",
+      "stillWonderingBodySuffix": ", nous répondons par e-mail.",
       "items": [
         {
           "question": "Où trouver des restaurants gastronomiques en Laponie ?",
@@ -86,15 +81,15 @@
     "description": "Restaurants de Laponie par destination. Rovaniemi, Levi, Saariselkä, Inari, Ylläs et d’autres. Notes Google, liens vers les menus et un hôtel à proximité.",
     "heroH1": "Tous les restaurants de Laponie",
     "heroLeadTemplate": "La liste compte {{restaurantCount}} restaurants et {{cityCount}} localités. Pour la plupart des restaurants, vous voyez les horaires, la note Google et un lien vers le menu.",
-    "filterAll": "Toutes les villes",
+    "filterAll": "Tous les lieux",
     "showAllInCity": "Voir les {{count}} restaurants de {{city}}",
     "cityRestaurantsSingular": "restaurant",
     "cityRestaurantsPlural": "restaurants",
     "websiteLabel": "Visiter le site web",
     "mapsLabel": "Ouvrir dans Maps",
-    "foodToursBtnTemplate": "Visites gourmandes ({{city}})",
+    "foodToursBtnTemplate": "Visites gourmandes à {{at}}",
     "bottomHeadlineTemplate": "Comment nous avons choisi {{count}} restaurants",
-    "bottomLead": "La liste repose sur les notes Google et le nombre d’avis. Nous avons écarté les chaînes de restauration rapide. Dans chaque localité, nous avons mis un favori en avant. Mise à jour {{date}}.",
+    "bottomLead": "La liste repose sur les notes Google et le nombre d’avis. Nous avons écarté les chaînes de restauration rapide. Mise à jour {{date}}.",
     "bottomPartner": "Vous êtes propriétaire d’un restaurant ? En tant que partenaire, vous obtenez une fiche plus complète, votre propre présentation et des plats de votre carte mis en avant.",
     "cityVibes": {
       "Rovaniemi": "La plus grande ville de Laponie, avec le plus de restaurants",
@@ -117,7 +112,6 @@
       "Salla": "Un village de fjäll près de la frontière est",
       "Posio": "Des lacs et de l’artisanat, près de Riisitunturi"
     },
-    "editorsPick": "Nous recommandons",
     "menuLabel": "Carte",
     "menuLabelPdf": "Carte (PDF)",
     "introP1": "Les notes viennent de Google. Suivez le lien pour lire les avis vous-même.",
@@ -341,15 +335,15 @@
     "title": "Haute gastronomie en Laponie et alentours",
     "description": "Les restaurants de Laponie les mieux notés sur Google. Salles à manger, cuisines en pleine nature et tables de kota, avec liens vers les avis et les menus.",
     "heroH1": "Haute gastronomie en Laponie et alentours",
-    "heroLeadTemplate": "Les meilleures notes Google parmi {{count}} restaurants. On y trouve des restaurants d’hôtel, de petites cuisines et des kotas (tentes traditionnelles sâmes).",
     "stayInTemplate": "Dormir à proximité ({{city}})",
     "introTitle": "Avant de réserver une table",
     "introP1": "L’étoile vous mène aux avis Google. Regardez aussi la carte, car une même note peut correspondre à des soirées très différentes.",
-    "introP2": "La carte change selon la saison. Beaucoup de restaurants sont petits, réservez donc à temps et signalez vos allergies."
+    "introP2": "La carte change selon la saison. Beaucoup de restaurants sont petits, réservez donc à temps et signalez vos allergies.",
+    "heroLead": "Des dîners de plusieurs plats avec du renne, du poisson et des baies. Le restaurant indique le menu et le prix sur son propre site."
   },
   "midnightSunDining": {
     "title": "Dîner sous le soleil de minuit en Laponie",
-    "description": "Où manger sous le soleil de minuit. Terrasses, feux de kota et dîners tardifs à Rovaniemi, Levi, Inari et Saariselkä quand le soleil ne se couche pas.",
+    "description": "Où manger sous le soleil de minuit à Rovaniemi, Levi, Inari et Saariselkä. Les produits de l’été à la carte et pourquoi vérifier les horaires.",
     "heroLead": "En été, vous pouvez manger dehors tard le soir, car il fait jour. À Rovaniemi, le soleil ne se couche pas du 6 juin au 7 juillet. Plus au nord, cela dure plus longtemps. Vérifiez les horaires d’été du restaurant avant de partir.",
     "heroCtaWhere": "Voir les adresses",
     "heroCtaStays": "Trouver un hébergement pour l’été",
@@ -389,7 +383,13 @@
     "bottomLead": "Choisissez d’abord le restaurant, puis réservez un hébergement à proximité.",
     "bottomCtaBrowse": "Voir tous les restaurants",
     "bottomCtaArctic": "Lire sur les ingrédients arctiques",
-    "heroH1": "Dîner sous le soleil de minuit en Laponie"
+    "heroH1": "Dîner sous le soleil de minuit en Laponie",
+    "nosto": {
+      "otsikko": "Dîner dehors quand le soleil ne se couche pas",
+      "teksti": "À Rovaniemi, le soleil ne se couche pas du 6 juin au 7 juillet. Plus au nord, cela dure plus longtemps. Vous pouvez alors dîner en terrasse et lire le menu sans lampe. Vérifiez les horaires, car certains restaurants ferment en été.",
+      "opas": "Lire le guide gourmand de l’été",
+      "majoitus": "Trouver un hébergement d'été"
+    }
   },
   "foodHistory": {
     "title": "Histoire culinaire de Laponie et cuisine sâme",
@@ -630,7 +630,9 @@
     "ympariVuorokauden": "Ouvert 24 h/24",
     "luettu": "Horaires et notes issus de Google, relevés le {{d}}. Les jours fériés, les horaires peuvent être différents.",
     "lisaaListalla": "Plus de restaurants à {{at}}",
-    "kumppanilinkki": "Lien partenaire"
+    "kumppanilinkki": "Lien partenaire",
+    "kavimme": "Nous y étions {{kk}}",
+    "lueLisaa": "Continuez à explorer"
   },
   "valitsin": {
     "paikkakunta": "Localité",

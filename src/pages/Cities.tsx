@@ -51,8 +51,14 @@ export default function Cities() {
 
       <PageHero nimi={HERO} kohta="50% 66%" otsikko={t('cities.h1')} johdanto={t('cities.lead', { count: yhteensa, cities: DINING_CITIES.length })} matala>
         <div className="ld-teko">
-          <Link to={`${to('/restaurants')}?auki=1`} className="ev-nappi ev-nappi--teko">{t('home.heroCities.openNow')}<Nuoli /></Link>
-          <Link to={to('/restaurants')} className="ev-nappi ld-nappi-reuna">{ilmanNuolta(t('cities.shared.allRestaurants'))}<Nuoli /></Link>
+          {aukiolot.juhla ? (
+            <Link to={to('/restaurants')} className="ev-nappi ev-nappi--teko">{ilmanNuolta(t('cities.shared.allRestaurants'))}<Nuoli /></Link>
+          ) : (
+            <>
+              <Link to={`${to('/restaurants')}?auki=1`} className="ev-nappi ev-nappi--teko">{t('home.heroCities.openNow')}<Nuoli /></Link>
+              <Link to={to('/restaurants')} className="ev-nappi ld-nappi-reuna">{ilmanNuolta(t('cities.shared.allRestaurants'))}<Nuoli /></Link>
+            </>
+          )}
         </div>
       </PageHero>
 

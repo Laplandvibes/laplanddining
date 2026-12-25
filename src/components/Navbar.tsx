@@ -8,6 +8,8 @@ import LanguageSwitcher from '../i18n/LanguageSwitcher';
 import { useLocale } from '../i18n/useLocale';
 import { homeAria } from '../lib/a11yNimet';
 import { DINING_CITIES } from '../data/diningCities';
+import { juhlapyhaNyt } from '../shared/openNow/juhlapyhat';
+import { ilmanNuolta } from './evOsat';
 import '../shared/uusiIlme/ylapalkki.css';
 import './ylaosa.css';
 
@@ -91,8 +93,10 @@ export default function Navbar() {
     { to: to('/news'), nimi: t('common:footer.pillars.news') },
     { to: to('/about'), nimi: t('links.about') },
   ];
-  const aukiNyt = `${to('/restaurants')}?auki=1`;
-  const aukiNimi = t('pages:home.heroCities.openNow');
+  // Juhlapyhänä ei tiedetä, mikä on auki: nappi vie silloin koko luetteloon.
+  const juhla = juhlapyhaNyt();
+  const aukiNyt = juhla ? to('/restaurants') : `${to('/restaurants')}?auki=1`;
+  const aukiNimi = juhla ? ilmanNuolta(t('pages:cities.shared.allRestaurants')) : t('pages:home.heroCities.openNow');
   const ryhmassa = (k: Kohta[]) => k.some((x) => sama(pathname, x.to));
 
   useEffect(() => {

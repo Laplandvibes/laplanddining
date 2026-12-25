@@ -58,6 +58,7 @@ const KUVAT: Record<string, Kuva> = {
   '/images/commons/loimulohi-fire': { src: '/images/commons/loimulohi-fire-1920.webp', srcSet: '/images/commons/loimulohi-fire-800.webp 800w, /images/commons/loimulohi-fire-1280.webp 1280w, /images/commons/loimulohi-fire-1920.webp 1920w', w: 1920, h: 1440 },
   '/images/commons/luosto-slope-winter': { src: '/images/commons/luosto-slope-winter-1920.webp', srcSet: '/images/commons/luosto-slope-winter-800.webp 800w, /images/commons/luosto-slope-winter-1280.webp 1280w, /images/commons/luosto-slope-winter-1920.webp 1920w', w: 1920, h: 1440 },
   '/images/commons/tornio-railway-bridge-winter': { src: '/images/commons/tornio-railway-bridge-winter-1920.webp', srcSet: '/images/commons/tornio-railway-bridge-winter-800.webp 800w, /images/commons/tornio-railway-bridge-winter-1280.webp 1280w, /images/commons/tornio-railway-bridge-winter-1920.webp 1920w, /images/commons/tornio-railway-bridge-winter-2400.webp 2400w', w: 1920, h: 1289 },
+  '/images/commons/pyhatunturi-slopes-winter': { src: '/images/commons/pyhatunturi-slopes-winter-1920.webp', srcSet: '/images/commons/pyhatunturi-slopes-winter-800.webp 800w, /images/commons/pyhatunturi-slopes-winter-1280.webp 1280w, /images/commons/pyhatunturi-slopes-winter-1920.webp 1920w', w: 1920, h: 918 },
   '/images/stock/pexels-5395184-plated-fish': { src: '/images/stock/pexels-5395184-plated-fish-1280.webp', srcSet: '/images/stock/pexels-5395184-plated-fish-1280.webp 1280w', w: 1280, h: 709 },
 };
 

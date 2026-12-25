@@ -22,11 +22,6 @@
     "picksHeadline": "Aloita näistä kuudesta",
     "picksLead": "Kuusi ravintolaa eri puolilta Lappia. Varaa pöytä ajoissa, sillä moni paikka on pieni.",
     "picksCtaAll": "Selaa kaikkia {{count}} ravintolaa",
-    "midnightHeadline1": "Illallinen ulkona,",
-    "midnightHeadline2": "kun aurinko ei laske.",
-    "midnightBody": "Rovaniemellä aurinko ei laske 6.6.–7.7. Pohjoisempana aika on pidempi. Silloin voit syödä terassilla illalla ja lukea ruokalistan ilman lamppua. Tarkista aukioloajat, sillä osa ravintoloista on kesällä kiinni.",
-    "midnightCtaGuide": "Lue kesän ruokaopas",
-    "midnightCtaStays": "Etsi kesän yöpaikat",
     "cuisineHeadline": "Mitä Lapissa syödään",
     "cuisineLead": "Kolme tapaa syödä Lapissa.",
     "cuisineCards": [
@@ -54,7 +49,7 @@
       "lead": "Vastauksia ennen pöydän varaamista.",
       "stillWonderingKicker": "Jäikö jokin mietityttämään?",
       "stillWonderingBodyPrefix": "Laita viestiä ",
-      "stillWonderingBodySuffix": ", vastaamme yleensä samana päivänä.",
+      "stillWonderingBodySuffix": ", vastaamme sähköpostilla.",
       "items": [
         {
           "question": "Missä Lapissa on fine diningia?",
@@ -84,15 +79,15 @@
     "description": "Lapin ravintolat kohteittain. Rovaniemi, Levi, Saariselkä, Inari, Ylläs ja muut. Google-arviot, ruokalistalinkit ja lähellä oleva hotelli.",
     "heroH1": "Kaikki ravintolat Lapissa",
     "heroLeadTemplate": "Listalla on {{restaurantCount}} ravintolaa ja {{cityCount}} paikkakuntaa. Useimmista näet aukioloajat, Google-arvion ja linkin ruokalistaan.",
-    "filterAll": "Kaikki kaupungit",
+    "filterAll": "Kaikki paikat",
     "showAllInCity": "Näytä kaikki {{city}}-alueen {{count}} ravintolaa",
     "cityRestaurantsSingular": "ravintola",
     "cityRestaurantsPlural": "ravintolaa",
     "websiteLabel": "Nettisivut",
     "mapsLabel": "Avaa kartalla",
-    "foodToursBtnTemplate": "Ruokakierroksia ({{city}})",
+    "foodToursBtnTemplate": "Ruokakierroksia {{at}}",
     "bottomHeadlineTemplate": "Näin valitsimme {{count}} ravintolaa",
-    "bottomLead": "Lista perustuu Googlen arvioihin ja arvostelujen määrään. Jätimme pikaruokaketjut pois. Jokaiselta paikkakunnalta nostimme yhden suosikin. Päivitetty {{date}}.",
+    "bottomLead": "Lista perustuu Googlen arvioihin ja arvostelujen määrään. Jätimme pikaruokaketjut pois. Päivitetty {{date}}.",
     "bottomPartner": "Omistatko ravintolan? Kumppanina saat laajemman kortin, oman esittelyn ja nostoja ruokalistasta.",
     "cityVibes": {
       "Rovaniemi": "Lapin suurin kaupunki, eniten ravintoloita",
@@ -115,7 +110,6 @@
       "Salla": "Tunturikylä itärajan lähellä",
       "Posio": "Järviä ja käsityötä, lähellä Riisitunturi"
     },
-    "editorsPick": "Suosittelemme",
     "menuLabel": "Ruokalista",
     "menuLabelPdf": "Ruokalista (PDF)",
     "introP1": "Arviot tulevat Googlesta. Linkistä näet arvostelut itse.",
@@ -339,15 +333,15 @@
     "title": "Fine dining Lapissa ja lähialueilla",
     "description": "Lapin ravintolat, joilla on korkein Google-arvosana. Ruokasaleja, erämaakeittiöitä ja kotaravintoloita sekä linkit arvosteluihin ja ruokalistoihin.",
     "heroH1": "Fine dining Lapissa ja lähialueilla",
-    "heroLeadTemplate": "Parhaat Google-arviot {{count}} ravintolan joukosta. Mukana on hotellien ravintoloita, pieniä keittiöitä ja kotia.",
     "stayInTemplate": "Yövy lähellä ({{city}})",
     "introTitle": "Ennen kuin varaat pöydän",
     "introP1": "Tähdestä pääset lukemaan Google-arvostelut. Katso myös ruokalista, sillä sama arvio voi tarkoittaa hyvin erilaista iltaa.",
-    "introP2": "Ruokalista vaihtuu vuodenajan mukaan. Moni ravintola on pieni, joten varaa pöytä ajoissa ja kerro allergiat."
+    "introP2": "Ruokalista vaihtuu vuodenajan mukaan. Moni ravintola on pieni, joten varaa pöytä ajoissa ja kerro allergiat.",
+    "heroLead": "Monen ruokalajin illallisia, joissa on poroa, kalaa ja marjoja. Ravintola kertoo listan ja hinnan omilla sivuillaan."
   },
   "midnightSunDining": {
     "title": "Illallinen yöttömän yön aikaan Lapissa",
-    "description": "Missä syöt yöttömän yön aikaan. Terassit, kotatulet ja myöhäiset illalliset Rovaniemellä, Levillä, Inarissa ja Saariselällä, kun aurinko ei laske.",
+    "description": "Missä syöt yöttömän yön aikaan Rovaniemellä, Levillä, Inarissa ja Saariselällä. Kesän raaka-aineet ja mitä aukioloista pitää tarkistaa.",
     "heroLead": "Kesällä voit syödä ulkona vielä myöhään illalla, koska on valoisaa. Rovaniemellä aurinko ei laske 6.6.–7.7. Pohjoisempana aika on pidempi. Tarkista ravintolan kesäajat ennen kuin lähdet.",
     "heroCtaWhere": "Katso paikat",
     "heroCtaStays": "Etsi majoitus kesäksi",
@@ -387,7 +381,13 @@
     "bottomLead": "Valitse ensin ravintola ja varaa sitten majoitus sen läheltä.",
     "bottomCtaBrowse": "Selaa kaikkia ravintoloita",
     "bottomCtaArctic": "Lue arktisista raaka-aineista",
-    "heroH1": "Illallinen yöttömän yön aikaan Lapissa"
+    "heroH1": "Illallinen yöttömän yön aikaan Lapissa",
+    "nosto": {
+      "otsikko": "Illallinen ulkona, kun aurinko ei laske",
+      "teksti": "Rovaniemellä aurinko ei laske 6.6.–7.7. Pohjoisempana aika on pidempi. Silloin voit syödä terassilla illalla ja lukea ruokalistan ilman lamppua. Tarkista aukioloajat, sillä osa ravintoloista on kesällä kiinni.",
+      "opas": "Lue kesän ruokaopas",
+      "majoitus": "Etsi kesän yöpaikat"
+    }
   },
   "foodHistory": {
     "title": "Lapin ruokahistoria ja saamelainen keittiö",
@@ -628,7 +628,9 @@
     "ympariVuorokauden": "Ympäri vuorokauden",
     "luettu": "Aukioloajat ja arviot Googlesta, luettu {{d}}. Juhlapyhinä ajat voivat poiketa.",
     "lisaaListalla": "Lisää ravintoloita {{at}}",
-    "kumppanilinkki": "Kumppanilinkki"
+    "kumppanilinkki": "Kumppanilinkki",
+    "kavimme": "Kävimme täällä {{kk}}",
+    "lueLisaa": "Lue lisää"
   },
   "valitsin": {
     "paikkakunta": "Paikkakunta",

@@ -368,6 +368,23 @@ export function cuisineLabel(r: Restaurant, locale: Locale = 'en'): string | nul
   return null;
 }
 
+/** Sana "ravintola", kun tarkempaa luokkaa ei tiedetä: kortin ylärivi ei jää tyhjäksi. */
+const RAVINTOLA: Record<Locale, string> = {
+  en: 'Restaurant', fi: 'Ravintola', de: 'Restaurant', ja: 'レストラン', es: 'Restaurante', 'pt-BR': 'Restaurante',
+  'zh-CN': '餐厅', ko: '레스토랑', fr: 'Restaurant', it: 'Ristorante', nl: 'Restaurant', sv: 'Restaurang',
+};
+
+/** Kortin ylärivin teksti: ruoka tai paikan tyyppi, muuten "Ravintola". */
+export function lajiTeksti(r: Restaurant, locale: Locale): string {
+  return cuisineLabel(r, locale) ?? RAVINTOLA[locale];
+}
+
+/** Ravintolat, joissa söimme itse, ja kuukausi 'YYYY-MM'. Sama tieto on ravintolan omassa kuvauksessa. */
+export const KAVIMME: Record<string, string> = {
+  'saariselka-kieppi-kitchen-bar': '2026-10',
+  'kuusamo-riipisen-riistaravintola': '2026-10',
+};
+
 /**
  * Kortin kuvaus lukijan kielellä, tai null kun ravintolasta ei ole omaa kuvausta (kortti näyttää silloin osoitteen, tämän päivän ajat ja
  * Googlen arvosanan ilman kuvausriviä).

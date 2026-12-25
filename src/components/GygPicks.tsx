@@ -4,8 +4,8 @@ import { useLocale } from '../i18n/useLocale';
 import { Nuoli, OsionOtsikko, taustat, type Vari } from './evOsat';
 
 /**
- * Varattavat ruokaretket. Ensin GetYourGuiden oma laatikko (FOOD_TOUR_IDS), ja jos sitä ei saa ladata (evästelupa puuttuu tai laatikko ei
- * vastaa), tilalla ovat kaksi kategorialinkkiä. Otsikko nimeää hyödyn, ei kumppania (Vesa 8.9.2026).
+ * Varattavat ruokaretket. GetYourGuiden oma laatikko (FOOD_TOUR_IDS) näkyy, kun kävijä on antanut evästeluvan. Ilman lupaa, tai jos laatikko
+ * ei vastaa, tilalla ovat heti kaksi kategorialinkkiä. Otsikko nimeää hyödyn, ei kumppania (Vesa 8.9.2026).
  *
  * 🔴 1.12.2026: this file is no longer what scripts/gyg-rollout.mjs writes. A regeneration would bring back the button-only section
  * the sales-surface gate fails, so keep the widget part.
@@ -150,19 +150,24 @@ const GYG_LOCALE: Record<string, string> = {
   'pt-BR': 'pt-BR', 'zh-CN': 'zh-CN', ko: 'ko-KR', fr: 'fr-FR', it: 'it-IT', nl: 'nl-NL', sv: 'sv-SE',
 };
 
+/** Saako GetYourGuiden laatikon ladata: sama lupa, jota sen lataaja odottaa (shared/evasteet/lupa.ts). */
+const saaLadata = (): boolean => {
+  try { return Boolean((window as unknown as { lvLupa?: { salli: (r: string) => boolean } }).lvLupa?.salli('marketing')); } catch { return false; }
+};
+
 export default function GygPicks({ yla = 'lumi', ala = 'lumi' }: { yla?: Vari; ala?: Vari }) {
   const { locale: lang } = useLocale();
   const t = (m: Record<string, string>): string => m[lang] ?? m.en;
   const rows = CATEGORY_LINKS['laplanddining-new'] ?? [];
 
   const boxRef = useRef<HTMLDivElement>(null);
-  const [blocked, setBlocked] = useState(false);
+  const [blocked, setBlocked] = useState(() => !saaLadata());
   useEffect(() => {
-    // State is set only inside the timers; a late iframe still takes over.
+    // The box needs marketing consent. Without it the category links are there at once; with it a late iframe still takes over.
     let cancelled = false;
     let waited = 0;
     const FIRST = 2500, STEP = 1000, MAX = 12000;
-    let timer: ReturnType<typeof setTimeout>;
+    let timer: ReturnType<typeof setTimeout> | undefined;
     const tick = (delay: number) => {
       timer = setTimeout(() => {
         if (cancelled) return;
@@ -172,8 +177,10 @@ export default function GygPicks({ yla = 'lumi', ala = 'lumi' }: { yla?: Vari; a
         if (waited < MAX) tick(STEP);
       }, delay);
     };
-    tick(FIRST);
-    return () => { cancelled = true; clearTimeout(timer); };
+    const consent = () => { if (saaLadata()) { waited = 0; clearTimeout(timer); setBlocked(false); tick(FIRST); } };
+    if (saaLadata()) tick(FIRST);
+    window.addEventListener('lv-consent-change', consent);
+    return () => { cancelled = true; clearTimeout(timer); window.removeEventListener('lv-consent-change', consent); };
   }, [lang]);
 
   if (!rows.length) return null;

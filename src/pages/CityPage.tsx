@@ -10,13 +10,14 @@ import JsonLd from '../components/JsonLd';
 import KuvienTekijat from '../components/KuvienTekijat';
 import Newsletter from '../components/Newsletter';
 import PageHero from '../components/PageHero';
-import { oikeaKuva, RavintolaLista } from '../components/RavintolaKortti';
+import { RavintolaLista } from '../components/RavintolaKortti';
 import { paivays } from '../components/aukiolo/aukiolo';
 import { useAukiolot } from '../components/aukiolo/useAukiolot';
 import { ilmanNuolta, Nuoli, OsionOtsikko, taustat } from '../components/evOsat';
 import { cuisineLabel } from '../data/restaurants';
 import { cityBySlug, DINING_CITIES, restaurantsForCity } from '../data/diningCities';
 import { PARTNERS } from '../data/partners';
+import { JUHLAPYHA_TEKSTI } from '../shared/openNow/juhlapyhat';
 import NotFound from './NotFound';
 
 const ORIGIN = 'https://laplanddining.com';
@@ -49,7 +50,6 @@ export default function CityPage() {
 
   // Suosikki ensin, sitten ne, joista on kuva.
   const lista = [...restaurantsForCity(city.city)].sort((a, b) => Number(b.topPick) - Number(a.topPick));
-  const suosikki = lista.find((r) => r.topPick && oikeaKuva(r))?.slug;
   const rivit = tilat(lista, aukiolot);
   const tiedossa = rivit.filter((x) => x.tila).length;
   const auki = aukiMaara(rivit);
@@ -85,7 +85,7 @@ export default function CityPage() {
           item: {
             '@type': 'Restaurant',
             name: r.name,
-            servesCuisine: cuisineLabel(r) ?? 'Lappish',
+            ...(cuisineLabel(r) ? { servesCuisine: cuisineLabel(r) } : {}),
             ...(r.priceRange ? { priceRange: r.priceRange } : {}),
             ...(r.website ? { url: r.website } : {}),
             ...(r.menuUrl ? { hasMenu: r.menuUrl } : {}),
@@ -97,10 +97,10 @@ export default function CityPage() {
       }} />
 
       <PageHero nimi={city.kuva} kohta={city.kohta} sivunNimi={name} otsikko={tx(`${cityKey}.h1`, `Restaurants in ${name}`)} johdanto={tx(`${cityKey}.tagline`, '')} matala>
-        {tiedossa > 0 ? (
+        {aukiolot.juhla || tiedossa > 0 ? (
           <div className="ld-minne ld-minne--sivu">
-            <p className="ld-minne-nauha">{auki > 0 ? t('home.heroCities.openCount', { count: auki }) : t('valitsin.eiAuki')}</p>
-            <AukiRivit rivit={rivit.filter((x) => x.tila)} maara={3} polku={(r) => `#${r.slug}`} nimio={name} />
+            <p className="ld-minne-nauha">{aukiolot.juhla ? JUHLAPYHA_TEKSTI[locale] : auki > 0 ? t('home.heroCities.openCount', { count: auki }) : t('valitsin.eiAuki')}</p>
+            <AukiRivit rivit={aukiolot.juhla ? rivit : rivit.filter((x) => x.tila)} maara={3} polku={(r) => `#${r.slug}`} nimio={name} />
           </div>
         ) : !aukiolot.haetaan && <p className="ld-pieni">{t('cities.shared.hoursNote')}</p>}
       </PageHero>
@@ -108,26 +108,30 @@ export default function CityPage() {
       <section className="ev-osio" style={taustat('jaa', 'lumi')}>
         <div className="ev-sisus">
           <OsionOtsikko otsikko={t('cities.shared.countLabel', { count: lista.length, at })} johdanto={tx(`${cityKey}.intro`, '')} />
-          <CityFeaturedSlot city={name} slug={city.slug} partner={PARTNERS.cityFeatured[city.name]} locale={locale} />
-          <RavintolaLista lista={lista} aukiolot={aukiolot} suosikki={suosikki} lisaaOtsikko={t('kortti.lisaaListalla', { at })} />
-          {aukiolot.kuva && tiedossa > 0 && <p className="ld-lahde">{t('kortti.luettu', { d: paivays(aukiolot.kuva.generatedAt, locale) })}</p>}
+          <CityFeaturedSlot slug={city.slug} partner={PARTNERS.cityFeatured[city.name]} locale={locale} />
+          <RavintolaLista lista={lista} aukiolot={aukiolot} lisaaOtsikko={t('kortti.lisaaListalla', { at })} />
+          {aukiolot.kuva && <p className="ld-lahde">{t('kortti.luettu', { d: paivays(aukiolot.kuva.generatedAt, locale) })}</p>}
         </div>
       </section>
 
       <section className="ev-osio" style={taustat('lumi', 'lumi')}>
-        <div className="ev-sisus ld-kaksi">
+        <div className="ev-sisus ld-allekkain">
           {know.length > 0 && (
             <div className="ld-vinkki ld-vinkki--iso">
               <ul className="ld-pallot">{know.map((x) => <li key={x}>{x}</li>)}</ul>
             </div>
           )}
           <div className="ld-paneeli ld-yopaneeli">
-            <h2>{t('cities.shared.stayHeadline', { at })}</h2>
-            <p>{t('cities.shared.stayLead')}</p>
-            <AffiliateCTA partner="hotels" sid={`city_${city.slug}_stay`} destination={city.city} className="ev-nappi ev-nappi--teko">
-              {t('cities.shared.stayCta', { at })}<Nuoli suunta="ulos" />
-            </AffiliateCTA>
-            <p className="ld-pieni">{t('kortti.kumppanilinkki')}</p>
+            <div>
+              <h2>{t('cities.shared.stayHeadline', { at })}</h2>
+              <p>{t('cities.shared.stayLead')}</p>
+            </div>
+            <div>
+              <AffiliateCTA partner="hotels" sid={`city_${city.slug}_stay`} destination={city.city} className="ev-nappi ev-nappi--teko">
+                {t('cities.shared.stayCta', { at })}<Nuoli suunta="ulos" />
+              </AffiliateCTA>
+              <p className="ld-pieni">{t('kortti.kumppanilinkki')}</p>
+            </div>
           </div>
         </div>
       </section>

@@ -23,11 +23,6 @@
     "picksHeadline": "이 여섯 곳부터 시작하세요",
     "picksLead": "라플란드 곳곳의 식당 여섯 곳입니다. 작은 곳이 많으니 일찍 예약하세요.",
     "picksCtaAll": "{{count}}개 레스토랑 모두 보기",
-    "midnightHeadline1": "야외에서 즐기는 저녁,",
-    "midnightHeadline2": "해가 지지 않는 계절에.",
-    "midnightBody": "로바니에미에서는 6월 6일부터 7월 7일까지 해가 지지 않습니다. 더 북쪽에서는 더 오래 이어집니다. 이때는 저녁에 테라스에서 식사하고 불빛 없이 메뉴를 읽을 수 있습니다. 여름에 문을 닫는 식당도 있으니 영업시간을 확인하세요.",
-    "midnightCtaGuide": "여름 음식 가이드 읽기",
-    "midnightCtaStays": "여름 숙소 찾기",
     "cuisineHeadline": "라플란드에서 무엇을 먹을까",
     "cuisineLead": "라플란드에서 식사하는 세 가지 방법입니다.",
     "cuisineCards": [
@@ -55,7 +50,7 @@
       "lead": "식당을 예약하기 전에 읽어 볼 답변입니다.",
       "stillWonderingKicker": "아직 궁금한가요?",
       "stillWonderingBodyPrefix": "",
-      "stillWonderingBodySuffix": "으로 메일을 보내주세요. 보통 당일에 답장드립니다.",
+      "stillWonderingBodySuffix": "으로 메일을 보내주세요. 이메일로 답장드립니다.",
       "items": [
         {
           "question": "라플란드에서 파인 다이닝을 할 수 있는 곳은 어디인가요?",
@@ -85,15 +80,15 @@
     "description": "로바니에미, 레비, 사리셀카, 이나리, 윌래스 등 도시별 레스토랑 목록. 구글 평점, 메뉴 링크, 가까운 호텔도 볼 수 있습니다.",
     "heroH1": "라플란드 레스토랑 전체 목록",
     "heroLeadTemplate": "목록에는 {{cityCount}}개 지역의 식당 {{restaurantCount}}곳이 있습니다. 대부분은 영업시간, 구글 평점, 메뉴 링크를 볼 수 있습니다.",
-    "filterAll": "모든 도시",
+    "filterAll": "모든 지역",
     "showAllInCity": "{{city}}의 레스토랑 {{count}}곳 모두 보기",
     "cityRestaurantsSingular": "레스토랑",
     "cityRestaurantsPlural": "레스토랑",
     "websiteLabel": "웹사이트 방문",
     "mapsLabel": "지도에서 열기",
-    "foodToursBtnTemplate": "푸드 투어({{city}})",
+    "foodToursBtnTemplate": "{{at}} 푸드 투어",
     "bottomHeadlineTemplate": "레스토랑 {{count}}곳을 고른 방법",
-    "bottomLead": "이 목록은 구글 평점과 리뷰 수를 바탕으로 합니다. 패스트푸드 체인은 뺐습니다. 지역마다 마음에 드는 식당을 한 곳씩 골랐습니다. {{date}} 업데이트.",
+    "bottomLead": "이 목록은 구글 평점과 리뷰 수를 바탕으로 합니다. 패스트푸드 체인은 뺐습니다. {{date}} 업데이트.",
     "bottomPartner": "식당을 운영하시나요? 파트너가 되시면 더 큰 카드, 별도의 소개 글, 메뉴 하이라이트를 제공해 드립니다.",
     "cityVibes": {
       "Rovaniemi": "라플란드에서 가장 큰 도시, 식당도 가장 많은 곳",
@@ -116,7 +111,6 @@
       "Salla": "동쪽 국경 근처의 펠 마을",
       "Posio": "호수와 공예, 리시툰투리 근처"
     },
-    "editorsPick": "추천합니다",
     "menuLabel": "메뉴",
     "menuLabelPdf": "메뉴 (PDF)",
     "introP1": "평점은 구글에서 가져옵니다. 링크를 누르면 리뷰를 직접 볼 수 있습니다.",
@@ -340,15 +334,15 @@
     "title": "라플란드와 인근 지역 파인 다이닝",
     "description": "라플란드에서 구글 평점이 가장 높은 레스토랑을 평점순으로 소개합니다. 다이닝 룸부터 코타 레스토랑까지, 리뷰와 메뉴 링크 포함.",
     "heroH1": "라플란드와 인근 지역 파인 다이닝",
-    "heroLeadTemplate": "식당 {{count}}곳 가운데 구글 평점이 가장 높은 곳들입니다. 호텔 식당, 작은 주방, 코타가 있습니다.",
     "stayInTemplate": "근처 숙박({{city}})",
     "introTitle": "예약하기 전에",
     "introP1": "별을 누르면 구글 리뷰를 읽을 수 있습니다. 평점이 같아도 전혀 다른 저녁이 될 수 있으니 메뉴도 살펴보세요.",
-    "introP2": "메뉴는 계절에 따라 바뀝니다. 작은 식당이 많으니 일찍 예약하고 알레르기를 알려 주세요."
+    "introP2": "메뉴는 계절에 따라 바뀝니다. 작은 식당이 많으니 일찍 예약하고 알레르기를 알려 주세요.",
+    "heroLead": "순록, 생선, 베리가 나오는 여러 코스의 저녁 식사입니다. 메뉴와 가격은 각 식당 웹사이트에 나와 있습니다."
   },
   "midnightSunDining": {
     "title": "라플란드 백야 다이닝",
-    "description": "백야에 식사하기 좋은 곳. 해가 지지 않는 계절, 로바니에미와 레비, 이나리, 사리셀카의 테라스와 코타 모닥불, 늦은 저녁 식사를 안내합니다.",
+    "description": "백야 기간에 로바니에미, 레비, 이나리, 사리셀카에서 식사할 곳. 여름 메뉴의 식재료와 영업시간을 미리 확인해야 하는 이유를 안내합니다.",
     "heroLead": "여름에는 밝아서 밤늦게까지 야외에서 식사할 수 있습니다. 로바니에미에서는 6월 6일부터 7월 7일까지 해가 지지 않습니다. 더 북쪽에서는 더 오래 이어집니다. 가기 전에 식당의 여름 영업시간을 확인하세요.",
     "heroCtaWhere": "식당 보기",
     "heroCtaStays": "여름 숙소 찾기",
@@ -388,7 +382,13 @@
     "bottomLead": "먼저 식당을 고른 다음, 그 근처에 숙소를 예약하세요.",
     "bottomCtaBrowse": "모든 레스토랑 보기",
     "bottomCtaArctic": "북극권 식재료 읽기",
-    "heroH1": "라플란드 백야 다이닝"
+    "heroH1": "라플란드 백야 다이닝",
+    "nosto": {
+      "otsikko": "해가 지지 않는 저녁의 야외 식사",
+      "teksti": "로바니에미에서는 6월 6일부터 7월 7일까지 해가 지지 않습니다. 더 북쪽에서는 더 오래 이어집니다. 이때는 저녁에 테라스에서 식사하고 불빛 없이 메뉴를 읽을 수 있습니다. 여름에 문을 닫는 식당도 있으니 영업시간을 확인하세요.",
+      "opas": "여름 음식 가이드 읽기",
+      "majoitus": "여름 숙소 찾기"
+    }
   },
   "foodHistory": {
     "title": "라플란드 음식의 역사와 사미 요리",
@@ -629,7 +629,9 @@
     "ympariVuorokauden": "24시간 영업",
     "luettu": "영업시간과 평점은 {{d}}에 구글에서 가져왔습니다. 공휴일에는 시간이 다를 수 있습니다.",
     "lisaaListalla": "{{at}} 식당 더 보기",
-    "kumppanilinkki": "제휴 링크"
+    "kumppanilinkki": "제휴 링크",
+    "kavimme": "{{kk}} 방문",
+    "lueLisaa": "계속 둘러보기"
   },
   "valitsin": {
     "paikkakunta": "지역",

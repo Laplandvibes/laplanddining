@@ -33,7 +33,7 @@ interface Kysymys { question: string; answer: string }
  *  (Vesa 18.10.2026: "jos menen kota illallinen miksi se menee food historiaan?"). */
 const KEITTIO = [
   { kuva: 'stock/pexels-5395184-plated-fish', polku: '/fine-dining' },
-  { kuva: 'commons/utsjoki-kevo-goahti', polku: '/city/levi#kittila-saamen-kammi' },
+  { kuva: 'commons/loimulohi-fire', polku: '/city/levi#kittila-saamen-kammi' },
   { kuva: 'commons/suomussalmi-cloudberry-bilberries', polku: '/local-food' },
 ];
 
@@ -60,12 +60,13 @@ const YOPYMINEN = [
   { city: 'Rovaniemi', slug: 'rovaniemi' }, { city: 'Levi', slug: 'levi' }, { city: 'Inari', slug: 'inari' }, { city: 'Saariselkä', slug: 'saariselka' },
 ];
 const YOKUVA = 'commons/rovaniemi-lordin-aukio-winter';
-const KESAKUVA = 'commons/rovaniemi-ounasvaara-midnight-sun-1953';
+const KESAKUVA = 'commons/inari-midnight-sun-lake';
 
 export default function Home() {
   const { t } = useTranslation(['pages', 'nav']);
   const { to, locale } = useLocale();
   const aukiolot = useAukiolot();
+  const kesa = isSummerSeason();
 
   const keittio = (t('home.cuisineCards', { returnObjects: true }) as Kortti[]) || [];
   // FAQPage JSON-LD tehdään samoista riveistä, jotka sivulla näkyvät.
@@ -173,30 +174,31 @@ export default function Home() {
         </section>
       )}
 
-      <section className="ev-osio" style={taustat('lumi', 'jaa')}>
-        <div className="ev-sisus">
-          <div className="ev-paneeli ev-jako">
-            <div className="ev-jako-kuva">
-              <img src={kuva(KESAKUVA).src} srcSet={kuva(KESAKUVA).srcSet} sizes="(min-width: 1024px) 790px, 100vw" alt={imageAlt(kuva(KESAKUVA).src, locale)} width={kuva(KESAKUVA).w} height={kuva(KESAKUVA).h} loading="lazy" decoding="async" style={{ objectPosition: '50% 62%' }} />
-            </div>
-            <div className="ev-jako-teksti ev-jako-teksti--vasen">
-              <h2 className="ev-h2">{t('home.midnightHeadline1')} {t('home.midnightHeadline2')}</h2>
-              <p>{t('home.midnightBody')}</p>
-              <div className="ld-teko">
-                <Link to={to('/midnight-sun-dining')} className="ev-nappi">{t('home.midnightCtaGuide')}<Nuoli /></Link>
-                {isSummerSeason() && (
+      {/* Kesän ruokailu yöttömän yön aikaan näkyy etusivulla vain 1.5.–30.9. Sivu /midnight-sun-dining on valikossa ympäri vuoden. */}
+      {kesa && (
+        <section className="ev-osio" style={taustat('lumi', 'lumi')}>
+          <div className="ev-sisus">
+            <div className="ev-paneeli ev-jako">
+              <div className="ev-jako-kuva">
+                <img src={kuva(KESAKUVA).src} srcSet={kuva(KESAKUVA).srcSet} sizes="(min-width: 1024px) 790px, 100vw" alt={imageAlt(kuva(KESAKUVA).src, locale)} width={kuva(KESAKUVA).w} height={kuva(KESAKUVA).h} loading="lazy" decoding="async" />
+              </div>
+              <div className="ev-jako-teksti ev-jako-teksti--vasen">
+                <h2 className="ev-h2">{t('midnightSunDining.nosto.otsikko')}</h2>
+                <p>{t('midnightSunDining.nosto.teksti')}</p>
+                <div className="ld-teko">
+                  <Link to={to('/midnight-sun-dining')} className="ev-nappi">{t('midnightSunDining.nosto.opas')}<Nuoli /></Link>
                   <AffiliateCTA partner="hotels-seasonal" sid="home_midnight_sun_hotels" destination="Lapland, Finland" query={midsummerStay()} className="ev-nappi ev-nappi--toinen">
-                    {t('home.midnightCtaStays')}<Nuoli suunta="ulos" />
+                    {t('midnightSunDining.nosto.majoitus')}<Nuoli suunta="ulos" />
                   </AffiliateCTA>
-                )}
+                </div>
               </div>
             </div>
           </div>
-        </div>
-      </section>
+        </section>
+      )}
 
       {/* Varattavat retket ovat myytyjen mainospaikkojen alapuolella. */}
-      <GygPicks yla="jaa" ala="lumi" />
+      <GygPicks yla="lumi" ala="lumi" />
 
       <section className="ev-osio" style={taustat('lumi', 'jaa')}>
         <div className="ev-sisus">
@@ -252,7 +254,7 @@ export default function Home() {
         </div>
       </section>
 
-      <KuvienTekijat kumppanit kuvat={[HERO, ...DINING_CITIES.map((c) => c.kuva), ...KEITTIO.map((x) => x.kuva), KESAKUVA, YOKUVA]} ravintolat={valinnat} />
+      <KuvienTekijat kumppanit kuvat={[HERO, ...DINING_CITIES.map((c) => c.kuva), ...KEITTIO.map((x) => x.kuva), ...(kesa ? [KESAKUVA] : []), YOKUVA]} ravintolat={valinnat} />
       <Newsletter />
     </>
   );
