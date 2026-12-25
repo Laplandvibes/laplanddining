@@ -1,0 +1,29 @@
+name: Checks (does not publish)
+on:
+  push:
+    branches: [koe-dining3]
+concurrency:
+  group: koe-dining3
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  t0:
+    name: testit
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - run: |
+          npx -y node@22 --test "scripts/lib/*.test.mjs"
+          node scripts/ravintolat-html.mjs
+          head -c 900 scripts/.sivutekstit/fi/city-levi.json
+          echo
+          head -c 700 scripts/.sivutekstit/ja/fine-dining.json
+          echo
+          head -c 700 scripts/.sivutekstit/de/restaurants.json
