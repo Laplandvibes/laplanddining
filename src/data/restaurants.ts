@@ -235,6 +235,20 @@ const hidden = new Set(
     .map(([placeId]) => placeId),
 );
 
+/**
+ * Nimi niin kuin ravintola sen itse kirjoittaa. Googlen listausnimessä on joskus yhtiömuoto (Ky, Tmi), luokka suluissa tai väliviiva,
+ * jotka eivät kuulu nimeen eivätkä auta lukijaa.
+ */
+const KYLTIN_NIMI: Record<string, string> = {
+  'kemi-kemin-puistopaviljonki-ky': 'Kemin Puistopaviljonki',
+  'kemi-pieni-lohikaarme-ravintola-chinese-restaurant': 'Pieni Lohikäärme',
+  'tornio-tmi-hevi-pizza': 'Hevi Pizza',
+  'tornio-amico-pizza-kebab-restaurant': 'Amico Pizza & Kebab',
+  'sodankyla-tori-kioski-mikkola-ky': 'Tori-Kioski Mikkola',
+  'pyhatunturi-restaurant-camp-kitchen-bar-pyhatunturi': 'CAMP Kitchen & Bar Pyhätunturi',
+  'kuusamo-ruka-trek-gasthaus-hard-trek-cafe': 'Ruka Trek Gasthaus & Hard Trek Café',
+};
+
 const merged: Restaurant[] = (mapsData as MapsRestaurant[])
   .filter((m) => !hidden.has(m.googlePlaceId))
   .map((m) => {
@@ -252,7 +266,7 @@ const merged: Restaurant[] = (mapsData as MapsRestaurant[])
     photoCredit: usable?.kind === 'partner' || usable?.kind === 'photo' ? usable.credit : undefined,
     ...menuFor(m.slug),
     // override may not include these required fields — preserve from maps
-    name: m.name,
+    name: KYLTIN_NIMI[m.slug] ?? m.name,
     /**
      * Kaupunki on ainoa "maps-kentta" jonka toimitus saa ylikirjoittaa.
      * Maps merkitsee osan ravintoloista kunnan mukaan (Gastropub Giitu ->

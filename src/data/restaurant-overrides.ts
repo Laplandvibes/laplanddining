@@ -835,4 +835,7 @@ export const restaurantOverrides: Record<string, Override> = {
       'zh-CN': '位于罗瓦涅米市中心的餐厅。菜单上有北极红点鲑、驯鹿肉和拉普兰牛肉。',
     },
   },
+
+  // Pieni Lohikäärme, Kemi. Googlen linkki vei yksityishenkilön Facebook-profiiliin, joten kortissa on karttalinkki (25.12.2026).
+  'ChIJDSPgailL1UURde3duiZnew4': { website: '' },
 };

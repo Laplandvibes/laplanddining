@@ -433,6 +433,8 @@ html:lang(ja) :is(summary, b, .ev-nappi, .ev-linkki) { word-break: auto-phrase; 
   .ld-rk-ruudukko--rivit .ld-rk > :not(.ld-rk-kuva) { grid-column: 2; padding-inline: 13px; }
   .ld-rk-ruudukko--rivit .ld-rk > .ld-rk-kuva { grid-row: 1 / span 5; aspect-ratio: auto; min-height: 112px; }
   .ld-rk-ruudukko--rivit .ld-rk-yla { flex-wrap: wrap; gap: 4px 8px; min-height: 0; padding-top: 11px; }
+  /* Laji yhdellä rivillä, jotta "Auki nyt" on jokaisessa kortissa samassa kohdassa oikealla. Koko teksti on ravintolan omassa kortissa. */
+  .ld-rk-ruudukko--rivit .ld-rk-laji { flex: 1 1 84px; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .ld-rk-ruudukko--rivit .ld-rk h3 { font-size: 17.5px; }
   .ld-rk-ruudukko--rivit .ld-rk-arviorivi { padding-top: 2px; }
   .ld-rk-ruudukko--rivit .ld-rk-arvio { font-size: 14.5px; }
