@@ -11,7 +11,15 @@
       "heroKesa": "/images/drive/pyhaSummer.webp",
       "heroTalvi": "/images/commons/kemi-lumikki-winter-1920.webp",
       "line": "Ratings, review quotes and menu links"
-    }
+    },
+    "harvestRecord": [
+      {
+        "file": "scripts/.sivutekstit/{lang}/restaurants.json",
+        "key": "restaurants",
+        "mode": "jsonFile"
+      }
+    ],
+    "harvestMinLen": 20
   },
   {
     "path": "/cities",
@@ -31,7 +39,15 @@
       "hero": "/images/cities/rovaniemi.webp",
       "line": "Where to eat in Rovaniemi",
       "focus": "50% 15%"
-    }
+    },
+    "harvestRecord": [
+      {
+        "file": "scripts/.sivutekstit/{lang}/city-rovaniemi.json",
+        "key": "city-rovaniemi",
+        "mode": "jsonFile"
+      }
+    ],
+    "harvestMinLen": 20
   },
   {
     "path": "/city/levi",
@@ -40,43 +56,123 @@
     "ogCard": {
       "hero": "/images/cities/levi.webp",
       "line": "Where to eat in Levi"
-    }
+    },
+    "harvestRecord": [
+      {
+        "file": "scripts/.sivutekstit/{lang}/city-levi.json",
+        "key": "city-levi",
+        "mode": "jsonFile"
+      }
+    ],
+    "harvestMinLen": 20
   },
   {
     "path": "/city/yllas",
-    "jsonKey": "cities.yllas"
+    "jsonKey": "cities.yllas",
+    "harvestRecord": [
+      {
+        "file": "scripts/.sivutekstit/{lang}/city-yllas.json",
+        "key": "city-yllas",
+        "mode": "jsonFile"
+      }
+    ],
+    "harvestMinLen": 20
   },
   {
     "path": "/city/saariselka",
-    "jsonKey": "cities.saariselka"
+    "jsonKey": "cities.saariselka",
+    "harvestRecord": [
+      {
+        "file": "scripts/.sivutekstit/{lang}/city-saariselka.json",
+        "key": "city-saariselka",
+        "mode": "jsonFile"
+      }
+    ],
+    "harvestMinLen": 20
   },
   {
     "path": "/city/inari",
-    "jsonKey": "cities.inari"
+    "jsonKey": "cities.inari",
+    "harvestRecord": [
+      {
+        "file": "scripts/.sivutekstit/{lang}/city-inari.json",
+        "key": "city-inari",
+        "mode": "jsonFile"
+      }
+    ],
+    "harvestMinLen": 20
   },
   {
     "path": "/city/kemi",
-    "jsonKey": "cities.kemi"
+    "jsonKey": "cities.kemi",
+    "harvestRecord": [
+      {
+        "file": "scripts/.sivutekstit/{lang}/city-kemi.json",
+        "key": "city-kemi",
+        "mode": "jsonFile"
+      }
+    ],
+    "harvestMinLen": 20
   },
   {
     "path": "/city/tornio",
-    "jsonKey": "cities.tornio"
+    "jsonKey": "cities.tornio",
+    "harvestRecord": [
+      {
+        "file": "scripts/.sivutekstit/{lang}/city-tornio.json",
+        "key": "city-tornio",
+        "mode": "jsonFile"
+      }
+    ],
+    "harvestMinLen": 20
   },
   {
     "path": "/city/haparanda",
-    "jsonKey": "cities.haparanda"
+    "jsonKey": "cities.haparanda",
+    "harvestRecord": [
+      {
+        "file": "scripts/.sivutekstit/{lang}/city-haparanda.json",
+        "key": "city-haparanda",
+        "mode": "jsonFile"
+      }
+    ],
+    "harvestMinLen": 20
   },
   {
     "path": "/city/sodankyla",
-    "jsonKey": "cities.sodankyla"
+    "jsonKey": "cities.sodankyla",
+    "harvestRecord": [
+      {
+        "file": "scripts/.sivutekstit/{lang}/city-sodankyla.json",
+        "key": "city-sodankyla",
+        "mode": "jsonFile"
+      }
+    ],
+    "harvestMinLen": 20
   },
   {
     "path": "/city/pyhatunturi",
-    "jsonKey": "cities.pyhatunturi"
+    "jsonKey": "cities.pyhatunturi",
+    "harvestRecord": [
+      {
+        "file": "scripts/.sivutekstit/{lang}/city-pyhatunturi.json",
+        "key": "city-pyhatunturi",
+        "mode": "jsonFile"
+      }
+    ],
+    "harvestMinLen": 20
   },
   {
     "path": "/city/luosto",
-    "jsonKey": "cities.luosto"
+    "jsonKey": "cities.luosto",
+    "harvestRecord": [
+      {
+        "file": "scripts/.sivutekstit/{lang}/city-luosto.json",
+        "key": "city-luosto",
+        "mode": "jsonFile"
+      }
+    ],
+    "harvestMinLen": 20
   },
   {
     "path": "/city/ruka",
@@ -85,19 +181,51 @@
     "ogCard": {
       "hero": "/images/cities/ruka.webp",
       "line": "Where to eat in Ruka"
-    }
+    },
+    "harvestRecord": [
+      {
+        "file": "scripts/.sivutekstit/{lang}/city-ruka.json",
+        "key": "city-ruka",
+        "mode": "jsonFile"
+      }
+    ],
+    "harvestMinLen": 20
   },
   {
     "path": "/city/kuusamo",
-    "jsonKey": "cities.kuusamo"
+    "jsonKey": "cities.kuusamo",
+    "harvestRecord": [
+      {
+        "file": "scripts/.sivutekstit/{lang}/city-kuusamo.json",
+        "key": "city-kuusamo",
+        "mode": "jsonFile"
+      }
+    ],
+    "harvestMinLen": 20
   },
   {
     "path": "/city/kemijarvi",
-    "jsonKey": "cities.kemijarvi"
+    "jsonKey": "cities.kemijarvi",
+    "harvestRecord": [
+      {
+        "file": "scripts/.sivutekstit/{lang}/city-kemijarvi.json",
+        "key": "city-kemijarvi",
+        "mode": "jsonFile"
+      }
+    ],
+    "harvestMinLen": 20
   },
   {
     "path": "/fine-dining",
-    "jsonKey": "fineDining"
+    "jsonKey": "fineDining",
+    "harvestRecord": [
+      {
+        "file": "scripts/.sivutekstit/{lang}/fine-dining.json",
+        "key": "fine-dining",
+        "mode": "jsonFile"
+      }
+    ],
+    "harvestMinLen": 20
   },
   {
     "path": "/midnight-sun-dining",

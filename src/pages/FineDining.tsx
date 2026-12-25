@@ -13,17 +13,11 @@ import { useAukiolot } from '../components/aukiolo/useAukiolot';
 import { Nuoli, OsionOtsikko, taustat } from '../components/evOsat';
 import { restaurants, type Restaurant } from '../data/restaurants';
 import { slugForCity } from '../data/diningCities';
+import { FINE_DINING } from '../data/fineDining';
 
 const HERO = 'commons/inari-wilderness-hotel-restaurant';
 
-/**
- * Paikkakunnan suosikit, joiden hintataso on vähintään €€€ tai Googlen arvosana vähintään 4,5, ja kolme illallisravintolaa, jotka
- * paikkakunnan oma suosikki jätti ennen pois: Aanaar (Googlen luokka fine dining, 4,8), Arctic Restaurant (€€€, 4,7) ja Sky Kitchen & View
- * (4,5). Arvosanat tilannekuvasta 21.12.2026. Ennen 25.12.2026 sivulta puuttui Aanaar, vaikka etusivun vastaus nimeää sen ensimmäisenä.
- */
-const LISAKSI = new Set(['inari-restaurant-aanaar', 'rovaniemi-arctic-restaurant', 'posio-restaurant-sky-kitchen-view']);
-const LISTA = restaurants.filter((r) => LISAKSI.has(r.slug)
-  || (r.topPick && (r.priceRange === '€€€' || r.priceRange === '€€€€' || (r.rating ?? 0) >= 4.5)));
+const LISTA = restaurants.filter((r) => FINE_DINING.has(r.slug));
 
 export default function FineDining() {
   const { t } = useTranslation('pages');
