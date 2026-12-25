@@ -1,5 +1,7 @@
 import { useTranslation, Trans } from 'react-i18next';
 import { Compass } from 'lucide-react';
+import { useLocale } from '../i18n/useLocale';
+import { sisterHref } from '../lib/sisterHref';
 
 /**
  * In-content "Where to next" block for the main dining content pages.
@@ -16,6 +18,7 @@ const linkClass =
 
 export default function WhereToNext() {
   const { t } = useTranslation('pages');
+  const { locale } = useLocale();
   return (
     <section className="py-14 bg-night border-t border-white/[0.06]">
       <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -36,7 +39,7 @@ export default function WhereToNext() {
               components={{
                 bars: (
                   <a
-                    href="https://laplandbars.com/bars/"
+                    href={sisterHref('https://laplandbars.com/bars/', locale)}
                     target="_blank"
                     rel="noopener"
                     className={linkClass}
@@ -44,7 +47,7 @@ export default function WhereToNext() {
                 ),
                 nightlife: (
                   <a
-                    href="https://laplandnightlife.com/nightclubs/"
+                    href={sisterHref('https://laplandnightlife.com/nightclubs/', locale)}
                     target="_blank"
                     rel="noopener"
                     className={linkClass}
@@ -52,7 +55,7 @@ export default function WhereToNext() {
                 ),
                 stays: (
                   <a
-                    href="https://laplandstays.com/property-types/"
+                    href={sisterHref('https://laplandstays.com/property-types/', locale)}
                     target="_blank"
                     rel="noopener"
                     className={linkClass}
