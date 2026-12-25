@@ -36,8 +36,8 @@
     "midnightKicker": "L'été en Laponie",
     "midnightHeadline1": "Dîner à 1 h du matin.",
     "midnightHeadline2": "Le soleil est toujours là.",
-    "midnightBadge": "6 juin → 7 juillet",
-    "midnightBody": "Pendant trente-deux jours, le soleil ne passe jamais sous l'horizon au nord du cercle polaire arctique. Terrasses au bord du fleuve à Rovaniemi, feux de kota à Saariselkä, menu dégustation face au lac à Aanaar, tout cela se savoure dans une lumière dorée continue. La moitié la plus calme et la plus belle de l'année gastronomique en Laponie.",
+    "midnightBadge": "Rovaniemi, du 6 juin au 7 juillet",
+    "midnightBody": "En été, le soleil reste au-dessus de l'horizon 32 jours à Rovaniemi et deux mois à Inari. Terrasses au bord du fleuve à Rovaniemi, feux de kota à Saariselkä, menu dégustation face au lac à Aanaar, tout cela se savoure dans une lumière dorée continue. La moitié la plus calme et la plus belle de l'année gastronomique en Laponie.",
     "midnightCtaGuide": "Lire le guide du soleil de minuit",
     "midnightCtaStays": "Trouver un hébergement d'été",
     "cuisineHeadline": "Les piliers de la cuisine de Laponie",
@@ -97,7 +97,7 @@
         },
         {
           "question": "Quelle est la meilleure période pour dîner dehors en Laponie ?",
-          "answer": "La fenêtre de 32 jours du soleil de minuit, du 6 juin au 7 juillet, quand le soleil ne se couche jamais au nord du cercle polaire. Les terrasses restent ouvertes jusqu'à minuit, les feux de kota brûlent toujours et les tables au bord du lac, à Inari et Saariselkä, baignent dans une lumière dorée continue."
+          "answer": "En plein été, quand le soleil ne se couche pas. À Rovaniemi, c'est du 6 juin au 7 juillet, à Inari environ du 22 mai au 22 juillet. Les terrasses restent ouvertes jusqu'à minuit, les feux de kota brûlent toujours et les tables au bord du lac, à Inari et Saariselkä, baignent dans une lumière dorée continue."
         },
         {
           "question": "Sur quels ingrédients locaux repose la cuisine de Laponie ?",
@@ -196,9 +196,9 @@
     "levi": {
       "name": "Levi",
       "title": "Restaurants à Levi : où manger",
-      "description": "Huit restaurants à Levi, la plus grande station de ski de Finlande : la salle panoramique, l'italien près des pistes et les salles du village de Sirkka.",
+      "description": "Huit restaurants à Levi. La salle panoramique sur le mont, l’italien près des pistes et les adresses du village de Sirkka.",
       "h1": "Restaurants à Levi",
-      "tagline": "La plus grande station de Finlande mange en conséquence : des salles animées, des terrasses et une table en haut du fjäll.",
+      "tagline": "Des salles animées, des terrasses et une table en haut du fjäll.",
       "intro": "Le village au pied du fjäll s'appelle officiellement Sirkka, et presque chaque adresse le dit. Panoramic Restaurant TUIKKU est en haut du fjäll, à 2,4 km du centre. Ämmilä et Wanha Hullu Poro sont voisins sur Rakkavaarantie, Ristorante Renna fait de l'italien une rue plus loin, et Saamen Kammi, Boneless et Kekäle remplissent le centre.",
       "know": [
         "Les adresses postales de Levi indiquent Sirkka ou Kittilä. C'est la même station : le village est Sirkka, la commune Kittilä.",
@@ -392,18 +392,18 @@
   },
   "midnightSunDining": {
     "title": "Dîner sous le soleil de minuit en Laponie",
-    "description": "Où manger sous le soleil de minuit : terrasses, feux de kota et dîners tardifs à Rovaniemi, Levi, Inari et Saariselkä pendant 32 jours sans nuit.",
-    "heroBadge": "6 juin → 7 juillet · 32 jours",
+    "description": "Où manger sous le soleil de minuit. Terrasses, feux de kota et dîners tardifs à Rovaniemi, Levi, Inari et Saariselkä quand le soleil ne se couche pas.",
+    "heroBadge": "Rovaniemi, du 6 juin au 7 juillet",
     "heroH1Line1": "Une assiette dehors,",
     "heroH1Line2": "le soleil au-dessus.",
-    "heroLead": "Pendant un mois, le soleil ne descend jamais sous l'horizon au nord du cercle polaire. Les terrasses restent ouvertes. Les feux de kota brûlent. Les restaurants glissent discrètement vers une palette d'été lac-et-fleuve et la Laponie devient la destination gastronomique d'été la plus sous-estimée d'Europe.",
+    "heroLead": "À Rovaniemi, le soleil reste au-dessus de l'horizon pendant un mois, à Inari pendant deux. Les terrasses restent ouvertes. Les feux de kota brûlent. Les restaurants glissent discrètement vers une palette d'été lac-et-fleuve et la Laponie devient la destination gastronomique d'été la plus sous-estimée d'Europe.",
     "heroCtaWhere": "Où manger sous le soleil de minuit",
     "heroCtaStays": "Trouver un hébergement soleil de minuit",
     "whyKicker": "Ce qui change",
     "whyHeadline": "Quand le soleil ne se couche pas",
     "whyParagraphs": [
       "Aurores, neige et rennes dans l'obscurité, voilà la Laponie neuf mois par an. Les trois autres mois sont tout autre chose et la culture culinaire se met à leur hauteur.",
-      "De début juin à début juillet, le soleil au-dessus du cercle polaire ne se couche pas. Même au sud de la ligne, à Rovaniemi, le crépuscule remplace l'obscurité, à 1 h du matin vous pouvez lire un menu dehors sans lampe torche. Des terrasses qui ferment à 21 h en hiver restent ouvertes jusqu'à minuit. Les tentes-kota organisent des services du soir à des heures qui semblent impossibles.",
+      "À Rovaniemi, le soleil ne se couche pas du 6 juin au 7 juillet, et à Inari cette période va de fin mai à fin juillet. À 1 h du matin, vous pouvez lire un menu dehors sans lampe torche. Des terrasses qui ferment à 21 h en hiver restent ouvertes jusqu'à minuit. Les tentes-kota organisent des services du soir à des heures qui semblent impossibles.",
       "Les ingrédients changent aussi. Les herbes sauvages photosynthétisent vingt-quatre heures sur vingt-quatre. Les poissons de lac se nourrissent dans des eaux peu profondes et tièdes. Les champignons forestiers ne sont pas encore là, mais les mûres arctiques mûrissent dans les tourbières en fin de fenêtre. Les restaurants qui ont bâti leur réputation sur le gibier d'hiver basculent, discrètement, vers une palette plus légère de lac et de fleuve."
     ],
     "citiesHeadline": "Quatre villes, quatre façons de manger le soleil",
@@ -512,7 +512,7 @@
         "paragraphs": [
           "Myrtilles, airelles, mûres arctiques et argousiers poussent à l'état sauvage. Girolles, cèpes et le précieux matsutake percent à travers la mousse. Les herbes sauvages, angélique, reine-des-prés, thym arctique, parfument l'air.",
           "La mûre arctique, ou plaquebière, occupe une place particulière. Appelée <strong>lakka</strong> en finnois, elle pousse uniquement dans les tourbières arctiques et subarctiques, mûrit pendant quelques semaines en juillet et ne peut pas être cultivée commercialement. Sa couleur ambrée, sa douceur miellée et sa rareté en font l'« or de l'Arctique ». On la trouve en dessert, en liqueur et en garniture dans presque tous les restaurants gastronomiques de Laponie.",
-          "Ce qui rend ces ingrédients extraordinaires, ce n'est pas seulement leur goût, c'est leur environnement. Les conditions arctiques, la lumière estivale de 24 heures, l'air pur et certaines des eaux les plus propres au monde produisent des baies aux concentrations en vitamines, antioxydants et flavonoïdes supérieures à celles de leurs cousines du sud."
+          "Ce qui rend ces ingrédients extraordinaires, ce n'est pas seulement leur goût, c'est leur environnement. Les conditions arctiques et la lumière estivale de 24 heures produisent des baies aux concentrations en vitamines, antioxydants et flavonoïdes supérieures à celles de leurs cousines du sud."
         ],
         "quote": "Marcher dans une forêt de Laponie en fin d'été, c'est marcher dans un supermarché."
       },

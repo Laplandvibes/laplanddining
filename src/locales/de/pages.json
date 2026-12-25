@@ -34,8 +34,8 @@
     "midnightKicker": "Lapplands Sommer",
     "midnightHeadline1": "Abendessen um 1 Uhr nachts.",
     "midnightHeadline2": "Die Sonne steht noch hoch.",
-    "midnightBadge": "6. Juni → 7. Juli",
-    "midnightBody": "Einen guten Monat lang sinkt die Sonne nördlich des Polarkreises nicht unter den Horizont. Flussterrassen in Rovaniemi, Kota-Feuer in Saariselkä, das Degustationsmenü mit Seeblick im Aanaar, alles im goldenen Dauerlicht serviert. Die leiseste und beste Hälfte des kulinarischen Jahres in Lappland.",
+    "midnightBadge": "Rovaniemi, 6. Juni bis 7. Juli",
+    "midnightBody": "Im Sommer bleibt die Sonne in Rovaniemi 32 Tage und in Inari zwei Monate lang über dem Horizont. Flussterrassen in Rovaniemi, Kota-Feuer in Saariselkä, das Degustationsmenü mit Seeblick im Aanaar, alles im goldenen Dauerlicht serviert. Die leiseste und beste Hälfte des kulinarischen Jahres in Lappland.",
     "midnightCtaGuide": "Zum Mitternachtssonne-Guide",
     "midnightCtaStays": "Sommerunterkünfte finden",
     "cuisineHeadline": "Highlights der Küche",
@@ -95,7 +95,7 @@
         },
         {
           "question": "Wann isst man in Lappland am besten draußen?",
-          "answer": "In den 32 Tagen der Mitternachtssonne vom 6. Juni bis 7. Juli, wenn die Sonne nördlich des Polarkreises nie untergeht. Terrassen bleiben bis Mitternacht geöffnet, Kota-Feuer brennen weiter, und die Tische am See in Inari und Saariselkä liegen in ununterbrochenem goldenem Licht."
+          "answer": "Im Hochsommer, wenn die Sonne nicht untergeht. In Rovaniemi ist das vom 6. Juni bis 7. Juli der Fall, in Inari etwa vom 22. Mai bis 22. Juli. Terrassen bleiben bis Mitternacht geöffnet, Kota-Feuer brennen weiter, und die Tische am See in Inari und Saariselkä liegen in ununterbrochenem goldenem Licht."
         },
         {
           "question": "Auf welchen Zutaten baut Lapplands Küche auf?",
@@ -194,9 +194,9 @@
     "levi": {
       "name": "Levi",
       "title": "Restaurants in Levi: wo man isst",
-      "description": "Acht Restaurants in Levi, Finnlands größtem Skiort: der Panoramasaal, Italienisch an den Pisten und die Stuben des Dorfes Sirkka.",
+      "description": "Acht Restaurants in Levi. Der Panoramasaal auf dem Fjell, Italienisch an den Pisten und die Gasthäuser im Dorf Sirkka.",
       "h1": "Restaurants in Levi",
-      "tagline": "Finnlands größter Skiort isst entsprechend: volle Gasträume, Terrassen und ein Tisch oben am Fjäll.",
+      "tagline": "Volle Gasträume, Terrassen und ein Tisch oben am Fjäll.",
       "intro": "Das Dorf am Fuß des Fjälls heißt offiziell Sirkka, und fast jede Adresse sagt das auch. Panoramic Restaurant TUIKKU liegt oben am Fjäll, 2,4 km vom Zentrum. Ämmilä und Wanha Hullu Poro sind Nachbarn an der Rakkavaarantie, Ristorante Renna macht eine Straße weiter Italienisch, und Saamen Kammi, Boneless und Kekäle füllen das Zentrum.",
       "know": [
         "In den Postadressen von Levi steht Sirkka oder Kittilä. Es ist derselbe Ort: das Dorf heißt Sirkka, die Gemeinde Kittilä.",
@@ -390,18 +390,18 @@
   },
   "midnightSunDining": {
     "title": "Essen unter der Mitternachtssonne in Lappland",
-    "description": "Essen unter der Mitternachtssonne: Terrassen, Kota-Feuer und späte Abendessen in Rovaniemi, Levi, Inari und Saariselkä an 32 Tagen ohne Sonnenuntergang.",
-    "heroBadge": "6. Juni → 7. Juli · 32 Tage",
+    "description": "Essen unter der Mitternachtssonne. Terrassen, Kota-Feuer und späte Abendessen in Rovaniemi, Levi, Inari und Saariselkä, wenn die Sonne nicht untergeht.",
+    "heroBadge": "Rovaniemi, 6. Juni bis 7. Juli",
     "heroH1Line1": "Ein Teller draußen,",
     "heroH1Line2": "die Sonne über dem Kopf.",
-    "heroLead": "Einen Monat lang sinkt die Sonne nördlich des Polarkreises nicht unter den Horizont. Terrassen bleiben offen. Kota-Feuer bleiben entzündet. Restaurants wechseln still in eine sommerliche See- und Fluss-Palette und Lappland wird zum meistunterschätzten kulinarischen Sommerziel Europas.",
+    "heroLead": "In Rovaniemi bleibt die Sonne einen Monat lang über dem Horizont, in Inari zwei. Terrassen bleiben offen. Kota-Feuer bleiben entzündet. Restaurants wechseln still in eine sommerliche See- und Fluss-Palette und Lappland wird zum meistunterschätzten kulinarischen Sommerziel Europas.",
     "heroCtaWhere": "Wo man unter der Mitternachtssonne isst",
     "heroCtaStays": "Mitternachtssonne-Unterkünfte finden",
     "whyKicker": "Was sich ändert",
     "whyHeadline": "Wenn die Sonne nicht untergeht",
     "whyParagraphs": [
       "Nordlicht, Schnee und Rentiere in der Dunkelheit: So ist Lappland neun Monate im Jahr. Die anderen drei Monate sind etwas völlig anderes und die Esskultur wächst daran.",
-      "Von Anfang Juni bis Anfang Juli geht die Sonne nördlich des Polarkreises nicht unter. Selbst südlich der Linie, in Rovaniemi, weicht die Nacht der Dämmerung, um 1 Uhr nachts können Sie draußen eine Speisekarte ohne Taschenlampe lesen. Terrassen, die im Winter um 21 Uhr schließen, bleiben bis Mitternacht offen. Kotas servieren Sommermenüs zu Zeiten, die unmöglich scheinen.",
+      "In Rovaniemi geht die Sonne vom 6. Juni bis 7. Juli nicht unter, in Inari dauert diese Zeit von Ende Mai bis in die zweite Julihälfte. Um 1 Uhr nachts können Sie draußen eine Speisekarte ohne Taschenlampe lesen. Terrassen, die im Winter um 21 Uhr schließen, bleiben bis Mitternacht offen. Kotas servieren Sommermenüs zu Zeiten, die unmöglich scheinen.",
       "Auch die Zutaten verändern sich. Wildkräuter betreiben rund um die Uhr Photosynthese. Seefische ziehen ins flache, warme Wasser. Waldpilze sind noch nicht so weit, aber Moltebeeren reifen gegen Ende des Zeitraums in den Mooren. Restaurants, die ihren Ruf auf Winterwild aufgebaut haben, wechseln leise zu einer leichteren Palette aus See und Fluss."
     ],
     "citiesHeadline": "Vier Städte, vier Arten, die Sonne zu essen",
@@ -510,7 +510,7 @@
         "paragraphs": [
           "Heidelbeeren, Preiselbeeren, Moltebeeren und Sanddorn wachsen wild in der arktischen Wildnis. Pfifferlinge, Steinpilze und der begehrte Matsutake drängen aus dem Waldboden. Wildkräuter wie Engelwurz, Mädesüß und arktischer Thymian duften in der Luft.",
           "Die Moltebeere nimmt einen besonderen Platz in der lappländischen Esskultur ein. Auf Finnisch <strong>lakka</strong> genannt, wächst sie nur in arktischen und subarktischen Mooren, reift nur wenige Wochen im Juli und lässt sich nicht großflächig kultivieren. Ihre Bernsteinfarbe, ihre honigartige Süße und ihre Seltenheit machen sie zum „Gold der Arktis“. Sie finden sie in Desserts, Likören und als Garnitur in nahezu jedem Fine-Dining-Restaurant Lapplands.",
-          "Was diese Wildzutaten außergewöhnlich macht, ist nicht nur ihr Geschmack, es ist ihre Umgebung. Die extremen Bedingungen der Arktis, mit 24 Stunden Sommersonne, unberührter Luft und einigem der saubersten Wasser der Erde, lassen Beeren mit höheren Konzentrationen an Vitaminen, Antioxidantien und Flavonoiden entstehen als ihre südlichen Verwandten."
+          "Was diese Wildzutaten außergewöhnlich macht, ist nicht nur ihr Geschmack, es ist ihre Umgebung. Die Bedingungen der Arktis mit 24 Stunden Sommerlicht lassen Beeren mit höheren Konzentrationen an Vitaminen, Antioxidantien und Flavonoiden entstehen als ihre südlichen Verwandten."
         ],
         "quote": "Wer im Spätsommer durch einen lappländischen Wald spaziert, geht durch einen Supermarkt."
       },
