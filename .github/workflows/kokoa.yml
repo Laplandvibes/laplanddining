@@ -1,0 +1,47 @@
+name: Kokoa jakokortit (ei julkaise)
+on:
+  push:
+    branches: [kokoa-dining]
+permissions:
+  contents: write
+  actions: read
+jobs:
+  kokoa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: tyo/uusi-ilme-20261225
+          path: s
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh run download 51737737106 -R "$GITHUB_REPOSITORY" -D og && ls og
+      - run: |
+          cat > k.py <<'P'
+          import os,glob,json,shutil
+          n=0; rap={}
+          for d in sorted(glob.glob('og/og-*')):
+              for r_,_,ff in os.walk(d+'/sivusto'):
+                  for f in ff:
+                      p=os.path.join(r_,f); q=p.split('/sivusto/',1)[1]
+                      if q=='public/og-pages-report.json': rap.update(json.load(open(p,encoding='utf8'))); continue
+                      if q=='scripts/routes.json': continue
+                      os.makedirs(os.path.dirname('s/'+q) or '.',exist_ok=True); shutil.copy(p,'s/'+q); n+=1
+                      if not q.endswith('.jpg'): print('  ',q)
+          open('s/public/og-pages-report.json','w',encoding='utf8').write(json.dumps(rap,ensure_ascii=False,indent=2)+'\n')
+          v=[(k,a,b['errors']) for k,x in rap.items() for a,b in x['kaudet'].items() if b.get('errors')]
+          print('tiedostoja',n,'raportissa',len(rap),'virheitä',len(v),v[:5])
+          P
+          python3 k.py; cd s; git config user.name openbotgit; git config user.email '335604065+openbotgit[bot]@users.noreply.github.com'
+          git add -A; git diff --cached --stat | tail -1; git status --short | grep -v '\.jpg$' || true
+          git commit -q -m 'Jakokortit uudessa ilmeessä: 28 sivua, 12 kieltä, kesä ja talvi' -m 'Co-authored-by: OpenBot <335604065+openbotgit[bot]@users.noreply.github.com>'; git push -q origin HEAD:tyo/uusi-ilme-20261225; git log --oneline -1
+      - run: |
+          sudo apt-get install -y -qq imagemagick > /dev/null 2>&1 || true; mkdir -p arkki; cd s/public
+          montage og-winter.jpg og-summer.jpg og/etusivu-fi-winter.jpg og/etusivu-de-winter.jpg og/etusivu-ja-winter.jpg og/etusivu-zh-cn-winter.jpg og/etusivu-ko-winter.jpg og/restaurants-fi-winter.jpg og/cities-fi-winter.jpg og/cities-fi-summer.jpg og/city-rovaniemi-fi-winter.jpg og/city-levi-de-winter.jpg og/city-yllas-fi-winter.jpg og/city-saariselka-sv-winter.jpg og/city-inari-fi-winter.jpg og/city-kemi-fi-winter.jpg og/city-tornio-nl-winter.jpg og/city-haparanda-fi-winter.jpg og/city-sodankyla-fi-winter.jpg og/city-pyhatunturi-fi-winter.jpg og/city-luosto-ja-winter.jpg og/city-ruka-fr-winter.jpg og/city-kuusamo-fi-winter.jpg og/city-kemijarvi-it-winter.jpg og/fine-dining-fi-winter.jpg og/midnight-sun-dining-es-winter.jpg og/food-history-fi-winter.jpg og/local-food-pt-br-winter.jpg og/about-fi-winter.jpg og/news-fi-winter.jpg og/news-kemi-snowcastle-moomin-cafe-opens-fi-winter.jpg og/news-gallis-rovaniemi-bon-bistro-levi-sv-winter.jpg -tile 4x -geometry 560x294+6+6 ../../arkki/kortit.jpg 2>&1 | tail -3; ls -la ../../arkki
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: arkki
+          path: arkki
+          retention-days: 2
