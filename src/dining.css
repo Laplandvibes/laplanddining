@@ -235,6 +235,8 @@ main.lv-light { padding-top: 0; }
 .ld-lait button[class*="rounded"]:not(main, .ld-lait > div) { border: 1.5px solid #002F6C; background: #fff; font-size: 16px; font-weight: 700; color: #002F6C; }
 .ld-lait button[class*="rounded"]:not(main, .ld-lait > div):hover { background: #E4EDF8; }
 .ld-lait span[class*="rounded-full"] { font-size: 14px; letter-spacing: 0; text-transform: none; color: #002F6C; }
+.ld-lait div[style*="background"] { border-color: #B4C7DD !important; background: #F1F6FC !important; }
+.ld-lait [class*="font-mono"] { font-family: var(--font-body); }
 .ld-lait p[class*="uppercase"] { font-size: 15px; letter-spacing: 0; text-transform: none; color: #002F6C; }
 @media (min-width: 640px) { .ld-lait > * > div { padding: 36px 32px 40px; } }
 @media (min-width: 1024px) { .ld-lait > * > div { padding-inline: 56px; } .ld-lait :is(p, li) { max-width: 110ch; } }
@@ -391,6 +393,8 @@ html:lang(ja) :is(summary, b, .ev-nappi, .ev-linkki) { word-break: auto-phrase; 
 
 @media (min-width: 640px) and (max-width: 1023.98px) {
   .ld-rk-ruudukko { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ld-rk-napit { gap: 8px; }
+  .ld-rk-napit .ev-nappi { padding-inline: 9px; }
   .ld-rk:last-child:nth-child(odd) { grid-column: 1 / -1; }
   .ld-rk:last-child:nth-child(odd) .ld-rk-kuva { aspect-ratio: 9 / 4; }
 }
@@ -442,18 +446,28 @@ html:lang(ja) :is(summary, b, .ev-nappi, .ev-linkki) { word-break: auto-phrase; 
 .ld-rivilista .ld-rk-tiedot { padding-top: 0; }
 .ld-rivilista .ld-rk-tiedot > div { padding: 5px 0; border: 0; }
 .ld-rivilista .ld-rk-napit { padding: 4px 0 0; }
-@media (min-width: 640px) and (max-width: 1023.98px) { .ld-rivilista > li { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 6px 28px; padding: 18px 22px; } }
+@media (min-width: 640px) and (max-width: 1023.98px) {
+  .ld-rivilista > li { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 6px 28px; padding: 18px 22px; }
+  .ld-rivilista .ld-rk-tiedot { align-self: start; padding-top: 9px; }
+}
 @media (min-width: 1024px) {
-  .ld-rivilista > li { grid-template-columns: minmax(0, 1fr) minmax(0, 1.45fr) minmax(0, 1.15fr) 200px; align-items: center; gap: 30px; padding: 18px 24px; }
+  .ld-rivilista > li { grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr) 240px; align-items: center; gap: 4px 28px; padding: 18px 24px; }
   .ld-rivilista .ld-rk-tiedot { align-self: center; }
+  .ld-rivilista .ld-rk-tiedot > div { grid-template-columns: auto minmax(0, 1fr); gap: 12px; }
+  .ld-rivilista .ld-rk-tiedot dt { min-width: 58px; }
   .ld-rivilista .ld-rk-napit { flex-direction: column; flex-wrap: nowrap; align-self: center; gap: 8px; padding: 0; }
   .ld-rivilista .ld-rk-napit .ev-nappi { flex: none; width: 100%; min-height: 44px; }
+}
+/* Kapealla tietokoneella osoite on nimen alla: neljään palstaan pitkä osoite ei mahdu. */
+@media (min-width: 1024px) and (max-width: 1199.98px) {
+  .ld-rivilista-nimi { grid-area: 1 / 1; align-self: end; }
+  .ld-rivilista .ld-rk-tiedot { grid-area: 2 / 1; align-self: start; }
+  .ld-rivilista-teksti { grid-area: 1 / 2 / span 2; }
+  .ld-rivilista .ld-rk-napit { grid-area: 1 / 3 / span 2; }
 }
 /* Leveällä näytöllä napit vierekkäin. Pitkä osoite ("Sateenkaarenpääntie 9") mahtuu yhdelle riville eikä osu nappiin. */
 @media (min-width: 1200px) {
   .ld-rivilista > li { grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr) minmax(0, 1.15fr) 310px; gap: 26px; }
-  .ld-rivilista .ld-rk-tiedot > div { grid-template-columns: auto minmax(0, 1fr); gap: 12px; }
-  .ld-rivilista .ld-rk-tiedot dt { min-width: 58px; }
   .ld-rivilista .ld-rk-napit { flex-flow: row wrap; gap: 6px 10px; }
   .ld-rivilista .ld-rk-napit .ev-nappi { flex: 1 1 0; width: auto; }
 }
