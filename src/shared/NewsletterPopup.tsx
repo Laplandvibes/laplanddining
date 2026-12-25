@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { useLocation } from 'react-router-dom';
+import { merkitseNosto, odotettava, seuraaOmaaVieritysta } from './nostot';
 
 // Uutiskirjeen kieliohje sivun kielestä (ei <html lang>:sta, joka on esirenderöinnissä aina 'en').
 // Kirjeitä lähtee vain suomeksi ja englanniksi, joten fi/en-sivulla ohje toistaisi itsestäänselvää
@@ -981,6 +982,7 @@ export default function NewsletterPopup({
 
     let fired = false;
     let pending = false;
+    let jatko = 0;
     const cookieObserver = new MutationObserver(() => {
       if (pending && !document.querySelector('[data-lv-cookie-prompt]')) trigger();
     });
@@ -989,6 +991,9 @@ export default function NewsletterPopup({
       if (fired) return;
       // A newsletter prompt must not cover an unanswered cookie choice.
       if (document.querySelector('[data-lv-cookie-prompt]')) { pending = true; return; }
+      // Sovelluskortti on juuri noussut tai suljettu: odotetaan tauko, ettei lukija saa kahta pyyntöä heti peräkkäin.
+      const odota = odotettava('kirje');
+      if (odota > 0) { window.clearTimeout(jatko); jatko = window.setTimeout(trigger, odota + 50); return; }
       fired = true;
       // Kävijä kirjoittaa tai toinen ikkuna on auki (esim. alaosan yhteydenotto): ei avata tällä sivulla lainkaan. Ennen ikkuna
       // aukesi lomakkeen päälle ja vei kirjoituskohdan (Sivustovahti 24.12.2026). Seuraavalla sivulla ikkuna voi taas aueta.
@@ -1008,20 +1013,25 @@ export default function NewsletterPopup({
       const pct = (window.scrollY / total) * 100;
       if (pct >= scrollPercent) trigger();
     };
-    if (scrollPercent > 0) {
-      window.addEventListener('scroll', onScroll, { passive: true });
-    }
+    // Vain lukijan oma vieritys lasketaan, ei linkin hyppyä sivun osioon.
+    const lopetaVieritys = scrollPercent > 0 ? seuraaOmaaVieritysta(onScroll) : undefined;
 
     return () => {
       cookieObserver.disconnect();
       if (timer) window.clearTimeout(timer);
-      if (scrollPercent > 0) window.removeEventListener('scroll', onScroll);
+      window.clearTimeout(jatko);
+      lopetaVieritys?.();
     };
   }, [location.pathname, privacyHref, storageKey, sessionShownKey, defaultOpen, delaySeconds, scrollPercent]);
 
   // Kohdistus ikkunaan sen avautuessa ja takaisin sen sulkeutuessa. Kohde on ikkuna eikä sähköpostikenttä: kenttä avaisi puhelimen
   // näppäimistön ja kirjaisi nl_startin, vaikka lukija ei ole tehnyt mitään.
   const open = status !== 'hidden';
+  useEffect(() => {
+    if (!open) return;
+    merkitseNosto('kirje');
+    return () => merkitseNosto('kirje');
+  }, [open]);
   useEffect(() => {
     if (!open) return;
     const before = document.activeElement as HTMLElement | null;
