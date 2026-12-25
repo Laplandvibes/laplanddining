@@ -5,31 +5,19 @@
 // jonka kortit näyttävät: nimi, ruoka tai paikan tyyppi, osoite ja kuvaus. Lähde on sama data kuin sivulla (src/data/restaurants.ts), joten
 // teksti ei voi erota kortista. scripts/routes.json viittaa tiedostoihin kentällä harvestRecord (mode jsonFile).
 //
-// Tiedostot syntyvät joka rakennuksessa kansioon scripts/.sivutekstit (ei versionhallintaan). Node 22.15+ lukee TypeScriptin suoraan;
-// alla oleva koukku lisää tuontiin puuttuvan päätteen ja JSON-tyypin, kuten Vite tekee.
-import { registerHooks } from 'node:module';
-import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+// Tiedostot syntyvät joka rakennuksessa kansioon scripts/.sivutekstit (ei versionhallintaan). Sivuston oma TypeScript-data luetaan Viten
+// moduulilataajalla, joten sama koodi toimii myös Node 20:lla (GitHubin rakennuskone), joka ei lue TypeScriptiä itse.
+import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
-
-registerHooks({
-  resolve(s, c, next) {
-    if (/^\.{1,2}\//.test(s) && c.parentURL?.startsWith('file:')) {
-      if (s.endsWith('.json')) return { ...next(s, c), importAttributes: { type: 'json' } };
-      const url = new URL(s, c.parentURL);
-      if (!/\.\w+$/.test(url.pathname)) for (const p of ['.ts', '.tsx']) if (existsSync(fileURLToPath(url.href + p))) return next(url.href + p, c);
-    }
-    return next(s, c);
-  },
-  load(url, c, next) {
-    return url.endsWith('.json') ? next(url, { ...c, importAttributes: { type: 'json' } }) : next(url, c);
-  },
-});
+import { createServer } from 'vite';
 
 const JUURI = join(dirname(fileURLToPath(import.meta.url)), '..');
-const { restaurants, cities, composeCardBody, lajiTeksti } = await import('../src/data/restaurants.ts');
-const { DINING_CITIES, slugForCity } = await import('../src/data/diningCities.ts');
-const { FINE_DINING } = await import('../src/data/fineDining.ts');
+const vite = await createServer({ root: JUURI, configFile: false, appType: 'custom', logLevel: 'error', server: { middlewareMode: true, hmr: false, watch: null }, optimizeDeps: { noDiscovery: true, include: [] } });
+const lue = (tiedosto) => vite.ssrLoadModule(`/src/data/${tiedosto}`);
+const { restaurants, cities, composeCardBody, lajiTeksti } = await lue('restaurants.ts');
+const { DINING_CITIES, slugForCity } = await lue('diningCities.ts');
+const { FINE_DINING } = await lue('fineDining.ts');
 
 const KIELET = ['en', 'fi', 'de', 'ja', 'es', 'pt-BR', 'zh-CN', 'ko', 'fr', 'it', 'nl', 'sv'];
 const ULOS = join(JUURI, 'scripts', '.sivutekstit');
@@ -53,4 +41,5 @@ for (const l of KIELET) {
   const paikat = JSON.parse(readFileSync(join(JUURI, 'src', 'locales', l, 'pages.json'), 'utf8')).cities;
   kirjoita('restaurants', cities.map((c) => `${paikat[slugForCity(c)]?.name ?? c}, ${restaurants.filter((r) => r.city === c).map((r) => r.name).join(', ')}`));
 }
+await vite.close();
 console.log(`[ravintolat-html] ${n} tiedostoa, ${restaurants.length} ravintolaa, ${KIELET.length} kieltä`);
