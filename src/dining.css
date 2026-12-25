@@ -334,6 +334,16 @@ html:lang(ja) :is(summary, b, .ev-nappi, .ev-linkki) { word-break: auto-phrase; 
 .ld-minne-napit .ev-nappi { width: 100%; white-space: normal; text-align: center; }
 .ld-minne-kumppani { margin-top: -2px; text-align: center; font-size: 14px; line-height: 1.3; color: #475569; }
 .ld-minne-lahde { padding: 9px 16px 11px; border-top: 1px solid #DBE6F2; font-size: 14px; line-height: 1.4; color: #334155; }
+/* Puhelimella kolme ravintolaa: pinkki nappi mahtuu ensimmäiseen ruutuun evästekyltin yläpuolelle (390 x 844). Juhlapyhänä ja silloin,
+   kun mikään ei ole auki, kortissa on yksi rivi lisää tekstiä, joten ravintoloita on kaksi. */
+@media (max-width: 639.98px) {
+  .ld-minne .ld-aukirivit > li:nth-child(n + 4),
+  .ld-minne:has(.ld-minne-juhla, .ld-minne-huom) .ld-aukirivit > li:nth-child(n + 3) { display: none; }
+  .ld-minne .ld-aukirivit-nimi b { font-size: 16px; }
+  .ld-minne .ld-aukirivit-nimi small { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .ld-minne .ld-minne-valinta { padding-block: 10px; }
+  .ld-minne .ld-minne-napit { padding-top: 12px; }
+}
 .ld-minne--sivu { border-radius: 16px; box-shadow: 0 1px 2px rgb(15 23 42 / .05), 0 14px 26px -22px rgb(0 47 108 / .5); }
 .ld-hero--matala .ld-hero-kuva { height: clamp(130px, 21svh, 200px); }
 @media (min-width: 640px) { .ld-hero--matala .ld-hero-kuva { height: 260px; } .ld-minne-napit { grid-template-columns: 1fr; } }
