@@ -7,7 +7,8 @@ import AukiRivit, { aukiMaara, tilat } from '../AukiRivit';
 import { useAukiolot } from '../aukiolo/useAukiolot';
 import { paivays } from '../aukiolo/aukiolo';
 import { ilmanNuolta, Nuoli } from '../evOsat';
-import { kuva, seasonal } from '../../data/images';
+import { isSummerSeason, kuva, seasonal } from '../../data/images';
+import { imageAlt } from '../../data/imageAlts';
 import { DINING_CITIES, restaurantsForCity } from '../../data/diningCities';
 import { JUHLAPYHA_TEKSTI } from '../../shared/openNow/juhlapyhat';
 
@@ -51,7 +52,7 @@ export default function HeroRavintolat() {
   return (
     <section className="ld-hero ld-hero--iso">
       <div className="ld-hero-kuva">
-        <img src={k.src} srcSet={k.srcSet} sizes="100vw" alt={t('home.heroAlt')} width={k.w} height={k.h} loading="eager" decoding="async" fetchPriority="high" />
+        <img src={k.src} srcSet={k.srcSet} sizes="100vw" alt={isSummerSeason() ? imageAlt(k.src, locale) : (t('home.heroAlt') as string)} width={k.w} height={k.h} loading="eager" decoding="async" fetchPriority="high" />
       </div>
       <div className="ev-sisus ld-hero-jako">
         <div className="ld-levy">
@@ -72,7 +73,7 @@ export default function HeroRavintolat() {
                 {DINING_CITIES.map((c) => {
                   const n = aukiMaara(tilat(LISTAT[c.slug], aukiolot));
                   const maara = n > 0 ? h('openCount', { count: n }) : '';
-                  return <option key={c.slug} value={c.slug}>{nimi(c.slug)}{maara && (cjk ? `（${maara}）` : ` (${maara})`)}</option>;
+                  return <option key={c.slug} value={c.slug}>{nimi(c.slug)}{maara && (cjk ? `、${maara}` : `, ${maara}`)}</option>;
                 })}
               </select>
             </span>

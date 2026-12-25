@@ -63,9 +63,9 @@ export const DINING_CITIES: DiningCity[] = [
   { slug: 'tornio',      city: 'Tornio',      name: 'Tornio',      ...(TALVI ? { kuva: 'commons/tornio-railway-bridge-winter' } : { kuva: 'cities/tornio', kohta: 'center 35%', photoCredit: { place: 'tornio', month: '2026-07' } }), priority: 0.7 },
   { slug: 'haparanda',   city: 'Haparanda',   name: 'Haparanda',   kuva: seasonal('commons/haparanda-stadshotell-winter', 'commons/haparanda-stadshotell-summer'), priority: 0.6 },
   { slug: 'sodankyla',   city: 'Sodankylä',   name: 'Sodankylä',   kuva: seasonal('commons/sodankyla-old-church-winter', 'commons/sodankyla-old-church-summer'), priority: 0.6 },
-  // 25.12.2026 (Hero): kortissa oli pizza, muissa paikka. Pyhätunturin rinteet maaliskuussa. Kesäkuva haetaan ennen toukokuuta.
-  { slug: 'pyhatunturi', city: 'Pyhätunturi', name: 'Pyhätunturi', kuva: 'commons/pyhatunturi-slopes-winter', kohta: '50% 60%', priority: 0.6 },
-  { slug: 'luosto',      city: 'Luosto',      name: 'Luosto',      kuva: 'commons/luosto-slope-winter', priority: 0.6 },
+  // 25.12.2026 (Hero): kortissa oli pizza, muissa paikka. Talvella rinteet maaliskuussa, kesällä oma kuva tunturilta 19.7.2026.
+  { slug: 'pyhatunturi', city: 'Pyhätunturi', name: 'Pyhätunturi', ...(TALVI ? { kuva: 'commons/pyhatunturi-slopes-winter', kohta: '50% 60%' } : { kuva: 'own/pyhatunturi-fell-july', kohta: '50% 62%', photoCredit: { place: 'pyhatunturi', month: '2026-07' } }), priority: 0.6 },
+  { slug: 'luosto',      city: 'Luosto',      name: 'Luosto',      kuva: seasonal('commons/luosto-village-winter', 'commons/luosto-ukko-luosto-summer'), kohta: seasonal('50% 70%', '50% 60%'), priority: 0.6 },
   // 20.10.2026: Ruka omaksi sivuksi. Haku *ravintolat ruka* 1 300/kk vs *ravintolat kuusamo* 720/kk (OpenSEO 19.10.),
   // ja yhteinen sivu sai Ruka-haut vain sijoille 30–70 kun Kuusamo-haut olivat 11–25 (GSC 16.7.–16.10.).
   // Ruka ja Kuusamon keskusta ovat 22 km:n päässä toisistaan; kortti kuuluu sille sivulle, jonka kylässä se on.

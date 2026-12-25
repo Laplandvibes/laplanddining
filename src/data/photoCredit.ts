@@ -55,6 +55,8 @@ export const OMAT_KUVAT: Record<string, { place?: string; month: string }> = {
   'own/kieppi-lappish-plate': { place: 'saariselka', month: '2026-10' },
   'own/vesa-kultahippu-ivalo': { place: 'ivalo', month: '2026-10' },
   'own/lapland-river-july': { month: '2026-07' },
+  'own/rovaniemi-kota-winter': { place: 'rovaniemi', month: '2026-11' },
+  'own/pyhatunturi-fell-july': { place: 'pyhatunturi', month: '2026-07' },
 };
 
 /**

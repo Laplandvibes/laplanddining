@@ -25,10 +25,10 @@ const KUVAT = [
 ];
 
 /**
- * Raaka-aineiden kuvat (public/images/local-food, 800 ja 1200 px), samassa järjestyksessä kuin localFood.ingredients. Riekosta ei ole
- * aitoa kuvaa, joten sen kortissa ei ole kuvapaikkaa.
+ * Raaka-aineiden kuvat (public/images/local-food, 800 ja 1200 px), samassa järjestyksessä kuin localFood.ingredients. Jokaisen tekijä ja
+ * lisenssi on photoCredits.ts:ssä. Poron vanha kuva poistettiin 25.12.2026, koska sen alkuperää ei tiedetty.
  */
-const AINEKUVAT: (string | null)[] = ['poro', 'nieria-lohi', 'hilla', 'villimustikka', 'puolukka', 'villisienet', null, 'villiyrtit'];
+const AINEKUVAT: (string | null)[] = ['poro-tunturilla', 'nieria-lohi', 'hilla', 'villimustikka', 'puolukka', 'villisienet', 'riekko', 'villiyrtit'];
 
 /**
  * Missä maistat: ravintolat, joiden oma kuvaus, ruoka tai lista nimeää raaka-aineen. Linkki vie ravintolan korttiin paikkakuntasivulla.

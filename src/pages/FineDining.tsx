@@ -11,7 +11,7 @@ import { RavintolaLista } from '../components/RavintolaKortti';
 import { paivays } from '../components/aukiolo/aukiolo';
 import { useAukiolot } from '../components/aukiolo/useAukiolot';
 import { Nuoli, OsionOtsikko, taustat } from '../components/evOsat';
-import { restaurants, type Restaurant } from '../data/restaurants';
+import { KAVIMME, restaurants, type Restaurant } from '../data/restaurants';
 import { slugForCity } from '../data/diningCities';
 import { FINE_DINING } from '../data/fineDining';
 
@@ -24,8 +24,10 @@ export default function FineDining() {
   const { locale } = useLocale();
   const aukiolot = useAukiolot();
   const arvosana = (r: Restaurant) => aukiolot.kuva?.places[r.googlePlaceId]?.r ?? 0;
-  const lista = [...LISTA].sort((a, b) => arvosana(b) - arvosana(a));
+  // Googlen arvosanan mukaan. Ravintola ilman arvosanaa tulee sen jälkeen, ensin ne, joissa söimme itse.
+  const lista = [...LISTA].sort((a, b) => arvosana(b) - arvosana(a) || Number(b.slug in KAVIMME) - Number(a.slug in KAVIMME));
   const paikka = (r: Restaurant) => { const s = slugForCity(r.city); return s ? (t(`cities.${s}.name`) as string) : r.city; };
+  const majoitus = (r: Restaurant) => { const s = slugForCity(r.city); return s ? t('cities.shared.stayCta', { at: t(`cities.${s}.at`) }) : t('kortti.yovyLahella'); };
 
   return (
     <>
@@ -63,7 +65,7 @@ export default function FineDining() {
                 destination={`${r.city === 'Ylläs' ? 'Äkäslompolo' : r.city}, ${r.country}`}
                 className="ld-rk-majoitus"
               >
-                <span>{t('fineDining.stayInTemplate', { city: paikka(r) })}<Nuoli suunta="ulos" /></span>
+                <span>{majoitus(r)}<Nuoli suunta="ulos" /></span>
                 <small>{t('kortti.kumppanilinkki')}</small>
               </AffiliateCTA>
             )}

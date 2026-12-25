@@ -198,11 +198,9 @@ export function RavintolaRivit({ lista, aukiolot, kampanja = 'restaurants', paik
             <div className="ld-rivilista-nimi">
               <h3 translate="no">{r.name}</h3>
               <p className="ld-rk-laji">{paikka?.(r) ?? lajiTeksti(r, locale)}</p>
-            </div>
-            <div className="ld-rivilista-teksti">
-              <Kuvaus teksti={composeCardBody(r, locale)} />
               <Arvio r={r} aukiolot={aukiolot} />
             </div>
+            <div className="ld-rivilista-teksti"><Kuvaus teksti={composeCardBody(r, locale)} /></div>
             <dl className="ld-rk-tiedot">
               <div>
                 <dt>{t('kortti.osoite')}</dt>

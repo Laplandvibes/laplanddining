@@ -2,7 +2,7 @@
 //
 // Kaupunkisivun kortit piirtyvät vasta selaimessa, joten hakukoneelle menevässä HTML:ssä oli vain johdanto ja vinkit: 14 kaupunkisivua ja
 // fine dining olivat alle 300 sanaa (valmismittari). Tämä kirjoittaa ennen esirenderöintiä jokaiselle kielelle ja sivulle saman tekstin,
-// jonka kortit näyttävät: nimi, ruoka tai paikan tyyppi, osoite ja kuvaus. Lähde on sama data kuin sivulla (src/data/restaurants.ts), joten
+// jonka kortit näyttävät: nimi, ruoka tai paikan tyyppi, osoite (tässä postinumeroineen) ja kuvaus. Lähde on sama data kuin sivulla (src/data/restaurants.ts), joten
 // teksti ei voi erota kortista. scripts/routes.json viittaa tiedostoihin kentällä harvestRecord (mode jsonFile).
 //
 // Tiedostot syntyvät joka rakennuksessa kansioon scripts/.sivutekstit (ei versionhallintaan). Sivuston oma TypeScript-data luetaan Viten
@@ -23,7 +23,12 @@ const KIELET = ['en', 'fi', 'de', 'ja', 'es', 'pt-BR', 'zh-CN', 'ko', 'fr', 'it'
 const ULOS = join(JUURI, 'scripts', '.sivutekstit');
 rmSync(ULOS, { recursive: true, force: true });
 
-const osoite = (r) => (r.shortAddress ?? r.address).trim();
+/** Koko osoite postinumeroineen ilman maata. Kun kortin osoite on korjattu käsin (restaurant-overrides.ts), käytetään sitä. */
+const osoite = (r) => {
+  const koko = r.address.replace(/,\s*(Finland|Sweden)\s*$/i, '').trim();
+  const katu = (r.shortAddress ?? '').split(',')[0].trim();
+  return !katu || koko.startsWith(`${katu},`) ? koko : r.shortAddress.trim();
+};
 /** Yksi ravintola yhtenä kappaleena, samat tiedot kuin kortissa. */
 const rivi = (r, l) => {
   const piste = l === 'ja' || l === 'zh-CN' ? '。' : '. ';

@@ -107,13 +107,13 @@
       "Muonio": "En by vid älven nära Pallasfjällen",
       "Hetta": "Kyrkbyn i Enontekis",
       "Ruka": "Skidby vid foten av Rukatunturi",
-      "Kuusamo": "Kuusamo centrum, 22 km söder om Rukas backar",
+      "Kuusamo": "Kuusamo centrum, cirka 22 km söder om Rukas backar",
       "Kemijärvi": "En stad vid en sjö",
       "Salla": "En fjällby nära östgränsen",
       "Posio": "Sjöar och hantverk, nära Riisitunturi"
     },
     "menuLabel": "Meny",
-    "menuLabelPdf": "Meny (PDF)",
+    "menuLabelPdf": "Meny PDF",
     "introP1": "Betygen kommer från Google. Via länken kan du läsa recensionerna själv.",
     "introP2": "Många restauranger har stängt en del av året. Kolla öppettiderna på restaurangens egen webbplats innan du åker."
   },
@@ -296,7 +296,7 @@
       "tagline": "De flesta restaurangerna ligger i byn intill backarna.",
       "intro": "På Rukatunturintie ligger Burger Cafe & Bar Ruka, Pizzeria Ruka, Riipisen Riistaravintola, Ravintola Vespino och kaféet på Talonpöytä. På Rukankyläntie ligger Colorado Bar & Grill, Kaltiokivi på Scandic och Rinneravintola Piste. Längre bort ligger Royal Ruka, kaféet hos Ruka Trek, CAMP Kitchen & Bar i Ruka Valley och Iisakin Talo vid Rukajärvi.",
       "know": [
-        "I adresserna kan det stå Kuusamo. Kuusamo centrum ligger 22 km söder om Ruka.",
+        "I adresserna kan det stå Kuusamo. Kuusamo centrum ligger cirka 22 km söder om Ruka.",
         "En del restauranger har stängt på hösten och öppnar när skidsäsongen börjar.",
         "Restaurangerna i centrala Kuusamo har en egen sida."
       ],
@@ -305,9 +305,9 @@
     "kuusamo": {
       "name": "Kuusamo",
       "title": "Restauranger i Kuusamo, Finland. Var man äter",
-      "description": "Fem ställen att äta på i Kuusamo stad, 22 km söder om Ruka. Två lunchbufféer, ett franskt kafé, en pubrestaurang och en sportbar på spahotellet.",
+      "description": "Fem ställen att äta på i Kuusamo stad, cirka 22 km söder om Ruka. Två lunchbufféer, ett franskt kafé, en pubrestaurang och en sportbar på spahotellet.",
       "h1": "Restauranger i Kuusamo",
-      "tagline": "En stad 22 km söder om Ruka.",
+      "tagline": "En stad cirka 22 km söder om Ruka.",
       "intro": "Talonpöytä och Torin Vintti serverar lunchbuffé på vardagar. The French Café bakar sina bakverk själv. Wanha Mestari är en pubrestaurang. O'Learys ligger på spahotellet Kuusamon Tropiikki, cirka 4 km från centrum.",
       "know": [
         "Ruka har en egen sida.",
@@ -335,7 +335,6 @@
     "title": "Fine dining i och kring Lappland",
     "description": "Restaurangerna i Lappland med högst Google-betyg. Matsalar, vildmarkskök och kåtabord, med länkar till recensioner och menyer.",
     "heroH1": "Fine dining i och kring Lappland",
-    "stayInTemplate": "Bo i närheten ({{city}})",
     "introTitle": "Innan du bokar bord",
     "introP1": "Via stjärnan kommer du till recensionerna på Google. Titta också på menyn, för samma betyg kan betyda väldigt olika kvällar.",
     "introP2": "Menyn ändras med årstiden. Många restauranger är små, så boka bord i god tid och meddela allergier.",
@@ -377,7 +376,6 @@
         "body": "I Saariselkä når du restaurangerna till fots. Ät efter turen och ta dig sedan upp på Kaunispää på kvällen för att se utsikten."
       }
     ],
-    "stayInTemplate": "Bo i närheten ({{city}})",
     "summerFoodTours": "Matturer på sommaren",
     "bottomHeadline": "Bygg din midnattssolsresa",
     "bottomLead": "Välj först restaurang och boka sedan boende i närheten.",
@@ -421,16 +419,16 @@
         "title": "Renen var aldrig bara kött",
         "paragraphs": [
           "Allt på renen användes. Köttet blev mat, skinnen kläder och hornen verktyg. Först jagade man renar, och senare började man hålla dem i hjordar.",
-          "I Finland får även andra än samer äga renar. Renskötselåret 2024–2025 fanns det 4 197 renägare. Renarna sköts inom renbeteslag, och antalet renar har en övre gräns.",
+          "I Finland får även andra än samer äga renar. Renskötselåret 2024–⁠2025 fanns det 4 197 renägare. Renarna sköts inom renbeteslag, och antalet renar har en övre gräns.",
           "Den mest kända renrätten är <strong>renskav</strong> (poronkäristys). Det är tunna skivor ren med potatismos och lingon. Det finns på de flesta restauranger i Lappland."
         ],
         "figures": [
           {
-            "value": "4 197",
-            "label": "renägare 2024–2025"
+            "value": "4 197",
+            "label": "renägare 2024–⁠2025"
           },
           {
-            "value": "179 509",
+            "value": "179 509",
             "label": "livrenar 2025"
           },
           {
@@ -442,7 +440,7 @@
             "label": "av Finlands yta"
           },
           {
-            "value": "1,6–2 milj. kg",
+            "value": "1,6–⁠2 milj. kg",
             "label": "renkött per år"
           },
           {
@@ -503,7 +501,7 @@
         "title": "Alla får plocka bär och svamp",
         "paragraphs": [
           "I Finland får alla gå i skogen och plocka bär och svamp. Det behövs inget tillstånd. Det här kallas allemansrätten. Den gäller inte på tomter och åkrar.",
-          "I Finlands skogar mognar varje år uppskattningsvis 500 miljoner kilo vilda bär. Av dem plockas 3–10 procent.",
+          "I Finlands skogar mognar varje år uppskattningsvis 500 miljoner kilo vilda bär. Av dem plockas 3–⁠10 procent.",
           "Restaurangerna köper också bär och svamp av plockare. Om du plockar själv, ät bara arter som du är helt säker på."
         ],
         "quote": "Plocka bara de bär och svampar som du känner till."
@@ -522,7 +520,7 @@
         "paragraphs": [
           "Renarna går fritt i skogar och på fjäll. De äter lav, gräs, löv och svamp. Renskötarna samlar ihop dem vid renskiljningar.",
           "Renkött är magert och smakar lite som vilt. Av det gör man renskav, rökt kött, soppa och korv.",
-          "Antalet renar har en övre gräns, som är 203 700 livrenar i hela området. Det produceras 1,6–2 miljoner kilo renkött per år."
+          "Antalet renar har en övre gräns, som är 203 700 livrenar i hela området. Det produceras 1,6–⁠2 miljoner kilo renkött per år."
         ],
         "quote": "Varenda ren i finska Lappland lever fritt."
       },
@@ -599,7 +597,7 @@
     "networkBodyB": "Vi samlar uppgifterna från Google Maps, offentliga källor och restaurangernas egna webbplatser. Om en restaurang har lagt ner eller en uppgift är fel, berätta det för oss.",
     "affiliateTitle": "Affiliateinformation",
     "affiliateBodyA": "Vissa länkar på LaplandDining är affiliatelänkar, främst hotellbokningar via våra partner Sembo och Trip.com samt matupplevelser via GetYourGuide. Vi kan få en liten provision om du bokar via dem, utan att det kostar dig något extra. Provisionerna hjälper oss att underhålla och förbättra den här kostnadsfria resursen.",
-    "affiliateBodyB": "De redaktionella valen är oberoende. Affiliatesamarbeten påverkar inte vilka restauranger som lyfts fram eller hur de beskrivs – bara restauranger som ser ut att vara genuint bra ställen att äta på tar sig med.",
+    "affiliateBodyB": "De redaktionella valen är oberoende. Affiliatesamarbeten påverkar inte vilka restauranger som lyfts fram eller hur de beskrivs.",
     "operatorTitle": "Operatör",
     "operatorBodyA": "Webbplatsen drivs av <strong>LaPeso Oy</strong>, ett finländskt företag.",
     "operatorBodyB": "Frågor och rättelser skickas till",
@@ -632,7 +630,8 @@
     "lisaaListalla": "Fler restauranger i {{at}}",
     "kumppanilinkki": "Partnerlänk",
     "kavimme": "Vi var här {{kk}}",
-    "lueLisaa": "Fortsätt utforska"
+    "lueLisaa": "Fortsätt utforska",
+    "yovyLahella": "Bo i närheten"
   },
   "valitsin": {
     "paikkakunta": "Ort",

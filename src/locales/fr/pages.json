@@ -107,13 +107,13 @@
       "Muonio": "Un village au bord de la rivière, près des fjälls de Pallas",
       "Hetta": "Le village principal d’Enontekiö",
       "Ruka": "Village de ski au pied du Rukatunturi",
-      "Kuusamo": "Le centre-ville, à 22 km au sud des pistes de Ruka",
+      "Kuusamo": "Le centre-ville, à environ 22 km au sud des pistes de Ruka",
       "Kemijärvi": "Une ville au bord d’un lac",
       "Salla": "Un village de fjäll près de la frontière est",
       "Posio": "Des lacs et de l’artisanat, près de Riisitunturi"
     },
     "menuLabel": "Carte",
-    "menuLabelPdf": "Carte (PDF)",
+    "menuLabelPdf": "Carte PDF",
     "introP1": "Les notes viennent de Google. Suivez le lien pour lire les avis vous-même.",
     "introP2": "Beaucoup de restaurants ferment une partie de l’année. Vérifiez les horaires sur le site du restaurant avant de partir."
   },
@@ -296,7 +296,7 @@
       "tagline": "La plupart des restaurants sont dans le village, à côté des pistes.",
       "intro": "Sur Rukatunturintie se trouvent Burger Cafe & Bar Ruka, Pizzeria Ruka, Riipisen Riistaravintola, Ravintola Vespino et le café de Talonpöytä. Sur Rukankyläntie se trouvent Colorado Bar & Grill, Kaltiokivi au Scandic et Rinneravintola Piste. Plus loin, il y a Royal Ruka, le café de Ruka Trek, CAMP Kitchen & Bar à Ruka Valley et Iisakin Talo au bord du lac Rukajärvi.",
       "know": [
-        "Les adresses peuvent indiquer Kuusamo. Le centre de Kuusamo est à 22 km au sud de Ruka.",
+        "Les adresses peuvent indiquer Kuusamo. Le centre de Kuusamo est à environ 22 km au sud de Ruka.",
         "Certains restaurants ferment en automne et rouvrent au début de la saison de ski.",
         "Les restaurants du centre de Kuusamo ont leur propre page."
       ],
@@ -305,9 +305,9 @@
     "kuusamo": {
       "name": "Kuusamo",
       "title": "Restaurants à Kuusamo, Finlande. Où manger",
-      "description": "Cinq adresses dans la ville de Kuusamo, à 22 km au sud de Ruka. Deux buffets du midi, un café français, un pub-restaurant et le bar sportif de l'hôtel spa.",
+      "description": "Cinq adresses à Kuusamo, à environ 22 km au sud de Ruka. Deux buffets du midi, un café français, un pub-restaurant et le bar sportif de l'hôtel spa.",
       "h1": "Restaurants à Kuusamo",
-      "tagline": "Une ville à 22 km au sud de Ruka.",
+      "tagline": "Une ville à environ 22 km au sud de Ruka.",
       "intro": "Talonpöytä et Torin Vintti servent un buffet le midi en semaine. The French Café fait ses propres pâtisseries. Wanha Mestari est un pub-restaurant. O'Learys se trouve dans l’hôtel-spa Kuusamon Tropiikki, à environ 4 km du centre.",
       "know": [
         "Ruka a sa propre page.",
@@ -335,7 +335,6 @@
     "title": "Haute gastronomie en Laponie et alentours",
     "description": "Les restaurants de Laponie les mieux notés sur Google. Salles à manger, cuisines en pleine nature et tables de kota, avec liens vers les avis et les menus.",
     "heroH1": "Haute gastronomie en Laponie et alentours",
-    "stayInTemplate": "Dormir à proximité ({{city}})",
     "introTitle": "Avant de réserver une table",
     "introP1": "L’étoile vous mène aux avis Google. Regardez aussi la carte, car une même note peut correspondre à des soirées très différentes.",
     "introP2": "La carte change selon la saison. Beaucoup de restaurants sont petits, réservez donc à temps et signalez vos allergies.",
@@ -377,7 +376,6 @@
         "body": "À Saariselkä, vous allez au restaurant à pied. Mangez après votre randonnée, puis montez à Kaunispää le soir pour admirer le paysage."
       }
     ],
-    "stayInTemplate": "Dormir à proximité ({{city}})",
     "summerFoodTours": "Visites gastronomiques d'été",
     "bottomHeadline": "Construisez votre voyage soleil de minuit",
     "bottomLead": "Choisissez d’abord le restaurant, puis réservez un hébergement à proximité.",
@@ -421,16 +419,16 @@
         "title": "Le renne n'a jamais été seulement de la viande",
         "paragraphs": [
           "Dans le renne, tout servait. La viande se mangeait, les peaux devenaient des vêtements et les bois des outils. On a d’abord chassé les rennes, puis on s’est mis à les élever en troupeaux.",
-          "En Finlande, les Sâmes ne sont pas les seuls à pouvoir posséder des rennes. On comptait 4 197 propriétaires de rennes pendant l’année d’élevage 2024–2025. Les rennes sont gérés par des coopératives d’élevage (paliskunta), et leur nombre est plafonné.",
+          "En Finlande, les Sâmes ne sont pas les seuls à pouvoir posséder des rennes. On comptait 4 197 propriétaires de rennes pendant l’année d’élevage 2024–⁠2025. Les rennes sont gérés par des coopératives d’élevage (paliskunta), et leur nombre est plafonné.",
           "Le plat de renne le plus connu est le <strong>poronkäristys</strong>. Ce sont de fines tranches de renne avec de la purée de pommes de terre et des airelles. La plupart des restaurants de Laponie le servent."
         ],
         "figures": [
           {
-            "value": "4 197",
-            "label": "propriétaires de rennes en 2024–2025"
+            "value": "4 197",
+            "label": "propriétaires de rennes en 2024–⁠2025"
           },
           {
-            "value": "179 509",
+            "value": "179 509",
             "label": "rennes en 2025"
           },
           {
@@ -442,7 +440,7 @@
             "label": "de la Finlande"
           },
           {
-            "value": "1,6–2 M kg",
+            "value": "1,6–⁠2 M kg",
             "label": "de viande de renne par an"
           },
           {
@@ -522,7 +520,7 @@
         "paragraphs": [
           "Les rennes circulent librement dans les forêts et sur les fjälls. Ils mangent du lichen, de l’herbe, des feuilles et des champignons. Les éleveurs les rassemblent lors des tris de rennes.",
           "La viande de renne est maigre et a un léger goût de gibier. On en fait du sauté, de la viande fumée, de la soupe et des saucisses.",
-          "Le nombre de rennes est plafonné à 203 700 pour toute la zone d’élevage. La production de viande de renne est de 1,6 à 2 millions de kilos par an."
+          "Le nombre de rennes est plafonné à 203 700 pour toute la zone d’élevage. La production de viande de renne est de 1,6 à 2 millions de kilos par an."
         ],
         "quote": "Tout renne en Laponie finlandaise vit libre."
       },
@@ -599,7 +597,7 @@
     "networkBodyB": "Nous rassemblons les informations à partir de Google Maps, de sources publiques et des sites des restaurants. Si un restaurant a fermé ou si une information est fausse, dites-le-nous.",
     "affiliateTitle": "Mentions d'affiliation",
     "affiliateBodyA": "Certains liens sur LaplandDining sont des liens affiliés, principalement les réservations d'hôtels via nos partenaires Sembo et Trip.com, et les expériences gastronomiques via GetYourGuide. Nous pouvons percevoir une petite commission si vous réservez via ces liens, sans coût supplémentaire pour vous. Ces commissions nous aident à maintenir et améliorer cette ressource gratuite.",
-    "affiliateBodyB": "Les choix éditoriaux sont indépendants. Les partenariats d'affiliation n'influencent ni quels restaurants sont mis en avant ni comment ils sont décrits, seuls les restaurants qui paraissent réellement bons sont retenus.",
+    "affiliateBodyB": "Les choix éditoriaux sont indépendants. Les partenariats d'affiliation n'influencent ni quels restaurants sont mis en avant ni comment ils sont décrits.",
     "operatorTitle": "Éditeur",
     "operatorBodyA": "Le site est géré par <strong>LaPeso Oy</strong>, une entreprise finlandaise.",
     "operatorBodyB": "Questions et corrections à l’adresse",
@@ -632,7 +630,8 @@
     "lisaaListalla": "Plus de restaurants à {{at}}",
     "kumppanilinkki": "Lien partenaire",
     "kavimme": "Nous y étions {{kk}}",
-    "lueLisaa": "Continuez à explorer"
+    "lueLisaa": "Continuez à explorer",
+    "yovyLahella": "Dormir à proximité"
   },
   "valitsin": {
     "paikkakunta": "Localité",

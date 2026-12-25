@@ -14,7 +14,7 @@ export const SHARE_COPY: Record<string, ShareCopy> = {
   fr: { button: 'Partager', heading: 'Partager cet article', copy: 'Copier le lien', copied: 'Lien copié', email: 'E-mail' },
   it: { button: 'Condividi', heading: 'Condividi l’articolo', copy: 'Copia il link', copied: 'Link copiato', email: 'E-mail' },
   nl: { button: 'Delen', heading: 'Deel dit artikel', copy: 'Link kopiëren', copied: 'Link gekopieerd', email: 'E-mail' },
-  es: { button: 'Compartir', heading: 'Comparte este artículo', copy: 'Copiar enlace', copied: 'Enlace copiado', email: 'Correo' },
+  es: { button: 'Compartir', heading: 'Comparta este artículo', copy: 'Copiar enlace', copied: 'Enlace copiado', email: 'Correo' },
   'pt-BR': { button: 'Compartilhar', heading: 'Compartilhe este artigo', copy: 'Copiar link', copied: 'Link copiado', email: 'E-mail' },
   ja: { button: '共有', heading: 'この記事を共有', copy: 'リンクをコピー', copied: 'リンクをコピーしました', email: 'メール' },
   ko: { button: '공유', heading: '이 글 공유하기', copy: '링크 복사', copied: '링크를 복사했습니다', email: '이메일' },

@@ -307,6 +307,11 @@ html:lang(ja) :is(summary, b, .ev-nappi, .ev-linkki) { word-break: auto-phrase; 
 .ld-minne-nauha { padding: 11px 16px; border-bottom: 1px solid #DBE6F2; background: #E9F1FB; font: 700 17px/22px var(--font-body); letter-spacing: -.008em; color: #002F6C; }
 .ld-minne-valinta { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 12px; padding: 12px 16px; }
 .ld-minne-valinta label { font-size: 15.5px; font-weight: 700; color: #334155; }
+/* Puhelimella valinta on koko kortin levyinen: nauha "Minne syömään?" nimeää kentän, ja nimiö jää ruudunlukijalle. */
+@media (max-width: 639.98px) {
+  .ld-minne-valinta { grid-template-columns: minmax(0, 1fr); }
+  .ld-minne-valinta label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+}
 .ld-minne-juhla { margin: 0 16px 12px; padding: 9px 13px; border: 1px solid #E9C46A; border-radius: 11px; background: #FFF1CC; font-size: 15.5px; font-weight: 700; line-height: 1.35; color: #5C3900; }
 .ld-minne-huom { padding: 0 16px 12px; font-size: 15px; line-height: 1.45; color: #334155; }
 .ld-aukirivit { margin: 0; padding: 0; list-style: none; }
@@ -318,7 +323,7 @@ html:lang(ja) :is(summary, b, .ev-nappi, .ev-linkki) { word-break: auto-phrase; 
 .ld-aukirivit-nimi b { display: block; font-size: 16.5px; font-weight: 700; line-height: 1.25; letter-spacing: -.008em; color: #0F172A; }
 .ld-aukirivit-nimi small { display: block; margin-top: 1px; font-size: 14px; line-height: 1.3; color: #334155; }
 .ld-aukirivit-tila { display: flex; flex-direction: column; align-items: flex-end; gap: 2px; text-align: right; }
-.ld-aukirivit-tila small { font-size: 14px; line-height: 1.3; color: #334155; white-space: nowrap; }
+.ld-aukirivit-tila small { max-width: 170px; font-size: 14px; line-height: 1.3; color: #334155; text-wrap: balance; }
 .ld-aukirivit-tila .ld-aukirivit-aika { font-size: 15px; font-weight: 700; color: #0F172A; }
 .ld-aukirivit-vali { padding: 7px 16px; border-bottom: 1px solid #DBE6F2; background: #F4F8FD; font-size: 14.5px; font-weight: 700; line-height: 1.3; color: #002F6C; }
 .ld-aukirivit .ev-nuoli { color: #5B7FAE; }
@@ -344,7 +349,7 @@ html:lang(ja) :is(summary, b, .ev-nappi, .ev-linkki) { word-break: auto-phrase; 
 .ld-laatat .ld-laatta-kaikki h3 { color: #fff; font-size: 19px; line-height: 1.2; }
 .ld-laatta-kaikki p { justify-content: flex-start; color: #DCE9F7; }
 .ld-laatta-kaikki .ev-nuoli { color: #fff; width: 20px; height: 20px; }
-@media (max-width: 639.98px) { .ld-laatat > :last-child:nth-child(odd) { grid-column: 1 / -1; } .ld-laatat .ev-kortti { border-radius: 16px; } .ld-laatat .ev-kortti-kuva { aspect-ratio: 16 / 10; } }
+@media (max-width: 639.98px) { .ld-laatat .ev-kortti:not(.ld-laatta-kaikki) .ld-laatta-teksti p { flex-direction: column; align-items: flex-start; } .ld-laatat > :last-child:nth-child(odd) { grid-column: 1 / -1; } .ld-laatat .ev-kortti { border-radius: 16px; } .ld-laatat .ev-kortti-kuva { aspect-ratio: 16 / 10; } }
 @media (min-width: 640px) { .ld-laatat { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--ev-rako); } }
 @media (min-width: 1024px) { .ld-laatat { grid-template-columns: repeat(5, minmax(0, 1fr)); } .ld-laatat .ev-kortti h3 { font-size: 19px; } .ld-laatta-teksti { padding: 13px 16px 15px; } .ld-laatta-teksti p { font-size: 15px; } }
 .ld-muut-paikat { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
@@ -429,6 +434,8 @@ html:lang(ja) :is(summary, b, .ev-nappi, .ev-linkki) { word-break: auto-phrase; 
 .ld-rivilista > li + li { border-top: 1px solid #DBE6F2; }
 .ld-rivilista h3 { font: 740 18.5px/1.22 var(--font-body); letter-spacing: -.014em; color: #0F172A; }
 .ld-rivilista-nimi .ld-rk-laji { margin-top: 3px; }
+.ld-rivilista-nimi .ld-rk-arvio { margin-top: 4px; }
+@media (max-width: 639.98px) { .ld-rivilista-teksti:not(:has(p)) { display: none; } }
 .ld-rivilista-teksti { font-size: 16px; line-height: 1.5; }
 .ld-rivilista .ld-rk-kuvaus { padding-top: 0; }
 .ld-rivilista .ld-rk-tiedot { padding-top: 0; }
@@ -440,6 +447,11 @@ html:lang(ja) :is(summary, b, .ev-nappi, .ev-linkki) { word-break: auto-phrase; 
   .ld-rivilista .ld-rk-tiedot { align-self: center; }
   .ld-rivilista .ld-rk-napit { flex-direction: column; flex-wrap: nowrap; align-self: center; gap: 8px; padding: 0; }
   .ld-rivilista .ld-rk-napit .ev-nappi { flex: none; width: 100%; min-height: 44px; }
+}
+@media (min-width: 1200px) {
+  .ld-rivilista > li { grid-template-columns: minmax(0, 1.05fr) minmax(0, 1.4fr) minmax(0, 1.05fr) 320px; }
+  .ld-rivilista .ld-rk-napit { flex-flow: row wrap; gap: 6px 10px; }
+  .ld-rivilista .ld-rk-napit .ev-nappi { flex: 1 1 0; width: auto; }
 }
 .ld-lahde { margin-top: 20px; font-size: 14.5px; line-height: 1.5; color: #334155; }
 .ld-lahde--ylla { margin: 16px 0 0; }
@@ -567,7 +579,7 @@ html:lang(ja) :is(summary, b, .ev-nappi, .ev-linkki) { word-break: auto-phrase; 
 .ld-paikkakortit .ld-laatta-kaikki p { display: flex; align-items: center; gap: 8px; color: #DCE9F7; }
 .ld-paikkakortit .ld-laatta-kaikki .ld-laatta-teksti { gap: 10px; }
 .ld-paikkakortti-luvut { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 12px; margin-top: auto; padding-top: 6px; font-size: 15px !important; font-weight: 600; color: #002F6C !important; }
-@media (max-width: 639.98px) { .ld-paikkakortit h2 { font-size: 18.5px; } .ld-paikkakortit .ev-kortti-sisus { gap: 4px; padding: 12px 14px; } .ld-paikkakortit.ev-kortit--rivit > .ld-laatta-kaikki { display: flex; } }
+@media (max-width: 639.98px) { .ld-paikkakortti-luvut { flex-direction: column; align-items: flex-start; } .ld-paikkakortit h2 { font-size: 18.5px; } .ld-paikkakortit .ev-kortti-sisus { gap: 4px; padding: 12px 14px; } .ld-paikkakortit.ev-kortit--rivit > .ld-laatta-kaikki { display: flex; } }
 @media (min-width: 640px) and (max-width: 1023.98px) { .ld-paikkakortit > .ld-laatta-kaikki:last-child { display: flex !important; min-height: 170px; } }
 .ld-korttinapit { display: grid; gap: 9px; width: 100%; margin-top: auto; padding-top: 8px; }
 .ld-korttinapit .ev-nappi { width: 100%; min-height: 46px; padding: 10px 14px; font-size: 15px; white-space: normal; text-align: center; }
@@ -575,7 +587,25 @@ html:lang(ja) :is(summary, b, .ev-nappi, .ev-linkki) { word-break: auto-phrase; 
 .ld-tietoa p { font-size: 17px; line-height: 1.6; }
 .ld-tietoa p + p { margin-top: 12px; }
 @media (min-width: 1024px) { .ld-tietoa-leve { grid-column: 1 / -1; } .ld-valinnat--verkosto > a { flex-basis: 23%; } }
-.ld-rk-majoitus { display: flex; flex: 1 0 100%; align-items: center; justify-content: space-between; gap: 10px; min-height: 44px; font-size: 15px; font-weight: 700; color: #002F6C; }
+.ld-rk-majoitus { display: flex; flex: 1 0 100%; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 12px; min-height: 44px; font-size: 15px; font-weight: 700; color: #002F6C; }
 .ld-rk-majoitus span { display: inline-flex; align-items: center; gap: 7px; text-decoration: underline; text-decoration-color: #9DB4D2; text-underline-offset: 4px; }
 .ld-rk-majoitus small { font-size: 14px; font-weight: 500; color: #475569; }
-@media (min-width: 1024px) { .ld-linkkirivit--kolme { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; } .ld-rivilista .ld-rk-majoitus { flex: none; flex-direction: column; align-items: flex-start; gap: 0; } }
+@media (min-width: 1024px) { .ld-linkkirivit--kolme { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; } }
+@media (min-width: 1024px) and (max-width: 1199.98px) { .ld-rivilista .ld-rk-majoitus { flex: none; flex-direction: column; align-items: flex-start; } }
+
+/* ── Toinen kierros 25.12.2026 (omat kuvat 390, 1280 ja 2560 px) ── */
+/* Leveän näytön nappi pitää napin asettelun (yleinen .ld-vain-leveat palauttaisi sen tekstiksi). */
+.ev-nappi.ld-vain-leveat { display: none; }
+@media (min-width: 640px) { .ev-nappi.ld-vain-leveat { display: inline-flex; } }
+/* Arkistokuvan suurennus (Luvut.tsx) pysyy kuvan omassa ruudussa. */
+.ld-luvut .ev-jako-kuva { overflow: hidden; }
+/* Verkoston sivustot puhelimella pillereinä: pitkä ja lyhyt nimi mahtuvat samaan riviin, eikä yhden nimen rivejä synny. */
+@media (max-width: 639.98px) {
+  .ld-valinnat--verkosto { gap: 8px; overflow: visible; border: 0; border-radius: 0; background: none; box-shadow: none; }
+  .ld-valinnat--verkosto > a { flex: 0 1 auto; gap: 6px; min-height: 44px; padding: 8px 14px; border: 1.5px solid #9DB4D2; border-radius: 99px; font-size: 15px; }
+  .ld-valinnat--verkosto .ev-nuoli { width: 14px; height: 14px; }
+}
+/* Uutislista on lyhyt sivu: pohjaväri ehtii alareunaan mennessä samaksi kuin sivulinkkien pohja, ja sivulinkit ovat samassa leveydessä. */
+.nw .nwa.nwl { background: linear-gradient(180deg, #CFE2F7 0, #DFEDFC 40%, #EDF3FB 100%); }
+.nw > .nwa.nwa + .nw-morepages { background: linear-gradient(180deg, #EDF3FB 0, #F1F6FC 100%); }
+@media (min-width: 1024px) { .nw > .nwa.nwl + .nw-morepages > .nw-wrap { width: min(100% - 2 * var(--ev-reuna), var(--ev-max)); max-width: none; padding-inline: 0; } }

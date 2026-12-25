@@ -35,7 +35,7 @@ export default function PageHero({ nimi, kohta, otsikko, johdanto, sivunNimi, ma
               src={k.src}
               srcSet={k.srcSet}
               sizes={`(min-width: 1024px) max(min(52vw, 780px), ${leveys(500)}px), (min-width: 640px) max(100vw, ${leveys(340)}px), max(100vw, ${leveys(240)}px)`}
-              alt={imageAlt(k.src, locale)}
+              alt={imageAlt(k.src, locale) || sivunNimi || ''}
               width={k.w}
               height={k.h}
               loading="eager"

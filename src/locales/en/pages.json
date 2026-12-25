@@ -105,13 +105,13 @@
       "Muonio": "A village by the river near the Pallas fells",
       "Hetta": "The main village of Enontekiö",
       "Ruka": "Ski village at the foot of Rukatunturi fell",
-      "Kuusamo": "The town centre, 22 km south of the Ruka slopes",
+      "Kuusamo": "The town centre, about 22 km south of the Ruka slopes",
       "Kemijärvi": "A town by a lake",
       "Salla": "A fell village near the eastern border",
       "Posio": "Lakes and crafts, near Riisitunturi"
     },
     "menuLabel": "Menu",
-    "menuLabelPdf": "Menu (PDF)",
+    "menuLabelPdf": "Menu PDF",
     "introP1": "The ratings come from Google. Follow the link to read the reviews yourself.",
     "introP2": "Many restaurants close for part of the year. Check the hours on the restaurant's own website before you go."
   },
@@ -138,7 +138,7 @@
       "description": "Eight restaurants in Rovaniemi, from reindeer fillet on Valtakatu to a Korean kitchen on Korkalonkatu. Google ratings and menu links.",
       "h1": "Restaurants in Rovaniemi",
       "tagline": "In the centre you can choose a restaurant on foot.",
-      "intro": "Nili and Arctic Restaurant are close together on Valtakatu and serve reindeer and other Lappish food. Roka Street Bistro is on Ainonkatu and Cafe & Bar 21 on Rovakatu. For Korean food, go to Hanki on Korkalonkatu.",
+      "intro": "Nili and Arctic Restaurant are close together on Valtakatu and serve reindeer and other food from Lapland. Roka Street Bistro is on Ainonkatu and Cafe & Bar 21 on Rovakatu. For Korean food, go to Hanki on Korkalonkatu.",
       "know": [
         "The five restaurants in the centre are within 500 metres.",
         "Three are further out. Sky Kitchen & View is on Ounasvaara, Kotahovi on the way to Santa Claus Village and All About Salmon in the Village.",
@@ -294,7 +294,7 @@
       "tagline": "Most restaurants are in the village next to the slopes.",
       "intro": "On Rukatunturintie are Burger Cafe & Bar Ruka, Pizzeria Ruka, Riipisen Riistaravintola, Ravintola Vespino and the Talonpöytä café. On Rukankyläntie are Colorado Bar & Grill, Kaltiokivi at Scandic and Rinneravintola Piste. Further out are Royal Ruka, Ruka Trek's café, CAMP Kitchen & Bar in Ruka Valley and Iisakin Talo by Lake Rukajärvi.",
       "know": [
-        "Addresses may say Kuusamo. Kuusamo town is 22 km south of Ruka.",
+        "Addresses may say Kuusamo. Kuusamo town is about 22 km south of Ruka.",
         "Some restaurants close in autumn and open again when the ski season starts.",
         "The restaurants in Kuusamo town are on their own page."
       ],
@@ -303,9 +303,9 @@
     "kuusamo": {
       "name": "Kuusamo",
       "title": "Restaurants in Kuusamo, Finland. Where to Eat",
-      "description": "Five places to eat in Kuusamo town, 22 km south of Ruka. Two lunch buffets, a French café, a pub-restaurant and a sports bar at the spa hotel.",
+      "description": "Five places to eat in Kuusamo town, about 22 km south of Ruka. Two lunch buffets, a French café, a pub-restaurant and a sports bar at the spa hotel.",
       "h1": "Restaurants in Kuusamo",
-      "tagline": "A town 22 km south of Ruka.",
+      "tagline": "A town about 22 km south of Ruka.",
       "intro": "Talonpöytä and Torin Vintti serve a lunch buffet on weekdays. The French Café bakes its own pastries. Wanha Mestari is a pub and restaurant. O'Learys is in the Kuusamon Tropiikki spa hotel, about 4 km from the centre.",
       "know": [
         "Ruka has its own page.",
@@ -333,7 +333,6 @@
     "title": "Fine Dining in and around Lapland",
     "description": "Lapland restaurants with the highest Google ratings. Dining rooms, wilderness kitchens and kota tables, with links to reviews and menus.",
     "heroH1": "Fine dining in and around Lapland",
-    "stayInTemplate": "Stay in {{city}}",
     "introTitle": "Before you book a table",
     "introP1": "The star takes you to the Google reviews. Look at the menu too, because the same rating can mean a very different evening.",
     "introP2": "Menus change with the season. Many restaurants are small, so book early and mention allergies.",
@@ -375,7 +374,6 @@
         "body": "In Saariselkä you can walk to the restaurants. Eat after your hike and go up Kaunispää in the evening for the view."
       }
     ],
-    "stayInTemplate": "Stay in {{city}}",
     "summerFoodTours": "Summer food tours",
     "bottomHeadline": "Build your midnight-sun trip",
     "bottomLead": "Choose the restaurant first and then book a place to stay nearby.",
@@ -419,13 +417,13 @@
         "title": "The reindeer was never just meat",
         "paragraphs": [
           "Every part of the reindeer was used. The meat was food, the hides became clothes and the antlers tools. Reindeer were first hunted and later herded.",
-          "In Finland people other than the Sámi can own reindeer too. There were 4,197 reindeer owners in 2024–2025. Reindeer are looked after in herding districts, and there is a limit on their number.",
+          "In Finland people other than the Sámi can own reindeer too. There were 4,197 reindeer owners in 2024–⁠2025. Reindeer are looked after in herding districts, and there is a limit on their number.",
           "The best-known reindeer dish is <strong>poronkäristys</strong>. It is thin slices of reindeer with mashed potato and lingonberries. Most restaurants in Lapland serve it."
         ],
         "figures": [
           {
             "value": "4,197",
-            "label": "reindeer owners in 2024–2025"
+            "label": "reindeer owners in 2024–⁠2025"
           },
           {
             "value": "179,509",
@@ -440,7 +438,7 @@
             "label": "of Finland"
           },
           {
-            "value": "1.6–2 million kg",
+            "value": "1.6–⁠2 million kg",
             "label": "of reindeer meat a year"
           },
           {
@@ -597,7 +595,7 @@
     "networkBodyB": "We collect the details from Google Maps, public sources and the restaurants' own websites. If a restaurant has closed or something is wrong, tell us.",
     "affiliateTitle": "Affiliate Disclosure",
     "affiliateBodyA": "Some links on LaplandDining are affiliate links, primarily hotel bookings via our partners Sembo and Trip.com, and food experiences via GetYourGuide. We may earn a small commission if you book through them, at no extra cost to you. These commissions help us maintain and improve this free resource.",
-    "affiliateBodyB": "Editorial picks are independent. Affiliate partnerships do not influence which restaurants are featured or how they are described, only restaurants that look like a genuinely good place to eat make the cut.",
+    "affiliateBodyB": "Editorial picks are independent. Affiliate partnerships do not influence which restaurants are featured or how they are described.",
     "operatorTitle": "Operator",
     "operatorBodyA": "The site is run by <strong>LaPeso Oy</strong>, a Finnish company.",
     "operatorBodyB": "Questions and corrections to",
@@ -630,7 +628,8 @@
     "lisaaListalla": "More restaurants in {{at}}",
     "kumppanilinkki": "Partner link",
     "kavimme": "We were here {{kk}}",
-    "lueLisaa": "Read more"
+    "lueLisaa": "Read more",
+    "yovyLahella": "Stay nearby"
   },
   "valitsin": {
     "paikkakunta": "Town",

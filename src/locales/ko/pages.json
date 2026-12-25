@@ -106,13 +106,13 @@
       "Muonio": "팔라스 펠 근처 강가 마을",
       "Hetta": "에논테키외의 중심 마을",
       "Ruka": "루카툰투리 펠 기슭의 스키 마을",
-      "Kuusamo": "루카 슬로프에서 남쪽으로 22km 떨어진 시내",
+      "Kuusamo": "루카 슬로프에서 남쪽으로 약 22km 떨어진 시내",
       "Kemijärvi": "호숫가 도시",
       "Salla": "동쪽 국경 근처의 펠 마을",
       "Posio": "호수와 공예, 리시툰투리 근처"
     },
     "menuLabel": "메뉴",
-    "menuLabelPdf": "메뉴 (PDF)",
+    "menuLabelPdf": "메뉴 PDF",
     "introP1": "평점은 구글에서 가져옵니다. 링크를 누르면 리뷰를 직접 볼 수 있습니다.",
     "introP2": "한 해 중 일정 기간 문을 닫는 식당이 많습니다. 출발하기 전에 식당 웹사이트에서 영업시간을 확인하세요."
   },
@@ -295,7 +295,7 @@
       "tagline": "식당은 대부분 슬로프 옆 마을에 있습니다.",
       "intro": "Rukatunturintie 길에는 Burger Cafe & Bar Ruka, Pizzeria Ruka, Riipisen Riistaravintola, Ravintola Vespino, Talonpöytä의 카페가 있습니다. Rukankyläntie 길에는 Colorado Bar & Grill, Scandic의 Kaltiokivi, Rinneravintola Piste가 있습니다. 더 떨어진 곳에는 Royal Ruka, Ruka Trek의 카페, Ruka Valley의 CAMP Kitchen & Bar, 루카예르비 호숫가의 Iisakin Talo가 있습니다.",
       "know": [
-        "주소에 Kuusamo라고 적혀 있을 수 있습니다. 쿠사모 중심가는 루카에서 남쪽으로 22km 떨어져 있습니다.",
+        "주소에 Kuusamo라고 적혀 있을 수 있습니다. 쿠사모 중심가는 루카에서 남쪽으로 약 22km 떨어져 있습니다.",
         "일부 식당은 가을에 문을 닫고 스키 시즌이 시작될 때 엽니다.",
         "쿠사모 중심가의 식당은 별도의 페이지에 있습니다."
       ],
@@ -304,9 +304,9 @@
     "kuusamo": {
       "name": "쿠사모",
       "title": "쿠사모 맛집과 레스토랑, 어디서 먹을까",
-      "description": "쿠사모 시내 레스토랑 5곳. 루카에서 남쪽으로 22km 떨어져 있으며, 점심 뷔페 두 곳, 프랑스식 카페, 펍 레스토랑, 스파 호텔의 스포츠 바가 있습니다.",
+      "description": "쿠사모 시내 레스토랑 5곳. 루카에서 남쪽으로 약 22km 떨어져 있으며, 점심 뷔페 두 곳, 프랑스식 카페, 펍 레스토랑, 스파 호텔의 스포츠 바가 있습니다.",
       "h1": "쿠사모 레스토랑",
-      "tagline": "루카에서 남쪽으로 22km 떨어진 도시.",
+      "tagline": "루카에서 남쪽으로 약 22km 떨어진 도시.",
       "intro": "Talonpöytä와 Torin Vintti는 평일에 점심 뷔페를 냅니다. The French Café는 페이스트리를 직접 굽습니다. Wanha Mestari는 펍 레스토랑입니다. O'Learys는 중심가에서 약 4km 떨어진 Kuusamon Tropiikki 스파 호텔에 있습니다.",
       "know": [
         "루카는 별도의 페이지가 있습니다.",
@@ -334,7 +334,6 @@
     "title": "라플란드와 인근 지역 파인 다이닝",
     "description": "라플란드에서 구글 평점이 가장 높은 레스토랑을 평점순으로 소개합니다. 다이닝 룸부터 코타 레스토랑까지, 리뷰와 메뉴 링크 포함.",
     "heroH1": "라플란드와 인근 지역 파인 다이닝",
-    "stayInTemplate": "근처 숙박({{city}})",
     "introTitle": "예약하기 전에",
     "introP1": "별을 누르면 구글 리뷰를 읽을 수 있습니다. 평점이 같아도 전혀 다른 저녁이 될 수 있으니 메뉴도 살펴보세요.",
     "introP2": "메뉴는 계절에 따라 바뀝니다. 작은 식당이 많으니 일찍 예약하고 알레르기를 알려 주세요.",
@@ -376,7 +375,6 @@
         "body": "사리셀카에서는 식당까지 걸어갈 수 있습니다. 하이킹을 마치고 식사한 뒤, 저녁에 카우니스패(Kaunispää)에 올라 경치를 보세요."
       }
     ],
-    "stayInTemplate": "근처 숙박({{city}})",
     "summerFoodTours": "여름 푸드 투어",
     "bottomHeadline": "당신만의 백야 여행 짜기",
     "bottomLead": "먼저 식당을 고른 다음, 그 근처에 숙소를 예약하세요.",
@@ -598,7 +596,7 @@
     "networkBodyB": "정보는 구글 지도, 공개 자료, 각 식당의 웹사이트에서 모읍니다. 식당이 폐업했거나 정보가 틀렸다면 알려 주세요.",
     "affiliateTitle": "제휴 안내",
     "affiliateBodyA": "LaplandDining의 일부 링크는 제휴 링크입니다. 주로 파트너인 Sembo와 Trip.com을 통한 호텔 예약, 그리고 GetYourGuide를 통한 푸드 체험이 여기에 해당합니다. 그것을 통해 예약하시면 추가 비용 없이 저희가 작은 수수료를 받을 수 있습니다. 이 수수료는 이 무료 자료를 유지하고 개선하는 데 쓰입니다.",
-    "affiliateBodyB": "편집부의 선정은 독립적입니다. 제휴 파트너십은 어느 레스토랑이 소개되거나 어떻게 설명되는지에 영향을 주지 않으며, 진정으로 좋아 보이는 식당만 등재됩니다.",
+    "affiliateBodyB": "편집부의 선정은 독립적입니다. 제휴 파트너십은 어느 레스토랑이 소개되거나 어떻게 설명되는지에 영향을 주지 않습니다.",
     "operatorTitle": "운영사",
     "operatorBodyA": "이 사이트는 핀란드 회사 <strong>LaPeso Oy</strong>가 운영합니다.",
     "operatorBodyB": "문의 및 정정 요청 이메일",
@@ -631,7 +629,8 @@
     "lisaaListalla": "{{at}} 식당 더 보기",
     "kumppanilinkki": "제휴 링크",
     "kavimme": "{{kk}} 방문",
-    "lueLisaa": "계속 둘러보기"
+    "lueLisaa": "계속 둘러보기",
+    "yovyLahella": "근처 숙박"
   },
   "valitsin": {
     "paikkakunta": "지역",

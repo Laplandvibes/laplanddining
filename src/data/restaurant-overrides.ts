@@ -62,7 +62,8 @@ export const restaurantOverrides: Record<string, Override> = {
   // CAMP Kitchen & Bar — Pyhätunturi. campkitchen.fi/pyha/ on 404 ja campkitchen.fi on
   // nykyään CAMP Ruka (Rukan sivulla 20.10.2026 alkaen). Pyhän oma sivusto camppyha.fi
   // (Kultakeronkatu 21, Pyhätunturi), tarkistettu 20.10.2026.
-  'ChIJudCrtkbrLEQRQCnerLesTPM': { website: 'https://www.camppyha.fi/en' },
+  // Mapsin osoitteessa on ylimääräinen sana "Hotelli".
+  'ChIJudCrtkbrLEQRQCnerLesTPM': { website: 'https://www.camppyha.fi/en', shortAddress: 'Kultakeronkatu 21, Pyhätunturi' },
 
   // Luoston Hovi — Luosto. Koko luosto.fi ei vastaa nimipalvelussa,
   // eikä luostonhovi.fi tai ravintolaluostonhovi.fi ole olemassa.
@@ -110,7 +111,7 @@ export const restaurantOverrides: Record<string, Override> = {
   // Nili — Rovaniemi
   'ChIJvySHpvNLK0QRY-dnGYTVum4': {
     cuisine: {
-      en: 'Lappish food, reindeer, fish and berries',
+      en: 'Food from Lapland, reindeer, fish and berries',
       fi: 'Lappilaista ruokaa, poroa, kalaa ja marjoja',
       sv: 'Lappländsk mat, ren, fisk och bär',
       de: 'Küche aus Lappland, Rentier, Fisch und Beeren',
@@ -124,7 +125,7 @@ export const restaurantOverrides: Record<string, Override> = {
       'zh-CN': '拉普兰菜、驯鹿肉、鱼和浆果',
     },
     type: {
-      en: 'Lappish restaurant',
+      en: 'Restaurant with food from Lapland',
       fi: 'Lappilainen ravintola',
       sv: 'Lappländsk restaurang',
       de: 'Lappländisches Restaurant',
@@ -552,7 +553,24 @@ export const restaurantOverrides: Record<string, Override> = {
 
   // Restaurant Sky Kitchen & View — Juhannuskalliontie, Rovaniemi. Posiolle 115 km,
   // Rovaniemelle 3 km.
-  'ChIJ1dMGxKlOK0QRxJemz9QdbA0': { city: 'Rovaniemi' },
+  // Sky Kitchen & View. Lähde kitchensky.fi, luettu 25.12.2026: Lapland Hotels Sky Ounasvaara -hotellin yhteydessä, maisemaikkunat Ounasvaaran luontoon, Sallan tunturien poro ja kuha.
+  'ChIJ1dMGxKlOK0QRxJemz9QdbA0': {
+    city: 'Rovaniemi',
+    curatedDescription: {
+      en: 'The restaurant of Lapland Hotels Sky Ounasvaara. Large windows look out over Ounasvaara. The menu has reindeer and pike-perch.',
+      fi: 'Lapland Hotels Sky Ounasvaaran ravintola. Isoista ikkunoista näkee Ounasvaaran luontoa. Listalla on poroa ja kuhaa.',
+      sv: 'Restaurangen på Lapland Hotels Sky Ounasvaara. Från de stora fönstren ser du ut över Ounasvaara. På menyn finns ren och gös.',
+      de: 'Das Restaurant des Lapland Hotels Sky Ounasvaara. Durch die großen Fenster blickt man auf den Ounasvaara. Auf der Karte stehen Rentier und Zander.',
+      es: 'El restaurante del Lapland Hotels Sky Ounasvaara. Los ventanales dan al monte Ounasvaara. En la carta hay reno y lucioperca.',
+      fr: 'Le restaurant du Lapland Hotels Sky Ounasvaara. Ses grandes fenêtres donnent sur Ounasvaara. La carte propose du renne et du sandre.',
+      it: 'Il ristorante del Lapland Hotels Sky Ounasvaara. Dalle grandi finestre si vede il monte Ounasvaara. Sul menu ci sono renna e lucioperca.',
+      nl: 'Het restaurant van Lapland Hotels Sky Ounasvaara. Door de grote ramen kijkt u uit over Ounasvaara. Op de kaart staan rendier en snoekbaars.',
+      'pt-BR': 'O restaurante do Lapland Hotels Sky Ounasvaara. As janelas grandes dão para o monte Ounasvaara. No cardápio há rena e lúcio-perca.',
+      ja: 'Lapland Hotels Sky Ounasvaaraのレストランです。大きな窓からオウナスヴァーラの自然が見えます。メニューにはトナカイと川魚があります。',
+      ko: 'Lapland Hotels Sky Ounasvaara의 레스토랑입니다. 큰 창으로 오우나스바라의 자연이 보입니다. 메뉴에는 순록과 민물고기가 있습니다.',
+      'zh-CN': 'Lapland Hotels Sky Ounasvaara的餐厅。从大窗户可以看到Ounasvaara的自然风光。菜单上有驯鹿肉和梭鲈。',
+    },
+  },
 
   // ── Kittilä → Levi, mitattu 7.9.2026 ─────────────────────────────
   // Kaikki neljä "Kittilään" merkittyä ravintolaa ovat Levillä: 0,0–1,7 km
@@ -711,18 +729,18 @@ export const restaurantOverrides: Record<string, Override> = {
   // Korvaa Google-sitaatin, joka oli kielteinen: sitaatti: 'the fish... wasn't quite what I had expected'
   'ChIJqRi5sfpPKUQRrStja_VqJPE': {
     curatedDescription: {
-      en: 'A restaurant in Kuusamo town, 22 km from Ruka. It serves reindeer and fish.',
-      fi: 'Ravintola Kuusamon keskustassa, 22 km Rukalta. Tarjolla on poroa ja kalaa.',
-      sv: 'En restaurang i centrala Kuusamo, 22 km från Ruka. Här serveras ren och fisk.',
-      de: 'Ein Restaurant im Zentrum von Kuusamo, 22 km von Ruka. Es gibt Rentier und Fisch.',
-      es: 'Un restaurante en el centro de Kuusamo, a 22 km de Ruka. Sirve reno y pescado.',
-      fr: 'Un restaurant dans le centre de Kuusamo, à 22 km de Ruka. On y sert du renne et du poisson.',
-      it: 'Un ristorante nel centro di Kuusamo, a 22 km da Ruka. Si servono renna e pesce.',
-      nl: 'Een restaurant in het centrum van Kuusamo, 22 km van Ruka. Er worden rendier en vis geserveerd.',
-      'pt-BR': 'Um restaurante no centro de Kuusamo, a 22 km de Ruka. Serve rena e peixe.',
-      ja: 'クーサモ中心部のレストランで、ルカから22kmです。トナカイと魚の料理があります。',
-      ko: '쿠사모 중심가에 있는 식당으로, 루카에서 22km 떨어져 있습니다. 순록과 생선 요리를 냅니다.',
-      'zh-CN': '库萨莫市中心的餐厅，距鲁卡22公里。供应驯鹿肉和鱼。',
+      en: 'A restaurant in Kuusamo town, about 22 km from Ruka. It serves reindeer and fish.',
+      fi: 'Ravintola Kuusamon keskustassa, noin 22 km Rukalta. Tarjolla on poroa ja kalaa.',
+      sv: 'En restaurang i centrala Kuusamo, cirka 22 km från Ruka. Här serveras ren och fisk.',
+      de: 'Ein Restaurant im Zentrum von Kuusamo, rund 22 km von Ruka. Es gibt Rentier und Fisch.',
+      es: 'Un restaurante en el centro de Kuusamo, a unos 22 km de Ruka. Sirve reno y pescado.',
+      fr: 'Un restaurant dans le centre de Kuusamo, à environ 22 km de Ruka. On y sert du renne et du poisson.',
+      it: 'Un ristorante nel centro di Kuusamo, a circa 22 km da Ruka. Si servono renna e pesce.',
+      nl: 'Een restaurant in het centrum van Kuusamo, ongeveer 22 km van Ruka. Er worden rendier en vis geserveerd.',
+      'pt-BR': 'Um restaurante no centro de Kuusamo, a cerca de 22 km de Ruka. Serve rena e peixe.',
+      ja: 'クーサモ中心部のレストランで、ルカから約22kmです。トナカイと魚の料理があります。',
+      ko: '쿠사모 중심가에 있는 식당으로, 루카에서 약 22km 떨어져 있습니다. 순록과 생선 요리를 냅니다.',
+      'zh-CN': '库萨莫市中心的餐厅，距鲁卡约22公里。供应驯鹿肉和鱼。',
     },
   },
 
@@ -761,6 +779,60 @@ export const restaurantOverrides: Record<string, Override> = {
       ja: 'ハパランダのレストランです。広場から通りを数本進んだところにあります。',
       ko: '하파란다에 있는 식당으로, 광장에서 몇 블록 떨어져 있습니다.',
       'zh-CN': '哈帕兰达的餐厅，离广场几条街。',
+    },
+  },
+
+  // Restaurant Aanaar. Lähde restaurantaanaar.fi, luettu 25.12.2026: Wilderness Hotel Juutua, Juutuanjoki, viiden ruokalajin maistelumenu, poro ja Inarijärven kala, villiyrtit.
+  'ChIJIVtH72oHzUURUXGuH32HCUc': {
+    curatedDescription: {
+      en: 'The restaurant of Wilderness Hotel Juutua, by the Juutua river in Inari. There is a five-course tasting menu. The food uses reindeer, fish from Lake Inari and wild herbs.',
+      fi: 'Wilderness Hotel Juutuan ravintola Juutuanjoen rannalla Inarissa. Tarjolla on viiden ruokalajin maistelumenu. Ruoassa on poroa, Inarijärven kalaa ja villiyrttejä.',
+      sv: 'Restaurangen på Wilderness Hotel Juutua vid älven Juutuanjoki i Enare. Här finns en avsmakningsmeny med fem rätter. Maten lagas av ren, fisk från Enare träsk och vilda örter.',
+      de: 'Das Restaurant des Wilderness Hotel Juutua am Fluss Juutuanjoki in Inari. Es gibt ein Degustationsmenü mit fünf Gängen. Auf den Teller kommen Rentier, Fisch aus dem Inarisee und Wildkräuter.',
+      es: 'El restaurante del Wilderness Hotel Juutua, a orillas del río Juutuanjoki, en Inari. Hay un menú degustación de cinco platos. Se cocina con reno, pescado del lago Inari y hierbas silvestres.',
+      fr: 'Le restaurant du Wilderness Hotel Juutua, au bord de la rivière Juutuanjoki, à Inari. Il propose un menu dégustation en cinq plats. La cuisine utilise du renne, du poisson du lac Inari et des herbes sauvages.',
+      it: 'Il ristorante del Wilderness Hotel Juutua, sulla riva del fiume Juutuanjoki, a Inari. C’è un menu degustazione di cinque portate. In cucina si usano renna, pesce del lago Inari ed erbe selvatiche.',
+      nl: 'Het restaurant van Wilderness Hotel Juutua, aan de rivier Juutuanjoki in Inari. Er is een proefmenu van vijf gangen. Op het bord komen rendier, vis uit het Inarimeer en wilde kruiden.',
+      'pt-BR': 'O restaurante do Wilderness Hotel Juutua, às margens do rio Juutuanjoki, em Inari. Há um menu degustação de cinco pratos. A cozinha usa rena, peixe do lago Inari e ervas silvestres.',
+      ja: 'イナリのユートゥア川沿いにある、Wilderness Hotel Juutuaのレストランです。5品のテイスティングメニューがあります。トナカイ、イナリ湖の魚、野草を使います。',
+      ko: '이나리의 유투아강 가에 있는 Wilderness Hotel Juutua의 레스토랑입니다. 다섯 코스의 테이스팅 메뉴가 있습니다. 순록, 이나리 호수의 생선, 야생 허브를 씁니다.',
+      'zh-CN': '位于伊纳里的尤图阿河畔，是Wilderness Hotel Juutua的餐厅。提供五道菜的品鉴菜单。菜品用到驯鹿肉、伊纳里湖的鱼和野生香草。',
+    },
+  },
+
+  // Grill it! Levi. Lähde raflaamo.fi, luettu 25.12.2026: Break Sokos Hotel Levi, "Avotulella syntyvät herkulliset annokset lihasta, kalasta ja kasviksista".
+  'ChIJgUFPYgJN0kUR0mTNCZ6CYSE': {
+    curatedDescription: {
+      en: 'The restaurant of Break Sokos Hotel Levi. Meat, fish and vegetables are cooked over an open fire.',
+      fi: 'Break Sokos Hotel Levin ravintola. Liha, kala ja kasvikset kypsyvät avotulella.',
+      sv: 'Restaurangen på Break Sokos Hotel Levi. Kött, fisk och grönsaker lagas över öppen eld.',
+      de: 'Das Restaurant des Break Sokos Hotel Levi. Fleisch, Fisch und Gemüse werden über offenem Feuer gegart.',
+      es: 'El restaurante del Break Sokos Hotel Levi. La carne, el pescado y las verduras se cocinan a fuego abierto.',
+      fr: 'Le restaurant du Break Sokos Hotel Levi. Les viandes, les poissons et les légumes sont cuits sur un feu ouvert.',
+      it: 'Il ristorante del Break Sokos Hotel Levi. Carne, pesce e verdure si cuociono sul fuoco vivo.',
+      nl: 'Het restaurant van Break Sokos Hotel Levi. Vlees, vis en groenten worden boven open vuur bereid.',
+      'pt-BR': 'O restaurante do Break Sokos Hotel Levi. Carnes, peixes e legumes são preparados em fogo aberto.',
+      ja: 'Break Sokos Hotel Leviのレストランです。肉、魚、野菜を直火で焼きます。',
+      ko: 'Break Sokos Hotel Levi의 레스토랑입니다. 고기, 생선, 채소를 직화로 굽습니다.',
+      'zh-CN': 'Break Sokos Hotel Levi的餐厅。肉、鱼和蔬菜都用明火烤制。',
+    },
+  },
+
+  // Arctic Restaurant. Lähde arcticrestaurant.fi, luettu 25.12.2026: "in the heart of Rovaniemi", listalla nieriää, poroa ja lappilaista nautaa.
+  'ChIJGSeUpvNLK0QRIaqm3eEgIkI': {
+    curatedDescription: {
+      en: 'A restaurant in the centre of Rovaniemi. The menu has Arctic char, reindeer and beef from Lapland.',
+      fi: 'Ravintola Rovaniemen keskustassa. Listalla on nieriää, poroa ja lappilaista nautaa.',
+      sv: 'En restaurang i centrala Rovaniemi. På menyn finns röding, ren och nötkött från Lappland.',
+      de: 'Ein Restaurant im Zentrum von Rovaniemi. Auf der Karte stehen Saibling, Rentier und Rindfleisch aus Lappland.',
+      es: 'Un restaurante en el centro de Rovaniemi. En la carta hay salvelino ártico, reno y carne de vacuno de Laponia.',
+      fr: 'Un restaurant au centre de Rovaniemi. La carte propose de l’omble, du renne et du bœuf de Laponie.',
+      it: 'Un ristorante nel centro di Rovaniemi. Sul menu ci sono salmerino artico, renna e manzo della Lapponia.',
+      nl: 'Een restaurant in het centrum van Rovaniemi. Op de kaart staan beekridder, rendier en rundvlees uit Lapland.',
+      'pt-BR': 'Um restaurante no centro de Rovaniemi. No cardápio há salvelino-ártico, rena e carne bovina da Lapônia.',
+      ja: 'ロヴァニエミの中心部にあるレストランです。メニューには北極イワナ、トナカイ、ラップランド産の牛肉があります。',
+      ko: '로바니에미 중심가에 있는 레스토랑입니다. 메뉴에는 북극 곤들매기, 순록, 라플란드산 소고기가 있습니다.',
+      'zh-CN': '位于罗瓦涅米市中心的餐厅。菜单上有北极红点鲑、驯鹿肉和拉普兰牛肉。',
     },
   },
 };

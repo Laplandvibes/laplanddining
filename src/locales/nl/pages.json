@@ -105,13 +105,13 @@
       "Muonio": "Een dorp aan de rivier, vlak bij de fjälls van Pallas",
       "Hetta": "Het hoofddorp van Enontekiö",
       "Ruka": "Skidorp aan de voet van de Rukatunturi",
-      "Kuusamo": "Het stadscentrum, 22 km ten zuiden van de pistes van Ruka",
+      "Kuusamo": "Het stadscentrum, ongeveer 22 km ten zuiden van de pistes van Ruka",
       "Kemijärvi": "Een stad aan een meer",
       "Salla": "Een fjälldorp vlak bij de oostgrens",
       "Posio": "Meren en ambachten, vlak bij Riisitunturi"
     },
     "menuLabel": "Menukaart",
-    "menuLabelPdf": "Menukaart (PDF)",
+    "menuLabelPdf": "Menukaart PDF",
     "introP1": "De beoordelingen komen van Google. Via de link leest u de recensies zelf.",
     "introP2": "Veel restaurants zijn een deel van het jaar gesloten. Bekijk de openingstijden op de eigen website van het restaurant voordat u gaat."
   },
@@ -294,7 +294,7 @@
       "tagline": "De meeste restaurants liggen in het dorp naast de pistes.",
       "intro": "Aan de Rukatunturintie zijn Burger Cafe & Bar Ruka, Pizzeria Ruka, Riipisen Riistaravintola, Ravintola Vespino en het café van Talonpöytä. Aan de Rukankyläntie zijn Colorado Bar & Grill, Kaltiokivi van Scandic en Rinneravintola Piste. Verder weg liggen Royal Ruka, het café van Ruka Trek, CAMP Kitchen & Bar in Ruka Valley en Iisakin Talo aan het meer Rukajärvi.",
       "know": [
-        "In het adres kan Kuusamo staan. Het centrum van Kuusamo ligt 22 km ten zuiden van Ruka.",
+        "In het adres kan Kuusamo staan. Het centrum van Kuusamo ligt ongeveer 22 km ten zuiden van Ruka.",
         "Sommige restaurants zijn in de herfst dicht en gaan open aan het begin van het skiseizoen.",
         "De restaurants in het centrum van Kuusamo staan op een eigen pagina."
       ],
@@ -303,9 +303,9 @@
     "kuusamo": {
       "name": "Kuusamo",
       "title": "Restaurants in Kuusamo, Finland. Waar u goed eet",
-      "description": "Vijf eetadressen in de stad Kuusamo, 22 km ten zuiden van Ruka. Twee lunchbuffetten, een Frans café, een pubrestaurant en de sportbar van het spahotel.",
+      "description": "Vijf eetadressen in de stad Kuusamo, ongeveer 22 km ten zuiden van Ruka. Twee lunchbuffetten, een Frans café, een pubrestaurant en de sportbar van het spahotel.",
       "h1": "Restaurants in Kuusamo",
-      "tagline": "Een stad 22 km ten zuiden van Ruka.",
+      "tagline": "Een stad ongeveer 22 km ten zuiden van Ruka.",
       "intro": "Talonpöytä en Torin Vintti serveren op werkdagen een lunchbuffet. The French Café bakt het gebak zelf. Wanha Mestari is een pub met restaurant. O'Learys zit in het spahotel Kuusamon Tropiikki, ongeveer 4 km van het centrum.",
       "know": [
         "Ruka heeft een eigen pagina.",
@@ -333,7 +333,6 @@
     "title": "Fine dining in en rond Lapland",
     "description": "De restaurants in Lapland met de hoogste Google-beoordeling. Eetzalen, wilderniskeukens en kotatafels, met links naar recensies en menu’s.",
     "heroH1": "Fine dining in en rond Lapland",
-    "stayInTemplate": "Overnachten in {{city}}",
     "introTitle": "Voordat u een tafel reserveert",
     "introP1": "Via de ster leest u de Google-recensies. Bekijk ook de menukaart, want dezelfde beoordeling kan een heel andere avond betekenen.",
     "introP2": "De menukaart wisselt met de seizoenen. Veel restaurants zijn klein, dus reserveer op tijd een tafel en geef allergieën door.",
@@ -375,7 +374,6 @@
         "body": "In Saariselkä kunt u lopend naar de restaurants. Eet na uw tocht en ga ’s avonds nog naar Kaunispää voor het uitzicht."
       }
     ],
-    "stayInTemplate": "Overnachten in {{city}}",
     "summerFoodTours": "Zomer-foodtours",
     "bottomHeadline": "Bouw uw middernachtzon-reis",
     "bottomLead": "Kies eerst een restaurant en boek daarna een verblijf in de buurt.",
@@ -419,13 +417,13 @@
         "title": "Het rendier was nooit alleen vlees",
         "paragraphs": [
           "Van het rendier werd alles gebruikt. Van het vlees maakte men eten, van de huiden kleding en van de geweien gereedschap. Eerst werd er op rendieren gejaagd, later ging men ze in kuddes houden.",
-          "In Finland mogen ook mensen die geen Sámi zijn rendieren bezitten. In het rendierjaar 2024–2025 waren er 4.197 rendiereigenaren. Rendieren worden gehouden in herderscoöperaties, en er geldt een maximumaantal dieren.",
+          "In Finland mogen ook mensen die geen Sámi zijn rendieren bezitten. In het rendierjaar 2024–⁠2025 waren er 4.197 rendiereigenaren. Rendieren worden gehouden in herderscoöperaties, en er geldt een maximumaantal dieren.",
           "Het bekendste rendiergerecht is <strong>poronkäristys</strong>. Dat zijn dunne plakjes rendier met aardappelpuree en vossenbessen. De meeste restaurants in Lapland hebben het op de kaart."
         ],
         "figures": [
           {
             "value": "4.197",
-            "label": "rendiereigenaren in 2024–2025"
+            "label": "rendiereigenaren in 2024–⁠2025"
           },
           {
             "value": "179.509",
@@ -440,7 +438,7 @@
             "label": "van Finland"
           },
           {
-            "value": "1,6–2 mln kg",
+            "value": "1,6–⁠2 mln kg",
             "label": "rendiervlees per jaar"
           },
           {
@@ -501,7 +499,7 @@
         "title": "Iedereen mag bessen en paddenstoelen plukken",
         "paragraphs": [
           "In Finland mag iedereen in het bos lopen en bessen en paddenstoelen plukken. Toestemming is niet nodig. Dit heet het allemansrecht. Op erven en akkers geldt het niet.",
-          "In de Finse bossen rijpt elk jaar naar schatting 500 miljoen kilo wilde bessen. Daarvan wordt 3–10 procent geplukt.",
+          "In de Finse bossen rijpt elk jaar naar schatting 500 miljoen kilo wilde bessen. Daarvan wordt 3–⁠10 procent geplukt.",
           "Ook restaurants kopen bessen en paddenstoelen van plukkers. Als u zelf plukt, eet dan alleen soorten die u zeker kent."
         ],
         "quote": "Pluk alleen de bessen en paddenstoelen die u kent."
@@ -520,7 +518,7 @@
         "paragraphs": [
           "Rendieren lopen vrij rond in bossen en op fjälls. Ze eten korstmos, gras, bladeren en paddenstoelen. De herders drijven ze bijeen om de kuddes te scheiden.",
           "Rendiervlees is mager en smaakt een beetje naar wild. Er wordt roerbakvlees, gerookt vlees, soep en worst van gemaakt.",
-          "Voor het aantal rendieren geldt een bovengrens van 203.700 dieren in het hele gebied. Er wordt 1,6–2 miljoen kilo rendiervlees per jaar geproduceerd."
+          "Voor het aantal rendieren geldt een bovengrens van 203.700 dieren in het hele gebied. Er wordt 1,6–⁠2 miljoen kilo rendiervlees per jaar geproduceerd."
         ],
         "quote": "Elk rendier in Fins Lapland leeft vrij."
       },
@@ -597,7 +595,7 @@
     "networkBodyB": "We verzamelen de gegevens uit Google Maps, openbare bronnen en de eigen websites van de restaurants. Is een restaurant gestopt of klopt er iets niet? Laat het ons weten.",
     "affiliateTitle": "Affiliate-disclosure",
     "affiliateBodyA": "Sommige links op LaplandDining zijn affiliate-links, vooral hotelboekingen via onze partners Sembo en Trip.com en culinaire ervaringen via GetYourGuide. We kunnen een kleine commissie verdienen als u via deze links boekt, zonder extra kosten voor u. Deze commissies helpen ons deze gratis bron te onderhouden en te verbeteren.",
-    "affiliateBodyB": "De redactionele selecties zijn onafhankelijk. Affiliate-partnerships beïnvloeden niet welke restaurants worden uitgelicht of hoe ze worden beschreven, alleen restaurants die er echt uitzien als een goede plek om te eten, komen op de lijst.",
+    "affiliateBodyB": "De redactionele selecties zijn onafhankelijk. Affiliate-partnerships beïnvloeden niet welke restaurants worden uitgelicht of hoe ze worden beschreven.",
     "operatorTitle": "Exploitant",
     "operatorBodyA": "De site wordt beheerd door <strong>LaPeso Oy</strong>, een Fins bedrijf.",
     "operatorBodyB": "Vragen en correcties kunt u sturen naar",
@@ -630,7 +628,8 @@
     "lisaaListalla": "Meer restaurants in {{at}}",
     "kumppanilinkki": "Partnerlink",
     "kavimme": "Wij waren hier {{kk}}",
-    "lueLisaa": "Blijf ontdekken"
+    "lueLisaa": "Blijf ontdekken",
+    "yovyLahella": "Overnachten in de buurt"
   },
   "valitsin": {
     "paikkakunta": "Plaats",

@@ -107,13 +107,13 @@
       "Muonio": "Un villaggio sul fiume, vicino ai fjäll di Pallas",
       "Hetta": "Il villaggio principale di Enontekiö",
       "Ruka": "Villaggio sciistico ai piedi del Rukatunturi",
-      "Kuusamo": "Il centro del paese, 22 km a sud delle piste di Ruka",
+      "Kuusamo": "Il centro del paese, circa 22 km a sud delle piste di Ruka",
       "Kemijärvi": "Una città sulla riva di un lago",
       "Salla": "Un villaggio di fjäll vicino al confine orientale",
       "Posio": "Laghi e artigianato, vicino a Riisitunturi"
     },
     "menuLabel": "Menù",
-    "menuLabelPdf": "Menù (PDF)",
+    "menuLabelPdf": "Menù PDF",
     "introP1": "Le valutazioni vengono da Google. Dal link può leggere direttamente le recensioni.",
     "introP2": "Molti ristoranti sono chiusi per una parte dell’anno. Controlli gli orari sul sito del ristorante prima di partire."
   },
@@ -296,7 +296,7 @@
       "tagline": "La maggior parte dei ristoranti è nel villaggio, accanto alle piste.",
       "intro": "Su Rukatunturintie ci sono Burger Cafe & Bar Ruka, Pizzeria Ruka, Riipisen Riistaravintola, Ravintola Vespino e il caffè di Talonpöytä. Su Rukankyläntie ci sono Colorado Bar & Grill, Kaltiokivi allo Scandic e Rinneravintola Piste. Più lontano ci sono Royal Ruka, il caffè di Ruka Trek, CAMP Kitchen & Bar a Ruka Valley e Iisakin Talo sul lago Rukajärvi.",
       "know": [
-        "Negli indirizzi si può leggere Kuusamo. Il centro di Kuusamo è 22 km a sud di Ruka.",
+        "Negli indirizzi si può leggere Kuusamo. Il centro di Kuusamo è circa 22 km a sud di Ruka.",
         "Alcuni ristoranti chiudono in autunno e riaprono all’inizio della stagione sciistica.",
         "I ristoranti del centro di Kuusamo hanno la loro pagina."
       ],
@@ -305,9 +305,9 @@
     "kuusamo": {
       "name": "Kuusamo",
       "title": "Ristoranti a Kuusamo, Finlandia. Dove mangiare",
-      "description": "Cinque ristoranti nel paese di Kuusamo, 22 km a sud di Ruka. Due buffet a pranzo, un caffè francese, un pub-ristorante e lo sport bar dell'hotel con spa.",
+      "description": "Cinque ristoranti nel paese di Kuusamo, circa 22 km a sud di Ruka. Due buffet a pranzo, un caffè francese, un pub-ristorante e lo sport bar dell'hotel con spa.",
       "h1": "Ristoranti a Kuusamo",
-      "tagline": "Una città 22 km a sud di Ruka.",
+      "tagline": "Una città circa 22 km a sud di Ruka.",
       "intro": "Talonpöytä e Torin Vintti servono un buffet a pranzo nei giorni feriali. The French Café prepara da sé i dolci. Wanha Mestari è un pub ristorante. O'Learys è nell’hotel spa Kuusamon Tropiikki, a circa 4 km dal centro.",
       "know": [
         "Ruka ha la sua pagina.",
@@ -335,7 +335,6 @@
     "title": "Alta cucina in Lapponia e dintorni",
     "description": "I ristoranti della Lapponia con le migliori valutazioni Google. Sale da pranzo, cucine nella natura e tavoli nella kota, con link a recensioni e menù.",
     "heroH1": "Alta cucina in Lapponia e dintorni",
-    "stayInTemplate": "Dormire nelle vicinanze ({{city}})",
     "introTitle": "Prima di prenotare un tavolo",
     "introP1": "Dalla stella si arriva alle recensioni Google. Guardi anche il menù, perché la stessa valutazione può corrispondere a serate molto diverse.",
     "introP2": "Il menù cambia con la stagione. Molti ristoranti sono piccoli, quindi prenoti un tavolo per tempo e segnali le allergie.",
@@ -377,7 +376,6 @@
         "body": "A Saariselkä si arriva ai ristoranti a piedi. Mangi dopo l’escursione e poi, la sera, salga a Kaunispää per ammirare il paesaggio."
       }
     ],
-    "stayInTemplate": "Dormire nelle vicinanze ({{city}})",
     "summerFoodTours": "Tour gastronomici estivi",
     "bottomHeadline": "Costruisca il Suo viaggio sole di mezzanotte",
     "bottomLead": "Scelga prima il ristorante e poi prenoti un alloggio nelle vicinanze.",
@@ -421,13 +419,13 @@
         "title": "La renna non è mai stata solo carne",
         "paragraphs": [
           "Della renna si usava tutto. La carne si mangiava, le pelli diventavano vestiti e i palchi utensili. Prima le renne si cacciavano, poi si è iniziato ad allevarle in mandrie.",
-          "In Finlandia possono possedere renne anche persone che non sono sami. I proprietari di renne erano 4.197 nell’anno di allevamento 2024–2025. Le renne sono gestite da cooperative di allevamento (paliskunta), e il loro numero ha un limite massimo.",
+          "In Finlandia possono possedere renne anche persone che non sono sami. I proprietari di renne erano 4.197 nell’anno di allevamento 2024–⁠2025. Le renne sono gestite da cooperative di allevamento (paliskunta), e il loro numero ha un limite massimo.",
           "Il piatto di renna più noto è il <strong>poronkäristys</strong>. Sono fettine sottili di renna con purè di patate e mirtilli rossi. Lo serve la maggior parte dei ristoranti della Lapponia."
         ],
         "figures": [
           {
             "value": "4.197",
-            "label": "proprietari di renne nel 2024–2025"
+            "label": "proprietari di renne nel 2024–⁠2025"
           },
           {
             "value": "179.509",
@@ -442,7 +440,7 @@
             "label": "della Finlandia"
           },
           {
-            "value": "1,6–2 mln kg",
+            "value": "1,6–⁠2 mln kg",
             "label": "di carne di renna all’anno"
           },
           {
@@ -503,7 +501,7 @@
         "title": "Tutti possono raccogliere bacche e funghi",
         "paragraphs": [
           "In Finlandia chiunque può camminare nel bosco e raccogliere bacche e funghi. Non serve alcun permesso. Si chiama diritto di ognuno (jokaisenoikeus). Non vale nei cortili delle case e nei campi.",
-          "Nei boschi della Finlandia maturano ogni anno circa 500 milioni di chili di bacche selvatiche, secondo le stime. Se ne raccoglie il 3–10 %.",
+          "Nei boschi della Finlandia maturano ogni anno circa 500 milioni di chili di bacche selvatiche, secondo le stime. Se ne raccoglie il 3–⁠10 %.",
           "Anche i ristoranti acquistano bacche e funghi dai raccoglitori. Se li raccoglie Lei, mangi solo le specie che conosce con certezza."
         ],
         "quote": "Raccolga solo le bacche e i funghi che conosce."
@@ -599,7 +597,7 @@
     "networkBodyB": "Raccogliamo le informazioni da Google Maps, da fonti pubbliche e dai siti dei ristoranti. Se un ristorante ha chiuso o un’informazione è sbagliata, ce lo dica.",
     "affiliateTitle": "Disclosure affiliazione",
     "affiliateBodyA": "Alcuni link su LaplandDining sono link di affiliazione, principalmente prenotazioni alberghiere tramite i nostri partner Sembo e Trip.com ed esperienze gastronomiche tramite GetYourGuide. Possiamo guadagnare una piccola commissione se prenota tramite essi, senza costi aggiuntivi per Lei. Queste commissioni ci aiutano a mantenere e migliorare questa risorsa gratuita.",
-    "affiliateBodyB": "Le scelte editoriali sono indipendenti. Le partnership di affiliazione non influenzano quali ristoranti vengono presentati né come sono descritti, entrano in classifica solo i ristoranti che sembrano davvero un buon posto dove mangiare.",
+    "affiliateBodyB": "Le scelte editoriali sono indipendenti. Le partnership di affiliazione non influenzano quali ristoranti vengono presentati né come sono descritti.",
     "operatorTitle": "Operatore",
     "operatorBodyA": "Il sito è gestito da <strong>LaPeso Oy</strong>, un’azienda finlandese.",
     "operatorBodyB": "Domande e correzioni all’indirizzo",
@@ -632,7 +630,8 @@
     "lisaaListalla": "Altri ristoranti a {{at}}",
     "kumppanilinkki": "Link affiliato",
     "kavimme": "Ci siamo stati {{kk}}",
-    "lueLisaa": "Continui a esplorare"
+    "lueLisaa": "Continui a esplorare",
+    "yovyLahella": "Dormire nelle vicinanze"
   },
   "valitsin": {
     "paikkakunta": "Località",

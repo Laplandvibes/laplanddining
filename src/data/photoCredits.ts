@@ -48,7 +48,7 @@ export type PhotoCreditEntry = {
   /** Hakupäivä: 4.10.2026 yön kuvavaihto, 8.10.2026 viimeistelyn korvaukset (sisarruututuplat), 20.10.2026 Kuusamon kaupunkikuva. */
   fetched: '2026-10-04' | '2026-10-08' | '2026-10-18' | '2026-10-20' | '2026-12-25';
   /** Kuvapankin nimi, kun se ei ole Wikimedia Commons. */
-  source?: 'Flickr';
+  source?: 'Flickr' | 'Finna';
   cost: '0 €';
 };
 
@@ -80,16 +80,29 @@ export const PHOTO_CREDITS: Record<string, PhotoCreditEntry> = {
     fetched: '2026-12-25',
     cost: '0 €',
   },
-  '/images/commons/luosto-slope-winter': {
-    author: "bmgnrs",
-    license: "CC BY-SA 2.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/",
-    sourceUrl: "https://www.flickr.com/photos/gigl/5444946280/",
-    title: "P1020098",
-    taken: "2011-02-10",
-    changes: "Vain pienennys, ei rajausta (BY-SA), WebP 800/1280/1920 px. Sama kuva laplandskiresorts.comissa (resorts/luosto).",
-    sha1: "087a83f14d2ff479e612b4669c4e55e8b9903c81",
+  '/images/commons/luosto-village-winter': {
+    author: "Lentokuva Vallas Oy / Museovirasto",
+    license: "CC BY 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+    sourceUrl: "https://www.finna.fi/Record/museovirasto.75d842ac-bed5-47fc-85e3-9b839528fd9f",
+    title: "Sodankylä, Luosto (RHO469737:19)",
+    taken: "2008-04-21",
+    changes: "Hubin versio (alalaita rajattu, 16:9) pienennettynä, WebP 800/1280/1920 px. Sama kuva laplandvibes.comissa (locality/luosto).",
+    source: 'Finna',
+    modified: true,
+    fetched: '2026-12-25',
+    cost: '0 €',
+  },
+  '/images/commons/luosto-ukko-luosto-summer': {
+    author: "Ninara",
+    license: "CC BY 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+    sourceUrl: "https://www.flickr.com/photos/ninara/55048729970/",
+    title: "Luosto, Lapland",
+    taken: "2025-06-19",
+    changes: "Hubin versio (16:9-rajaus) pienennettynä, WebP 800/1280/1920 px. Sama kuva laplandvibes.comissa (locality/luosto).",
     source: 'Flickr',
+    modified: true,
     fetched: '2026-12-25',
     cost: '0 €',
   },
@@ -471,6 +484,30 @@ export const PHOTO_CREDITS: Record<string, PhotoCreditEntry> = {
     changes: "Vain pienennys, ei rajausta (BY-SA), WebP 1280/1920 px.",
     sha1: "cb5fade56c77e0ea09d0e0e2a43e74700d4f0dfa",
     fetched: '2026-10-04',
+    cost: '0 €',
+  },
+  '/images/local-food/poro-tunturilla': {
+    author: "Grand-Duc",
+    license: "CC BY-SA 3.0 DE",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Reindeer_in_finnish_fell.JPG",
+    title: "Reindeer in finnish fell.JPG",
+    taken: "2005-07-25",
+    changes: "Vain pienennys, ei rajausta (BY-SA), WebP + AVIF 800/1200 px (korttikehys rajaa CSS:llä).",
+    sha1: "3f333a67e95917a640ba92713b2086c430f2b884",
+    fetched: '2026-12-25',
+    cost: '0 €',
+  },
+  '/images/local-food/riekko': {
+    author: "David Mintz",
+    license: "CC BY-SA 3.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Lagopus_in_Abisko.jpg",
+    title: "Lagopus in Abisko.jpg",
+    taken: "2008-07-21",
+    changes: "Vain pienennys, ei rajausta (BY-SA), WebP + AVIF 800/1200 px (korttikehys rajaa CSS:llä).",
+    sha1: "2f5af71167916f71daf3ee4da9201807943c516f",
+    fetched: '2026-12-25',
     cost: '0 €',
   },
   '/images/local-food/nieria-lohi': {

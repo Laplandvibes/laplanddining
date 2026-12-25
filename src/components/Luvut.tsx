@@ -36,7 +36,8 @@ export default function Luvut({ avain, luvut, kuvat, lisa }: {
   /** pages.json-polku, esim. 'foodHistory.sections'. */
   avain: string;
   luvut: Luku[];
-  kuvat: { nimi: string; kohta?: string }[];
+  /** `suurennus` rajaa näytöllä pois arkistokuvan mustan skannausreunan. Tiedostoa ei muokata. */
+  kuvat: { nimi: string; kohta?: string; suurennus?: number }[];
   lisa?: (i: number) => ReactNode;
 }) {
   const { locale } = useLocale();
@@ -48,7 +49,7 @@ export default function Luvut({ avain, luvut, kuvat, lisa }: {
         return (
           <article key={l.title} id={`chapter-${i + 1}`} className={`ev-paneeli ev-jako${i % 2 ? ' ld-jako-oikea' : ''}`}>
             <div className="ev-jako-kuva">
-              <img src={k.src} srcSet={k.srcSet} sizes={`(min-width: 1024px) max(790px, ${Math.round((560 * k.w) / k.h)}px), 100vw`} alt={imageAlt(k.src, locale)} width={k.w} height={k.h} loading="lazy" decoding="async" style={x.kohta ? { objectPosition: x.kohta } : undefined} />
+              <img src={k.src} srcSet={k.srcSet} sizes={`(min-width: 1024px) max(790px, ${Math.round((560 * k.w) / k.h)}px), 100vw`} alt={imageAlt(k.src, locale)} width={k.w} height={k.h} loading="lazy" decoding="async" style={x.kohta || x.suurennus ? { objectPosition: x.kohta, transform: x.suurennus ? `scale(${x.suurennus})` : undefined } : undefined} />
             </div>
             <div className="ev-jako-teksti ev-jako-teksti--vasen ld-luku-teksti">
               <h2 className="ev-h2">{l.title}</h2>

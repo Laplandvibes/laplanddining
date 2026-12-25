@@ -107,13 +107,13 @@
       "Muonio": "Un pueblo junto al río, cerca de los fells de Pallas",
       "Hetta": "El pueblo principal de Enontekiö",
       "Ruka": "Pueblo de esquí al pie del Rukatunturi",
-      "Kuusamo": "Centro de la ciudad, 22 km al sur de las pistas de Ruka",
+      "Kuusamo": "Centro de la ciudad, a unos 22 km al sur de las pistas de Ruka",
       "Kemijärvi": "Una ciudad a orillas de un lago",
       "Salla": "Un pueblo de fell cerca de la frontera oriental",
       "Posio": "Lagos y artesanía, cerca de Riisitunturi"
     },
     "menuLabel": "Carta",
-    "menuLabelPdf": "Carta (PDF)",
+    "menuLabelPdf": "Carta PDF",
     "introP1": "Las valoraciones vienen de Google. En el enlace puede leer las reseñas directamente.",
     "introP2": "Muchos restaurantes cierran parte del año. Consulte el horario en la web del restaurante antes de salir."
   },
@@ -296,7 +296,7 @@
       "tagline": "La mayoría de los restaurantes está en el pueblo, junto a las pistas.",
       "intro": "En Rukatunturintie están Burger Cafe & Bar Ruka, Pizzeria Ruka, Riipisen Riistaravintola, Ravintola Vespino y el café de Talonpöytä. En Rukankyläntie están Colorado Bar & Grill, Kaltiokivi, en el Scandic, y Rinneravintola Piste. Más lejos están Royal Ruka, el café de Ruka Trek, CAMP Kitchen & Bar, en Ruka Valley, e Iisakin Talo, junto al lago Rukajärvi.",
       "know": [
-        "En las direcciones puede poner Kuusamo. El centro de Kuusamo está 22 km al sur de Ruka.",
+        "En las direcciones puede poner Kuusamo. El centro de Kuusamo está a unos 22 km al sur de Ruka.",
         "Algunos restaurantes cierran en otoño y abren al empezar la temporada de esquí.",
         "Los restaurantes del centro de Kuusamo tienen su propia página."
       ],
@@ -305,9 +305,9 @@
     "kuusamo": {
       "name": "Kuusamo",
       "title": "Restaurantes en Kuusamo, Finlandia. Dónde comer",
-      "description": "Cinco locales en la ciudad de Kuusamo, 22 km al sur de Ruka. Dos bufés de almuerzo, un café francés, un pub-restaurante y el bar deportivo del hotel spa.",
+      "description": "Cinco locales en la ciudad de Kuusamo, a unos 22 km al sur de Ruka. Dos bufés de almuerzo, un café francés, un pub-restaurante y el bar deportivo del hotel spa.",
       "h1": "Restaurantes en Kuusamo",
-      "tagline": "Una ciudad 22 km al sur de Ruka.",
+      "tagline": "Una ciudad a unos 22 km al sur de Ruka.",
       "intro": "Talonpöytä y Torin Vintti sirven almuerzos de bufé entre semana. The French Café hace sus propios dulces. Wanha Mestari es un pub con restaurante. O'Learys está en el hotel balneario Kuusamon Tropiikki, a unos 4 km del centro.",
       "know": [
         "Ruka tiene su propia página.",
@@ -335,7 +335,6 @@
     "title": "Alta cocina en Laponia y alrededores",
     "description": "Los restaurantes de Laponia mejor valorados en Google. Comedores, cocinas en plena naturaleza y mesas de kota, con enlaces a reseñas y menús.",
     "heroH1": "Alta cocina en Laponia y alrededores",
-    "stayInTemplate": "Alójese cerca ({{city}})",
     "introTitle": "Antes de reservar mesa",
     "introP1": "La estrella le lleva a las reseñas de Google. Mire también la carta, porque la misma valoración puede significar una velada muy distinta.",
     "introP2": "La carta cambia con las estaciones. Muchos restaurantes son pequeños, así que reserve mesa con tiempo y avise de las alergias.",
@@ -377,7 +376,6 @@
         "body": "En Saariselkä puede ir a pie a los restaurantes. Coma después de la excursión y suba por la noche a Kaunispää para ver el paisaje."
       }
     ],
-    "stayInTemplate": "Alójese cerca ({{city}})",
     "summerFoodTours": "Rutas gastronómicas de verano",
     "bottomHeadline": "Diseñe su viaje bajo el sol de medianoche",
     "bottomLead": "Elija primero el restaurante y reserve después un alojamiento cercano.",
@@ -421,13 +419,13 @@
         "title": "El reno nunca fue solo carne",
         "paragraphs": [
           "Del reno se aprovechaba todo. La carne era comida, con las pieles se hacía ropa y con las astas, herramientas. Antes los renos se cazaban, y más tarde se empezaron a criar en rebaños.",
-          "En Finlandia no solo los sami pueden tener renos. En la temporada de cría 2024–2025 había 4.197 propietarios de renos. Los renos se cuidan en cooperativas de pastoreo, y su número tiene un límite máximo.",
+          "En Finlandia no solo los sami pueden tener renos. En la temporada de cría 2024–⁠2025 había 4.197 propietarios de renos. Los renos se cuidan en cooperativas de pastoreo, y su número tiene un límite máximo.",
           "El plato de reno más conocido es el <strong>poronkäristys</strong>. Son lonchas finas de reno con puré de patatas y arándanos rojos. Lo sirven en la mayoría de los restaurantes de Laponia."
         ],
         "figures": [
           {
             "value": "4.197",
-            "label": "propietarios de renos en 2024–2025"
+            "label": "propietarios de renos en 2024–⁠2025"
           },
           {
             "value": "179.509",
@@ -442,7 +440,7 @@
             "label": "de Finlandia"
           },
           {
-            "value": "1,6–2 M kg",
+            "value": "1,6–⁠2 M kg",
             "label": "de carne de reno al año"
           },
           {
@@ -599,7 +597,7 @@
     "networkBodyB": "Reunimos los datos de Google Maps, de fuentes públicas y de las webs de los restaurantes. Si un restaurante ha cerrado o un dato está mal, díganoslo.",
     "affiliateTitle": "Aviso de afiliación",
     "affiliateBodyA": "Algunos enlaces de LaplandDining son enlaces de afiliados, principalmente reservas de hotel a través de nuestros socios Sembo y Trip.com, y experiencias gastronómicas a través de GetYourGuide. Podemos recibir una pequeña comisión si reserva a través de ellos, sin coste adicional para usted. Esas comisiones nos ayudan a mantener y mejorar este recurso gratuito.",
-    "affiliateBodyB": "Las selecciones editoriales son independientes. Las colaboraciones de afiliación no influyen en qué restaurantes se destacan ni en cómo se describen, solo entran los restaurantes que parecen un sitio genuinamente bueno para comer.",
+    "affiliateBodyB": "Las selecciones editoriales son independientes. Las colaboraciones de afiliación no influyen en qué restaurantes se destacan ni en cómo se describen.",
     "operatorTitle": "Operador",
     "operatorBodyA": "El sitio lo gestiona <strong>LaPeso Oy</strong>, una empresa finlandesa.",
     "operatorBodyB": "Preguntas y correcciones a",
@@ -632,7 +630,8 @@
     "lisaaListalla": "Más restaurantes en {{at}}",
     "kumppanilinkki": "Enlace de afiliado",
     "kavimme": "Estuvimos aquí {{kk}}",
-    "lueLisaa": "Siga explorando"
+    "lueLisaa": "Siga explorando",
+    "yovyLahella": "Alójese cerca"
   },
   "valitsin": {
     "paikkakunta": "Localidad",

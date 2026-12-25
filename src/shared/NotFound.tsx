@@ -45,7 +45,7 @@ const COPY: Record<NfLang, NfCopy> = {
   },
   fi: {
     h1: 'Eksyksissä Lapissa',
-    body: 'Tätä sivua ei ole, mutta pohjoinen on täynnä sivuja, jotka ovat. Jokainen reitti alta vie johonkin, minne kannattaa mennä.',
+    body: 'Tätä sivua ei ole, mutta muita sivuja pohjoisesta on paljon. Jokainen linkki alla vie paikkaan, johon kannattaa mennä.',
     home: 'Takaisin etusivulle',
   },
   de: {
@@ -70,17 +70,17 @@ const COPY: Record<NfLang, NfCopy> = {
   },
   'zh-CN': {
     h1: '在拉普兰迷路了',
-    body: '这个页面不存在，但北方有很多真实存在的页面。下面每条路线都通向值得一去的地方。',
+    body: '这个页面不存在，不过北方还有很多别的页面。下面每条路线都通向值得一去的地方。',
     home: '返回首页',
   },
   ko: {
     h1: '라플란드에서 길을 잃으셨나요',
-    body: '이 페이지는 존재하지 않지만, 북쪽에는 실제로 있는 페이지가 가득합니다. 아래의 모든 길은 가 볼 만한 곳으로 이어집니다.',
+    body: '찾으시는 페이지는 없지만, 북쪽에는 볼 만한 페이지가 가득합니다. 아래의 모든 길은 가 볼 만한 곳으로 이어집니다.',
     home: '홈으로 돌아가기',
   },
   fr: {
     h1: 'Perdu·e en Laponie',
-    body: "Cette page n'existe pas, mais le Nord regorge de pages qui existent. Chaque chemin ci-dessous mène quelque part qui en vaut la peine.",
+    body: "Cette page n'existe pas, mais le Nord regorge de pages qui existent. Chaque chemin ci-dessous mène à un endroit qui vaut le détour.",
     home: "Retour à l'accueil",
   },
   it: {
@@ -95,7 +95,7 @@ const COPY: Record<NfLang, NfCopy> = {
   },
   sv: {
     h1: 'Vilse i Lappland',
-    body: 'Den här sidan finns inte, men Lappland är fullt av sidor som gör det. Varje väg nedan leder någonstans som är värd besöket.',
+    body: 'Den här sidan finns inte, men Lappland är fullt av sidor som gör det. Varje väg nedan leder till något som är värt ett besök.',
     home: 'Tillbaka till startsidan',
   },
 }

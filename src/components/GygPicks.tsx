@@ -87,7 +87,7 @@ const COPY = {
    * ledeCategory, which promises a list, not these four.
    */
   "ledeWidget": {
-    "en": "Four trips with food. A tasting by the fire in a lavvu, a wild food dinner in Kuusamo, a sauna and dinner in nature, and a fishing trip with food cooked on the fire. You see the price and free dates on GetYourGuide.",
+    "en": "Four trips with food. A tasting by the fire in a kota (a cone-shaped tent), a wild food dinner in Kuusamo, a sauna and dinner in nature, and a fishing trip with food cooked on the fire. You see the price and free dates on GetYourGuide.",
     "fi": "Neljä retkeä, joilla syödään. Maistelu tulen äärellä kodassa, villiruokaillallinen Kuusamossa, sauna ja illallinen luonnossa sekä kalaretki, jolla ruoka tehdään nuotiolla. Hinnan ja vapaat päivät näet GetYourGuidesta.",
     "sv": "Fyra turer med mat. Provsmakning vid elden i en kåta, middag med vilda råvaror i Kuusamo, bastu och middag i naturen samt en fisketur där maten lagas över öppen eld. Pris och lediga dagar ser du på GetYourGuide.",
     "de": "Vier Ausflüge mit Essen. Eine Verkostung am Feuer in der Kota, ein Abendessen mit wilden Zutaten in Kuusamo, Sauna und Abendessen in der Natur sowie ein Angelausflug, bei dem am Lagerfeuer gekocht wird. Preis und freie Termine sehen Sie bei GetYourGuide.",
@@ -208,7 +208,8 @@ export default function GygPicks({ yla = 'lumi', ala = 'lumi' }: { yla?: Vari; a
             {rows.map((c) => (
               <a key={c.path} href={gygCategoryHref(c, lang)} target="_blank" rel="sponsored nofollow noopener">
                 <span><b>{catName(c.path, lang)}</b><small>{t(COPY.via)}</small></span>
-                <span className="ev-nappi">{t(COPY.ctaCategory)}<Nuoli suunta="ulos" /></span>
+                <span className="ev-nappi ld-vain-leveat">{t(COPY.ctaCategory)}<Nuoli suunta="ulos" /></span>
+                <span className="ld-vain-kapea"><Nuoli suunta="ulos" /></span>
               </a>
             ))}
           </div>

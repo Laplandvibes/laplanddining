@@ -150,7 +150,7 @@ export default function Restaurants() {
             <span className="ld-valitsin">
               <select id="ravintolat-paikka" value={valittu?.id ?? ''} onChange={(e) => valitse(e.target.value)}>
                 <option value="">{t('restaurants.filterAll')}</option>
-                {PAIKAT.map((p) => <option key={p.id} value={p.id}>{nimi(p)} ({p.lista.length})</option>)}
+                {PAIKAT.map((p) => <option key={p.id} value={p.id}>{nimi(p)}</option>)}
               </select>
             </span>
             {aukiolot.juhla ? <p className="ld-suodatin-juhla">{JUHLAPYHA_TEKSTI[locale]}</p> : (

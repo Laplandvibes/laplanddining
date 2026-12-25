@@ -16,8 +16,8 @@ import { midsummerStay } from '../lib/midnightSun';
 
 /** Keskiyön aurinko Inarijärvellä 13.6.2013 (Tevfik Teker, CC BY 3.0). */
 const HERO = 'commons/inari-midnight-sun-lake';
-/** Arkistokuva: keskiyön aurinko Ounasvaaralta juhannuksena 1953 (Eero Sauri, CC BY 4.0). */
-const ARKISTO = 'commons/rovaniemi-ounasvaara-midnight-sun-1953';
+/** Oma kuva: ravintolan terassi Rukalla 17.7.2026. */
+const TERASSI = 'own/ruka-terrace-july';
 /** Samassa järjestyksessä kuin midnightSunDining.summerCities. */
 const KAUPUNGIT = [
   { slug: 'rovaniemi', haku: 'Rovaniemi, Finland', kuva: 'commons/rovaniemi-summer-beach', kohta: 'center 55%' },
@@ -35,7 +35,7 @@ export default function MidnightSunDining() {
   const kappaleet = (t('midnightSunDining.whyParagraphs', { returnObjects: true }) as string[]) || [];
   const yot = midsummerStay();
   const kesa = isSummerSeason();
-  const a = kuva(ARKISTO);
+  const a = kuva(TERASSI);
 
   return (
     <>
@@ -89,7 +89,7 @@ export default function MidnightSunDining() {
                       {kesa && (
                         <>
                           <AffiliateCTA partner="hotels-seasonal" sid={`midnight_sun_${m.slug}`} destination={m.haku} query={yot} className="ev-nappi ev-nappi--toinen">
-                            {t('midnightSunDining.stayInTemplate', { city: c.name })}<Nuoli suunta="ulos" />
+                            {t('cities.shared.stayCta', { at: t(`cities.${m.slug}.at`) })}<Nuoli suunta="ulos" />
                           </AffiliateCTA>
                           <a href={gygSearchLink(`${m.haku.split(',')[0]} food tour summer`, `midnight_sun_${m.slug}`, locale)} target="_blank" rel="sponsored nofollow noopener" className="ev-nappi ev-nappi--toinen">
                             {t('midnightSunDining.summerFoodTours')}<Nuoli suunta="ulos" />
@@ -110,7 +110,7 @@ export default function MidnightSunDining() {
         <div className="ev-sisus">
           <div className="ev-paneeli ev-jako">
             <div className="ev-jako-kuva">
-              <img src={a.src} srcSet={a.srcSet} sizes="(min-width: 1024px) 790px, 100vw" alt={imageAlt(a.src, locale)} width={a.w} height={a.h} loading="lazy" decoding="async" style={{ objectPosition: '50% 62%' }} />
+              <img src={a.src} srcSet={a.srcSet} sizes="(min-width: 1024px) 790px, 100vw" alt={imageAlt(a.src, locale)} width={a.w} height={a.h} loading="lazy" decoding="async" />
             </div>
             <div className="ev-jako-teksti ev-jako-teksti--vasen ld-luku-teksti">
               <h2 className="ev-h2">{t('midnightSunDining.whyHeadline')}</h2>
@@ -131,7 +131,7 @@ export default function MidnightSunDining() {
       </section>
 
       <WhereToNext yla="lumi" ala="jaa" />
-      <KuvienTekijat kumppanit={kesa} kuvat={[HERO, ...KAUPUNGIT.map((k) => k.kuva), ARKISTO]} />
+      <KuvienTekijat kumppanit={kesa} kuvat={[HERO, ...KAUPUNGIT.map((k) => k.kuva), TERASSI]} />
       <Newsletter />
     </>
   );

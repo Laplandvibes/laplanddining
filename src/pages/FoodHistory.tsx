@@ -15,10 +15,10 @@ const HERO = 'commons/rovaniemi-pohjanhovi-cooks-1936';
 /** Yksi kuva lukua kohti, samassa järjestyksessä kuin foodHistory.sections. */
 const KUVAT = [
   { nimi: 'commons/kuusamo-kaylankoski-winter' },
-  { nimi: 'commons/sodankyla-reindeer-sled-1938', kohta: '50% 55%' },
+  { nimi: 'commons/sodankyla-reindeer-sled-1938', kohta: '50% 55%', suurennus: 1.09 },
   { nimi: 'commons/loimulohi-fire' },
   { nimi: 'commons/suomussalmi-cloudberry-bilberries' },
-  { nimi: 'commons/inari-fish-of-the-day' },
+  { nimi: 'own/kieppi-lappish-plate' },
   { nimi: 'commons/enontekio-goahti-sonkamuotka' },
 ];
 

@@ -105,13 +105,13 @@
       "Muonio": "Ein Dorf am Fluss in der Nähe der Pallas-Fjälls",
       "Hetta": "Der Hauptort von Enontekiö",
       "Ruka": "Skidorf am Fuß des Rukatunturi",
-      "Kuusamo": "Das Stadtzentrum, 22 km südlich der Pisten von Ruka",
+      "Kuusamo": "Das Stadtzentrum, rund 22 km südlich der Pisten von Ruka",
       "Kemijärvi": "Eine Stadt am See",
       "Salla": "Ein Fjälldorf nahe der Ostgrenze",
       "Posio": "Seen und Handwerk, nahe am Riisitunturi"
     },
     "menuLabel": "Speisekarte",
-    "menuLabelPdf": "Speisekarte (PDF)",
+    "menuLabelPdf": "Speisekarte PDF",
     "introP1": "Die Bewertungen kommen von Google. Über den Link können Sie die Rezensionen selbst lesen.",
     "introP2": "Viele Restaurants haben einen Teil des Jahres geschlossen. Prüfen Sie die Öffnungszeiten auf der Website des Restaurants, bevor Sie losfahren."
   },
@@ -294,7 +294,7 @@
       "tagline": "Die meisten Restaurants liegen im Dorf neben den Pisten.",
       "intro": "An der Rukatunturintie sind Burger Cafe & Bar Ruka, Pizzeria Ruka, Riipisen Riistaravintola, Ravintola Vespino und das Café von Talonpöytä. An der Rukankyläntie sind Colorado Bar & Grill, Kaltiokivi im Scandic und Rinneravintola Piste. Weiter weg sind Royal Ruka, das Café von Ruka Trek, CAMP Kitchen & Bar in Ruka Valley und Iisakin Talo am See Rukajärvi.",
       "know": [
-        "In den Adressen kann Kuusamo stehen. Das Zentrum von Kuusamo liegt 22 km südlich von Ruka.",
+        "In den Adressen kann Kuusamo stehen. Das Zentrum von Kuusamo liegt rund 22 km südlich von Ruka.",
         "Einige Restaurants haben im Herbst geschlossen und öffnen zu Beginn der Skisaison.",
         "Die Restaurants im Zentrum von Kuusamo haben eine eigene Seite."
       ],
@@ -303,9 +303,9 @@
     "kuusamo": {
       "name": "Kuusamo",
       "title": "Restaurants in Kuusamo, Finnland. Wo man gut isst",
-      "description": "Fünf Lokale in der Stadt Kuusamo, 22 km südlich von Ruka. Zwei Mittagsbuffets, ein französisches Café, ein Pub-Restaurant und eine Sportsbar im Spa-Hotel.",
+      "description": "Fünf Lokale in der Stadt Kuusamo, rund 22 km südlich von Ruka. Zwei Mittagsbuffets, ein französisches Café, ein Pub-Restaurant und eine Sportsbar im Spa-Hotel.",
       "h1": "Restaurants in Kuusamo",
-      "tagline": "Eine Stadt 22 km südlich von Ruka.",
+      "tagline": "Eine Stadt rund 22 km südlich von Ruka.",
       "intro": "Talonpöytä und Torin Vintti bieten unter der Woche ein Mittagsbuffet. The French Café backt sein Gebäck selbst. Wanha Mestari ist ein Pub mit Restaurant. O'Learys ist im Spa-Hotel Kuusamon Tropiikki, etwa 4 km vom Zentrum.",
       "know": [
         "Ruka hat eine eigene Seite.",
@@ -333,7 +333,6 @@
     "title": "Fine Dining in und um Lappland",
     "description": "Restaurants in Lappland mit den besten Google-Bewertungen. Speisesäle, Wildnisküchen und Kota-Tische, mit Links zu Rezensionen und Speisekarten.",
     "heroH1": "Fine Dining in und um Lappland",
-    "stayInTemplate": "In der Nähe übernachten ({{city}})",
     "introTitle": "Bevor Sie einen Tisch reservieren",
     "introP1": "Über den Stern kommen Sie zu den Google-Rezensionen. Sehen Sie sich auch die Speisekarte an, denn dieselbe Bewertung kann für ganz unterschiedliche Abende stehen.",
     "introP2": "Die Speisekarte wechselt mit der Jahreszeit. Viele Restaurants sind klein, reservieren Sie also rechtzeitig und geben Sie Allergien an.",
@@ -375,7 +374,6 @@
         "body": "In Saariselkä erreichen Sie die Restaurants zu Fuß. Essen Sie nach der Tour und gehen Sie abends noch auf den Kaunispää, um die Aussicht zu sehen."
       }
     ],
-    "stayInTemplate": "In der Nähe übernachten ({{city}})",
     "summerFoodTours": "Sommerliche kulinarische Touren",
     "bottomHeadline": "Stellen Sie Ihre Mitternachtssonne-Reise zusammen",
     "bottomLead": "Wählen Sie zuerst das Restaurant und buchen Sie dann eine Unterkunft in der Nähe.",
@@ -419,13 +417,13 @@
         "title": "Das Rentier war nie nur Fleisch",
         "paragraphs": [
           "Vom Rentier wurde alles verwendet. Aus dem Fleisch wurde Essen, aus den Fellen Kleidung und aus dem Geweih Werkzeug. Früher wurden Rentiere gejagt, später begann man, sie in Herden zu halten.",
-          "In Finnland dürfen nicht nur Sámi Rentiere besitzen. Im Rentierzuchtjahr 2024–2025 gab es 4.197 Rentierbesitzer. Die Rentiere werden in Rentierzuchtbezirken gehalten, und für ihre Zahl gibt es eine Obergrenze.",
+          "In Finnland dürfen nicht nur Sámi Rentiere besitzen. Im Rentierzuchtjahr 2024–⁠2025 gab es 4.197 Rentierbesitzer. Die Rentiere werden in Rentierzuchtbezirken gehalten, und für ihre Zahl gibt es eine Obergrenze.",
           "Das bekannteste Rentiergericht ist <strong>Rentiergeschnetzeltes</strong> (poronkäristys). Das sind dünne Scheiben Rentier mit Kartoffelpüree und Preiselbeeren. Es steht in den meisten Restaurants in Lappland auf der Karte."
         ],
         "figures": [
           {
             "value": "4.197",
-            "label": "Rentierbesitzer 2024–2025"
+            "label": "Rentierbesitzer 2024–⁠2025"
           },
           {
             "value": "179.509",
@@ -440,7 +438,7 @@
             "label": "der Fläche Finnlands"
           },
           {
-            "value": "1,6–2 Mio. kg",
+            "value": "1,6–⁠2 Mio. kg",
             "label": "Rentierfleisch pro Jahr"
           },
           {
@@ -501,7 +499,7 @@
         "title": "Beeren und Pilze darf jeder sammeln",
         "paragraphs": [
           "In Finnland darf jeder im Wald gehen und Beeren und Pilze sammeln. Eine Erlaubnis ist nicht nötig. Das nennt man Jedermannsrecht. Auf Hausgrundstücken und Feldern gilt es nicht.",
-          "In Finnlands Wäldern reifen jedes Jahr schätzungsweise 500 Millionen Kilo wilde Beeren. Davon werden 3–10 Prozent gepflückt.",
+          "In Finnlands Wäldern reifen jedes Jahr schätzungsweise 500 Millionen Kilo wilde Beeren. Davon werden 3–⁠10 Prozent gepflückt.",
           "Auch Restaurants kaufen Beeren und Pilze von Sammlern. Wenn Sie selbst sammeln, essen Sie nur Arten, die Sie sicher kennen."
         ],
         "quote": "Sammeln Sie nur Beeren und Pilze, die Sie kennen."
@@ -520,7 +518,7 @@
         "paragraphs": [
           "Rentiere ziehen frei durch Wälder und über Fjälls. Sie fressen Flechten, Gras, Blätter und Pilze. Die Rentierhalter treiben sie zu den Rentierscheidungen zusammen.",
           "Rentierfleisch ist mager und schmeckt ein wenig nach Wild. Daraus macht man Geschnetzeltes, geräuchertes Fleisch, Suppe und Wurst.",
-          "Für die Zahl der Rentiere gibt es eine Obergrenze, sie liegt für das ganze Gebiet bei 203.700 lebenden Rentieren. Pro Jahr werden 1,6–2 Millionen Kilo Rentierfleisch erzeugt."
+          "Für die Zahl der Rentiere gibt es eine Obergrenze, sie liegt für das ganze Gebiet bei 203.700 lebenden Rentieren. Pro Jahr werden 1,6–⁠2 Millionen Kilo Rentierfleisch erzeugt."
         ],
         "quote": "Jedes Rentier in Finnisch-Lappland lebt in Freiheit."
       },
@@ -597,7 +595,7 @@
     "networkBodyB": "Wir tragen die Angaben aus Google Maps, öffentlichen Quellen und den Websites der Restaurants zusammen. Wenn ein Restaurant dauerhaft geschlossen ist oder eine Angabe falsch ist, sagen Sie es uns.",
     "affiliateTitle": "Affiliate-Hinweis",
     "affiliateBodyA": "Einige Links auf LaplandDining sind Affiliate-Links, vor allem Hotelbuchungen über unsere Partner Sembo und Trip.com sowie kulinarische Erlebnisse über GetYourGuide. Buchen Sie darüber, erhalten wir ggf. eine kleine Provision, ohne Mehrkosten für Sie. Diese Provisionen helfen uns, dieses kostenlose Angebot zu erhalten und auszubauen.",
-    "affiliateBodyB": "Redaktionelle Auswahl bleibt unabhängig. Affiliate-Partnerschaften beeinflussen weder, welche Restaurants vorgestellt werden, noch wie sie beschrieben werden. Nur Restaurants, die nach einem wirklich guten Ort zum Essen aussehen, schaffen es auf die Seite.",
+    "affiliateBodyB": "Redaktionelle Auswahl bleibt unabhängig. Affiliate-Partnerschaften beeinflussen weder, welche Restaurants vorgestellt werden, noch wie sie beschrieben werden.",
     "operatorTitle": "Betreiber",
     "operatorBodyA": "Die Website wird von <strong>LaPeso Oy</strong> betrieben, einem finnischen Unternehmen.",
     "operatorBodyB": "Fragen und Korrekturen bitte an",
@@ -630,7 +628,8 @@
     "lisaaListalla": "Mehr Restaurants in {{at}}",
     "kumppanilinkki": "Partnerlink",
     "kavimme": "Wir waren hier {{kk}}",
-    "lueLisaa": "Weiter entdecken"
+    "lueLisaa": "Weiter entdecken",
+    "yovyLahella": "In der Nähe übernachten"
   },
   "valitsin": {
     "paikkakunta": "Ort",

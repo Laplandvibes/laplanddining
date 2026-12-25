@@ -106,13 +106,13 @@
       "Muonio": "河边的村庄，靠近帕拉斯山丘",
       "Hetta": "埃农泰基厄的中心村",
       "Ruka": "鲁卡山脚下的滑雪村",
-      "Kuusamo": "库萨莫镇中心，在鲁卡雪道以南22公里",
+      "Kuusamo": "库萨莫镇中心，在鲁卡雪道以南约22公里",
       "Kemijärvi": "湖边的城市",
       "Salla": "靠近东部边境的山村",
       "Posio": "湖泊与手工艺，靠近Riisitunturi"
     },
     "menuLabel": "菜单",
-    "menuLabelPdf": "菜单（PDF）",
+    "menuLabelPdf": "菜单 PDF",
     "introP1": "评分来自Google。点击链接可以自己阅读评价。",
     "introP2": "许多餐厅一年中有一段时间不营业。出发前，请在餐厅自己的网站上查看营业时间。"
   },
@@ -295,7 +295,7 @@
       "tagline": "大多数餐厅在雪道旁的村庄里。",
       "intro": "Rukatunturintie路上有Burger Cafe & Bar Ruka、Pizzeria Ruka、Riipisen Riistaravintola、Ravintola Vespino和Talonpöytä的咖啡馆。Rukankyläntie路上有Colorado Bar & Grill、Scandic的Kaltiokivi和Rinneravintola Piste。更远处有Royal Ruka、Ruka Trek的咖啡馆、Ruka Valley的CAMP Kitchen & Bar，以及Rukajärvi湖边的Iisakin Talo。",
       "know": [
-        "地址上可能写着Kuusamo。库萨莫市中心在鲁卡以南22公里。",
+        "地址上可能写着Kuusamo。库萨莫市中心在鲁卡以南约22公里。",
         "部分餐厅秋季停业，滑雪季开始时开门。",
         "库萨莫市中心的餐厅有单独的页面。"
       ],
@@ -304,9 +304,9 @@
     "kuusamo": {
       "name": "库萨莫",
       "title": "库萨莫餐厅与美食，去哪里吃",
-      "description": "库萨莫镇上有5处用餐地点，位于鲁卡以南22公里。两家午餐自助餐厅、一家法式咖啡馆、一家酒馆餐厅，以及水疗酒店里的一家体育酒吧。",
+      "description": "库萨莫镇上有5处用餐地点，位于鲁卡以南约22公里。两家午餐自助餐厅、一家法式咖啡馆、一家酒馆餐厅，以及水疗酒店里的一家体育酒吧。",
       "h1": "库萨莫餐厅",
-      "tagline": "鲁卡以南22公里的城市。",
+      "tagline": "鲁卡以南约22公里的城市。",
       "intro": "Talonpöytä和Torin Vintti工作日供应自助午餐。The French Café自己烘焙糕点。Wanha Mestari是酒馆餐厅。O'Learys在Kuusamon Tropiikki水疗酒店里，距市中心约4公里。",
       "know": [
         "鲁卡有自己的页面。",
@@ -334,7 +334,6 @@
     "title": "拉普兰及周边的高级餐饮",
     "description": "拉普兰 Google 评分最高的餐厅，按评分排序。从室内餐厅、野外厨房到柴火小屋（kota）餐厅，附评论与菜单链接。",
     "heroH1": "拉普兰及周边的高级餐饮",
-    "stayInTemplate": "住在附近（{{city}}）",
     "introTitle": "订位之前",
     "introP1": "点击星标可以阅读Google评价。也请看看菜单，因为同样的评分可能意味着完全不同的夜晚。",
     "introP2": "菜单随季节更换。许多餐厅很小，请尽早订座，并告知过敏情况。",
@@ -376,7 +375,6 @@
         "body": "在萨利色尔卡，步行就能到餐厅。徒步回来后吃饭，晚上再去Kaunispää看风景。"
       }
     ],
-    "stayInTemplate": "住在附近（{{city}}）",
     "summerFoodTours": "夏季美食之旅",
     "bottomHeadline": "规划你的午夜阳光之旅",
     "bottomLead": "先选餐厅，再在附近预订住宿。",
@@ -420,13 +418,13 @@
         "title": "驯鹿从来不只是肉",
         "paragraphs": [
           "驯鹿全身都会用上。肉做成食物，皮做成衣服，角做成工具。起初人们猎捕驯鹿，后来开始成群放养。",
-          "在芬兰，萨米人以外的人也可以拥有驯鹿。2024–2025驯鹿养殖年度有4,197名驯鹿所有者。驯鹿由各个放牧区（paliskunta）照管，数量有上限。",
+          "在芬兰，萨米人以外的人也可以拥有驯鹿。2024–⁠2025驯鹿养殖年度有4,197名驯鹿所有者。驯鹿由各个放牧区（paliskunta）照管，数量有上限。",
           "最有名的驯鹿菜是<strong>炒驯鹿肉（poronkäristys）</strong>。它是薄片驯鹿肉，配土豆泥和越橘。拉普兰大多数餐厅都有。"
         ],
         "figures": [
           {
             "value": "4,197",
-            "label": "名驯鹿所有者（2024–2025年）"
+            "label": "名驯鹿所有者（2024–⁠2025年）"
           },
           {
             "value": "179,509",
@@ -598,7 +596,7 @@
     "networkBodyB": "我们从Google地图、公开来源和餐厅自己的网站收集信息。如果某家餐厅已经永久停业，或者信息有误，请告诉我们。",
     "affiliateTitle": "联盟营销披露",
     "affiliateBodyA": "LaplandDining 上的部分链接为联盟营销链接，主要是通过合作伙伴 Sembo 和 Trip.com 预订酒店，以及通过 GetYourGuide 预订美食体验。若你通过它们预订，我们可能获得少量佣金，而你无需支付任何额外费用。这些佣金帮助我们维护并改进这份免费的资源。",
-    "affiliateBodyB": "编辑推荐独立公正。联盟合作不会影响哪些餐厅被推荐、以及如何被描述，只有看起来确实值得一去的餐厅才会入选。",
+    "affiliateBodyB": "编辑推荐独立公正。联盟合作不会影响哪些餐厅被推荐，以及如何被描述。",
     "operatorTitle": "运营方",
     "operatorBodyA": "本网站由芬兰公司<strong>LaPeso Oy</strong>运营。",
     "operatorBodyB": "问题和更正请发送至",
@@ -631,7 +629,8 @@
     "lisaaListalla": "{{at}}的更多餐厅",
     "kumppanilinkki": "合作推广链接",
     "kavimme": "{{kk}}到访",
-    "lueLisaa": "继续探索"
+    "lueLisaa": "继续探索",
+    "yovyLahella": "住在附近"
   },
   "valitsin": {
     "paikkakunta": "地点",

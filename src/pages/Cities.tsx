@@ -14,7 +14,8 @@ import { DINING_CITIES, restaurantsForCity } from '../data/diningCities';
 import { restaurants } from '../data/restaurants';
 
 const ORIGIN = 'https://laplanddining.com';
-const HERO = seasonal('commons/rovaniemi-lordin-aukio-winter', 'commons/rovaniemi-summer-beach');
+/** Talvella oma kuva (Rovaniemi 30.11.2026): valaistu kota lumessa. Kesällä Kemijoen ranta. */
+const HERO = seasonal('own/rovaniemi-kota-winter', 'commons/rovaniemi-summer-beach');
 
 /**
  * Paikkakuntasivujen hakemisto: /cities. Kortin luku lasketaan datasta, ei kirjoiteta käsin: luku on lupaus siitä, mitä sivulta löytyy.
@@ -49,7 +50,7 @@ export default function Cities() {
         itemListElement: DINING_CITIES.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, url: `${ORIGIN}/city/${c.slug}` })),
       }} />
 
-      <PageHero nimi={HERO} kohta="50% 66%" otsikko={t('cities.h1')} johdanto={t('cities.lead', { count: yhteensa, cities: DINING_CITIES.length })} matala>
+      <PageHero nimi={HERO} kohta={seasonal('52% 62%', '50% 66%')} otsikko={t('cities.h1')} johdanto={t('cities.lead', { count: yhteensa, cities: DINING_CITIES.length })} matala>
         <div className="ld-teko">
           {aukiolot.juhla ? (
             <Link to={to('/restaurants')} className="ev-nappi ev-nappi--teko">{ilmanNuolta(t('cities.shared.allRestaurants'))}<Nuoli /></Link>

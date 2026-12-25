@@ -105,13 +105,13 @@
       "Muonio": "Kylä joen varrella lähellä Pallastuntureita",
       "Hetta": "Enontekiön kirkonkylä",
       "Ruka": "Hiihtokylä Rukatunturin juurella",
-      "Kuusamo": "Kuusamon keskusta, 22 km Rukan rinteistä etelään",
+      "Kuusamo": "Kuusamon keskusta, noin 22 km Rukan rinteistä etelään",
       "Kemijärvi": "Kaupunki järven rannalla",
       "Salla": "Tunturikylä itärajan lähellä",
       "Posio": "Järviä ja käsityötä, lähellä Riisitunturi"
     },
     "menuLabel": "Ruokalista",
-    "menuLabelPdf": "Ruokalista (PDF)",
+    "menuLabelPdf": "Ruokalista PDF",
     "introP1": "Arviot tulevat Googlesta. Linkistä näet arvostelut itse.",
     "introP2": "Moni ravintola on osan vuodesta kiinni. Tarkista aukioloajat ravintolan omalta sivulta ennen kuin lähdet."
   },
@@ -294,7 +294,7 @@
       "tagline": "Useimmat ravintolat ovat kylässä rinteiden vieressä.",
       "intro": "Rukatunturintiellä ovat Burger Cafe & Bar Ruka, Pizzeria Ruka, Riipisen Riistaravintola, Ravintola Vespino ja Talonpöydän kahvila. Rukankyläntiellä ovat Colorado Bar & Grill, Scandicin Kaltiokivi ja Rinneravintola Piste. Kauempana ovat Royal Ruka, Ruka Trekin kahvila, CAMP Kitchen & Bar Ruka Valleyssa ja Iisakin Talo Rukajärvellä.",
       "know": [
-        "Osoitteissa voi lukea Kuusamo. Kuusamon keskusta on 22 km Rukalta etelään.",
+        "Osoitteissa voi lukea Kuusamo. Kuusamon keskusta on noin 22 km Rukalta etelään.",
         "Osa ravintoloista on syksyllä kiinni ja avaa hiihtokauden alussa.",
         "Kuusamon keskustan ravintolat ovat omalla sivullaan."
       ],
@@ -303,9 +303,9 @@
     "kuusamo": {
       "name": "Kuusamo",
       "title": "Kuusamon ravintolat. Missä syödä Kuusamon keskustassa",
-      "description": "Viisi ruokapaikkaa Kuusamon keskustassa, 22 km Rukalta etelään. Kaksi lounasbuffetia, ranskalainen kahvila, pubiravintola ja kylpylähotellin urheilubaari.",
+      "description": "Viisi ruokapaikkaa Kuusamon keskustassa, noin 22 km Rukalta etelään. Kaksi lounasbuffetia, ranskalainen kahvila, pubiravintola ja kylpylähotellin urheilubaari.",
       "h1": "Kuusamon ravintolat",
-      "tagline": "Kaupunki 22 km Rukalta etelään.",
+      "tagline": "Kaupunki noin 22 km Rukalta etelään.",
       "intro": "Talonpöytä ja Torin Vintti tarjoavat arkisin lounasta buffetista. The French Café leipoo leivonnaiset itse. Wanha Mestari on pubiravintola. O'Learys on Kuusamon Tropiikin kylpylähotellissa, noin 4 km keskustasta.",
       "know": [
         "Rukalla on oma sivunsa.",
@@ -333,7 +333,6 @@
     "title": "Fine dining Lapissa ja lähialueilla",
     "description": "Lapin ravintolat, joilla on korkein Google-arvosana. Ruokasaleja, erämaakeittiöitä ja kotaravintoloita sekä linkit arvosteluihin ja ruokalistoihin.",
     "heroH1": "Fine dining Lapissa ja lähialueilla",
-    "stayInTemplate": "Yövy lähellä ({{city}})",
     "introTitle": "Ennen kuin varaat pöydän",
     "introP1": "Tähdestä pääset lukemaan Google-arvostelut. Katso myös ruokalista, sillä sama arvio voi tarkoittaa hyvin erilaista iltaa.",
     "introP2": "Ruokalista vaihtuu vuodenajan mukaan. Moni ravintola on pieni, joten varaa pöytä ajoissa ja kerro allergiat.",
@@ -375,7 +374,6 @@
         "body": "Saariselällä pääset ravintoloihin kävellen. Syö retken jälkeen ja lähde vielä illalla Kaunispäälle katsomaan maisemaa."
       }
     ],
-    "stayInTemplate": "Yövy lähellä ({{city}})",
     "summerFoodTours": "Kesän ruokakierrokset",
     "bottomHeadline": "Rakenna keskiyön auringon matkasi",
     "bottomLead": "Valitse ensin ravintola ja varaa sitten majoitus sen läheltä.",
@@ -419,16 +417,16 @@
         "title": "Poro ei ollut koskaan pelkkää lihaa",
         "paragraphs": [
           "Porosta käytettiin kaikki. Lihasta tehtiin ruokaa, taljoista vaatteita ja sarvista työkaluja. Ennen poroja metsästettiin, ja myöhemmin niitä alettiin hoitaa laumoina.",
-          "Suomessa poroja voivat omistaa muutkin kuin saamelaiset. Poronomistajia oli 4 197 poronhoitovuonna 2024–2025. Poroja hoidetaan paliskunnissa, ja porojen määrällä on yläraja.",
+          "Suomessa poroja voivat omistaa muutkin kuin saamelaiset. Poronomistajia oli 4 197 poronhoitovuonna 2024–⁠2025. Poroja hoidetaan paliskunnissa, ja porojen määrällä on yläraja.",
           "Tunnetuin poroannos on <strong>poronkäristys</strong>. Se on ohuita viipaleita poroa, perunamuusia ja puolukkaa. Sitä saa useimmista Lapin ravintoloista."
         ],
         "figures": [
           {
-            "value": "4 197",
-            "label": "poronomistajaa vuonna 2024–2025"
+            "value": "4 197",
+            "label": "poronomistajaa vuonna 2024–⁠2025"
           },
           {
-            "value": "179 509",
+            "value": "179 509",
             "label": "eloporoa vuonna 2025"
           },
           {
@@ -440,7 +438,7 @@
             "label": "Suomen pinta-alasta"
           },
           {
-            "value": "1,6–2 milj. kg",
+            "value": "1,6–⁠2 milj. kg",
             "label": "poronlihaa vuodessa"
           },
           {
@@ -501,7 +499,7 @@
         "title": "Marjoja ja sieniä saa poimia vapaasti",
         "paragraphs": [
           "Suomessa jokainen saa kävellä metsässä ja poimia marjoja ja sieniä. Lupaa ei tarvita. Tätä sanotaan jokaisenoikeudeksi. Pihoilla ja pelloilla se ei päde.",
-          "Suomen metsissä kypsyy joka vuosi arviolta noin 500 miljoonaa kiloa luonnonmarjoja. Niistä poimitaan 3–10 prosenttia.",
+          "Suomen metsissä kypsyy joka vuosi arviolta noin 500 miljoonaa kiloa luonnonmarjoja. Niistä poimitaan 3–⁠10 prosenttia.",
           "Myös ravintolat ostavat marjoja ja sieniä poimijoilta. Jos poimit itse, syö vain lajeja, jotka tunnet varmasti."
         ],
         "quote": "Poimi vain ne marjat ja sienet, jotka tunnet."
@@ -520,7 +518,7 @@
         "paragraphs": [
           "Porot kulkevat vapaana metsissä ja tuntureilla. Ne syövät jäkälää, heinää, lehtiä ja sieniä. Poronhoitajat kokoavat ne yhteen erotuksissa.",
           "Poronliha on vähärasvaista ja maistuu vähän riistalta. Siitä tehdään käristystä, savulihaa, keittoa ja makkaraa.",
-          "Porojen määrällä on yläraja, joka on koko alueella 203 700 eloporoa. Poronlihaa tuotetaan 1,6–2 miljoonaa kiloa vuodessa."
+          "Porojen määrällä on yläraja, joka on koko alueella 203 700 eloporoa. Poronlihaa tuotetaan 1,6–⁠2 miljoonaa kiloa vuodessa."
         ],
         "quote": "Porot kulkevat kesällä vapaana metsissä ja tuntureilla."
       },
@@ -597,7 +595,7 @@
     "networkBodyB": "Kokoamme tiedot Googlen kartoista, julkisista lähteistä ja ravintoloiden omilta sivuilta. Jos ravintola on lopettanut tai tieto on väärä, kerro meille.",
     "affiliateTitle": "Kumppanuusilmoitus",
     "affiliateBodyA": "Osa LaplandDiningin linkeistä on kumppanuuslinkkejä, pääosin hotellivarauksia kumppaneidemme Sembon ja Trip.comin kautta ja ruokaelämyksiä GetYourGuiden kautta. Sivusto saattaa saada pienen komission, jos varaat niiden kautta, ilman lisäkuluja sinulle. Komissiot pitävät tämän ilmaisen sivuston pystyssä ja kehittyvänä.",
-    "affiliateBodyB": "Toimitukselliset poiminnat ovat riippumattomia. Kumppanuudet eivät vaikuta siihen, mitä ravintoloita nostetaan esiin tai miten ne kuvataan. Listalle pääsevät vain paikat, jotka näyttävät oikeasti hyviltä syömäpaikoilta.",
+    "affiliateBodyB": "Toimitukselliset poiminnat ovat riippumattomia. Kumppanuudet eivät vaikuta siihen, mitä ravintoloita nostetaan esiin tai miten ne kuvataan.",
     "operatorTitle": "Ylläpitäjä",
     "operatorBodyA": "Sivustoa ylläpitää <strong>LaPeso Oy</strong>, suomalainen yritys.",
     "operatorBodyB": "Kysymykset ja korjaukset osoitteeseen",
@@ -630,7 +628,8 @@
     "lisaaListalla": "Lisää ravintoloita {{at}}",
     "kumppanilinkki": "Kumppanilinkki",
     "kavimme": "Kävimme täällä {{kk}}",
-    "lueLisaa": "Lue lisää"
+    "lueLisaa": "Lue lisää",
+    "yovyLahella": "Yövy lähellä"
   },
   "valitsin": {
     "paikkakunta": "Paikkakunta",
