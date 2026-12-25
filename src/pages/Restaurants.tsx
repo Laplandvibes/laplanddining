@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { startTransition, useEffect, useOptimistic, useRef, useState, type ReactNode } from 'react';
 import { Link, useLocation, useNavigate, useSearchParams } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import Hreflang from '../i18n/Hreflang';
@@ -48,6 +48,25 @@ const PAIKAT = cities.map((city) => {
 
 /** Uusin päivä, jona jokin listan ravintola on tarkistettu. */
 const TARKISTETTU = restaurants.reduce((a, r) => (r.lastVerified > a ? r.lastVerified : a), '');
+
+/**
+ * Valinta näkyy heti, kun kävijä koskee siihen. Osoite ja koko lista päivittyvät reitittimen siirtymänä hetkeä myöhemmin, ja ilman tätä
+ * kytkin palaisi sen ajaksi vanhaan asentoon.
+ */
+function useHeti<T>(arvo: T, vie: (uusi: T) => void): [T, (uusi: T) => void] {
+  const [nakyva, aseta] = useOptimistic(arvo);
+  return [nakyva, (uusi) => startTransition(() => { aseta(() => uusi); vie(uusi); })];
+}
+
+function PaikanValinta({ arvo, vie, children }: { arvo: string; vie: (id: string) => void; children: ReactNode }) {
+  const [nakyva, vaihda] = useHeti(arvo, vie);
+  return <select id="ravintolat-paikka" value={nakyva} onChange={(e) => vaihda(e.target.value)}>{children}</select>;
+}
+
+function AukiKytkin({ arvo, vie }: { arvo: boolean; vie: (paalla: boolean) => void }) {
+  const [nakyva, vaihda] = useHeti(arvo, vie);
+  return <input type="checkbox" checked={nakyva} onChange={(e) => vaihda(e.target.checked)} />;
+}
 
 /**
  * Kaikki ravintolat paikkakunnittain. Valinta (paikkakunta ja "vain nyt auki") pysyy näkyvissä listan yläpuolella ja osoitteessa
@@ -148,14 +167,14 @@ export default function Restaurants() {
           <div className="ev-sisus">
             <label htmlFor="ravintolat-paikka">{t('valitsin.paikkakunta')}</label>
             <span className="ld-valitsin">
-              <select id="ravintolat-paikka" value={valittu?.id ?? ''} onChange={(e) => valitse(e.target.value)}>
+              <PaikanValinta arvo={valittu?.id ?? ''} vie={valitse}>
                 <option value="">{t('restaurants.filterAll')}</option>
                 {PAIKAT.map((p) => <option key={p.id} value={p.id}>{nimi(p)}</option>)}
-              </select>
+              </PaikanValinta>
             </span>
             {aukiolot.juhla ? <p className="ld-suodatin-juhla">{JUHLAPYHA_TEKSTI[locale]}</p> : (
               <label className="ld-kytkin">
-                <input type="checkbox" checked={vainAuki} onChange={(e) => vaihdaAuki(e.target.checked)} />
+                <AukiKytkin arvo={vainAuki} vie={vaihdaAuki} />
                 <span className="ld-vain-leveat">{t('valitsin.aukiNyt')}</span>
                 <span className="ld-vain-kapea">{t('home.heroCities.openNow')}</span>
                 {aukiYhteensa > 0 && <em className="ld-merkki ld-merkki--vihrea">{t('home.heroCities.openCount', { count: valittu ? aukiMaara(tilat(valittu.lista, aukiolot)) : aukiYhteensa })}</em>}
