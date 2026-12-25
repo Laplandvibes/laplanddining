@@ -337,8 +337,12 @@ html:lang(ja) :is(summary, b, .ev-nappi, .ev-linkki) { word-break: auto-phrase; 
 /* Puhelimella kolme ravintolaa: pinkki nappi mahtuu ensimmäiseen ruutuun evästekyltin yläpuolelle (390 x 844). Juhlapyhänä ja silloin,
    kun mikään ei ole auki, kortissa on yksi rivi lisää tekstiä, joten ravintoloita on kaksi. */
 @media (max-width: 639.98px) {
+  /* Pitkä pääotsikko (yhdeksän kieltä) kahdelle tai kolmelle riville hieman pienempänä. */
+  .ld-hero--iso .ld-levy h1.ld-h1-pitka { font-size: clamp(24px, 6.95vw, 36px); line-height: 1.08; }
   .ld-minne .ld-aukirivit > li:nth-child(n + 4),
   .ld-minne:has(.ld-minne-juhla, .ld-minne-huom) .ld-aukirivit > li:nth-child(n + 3) { display: none; }
+  .ld-minne .ld-minne-nauha { padding-block: 8px; }
+  .ld-minne .ld-aukirivit a { min-height: 54px; padding-block: 6px; }
   .ld-minne .ld-aukirivit-nimi b { font-size: 16px; }
   .ld-minne .ld-aukirivit-nimi small { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .ld-minne .ld-minne-valinta { padding-block: 10px; }
@@ -461,7 +465,7 @@ html:lang(ja) :is(summary, b, .ev-nappi, .ev-linkki) { word-break: auto-phrase; 
   .ld-rivilista .ld-rk-tiedot { align-self: start; padding-top: 9px; }
 }
 @media (min-width: 1024px) {
-  .ld-rivilista > li { grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr) 240px; align-items: center; gap: 4px 28px; padding: 18px 24px; }
+  .ld-rivilista > li { grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr) 258px; align-items: center; gap: 4px 26px; padding: 18px 24px; }
   .ld-rivilista .ld-rk-tiedot { align-self: center; }
   .ld-rivilista .ld-rk-tiedot > div { grid-template-columns: auto minmax(0, 1fr); gap: 12px; }
   .ld-rivilista .ld-rk-tiedot dt { min-width: 58px; }

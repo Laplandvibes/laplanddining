@@ -46,6 +46,7 @@ export default function HeroRavintolat() {
   const at = t(`cities.${kyla.slug}.at`) as string;
   const k = kuva(HERO);
   const cjk = locale === 'ja' || locale === 'zh-CN';
+  const otsikko = t('home.heroH1') as string;
 
   const valitse = (slug: string) => { setValittu(slug); mittaa(slug); };
 
@@ -56,7 +57,7 @@ export default function HeroRavintolat() {
       </div>
       <div className="ev-sisus ld-hero-jako">
         <div className="ld-levy">
-          <h1>{t('home.heroH1')}</h1>
+          <h1 className={otsikko.length > 30 ? 'ld-h1-pitka' : undefined}>{otsikko}</h1>
           <p className="ld-levy-johdanto">{aukiolot.juhla ? t('home.destinationsLead') : h('lead')}</p>
           <p className="ld-hero-linkit">
             <Link to={to('/restaurants')} data-umami-event="hero_cities_kaikki">{ilmanNuolta(t('cities.shared.allRestaurants'))}<Nuoli /></Link>

@@ -5,7 +5,7 @@
     "heroH1": "Ristoranti a Rovaniemi, Levi e in Lapponia",
     "heroCities": {
       "title": "Dove mangiamo?",
-      "lead": "Scelga una località per vedere quali ristoranti della nostra guida sono aperti in questo momento.",
+      "lead": "Scelga una località e veda quali ristoranti della guida sono aperti adesso.",
       "listLabel": "Località",
       "openCount": "{{count}} aperti",
       "openNow": "Aperto ora",
@@ -630,7 +630,7 @@
     "lisaaListalla": "Altri ristoranti a {{at}}",
     "kumppanilinkki": "Link affiliato",
     "kavimme": "Ci siamo stati {{kk}}",
-    "lueLisaa": "Continui a esplorare",
+    "lueLisaa": "Leggi tutto",
     "yovyLahella": "Dormire nelle vicinanze"
   },
   "valitsin": {
