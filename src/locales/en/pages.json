@@ -31,12 +31,12 @@
     "picksHeadline": "Start with these six",
     "picksLead": "Sámi fine dining, kota fires and fell-top kitchens. Six places we'd book first ourselves.",
     "picksCtaAll": "Browse all {{count}} restaurants",
-    "midnightKicker": "Lapland's summer",
-    "midnightHeadline1": "Dinner at 1 a.m.",
-    "midnightHeadline2": "The sun is still up.",
-    "midnightBadge": "Rovaniemi, June 6 to July 7",
-    "midnightBody": "In summer the sun stays above the horizon for 32 days in Rovaniemi and for two months in Inari. Riverside terraces in Rovaniemi, kota fires in Saariselkä, Aanaar's lake-facing tasting menu, all eaten in continuous gold light. The quietest, best half of Lapland's food year.",
-    "midnightCtaGuide": "Read the midnight-sun guide",
+    "midnightKicker": "Summer in Lapland",
+    "midnightHeadline1": "Dinner outside",
+    "midnightHeadline2": "when the sun does not set.",
+    "midnightBadge": "Rovaniemi, 6 Jun–7 Jul",
+    "midnightBody": "In Rovaniemi the sun does not set from 6 June to 7 July. Further north it lasts longer. You can eat on a terrace in the evening and read the menu without a lamp. Check the opening hours, because some restaurants close in summer.",
+    "midnightCtaGuide": "Read the summer food guide",
     "midnightCtaStays": "Find summer stays",
     "cuisineHeadline": "Cuisine Highlights",
     "cuisineLead": "Three pillars of Lapland's unique culinary scene.",
@@ -95,11 +95,11 @@
         },
         {
           "question": "When is the best time to dine outdoors in Lapland?",
-          "answer": "In midsummer, when the sun does not set. In Rovaniemi that lasts from 6 June to 7 July, in Inari from about 22 May to 22 July. Terraces stay open until midnight, kota fires stay lit, and lake-side tables in Inari and Saariselkä sit in continuous gold light."
+          "answer": "From June to August, when evenings are light. In Rovaniemi the sun does not set from 6 June to 7 July, and further north it lasts longer. Ask the restaurant when its terrace is open. Bring a jacket, because nights are cool."
         },
         {
           "question": "What local ingredients is Lapland food built on?",
-          "answer": "Free-ranging reindeer, Arctic char and whitefish from lakes like Inari, wild bilberries and lingonberries, hand-foraged mushrooms and herbs, and the cloudberry, the 'gold of the Arctic', which ripens on subarctic bogs for only a few weeks in July."
+          "answer": "Reindeer, whitefish, Arctic char and salmon. Also lingonberries, blueberries and cloudberries, and mushrooms from the forest. Cloudberries ripen on the bogs in July and are eaten as jam in winter."
         }
       ]
     }
@@ -132,25 +132,25 @@
     "bottomLead": "Catalogue sourced from Google Places (rating × review count, fast-food chains excluded), then editorially picked top-1 per city. Every quote on this page comes from a real Google review. Updated {{date}}.",
     "bottomPartner": "Are you a restaurant owner? Featured Partner listings get hand-curated copy, menu highlights, and an upgraded card.",
     "cityVibes": {
-      "Rovaniemi": "Capital of Lapland, where Arctic culture meets culinary ambition",
-      "Levi": "Fireside dining after a day on the fells",
-      "Kittilä": "Fell village beyond the Levi resort sprawl",
-      "Inari": "Sámi heritage and the purest Arctic ingredients",
-      "Saariselkä": "Wilderness dining under the Northern Lights",
-      "Kemi": "Where ice meets fire: unique seasonal experiences",
-      "Ylläs": "Fell village charm with authentic Lappish flavours",
-      "Tornio": "Border town character and Finnish soul food",
-      "Haparanda": "Cross the border for Swedish-Nordic fusion",
-      "Sodankylä": "River town traditions and the Midnight Sun Film Festival crowd",
-      "Pyhätunturi": "Fell-top dining at the southern gateway to wilderness",
-      "Luosto": "Amethyst-mountain village with kelo log restaurants",
-      "Muonio": "Aurora-belt highlands above the tree line",
-      "Hetta": "Enontekiö, where three countries meet",
+      "Rovaniemi": "Lapland's largest city, with the most restaurants",
+      "Levi": "Restaurants next to the slopes",
+      "Kittilä": "A village near Levi",
+      "Inari": "Sámi food and lake fish",
+      "Saariselkä": "A small fell village with everything close",
+      "Kemi": "Restaurants by the sea",
+      "Ylläs": "Two villages on opposite sides of the fell",
+      "Tornio": "A town on the Swedish border",
+      "Haparanda": "On the Swedish side, a walk from Tornio",
+      "Sodankylä": "A good stop on the way north",
+      "Pyhätunturi": "A village next to the national park",
+      "Luosto": "A small fell village",
+      "Muonio": "A village by the river near the Pallas fells",
+      "Hetta": "The main village of Enontekiö",
       "Ruka": "Ski village at the foot of Rukatunturi fell",
       "Kuusamo": "The town centre, 22 km south of the Ruka slopes",
-      "Kemijärvi": "Northernmost rail town with riverside tables",
-      "Salla": "Wilderness pass + Finland's easternmost ski village",
-      "Posio": "Lake-and-craft heart of Riisitunturi country"
+      "Kemijärvi": "A town by a lake",
+      "Salla": "A fell village near the eastern border",
+      "Posio": "Lakes and crafts, near Riisitunturi"
     },
     "editorsPick": "Editor's pick",
     "menuLabel": "Menu",
@@ -194,9 +194,9 @@
     "levi": {
       "name": "Levi",
       "title": "Restaurants in Levi: Where to Eat",
-      "description": "Eight restaurants in Levi. The panoramic dining room on the fell, Italian by the slopes and the local rooms in Sirkka village.",
+      "description": "Eight restaurants in Levi. Most are in the village centre and one is up on the fell. Ratings and menu links.",
       "h1": "Restaurants in Levi",
-      "tagline": "Busy dining rooms, terraces and a table up on the fell.",
+      "tagline": "Restaurants in the village and one up on the fell.",
       "intro": "The village at the foot of the fell is officially Sirkka, and almost every address here says so. Panoramic Restaurant TUIKKU is up on the fell, 2.4 km from the centre. Ämmilä and Wanha Hullu Poro are next door to each other on Rakkavaarantie, Ristorante Renna does Italian a street away, and Saamen Kammi, Boneless and Kekäle fill in around the centre.",
       "know": [
         "Levi's postal addresses say Sirkka or Kittilä. It is the same resort: the village is Sirkka and the municipality is Kittilä.",
@@ -391,18 +391,18 @@
   "midnightSunDining": {
     "title": "Midnight Sun Dining in Lapland",
     "description": "Where to eat under the midnight sun. Terraces, kota fires and late dinners in Rovaniemi, Levi, Inari and Saariselkä while the sun stays up.",
-    "heroBadge": "Rovaniemi, June 6 to July 7",
-    "heroH1Line1": "A plate outside,",
-    "heroH1Line2": "the sun overhead.",
-    "heroLead": "In Rovaniemi the sun stays above the horizon for a month, in Inari for two. Terraces stay open. Kota fires stay lit. Restaurants quietly shift to a lake-and-river summer palette and Lapland becomes the most underrated summer dining destination in Europe.",
-    "heroCtaWhere": "Where to eat under the midnight sun",
-    "heroCtaStays": "Find midnight-sun stays",
+    "heroBadge": "Rovaniemi, 6 June–7 July",
+    "heroH1Line1": "Midnight sun dining",
+    "heroH1Line2": "in Lapland",
+    "heroLead": "In summer you can eat outside late in the evening, because it is light. In Rovaniemi the sun does not set from 6 June to 7 July. Further north it lasts longer. Check the restaurant's summer hours before you go.",
+    "heroCtaWhere": "See the places",
+    "heroCtaStays": "Find a place to stay in summer",
     "whyKicker": "What changes",
     "whyHeadline": "When the sun never sets",
     "whyParagraphs": [
       "Aurora, snow and reindeer in the dark: that is Lapland for nine months of the year. The other three months are something else entirely and the food culture rises to meet it.",
       "In Rovaniemi the sun does not set between 6 June and 7 July, and in Inari the nightless period runs from late May to late July. At 1 a.m. you can read a menu outside without a torch. Terraces that close at 9 p.m. in winter stay open until midnight. Kota tents do summer dinner sittings at hours that feel impossible.",
-      "The ingredients change too. Wild herbs photosynthesise around the clock. Lake fish feed in shallow warm water. Forest mushrooms haven't started yet, but cloudberries are ripening on the bogs by the end of the window. Restaurants that built their reputation on winter game shift, quietly, to a lighter, lake-and-river palette."
+      "In summer the menu often has lake fish and new potatoes. Cloudberries ripen in late July, then blueberries, and mushrooms in August."
     ],
     "citiesHeadline": "Four cities, four ways to eat the sun",
     "citiesLead": "Each gives you a different angle on midnight-sun dining. Pair the meal with a stay within walking distance: these are the windows when the right hotel matters as much as the right table.",
@@ -451,7 +451,7 @@
         ],
         "figures": [
           {
-            "value": "8",
+            "value": "7",
             "label": "months of winter"
           },
           {
@@ -470,28 +470,28 @@
         ],
         "figures": [
           {
-            "value": "5,600",
-            "label": "reindeer herders"
+            "value": "4,197",
+            "label": "reindeer owners in 2024–2025"
           },
           {
-            "value": "200,000",
-            "label": "reindeer"
+            "value": "179,509",
+            "label": "reindeer in 2025"
           },
           {
             "value": "54",
             "label": "herding cooperatives"
           },
           {
-            "value": "1/3",
+            "value": "over 1/3",
             "label": "of Finland"
           },
           {
-            "value": "2 million kg",
-            "label": "of meat a year"
+            "value": "1.6–2 million kg",
+            "label": "of reindeer meat a year"
           },
           {
-            "value": "€60 million",
-            "label": "a year in value"
+            "value": "27%",
+            "label": "of owners are under 25"
           }
         ],
         "figuresLabel": "Reindeer herding in numbers"
@@ -508,9 +508,9 @@
       {
         "title": "The Arctic's gold ripens for two weeks a year",
         "paragraphs": [
-          "Bilberries, lingonberries, cloudberries and sea buckthorn grow wild. Chanterelles, ceps and the prized matsutake push through the moss. Wild herbs, angelica, meadowsweet, Arctic thyme, scent the air.",
+          "Blueberries and lingonberries grow in the forests, cloudberries on the bogs. In late summer people pick ceps and chanterelles.",
           "The cloudberry holds a special place. Called <strong>lakka</strong> in Finnish, it grows only in Arctic and subarctic bogs, ripens for a couple of weeks in July, and cannot be commercially farmed. Its amber colour, honey sweetness and rarity make it the \"gold of the Arctic.\" You'll find it in desserts, liqueurs and as a garnish in almost every fine dining restaurant in Lapland.",
-          "What makes these ingredients extraordinary isn't just their taste, it's their environment. Arctic conditions and 24-hour summer light produce berries with higher concentrations of vitamins, antioxidants and flavonoids than their southern counterparts."
+          "Berries are frozen or made into jam for the winter. That is why you see them on menus all year."
         ],
         "quote": "Walk through a Lappish forest in late summer and you're walking through a supermarket."
       },
@@ -547,10 +547,10 @@
         "title": "Anyone may pick anywhere, whoever owns the land",
         "paragraphs": [
           "Late summer in a Lappish forest is, practically, grocery shopping. Everyman's Right, <strong>jokamiehenoikeus</strong>, makes it possible: anyone, local or visiting, can walk, forage and pick anywhere in nature regardless of who owns the land.",
-          "It isn't a token gesture. It shapes the whole food culture. Finland's forests produce an estimated 500 million kilograms of wild bilberries a year, but only 5–10% are picked. The rest feeds the wildlife and replenishes the ecosystem.",
+          "Finland's forests grow an estimated 500 million kilos of wild berries a year. People pick 3 to 10 per cent of them.",
           "Many of Lapland's best restaurants keep professional foragers on payroll, spending the summer on the fells and at the edges of old-growth forest. \"Farm-to-table\" doesn't describe it. This is forest-to-table and the forest starts behind the kitchen door."
         ],
-        "quote": "Bilberries, lingonberries, wild raspberries, mushrooms and wild herbs grow in such volume that every Finn learns to pick before they learn to drive."
+        "quote": "Pick only the berries and mushrooms you know."
       },
       {
         "title": "Nets in the morning, soup on the table by evening",
@@ -564,8 +564,8 @@
       {
         "title": "No grain-fed animal comes close",
         "paragraphs": [
-          "There are no conventional reindeer farms, the animals roam across roughly 123,000 km² of wilderness, grazing on lichen, moss, wild grasses and birch leaves. They're semi-domesticated: herders track and manage them, but movement is the animal's own.",
-          "It shows in the meat. A free-ranging reindeer that has spent its life walking the fells and eating wild plants produces meat that is lean, rich in omega-3 fatty acids and deeply flavoured. No grain-fed farm animal comes close.",
+          "Reindeer roam free in forests and on fells. They eat lichen, grass, leaves and mushrooms. Herders gather them at round-ups.",
+          "Reindeer meat is lean and tastes a little like game. It is made into sautéed reindeer, smoked meat, soup and sausage.",
           "Finland's reindeer industry is run through 54 herding cooperatives with legally capped maximum herd sizes. Autumn round-ups decide how many can be slaughtered to keep herds healthy and the landscape in balance. Annual production runs around 2 million kilograms of meat."
         ],
         "quote": "Every reindeer in Finnish Lapland lives free."
@@ -575,7 +575,7 @@
         "paragraphs": [
           "Antibiotic use in livestock is among the lowest in Europe. Cold winters act as natural pest control, insects that plague warmer climates simply don't survive the Arctic freeze. The result is less chemical intervention and cleaner produce.",
           "Tap water is drinkable everywhere in the country. In Lapland it comes straight from some of the purest groundwater sources on the continent, often the same water that fell as snow on a herding pasture two days earlier.",
-          "Plants that grow under harsh conditions develop more protective compounds. A wild Finnish bilberry contains 3–4 times more anthocyanins than a cultivated blueberry. Cloudberries are rich in vitamin C, vitamin E and omega fatty acids. Sea buckthorn carries more vitamin C per gram than oranges. This isn't marketing, it's botany."
+          "Berries are eaten in porridge, in pies and with meat. Want to take some home? Supermarkets sell them frozen and dried."
         ],
         "quote": "Finnish farming uses less pesticide per hectare than almost any other EU country."
       }
@@ -586,12 +586,12 @@
     "ingredients": [
       {
         "name": "Reindeer",
-        "fact": "Around 200,000 reindeer roam Finnish Lapland across 54 herding districts, grazing freely on lichen, moss and wild plants, with no feedlots and no growth hormones. The meat is lean and iron-rich, and the classic plate is poronkäristys: thin-shaved reindeer sautéed and served with mashed potato and lingonberry.",
+        "fact": "You can get reindeer all year. The best-known dish is sautéed reindeer with mashed potato and lingonberries. Try dried and smoked reindeer too.",
         "season": "Year-round (autumn slaughter)"
       },
       {
-        "name": "Arctic Char & Salmon",
-        "fact": "Pulled from some of Europe's cleanest rivers and lakes. Lake Inari alone yields Arctic char, whitefish and brown trout, all wild-caught, never farmed in Lapland's waters. The old way to cook salmon is loimulohi: a fillet pinned to a birch board and roasted slowly beside an open flame.",
+        "name": "Arctic char and salmon",
+        "fact": "Arctic char and whitefish are caught in Lapland's lakes. Restaurant salmon is often farmed, so ask if you want wild fish. Loimulohi cooks on a board next to a fire.",
         "season": "Summer & autumn"
       },
       {
@@ -600,28 +600,28 @@
         "season": "July–August"
       },
       {
-        "name": "Wild Bilberry",
-        "fact": "Finnish wild bilberries hold three to four times more anthocyanins than cultivated blueberries, and stain the fingers deep purple the moment you pick them. The forests grow an estimated 500 million kg a year, of which only 5 to 10 percent is ever gathered.",
+        "name": "Wild blueberry",
+        "fact": "Blueberries grow in almost every forest. They are dark inside too. The classic dessert is blueberry pie.",
         "season": "July–September"
       },
       {
         "name": "Lingonberry",
-        "fact": "The most commonly picked wild berry in Finland, sharp and sweet at once. Its natural benzoic acid lets a jar of raw-stirred lingonberries keep through winter without cooking, which is why the sweet-tart spoonful sits beside almost every reindeer plate.",
+        "fact": "Lingonberries are sharp. Crushed, they keep for a long time. That is why they have always been served with meat.",
         "season": "August–October"
       },
       {
-        "name": "Wild Mushrooms",
-        "fact": "Golden chanterelles, ceps and funnel chanterelles come up in quantity across Lappish forests from late summer. Anyone can gather them: the ancient Everyman's Right lets you pick mushrooms and berries in almost any forest, whoever owns the land.",
+        "name": "Mushrooms",
+        "fact": "People pick ceps, chanterelles and funnel chanterelles. Anyone may pick mushrooms, but eat only those you know for sure.",
         "season": "August–October"
       },
       {
-        "name": "Game Birds",
-        "fact": "Willow ptarmigan, riekko in Finnish, is the most prized game bird of Lapland: once everyday winter food snared in the snow, now a delicacy on tasting menus. It is wild-caught during the hunting season under strict quotas, so it reaches the plate only in season.",
+        "name": "Willow ptarmigan",
+        "fact": "Willow ptarmigan lives on fells and bogs. It is hunted only in season, so it is rarely on the menu.",
         "season": "September–March"
       },
       {
-        "name": "Wild Herbs",
-        "fact": "Arctic angelica, meadowsweet, fireweed and Arctic thyme, gathered by hand from fell meadows and forest edges. Growing under weeks of midnight sun that never sets, they build up concentrated aromatic oils, so a small pinch carries a long way.",
+        "name": "Wild herbs",
+        "fact": "Angelica, meadowsweet and fireweed are used as seasoning, in tea and in drinks.",
         "season": "June–August"
       }
     ],

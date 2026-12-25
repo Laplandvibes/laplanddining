@@ -33,12 +33,12 @@
     "picksHeadline": "Inizi da questi sei",
     "picksLead": "Alta cucina sami, fuochi di kota e cucine in cima ai fjäll. Sei posti che prenoteremmo per primi.",
     "picksCtaAll": "Vedi tutti i {{count}} ristoranti",
-    "midnightKicker": "L'estate in Lapponia",
-    "midnightHeadline1": "Cena all'una di notte.",
-    "midnightHeadline2": "Il sole è ancora alto.",
+    "midnightKicker": "Estate in Lapponia",
+    "midnightHeadline1": "Cena all’aperto,",
+    "midnightHeadline2": "quando il sole non tramonta.",
     "midnightBadge": "Rovaniemi, dal 6 giugno al 7 luglio",
-    "midnightBody": "D'estate il sole resta sopra l'orizzonte per 32 giorni a Rovaniemi e per due mesi a Inari. Terrazze sul fiume a Rovaniemi, fuochi di kota a Saariselkä, menù degustazione con vista sul lago ad Aanaar, tutto consumato in una luce dorata ininterrotta. La metà più silenziosa e più bella dell'anno gastronomico in Lapponia.",
-    "midnightCtaGuide": "Leggi la guida al sole di mezzanotte",
+    "midnightBody": "A Rovaniemi il sole non tramonta dal 6 giugno al 7 luglio. Più a nord dura più a lungo. In quel periodo può cenare in terrazza e leggere il menù senza lampada. Controlli gli orari, perché alcuni ristoranti in estate sono chiusi.",
+    "midnightCtaGuide": "Legga la guida gastronomica dell’estate",
     "midnightCtaStays": "Trova alloggi estivi",
     "cuisineHeadline": "I pilastri della cucina della Lapponia",
     "cuisineLead": "Tre fondamenti della scena culinaria unica della Lapponia.",
@@ -97,11 +97,11 @@
         },
         {
           "question": "Qual è il periodo migliore per mangiare all'aperto in Lapponia?",
-          "answer": "In piena estate, quando il sole non tramonta. A Rovaniemi va dal 6 giugno al 7 luglio, a Inari all'incirca dal 22 maggio al 22 luglio. Le terrazze restano aperte fino a mezzanotte, i fuochi di kota continuano ad ardere e i tavoli in riva al lago a Inari e Saariselkä restano immersi in una luce dorata continua."
+          "answer": "Da giugno ad agosto, quando le sere sono chiare. A Rovaniemi il sole non tramonta dal 6 giugno al 7 luglio, e più a nord dura più a lungo. Chieda al ristorante quando è aperta la terrazza. Porti una giacca, perché le notti sono fresche."
         },
         {
           "question": "Su quali ingredienti locali si fonda la cucina della Lapponia?",
-          "answer": "Renne allo stato brado, salmerino artico e coregone da laghi come l'Inari, mirtilli e mirtilli rossi selvatici, funghi ed erbe raccolti a mano, e la mora artica, l'\"oro dell'Artico\", che matura nelle torbiere subartiche solo poche settimane a luglio."
+          "answer": "Renna, coregone, salmerino artico e salmone. Poi mirtilli rossi, mirtilli neri e more artiche, e funghi del bosco. Le more artiche maturano nelle torbiere a luglio e d’inverno si mangiano in confettura."
         }
       ]
     }
@@ -134,25 +134,25 @@
     "bottomLead": "Catalogo basato su Google Places (valutazione × numero di recensioni, escluse le catene fast food), poi scelta editoriale del top-1 per città. Ogni citazione su questa pagina proviene da una recensione Google reale. Aggiornato il {{date}}.",
     "bottomPartner": "È proprietario di un ristorante? Le schede dei Partner in evidenza hanno testo editoriale, piatti in evidenza e una scheda potenziata.",
     "cityVibes": {
-      "Rovaniemi": "Capitale della Lapponia, dove la cultura artica incontra l'ambizione culinaria",
-      "Levi": "Cena accanto al fuoco dopo una giornata sui fjäll",
-      "Kittilä": "Villaggio di fjäll oltre il comprensorio di Levi",
-      "Inari": "Patrimonio sami e ingredienti artici più puri",
-      "Saariselkä": "Cucina nella natura selvaggia sotto l'aurora boreale",
-      "Kemi": "Dove il ghiaccio incontra il fuoco, esperienze stagionali uniche",
-      "Ylläs": "Fascino del villaggio di fjäll con autentici sapori della Lapponia",
-      "Tornio": "Carattere di città di frontiera e anima della cucina finlandese",
-      "Haparanda": "Attraversi il confine per una fusione svedese-nordica",
-      "Sodankylä": "Tradizioni di città fluviale e pubblico del Festival del Sole di Mezzanotte",
-      "Pyhätunturi": "Cena in cima al fjäll alla porta meridionale della natura selvaggia",
-      "Luosto": "Villaggio della montagna d'ametista con ristoranti in tronchi di kelo",
-      "Muonio": "Altopiani della fascia aurorale sopra il limite degli alberi",
-      "Hetta": "Snodo di Enontekiö al confine di tre Stati",
+      "Rovaniemi": "La città più grande della Lapponia, con più ristoranti",
+      "Levi": "Ristoranti accanto alle piste",
+      "Kittilä": "Un villaggio vicino a Levi",
+      "Inari": "Cucina sami e pesce di lago",
+      "Saariselkä": "Un piccolo villaggio di fjäll, tutto vicino",
+      "Kemi": "Ristoranti sul mare",
+      "Ylläs": "Due villaggi ai due lati del fjäll",
+      "Tornio": "Una città al confine con la Svezia",
+      "Haparanda": "Sul lato svedese, a piedi da Tornio",
+      "Sodankylä": "Una buona sosta sulla strada verso nord",
+      "Pyhätunturi": "Un villaggio accanto al parco nazionale",
+      "Luosto": "Un piccolo villaggio di fjäll",
+      "Muonio": "Un villaggio sul fiume, vicino ai fjäll di Pallas",
+      "Hetta": "Il villaggio principale di Enontekiö",
       "Ruka": "Villaggio sciistico ai piedi del Rukatunturi",
       "Kuusamo": "Il centro del paese, 22 km a sud delle piste di Ruka",
-      "Kemijärvi": "Città ferroviaria più a nord con tavoli sul fiume",
-      "Salla": "Passo selvaggio + villaggio sciistico più a est della Finlandia",
-      "Posio": "Cuore di laghi e artigianato della regione di Riisitunturi"
+      "Kemijärvi": "Una città sulla riva di un lago",
+      "Salla": "Un villaggio di fjäll vicino al confine orientale",
+      "Posio": "Laghi e artigianato, vicino a Riisitunturi"
     },
     "editorsPick": "Scelta della redazione",
     "menuLabel": "Menù",
@@ -196,9 +196,9 @@
     "levi": {
       "name": "Levi",
       "title": "Ristoranti a Levi: dove mangiare",
-      "description": "Otto ristoranti a Levi. La sala panoramica sul monte, l’italiano accanto alle piste e i locali del paese di Sirkka.",
+      "description": "Otto ristoranti a Levi. La maggior parte è nel centro del villaggio e uno è in cima al fjäll. Valutazioni e link ai menù.",
       "h1": "Ristoranti a Levi",
-      "tagline": "Sale piene, terrazze e un tavolo in cima al fjäll.",
+      "tagline": "Ristoranti nel villaggio e uno in cima al fjäll.",
       "intro": "Il paese ai piedi del fjäll si chiama ufficialmente Sirkka, e quasi ogni indirizzo lo dice. Panoramic Restaurant TUIKKU sta in cima al fjäll, a 2,4 km dal centro. Ämmilä e Wanha Hullu Poro sono vicini in Rakkavaarantie, Ristorante Renna fa italiano una via più in là, e Saamen Kammi, Boneless e Kekäle completano il centro.",
       "know": [
         "Negli indirizzi postali di Levi compare Sirkka o Kittilä. È la stessa stazione: il paese è Sirkka, il comune Kittilä.",
@@ -394,17 +394,17 @@
     "title": "Cena sotto il sole di mezzanotte in Lapponia",
     "description": "Dove mangiare sotto il sole di mezzanotte. Terrazze, fuochi di kota e cene tardive a Rovaniemi, Levi, Inari e Saariselkä quando il sole non tramonta.",
     "heroBadge": "Rovaniemi, dal 6 giugno al 7 luglio",
-    "heroH1Line1": "Un piatto all'aperto,",
-    "heroH1Line2": "il sole sopra di Lei.",
-    "heroLead": "A Rovaniemi il sole resta sopra l'orizzonte per un mese, a Inari per due. Le terrazze restano aperte. I fuochi di kota restano accesi. I ristoranti si spostano in silenzio verso una tavolozza estiva di lago e fiume e la Lapponia diventa la destinazione gastronomica estiva più sottovalutata d'Europa.",
-    "heroCtaWhere": "Dove mangiare sotto il sole di mezzanotte",
-    "heroCtaStays": "Trova alloggi sole di mezzanotte",
+    "heroH1Line1": "Cena al sole di mezzanotte",
+    "heroH1Line2": "in Lapponia",
+    "heroLead": "In estate può mangiare all’aperto fino a tarda sera, perché c’è luce. A Rovaniemi il sole non tramonta dal 6 giugno al 7 luglio. Più a nord dura più a lungo. Controlli gli orari estivi del ristorante prima di partire.",
+    "heroCtaWhere": "Vedere i locali",
+    "heroCtaStays": "Trovare un alloggio per l’estate",
     "whyKicker": "Cosa cambia",
     "whyHeadline": "Quando il sole non tramonta",
     "whyParagraphs": [
       "Aurora, neve e renne nel buio: così è la Lapponia per nove mesi all'anno. Gli altri tre mesi sono qualcosa di completamente diverso e la cultura del cibo si solleva per incontrarli.",
       "A Rovaniemi il sole non tramonta dal 6 giugno al 7 luglio, e a Inari questo periodo va da fine maggio a fine luglio. All'una di notte si può leggere un menù all'aperto senza torcia. Terrazze che in inverno chiudono alle 21 restano aperte fino a mezzanotte. Le tende-kota organizzano turni di cena estivi a orari che sembrano impossibili.",
-      "Cambiano anche gli ingredienti. Le erbe selvatiche fanno fotosintesi ventiquattr'ore su ventiquattro. I pesci di lago si nutrono in acque basse e tiepide. I funghi del bosco non sono ancora iniziati, ma le more artiche maturano nelle torbiere alla fine della finestra. I ristoranti che hanno costruito la loro fama sulla selvaggina invernale si spostano, in silenzio, verso una tavolozza più leggera di lago e fiume."
+      "In estate nel menù ci sono spesso pesce di lago e patate novelle. Le more artiche maturano a fine luglio, poi i mirtilli neri e, ad agosto, i funghi."
     ],
     "citiesHeadline": "Quattro città, quattro modi di mangiare il sole",
     "citiesLead": "Ognuna offre un'angolazione diversa sulla cena sotto il sole di mezzanotte. Abbini il pasto a un soggiorno a distanza di passeggiata, sono le finestre in cui l'hotel giusto conta quanto il tavolo giusto.",
@@ -453,7 +453,7 @@
         ],
         "figures": [
           {
-            "value": "8",
+            "value": "7",
             "label": "mesi di inverno"
           },
           {
@@ -472,28 +472,28 @@
         ],
         "figures": [
           {
-            "value": "5.600",
-            "label": "pastori di renne"
+            "value": "4.197",
+            "label": "proprietari di renne nel 2024–2025"
           },
           {
-            "value": "200.000",
-            "label": "renne"
+            "value": "179.509",
+            "label": "renne nel 2025"
           },
           {
             "value": "54",
             "label": "cooperative di allevamento"
           },
           {
-            "value": "1/3",
+            "value": "oltre 1/3",
             "label": "della Finlandia"
           },
           {
-            "value": "2 mln kg",
-            "label": "di carne all’anno"
+            "value": "1,6–2 mln kg",
+            "label": "di carne di renna all’anno"
           },
           {
-            "value": "60 mln €",
-            "label": "di valore all’anno"
+            "value": "27 %",
+            "label": "dei proprietari ha meno di 25 anni"
           }
         ],
         "figuresLabel": "L'allevamento di renne in cifre"
@@ -510,9 +510,9 @@
       {
         "title": "L'oro dell'Artico matura un paio di settimane all'anno",
         "paragraphs": [
-          "Mirtilli, mirtilli rossi, more artiche e olivello spinoso crescono spontanei. Galletti, porcini e il prezioso matsutake spuntano tra il muschio. Le erbe selvatiche, angelica, olmaria, timo artico, profumano l'aria.",
+          "Nei boschi crescono mirtilli neri e mirtilli rossi, nelle torbiere le more artiche. A fine estate si raccolgono porcini e finferli.",
           "La mora artica occupa un posto speciale. Chiamata <strong>lakka</strong> in finlandese, cresce solo nelle torbiere artiche e subartiche, matura per un paio di settimane a luglio e non può essere coltivata commercialmente. Il colore ambrato, la dolcezza di miele e la rarità ne fanno l'\"oro dell'Artico\". La si trova in dessert, liquori e come guarnizione in quasi tutti i ristoranti di alta cucina della Lapponia.",
-          "Ciò che rende straordinari questi ingredienti non è solo il loro gusto, è il loro ambiente. Le condizioni artiche e la luce estiva di 24 ore producono bacche con concentrazioni di vitamine, antiossidanti e flavonoidi superiori a quelle delle loro cugine meridionali."
+          "Le bacche si congelano o si trasformano in confettura per l’inverno. Per questo sono nei menù tutto l’anno."
         ],
         "quote": "Camminare in una foresta della Lapponia a fine estate è come camminare in un supermercato."
       },
@@ -549,10 +549,10 @@
         "title": "Chiunque può raccogliere ovunque, chiunque sia il proprietario",
         "paragraphs": [
           "La fine dell'estate in una foresta della Lapponia è, in pratica, fare la spesa. Il diritto di accesso, <strong>jokamiehenoikeus</strong>, lo rende possibile: chiunque, residente o turista, può camminare, cercare e raccogliere ovunque in natura indipendentemente da chi possiede la terra.",
-          "Non è un gesto simbolico. Modella l'intera cultura del cibo. Le foreste finlandesi producono circa 500 milioni di chilogrammi di mirtilli selvatici l'anno, ma solo il 5–10 % viene raccolto. Il resto nutre la fauna e rialimenta l'ecosistema.",
+          "Nei boschi della Finlandia maturano ogni anno circa 500 milioni di chili di bacche selvatiche, secondo le stime. Se ne raccoglie il 3–10 %.",
           "Molti dei migliori ristoranti della Lapponia tengono raccoglitori professionisti a libro paga, che passano l'estate sui fjäll e ai margini delle foreste antiche. \"Dal campo alla tavola\" non basta a descriverlo. Questo è dal bosco alla tavola e il bosco comincia dietro la porta della cucina."
         ],
-        "quote": "Mirtilli, mirtilli rossi, lamponi selvatici, funghi ed erbe selvatiche crescono in tale quantità che ogni finlandese impara a raccogliere prima di imparare a guidare."
+        "quote": "Raccolga solo le bacche e i funghi che conosce."
       },
       {
         "title": "Reti al mattino, zuppa in tavola entro sera",
@@ -566,8 +566,8 @@
       {
         "title": "Nessun animale alimentato a granaglie le si avvicina",
         "paragraphs": [
-          "Non esistono allevamenti convenzionali di renne, gli animali percorrono circa 123.000 km² di natura selvaggia, brucando licheni, muschio, erbe e foglie di betulla. Sono semi-domestici: i pastori li seguono e li gestiscono, ma il movimento appartiene all'animale.",
-          "Si vede nella carne. Una renna che ha passato la vita a camminare i fjäll e a mangiare piante selvatiche produce carne magra, ricca di acidi grassi omega-3 e di sapore profondo. Nessun animale da allevamento alimentato a granaglie le si avvicina.",
+          "Le renne si muovono libere nei boschi e sui fjäll. Mangiano licheni, erba, foglie e funghi. Gli allevatori le radunano per la separazione delle mandrie.",
+          "La carne di renna è magra e sa un po’ di selvaggina. Se ne fanno spezzatino saltato, carne affumicata, zuppa e salsicce.",
           "L'industria finlandese della renna è gestita tramite 54 cooperative di allevamento con dimensioni massime del branco fissate per legge. I raduni autunnali decidono quanti capi possono essere macellati per mantenere la salute dei branchi e l'equilibrio del paesaggio. La produzione annua si aggira sui 2 milioni di chilogrammi di carne."
         ],
         "quote": "Ogni renna nella Lapponia finlandese vive libera."
@@ -577,7 +577,7 @@
         "paragraphs": [
           "L'uso di antibiotici negli allevamenti è tra i più bassi d'Europa. Gli inverni freddi fanno da controllo naturale dei parassiti, gli insetti che affliggono i climi più caldi semplicemente non sopravvivono al gelo artico. Il risultato è meno intervento chimico e prodotti più puliti.",
           "L'acqua del rubinetto è potabile ovunque nel paese. In Lapponia arriva direttamente da alcune delle sorgenti sotterranee più pure del continente, spesso la stessa acqua caduta come neve su un pascolo di pastori due giorni prima.",
-          "Le piante che crescono in condizioni rigide sviluppano più composti protettivi. Un mirtillo finlandese selvatico contiene 3–4 volte più antociani di un mirtillo coltivato. Le more artiche sono ricche di vitamina C, vitamina E e acidi grassi omega. L'olivello spinoso porta più vitamina C al grammo delle arance. Non è marketing, è botanica."
+          "Le bacche si mangiano nel porridge, nelle crostate e con la carne. Vuole portarne a casa? Nei supermercati si trovano surgelate ed essiccate."
         ],
         "quote": "L'agricoltura finlandese usa meno pesticidi per ettaro di quasi qualsiasi altro paese dell'UE."
       }
@@ -588,12 +588,12 @@
     "ingredients": [
       {
         "name": "Renna",
-        "fact": "Circa 200.000 renne percorrono la Lapponia finlandese, distribuite su 54 distretti di pascolo, brucando libere licheni, muschio e piante selvatiche, senza recinti d'ingrasso né ormoni della crescita. La carne è magra e ricca di ferro, e il piatto classico è il poronkäristys: renna tagliata sottilissima, saltata e servita con purè di patate e mirtillo rosso.",
+        "fact": "La carne di renna si trova tutto l’anno. Il piatto più noto è la renna saltata (poronkäristys) con purè di patate e mirtilli rossi. Assaggi anche la renna essiccata e quella affumicata.",
         "season": "Tutto l'anno (macellazione autunnale)"
       },
       {
-        "name": "Salmerino artico & salmone",
-        "fact": "Pescati in alcuni tra i fiumi e i laghi più puliti d'Europa. Il solo lago Inari dà salmerino artico, coregone e trota fario, tutti pescati allo stato brado, mai allevati nelle acque della Lapponia. Il modo antico di cuocere il salmone è il loimulohi: un filetto fissato a un'asse di betulla e arrostito lentamente accanto a una fiamma viva.",
+        "name": "Salmerino artico e salmone",
+        "fact": "Il salmerino artico e il coregone si pescano nei laghi della Lapponia. Il salmone dei ristoranti è spesso di allevamento, quindi chieda se vuole pesce selvatico. Il loimulohi è salmone cotto su una tavola accanto al fuoco.",
         "season": "Estate & autunno"
       },
       {
@@ -602,28 +602,28 @@
         "season": "Luglio–agosto"
       },
       {
-        "name": "Mirtillo selvatico",
-        "fact": "I mirtilli selvatici finlandesi contengono da tre a quattro volte più antociani di quelli coltivati, e tingono le dita di viola intenso appena li si raccoglie. I boschi ne producono circa 500 milioni di kg l'anno, di cui solo il 5-10 per cento viene effettivamente raccolto.",
+        "name": "Mirtillo nero",
+        "fact": "I mirtilli neri crescono in quasi ogni bosco. Sono scuri anche dentro. Il dolce classico è la crostata di mirtilli.",
         "season": "Luglio–settembre"
       },
       {
         "name": "Mirtillo rosso",
-        "fact": "La bacca selvatica più raccolta in Finlandia, acidula e dolce insieme. Il suo acido benzoico naturale fa durare un vasetto di mirtilli rossi pestati a crudo per tutto l'inverno senza cottura, ed è per questo che la cucchiaiata agrodolce accompagna quasi ogni piatto di renna.",
+        "fact": "I mirtilli rossi sono aspri. Schiacciati si conservano a lungo. Per questo si servono da sempre con la carne.",
         "season": "Agosto–ottobre"
       },
       {
-        "name": "Funghi selvatici",
-        "fact": "Gallinacci dorati, porcini e finferle spuntano in abbondanza nei boschi della Lapponia dalla fine dell'estate. Raccoglierli è alla portata di tutti: l'antico diritto di accesso alla natura consente di cogliere funghi e bacche in quasi ogni bosco, chiunque ne sia il proprietario.",
+        "name": "Funghi",
+        "fact": "Nei boschi si raccolgono porcini, finferli e finferle. Chiunque può raccogliere funghi, ma mangi solo quelli che conosce con certezza.",
         "season": "Agosto–ottobre"
       },
       {
-        "name": "Selvaggina da penna",
-        "fact": "La pernice bianca, riekko in finlandese, è il selvatico di piuma più pregiato della Lapponia: un tempo cibo invernale di tutti i giorni, catturato con i lacci nella neve, oggi una prelibatezza dei menù degustazione. Si caccia allo stato brado in stagione con quote severe, e arriva quindi nel piatto solo nel periodo giusto.",
+        "name": "Pernice bianca nordica",
+        "fact": "La pernice bianca nordica vive sui fjäll e nelle torbiere. Si caccia solo in stagione, quindi è raramente nel menù.",
         "season": "Settembre–marzo"
       },
       {
         "name": "Erbe selvatiche",
-        "fact": "Angelica artica, olmaria, epilobio e timo artico, raccolti a mano dai prati dei fjäll e dai margini del bosco. Crescendo sotto settimane di sole di mezzanotte che non tramonta, accumulano oli aromatici concentrati, così un piccolo pizzico rende molto.",
+        "fact": "Angelica, olmaria ed epilobio si usano come condimento, nel tè e nelle bevande.",
         "season": "Giugno–agosto"
       }
     ],

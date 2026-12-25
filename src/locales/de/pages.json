@@ -31,12 +31,12 @@
     "picksHeadline": "Beginnen Sie mit diesen sechs",
     "picksLead": "Samisches Fine Dining, Kota-Feuer und Küchen auf dem Fjäll. Sechs Adressen, die wir selbst zuerst buchen würden.",
     "picksCtaAll": "Alle {{count}} Restaurants ansehen",
-    "midnightKicker": "Lapplands Sommer",
-    "midnightHeadline1": "Abendessen um 1 Uhr nachts.",
-    "midnightHeadline2": "Die Sonne steht noch hoch.",
+    "midnightKicker": "Sommer in Lappland",
+    "midnightHeadline1": "Abendessen draußen,",
+    "midnightHeadline2": "wenn die Sonne nicht untergeht.",
     "midnightBadge": "Rovaniemi, 6. Juni bis 7. Juli",
-    "midnightBody": "Im Sommer bleibt die Sonne in Rovaniemi 32 Tage und in Inari zwei Monate lang über dem Horizont. Flussterrassen in Rovaniemi, Kota-Feuer in Saariselkä, das Degustationsmenü mit Seeblick im Aanaar, alles im goldenen Dauerlicht serviert. Die leiseste und beste Hälfte des kulinarischen Jahres in Lappland.",
-    "midnightCtaGuide": "Zum Mitternachtssonne-Guide",
+    "midnightBody": "In Rovaniemi geht die Sonne vom 6. Juni bis 7. Juli nicht unter. Weiter nördlich dauert es länger. Dann können Sie abends auf der Terrasse essen und die Speisekarte ohne Lampe lesen. Prüfen Sie die Öffnungszeiten, denn einige Restaurants haben im Sommer geschlossen.",
+    "midnightCtaGuide": "Zum Essensführer für den Sommer",
     "midnightCtaStays": "Sommerunterkünfte finden",
     "cuisineHeadline": "Highlights der Küche",
     "cuisineLead": "Drei Säulen der einzigartigen Esskultur Lapplands.",
@@ -95,11 +95,11 @@
         },
         {
           "question": "Wann isst man in Lappland am besten draußen?",
-          "answer": "Im Hochsommer, wenn die Sonne nicht untergeht. In Rovaniemi ist das vom 6. Juni bis 7. Juli der Fall, in Inari etwa vom 22. Mai bis 22. Juli. Terrassen bleiben bis Mitternacht geöffnet, Kota-Feuer brennen weiter, und die Tische am See in Inari und Saariselkä liegen in ununterbrochenem goldenem Licht."
+          "answer": "Von Juni bis August, wenn die Abende hell sind. In Rovaniemi geht die Sonne vom 6. Juni bis 7. Juli nicht unter, weiter nördlich dauert es länger. Fragen Sie im Restaurant, wann die Terrasse geöffnet ist. Nehmen Sie eine Jacke mit, denn die Nächte sind kühl."
         },
         {
           "question": "Auf welchen Zutaten baut Lapplands Küche auf?",
-          "answer": "Frei weidende Rentiere, Saibling und Felchen aus Seen wie dem Inarisee, wilde Heidel- und Preiselbeeren, von Hand gesammelte Pilze und Wildkräuter, und die Moltebeere, das „Gold der Arktis“, die nur wenige Wochen im Juli auf subarktischen Mooren reift."
+          "answer": "Rentier, Felchen, Saibling und Lachs. Dazu Preiselbeeren, Heidelbeeren und Moltebeeren sowie Pilze aus dem Wald. Moltebeeren reifen im Juli in den Mooren, im Winter gibt es sie als Konfitüre."
         }
       ]
     }
@@ -132,25 +132,25 @@
     "bottomLead": "Katalog aus Google Places (Bewertung × Anzahl der Rezensionen, Schnellrestaurantketten ausgeschlossen), danach redaktionell auf Top-1 pro Stadt eingegrenzt. Jedes Zitat auf dieser Seite stammt aus einer echten Google-Bewertung. Aktualisiert am {{date}}.",
     "bottomPartner": "Sind Sie Inhaber eines Restaurants? Partner-Einträge erhalten redaktionell verfasste Texte, Menü-Highlights und eine aufgewertete Karte.",
     "cityVibes": {
-      "Rovaniemi": "Hauptstadt Lapplands, wo arktische Kultur auf kulinarischen Anspruch trifft",
-      "Levi": "Speisen am Feuer nach einem Tag auf dem Fjäll",
-      "Kittilä": "Fjälldorf jenseits des Resort-Trubels von Levi",
-      "Inari": "Samisches Erbe und reinste arktische Zutaten",
-      "Saariselkä": "Wildnis-Dining unter dem Nordlicht",
-      "Kemi": "Wo Eis auf Feuer trifft, einzigartige saisonale Erlebnisse",
-      "Ylläs": "Charme eines Fjälldorfes mit authentisch lappländischen Aromen",
-      "Tornio": "Charakter einer Grenzstadt und finnische Hausmannskost",
-      "Haparanda": "Über die Grenze zur schwedisch-nordischen Fusionsküche",
-      "Sodankylä": "Flussstadt-Traditionen und das Publikum des Midnight Sun Film Festivals",
-      "Pyhätunturi": "Speisen auf dem Fjällgipfel am südlichen Tor zur Wildnis",
-      "Luosto": "Amethyst-Bergdorf mit Restaurants aus Kelo-Blockholz",
-      "Muonio": "Polarlicht-Hochland oberhalb der Baumgrenze",
-      "Hetta": "Zentrum von Enontekiö nahe drei Landesgrenzen",
+      "Rovaniemi": "Lapplands größte Stadt mit den meisten Restaurants",
+      "Levi": "Restaurants direkt an den Pisten",
+      "Kittilä": "Ein Dorf in der Nähe von Levi",
+      "Inari": "Samische Küche und Fisch aus dem See",
+      "Saariselkä": "Ein kleines Fjälldorf, alles liegt nah beieinander",
+      "Kemi": "Restaurants am Meer",
+      "Ylläs": "Zwei Dörfer auf verschiedenen Seiten des Fjälls",
+      "Tornio": "Eine Stadt an der Grenze zu Schweden",
+      "Haparanda": "Auf der schwedischen Seite, zu Fuß von Tornio",
+      "Sodankylä": "Ein guter Halt auf dem Weg nach Norden",
+      "Pyhätunturi": "Ein Dorf neben dem Nationalpark",
+      "Luosto": "Ein kleines Fjälldorf",
+      "Muonio": "Ein Dorf am Fluss in der Nähe der Pallas-Fjälls",
+      "Hetta": "Der Hauptort von Enontekiö",
       "Ruka": "Skidorf am Fuß des Rukatunturi",
       "Kuusamo": "Das Stadtzentrum, 22 km südlich der Pisten von Ruka",
-      "Kemijärvi": "Nördlichste Eisenbahnstadt mit Tischen am Fluss",
-      "Salla": "Tor zur Wildnis und Finnlands östlichstes Skidorf",
-      "Posio": "Zentrum für Seen und Handwerk in der Riisitunturi-Region"
+      "Kemijärvi": "Eine Stadt am See",
+      "Salla": "Ein Fjälldorf nahe der Ostgrenze",
+      "Posio": "Seen und Handwerk, nahe am Riisitunturi"
     },
     "editorsPick": "Redaktionstipp",
     "menuLabel": "Speisekarte",
@@ -194,9 +194,9 @@
     "levi": {
       "name": "Levi",
       "title": "Restaurants in Levi: wo man isst",
-      "description": "Acht Restaurants in Levi. Der Panoramasaal auf dem Fjell, Italienisch an den Pisten und die Gasthäuser im Dorf Sirkka.",
+      "description": "Acht Restaurants in Levi. Die meisten liegen im Ortszentrum, eines oben am Fjäll. Mit Bewertungen und Links zu den Speisekarten.",
       "h1": "Restaurants in Levi",
-      "tagline": "Volle Gasträume, Terrassen und ein Tisch oben am Fjäll.",
+      "tagline": "Restaurants im Ort und eines oben am Fjäll.",
       "intro": "Das Dorf am Fuß des Fjälls heißt offiziell Sirkka, und fast jede Adresse sagt das auch. Panoramic Restaurant TUIKKU liegt oben am Fjäll, 2,4 km vom Zentrum. Ämmilä und Wanha Hullu Poro sind Nachbarn an der Rakkavaarantie, Ristorante Renna macht eine Straße weiter Italienisch, und Saamen Kammi, Boneless und Kekäle füllen das Zentrum.",
       "know": [
         "In den Postadressen von Levi steht Sirkka oder Kittilä. Es ist derselbe Ort: das Dorf heißt Sirkka, die Gemeinde Kittilä.",
@@ -392,17 +392,17 @@
     "title": "Essen unter der Mitternachtssonne in Lappland",
     "description": "Essen unter der Mitternachtssonne. Terrassen, Kota-Feuer und späte Abendessen in Rovaniemi, Levi, Inari und Saariselkä, wenn die Sonne nicht untergeht.",
     "heroBadge": "Rovaniemi, 6. Juni bis 7. Juli",
-    "heroH1Line1": "Ein Teller draußen,",
-    "heroH1Line2": "die Sonne über dem Kopf.",
-    "heroLead": "In Rovaniemi bleibt die Sonne einen Monat lang über dem Horizont, in Inari zwei. Terrassen bleiben offen. Kota-Feuer bleiben entzündet. Restaurants wechseln still in eine sommerliche See- und Fluss-Palette und Lappland wird zum meistunterschätzten kulinarischen Sommerziel Europas.",
-    "heroCtaWhere": "Wo man unter der Mitternachtssonne isst",
-    "heroCtaStays": "Mitternachtssonne-Unterkünfte finden",
+    "heroH1Line1": "Abendessen in der",
+    "heroH1Line2": "Mitternachtssonne Lapplands",
+    "heroLead": "Im Sommer können Sie bis spät am Abend draußen essen, weil es hell ist. In Rovaniemi geht die Sonne vom 6. Juni bis 7. Juli nicht unter. Weiter nördlich dauert es länger. Prüfen Sie die Sommerzeiten des Restaurants, bevor Sie losfahren.",
+    "heroCtaWhere": "Restaurants ansehen",
+    "heroCtaStays": "Unterkunft für den Sommer finden",
     "whyKicker": "Was sich ändert",
     "whyHeadline": "Wenn die Sonne nicht untergeht",
     "whyParagraphs": [
       "Nordlicht, Schnee und Rentiere in der Dunkelheit: So ist Lappland neun Monate im Jahr. Die anderen drei Monate sind etwas völlig anderes und die Esskultur wächst daran.",
       "In Rovaniemi geht die Sonne vom 6. Juni bis 7. Juli nicht unter, in Inari dauert diese Zeit von Ende Mai bis in die zweite Julihälfte. Um 1 Uhr nachts können Sie draußen eine Speisekarte ohne Taschenlampe lesen. Terrassen, die im Winter um 21 Uhr schließen, bleiben bis Mitternacht offen. Kotas servieren Sommermenüs zu Zeiten, die unmöglich scheinen.",
-      "Auch die Zutaten verändern sich. Wildkräuter betreiben rund um die Uhr Photosynthese. Seefische ziehen ins flache, warme Wasser. Waldpilze sind noch nicht so weit, aber Moltebeeren reifen gegen Ende des Zeitraums in den Mooren. Restaurants, die ihren Ruf auf Winterwild aufgebaut haben, wechseln leise zu einer leichteren Palette aus See und Fluss."
+      "Im Sommer stehen oft Fisch aus dem See und neue Kartoffeln auf der Karte. Moltebeeren reifen Ende Juli, danach Heidelbeeren, und im August kommen die Pilze."
     ],
     "citiesHeadline": "Vier Städte, vier Arten, die Sonne zu essen",
     "citiesLead": "Jede bietet einen anderen Blickwinkel auf das Essen unter der Mitternachtssonne. Verbinden Sie das Essen mit einer Unterkunft in Gehweite, in diesen Wochen zählt das richtige Hotel ebenso viel wie der richtige Tisch.",
@@ -451,7 +451,7 @@
         ],
         "figures": [
           {
-            "value": "8",
+            "value": "7",
             "label": "Monate Winter"
           },
           {
@@ -470,28 +470,28 @@
         ],
         "figures": [
           {
-            "value": "5.600",
-            "label": "Rentierhalter"
+            "value": "4.197",
+            "label": "Rentierbesitzer 2024–2025"
           },
           {
-            "value": "200.000",
-            "label": "Rentiere"
+            "value": "179.509",
+            "label": "Rentiere im Jahr 2025"
           },
           {
             "value": "54",
             "label": "Hegegebiete"
           },
           {
-            "value": "1/3",
+            "value": "über 1/3",
             "label": "der Fläche Finnlands"
           },
           {
-            "value": "2 Mio. kg",
-            "label": "Fleisch pro Jahr"
+            "value": "1,6–2 Mio. kg",
+            "label": "Rentierfleisch pro Jahr"
           },
           {
-            "value": "60 Mio. €",
-            "label": "Wert pro Jahr"
+            "value": "27 %",
+            "label": "der Besitzer sind unter 25"
           }
         ],
         "figuresLabel": "Die Rentierhaltung in Zahlen"
@@ -508,9 +508,9 @@
       {
         "title": "Das Gold der Arktis reift nur wenige Wochen im Jahr",
         "paragraphs": [
-          "Heidelbeeren, Preiselbeeren, Moltebeeren und Sanddorn wachsen wild in der arktischen Wildnis. Pfifferlinge, Steinpilze und der begehrte Matsutake drängen aus dem Waldboden. Wildkräuter wie Engelwurz, Mädesüß und arktischer Thymian duften in der Luft.",
+          "In den Wäldern wachsen Heidelbeeren und Preiselbeeren, in den Mooren Moltebeeren. Im Spätsommer sammelt man Steinpilze und Pfifferlinge.",
           "Die Moltebeere nimmt einen besonderen Platz in der lappländischen Esskultur ein. Auf Finnisch <strong>lakka</strong> genannt, wächst sie nur in arktischen und subarktischen Mooren, reift nur wenige Wochen im Juli und lässt sich nicht großflächig kultivieren. Ihre Bernsteinfarbe, ihre honigartige Süße und ihre Seltenheit machen sie zum „Gold der Arktis“. Sie finden sie in Desserts, Likören und als Garnitur in nahezu jedem Fine-Dining-Restaurant Lapplands.",
-          "Was diese Wildzutaten außergewöhnlich macht, ist nicht nur ihr Geschmack, es ist ihre Umgebung. Die Bedingungen der Arktis mit 24 Stunden Sommerlicht lassen Beeren mit höheren Konzentrationen an Vitaminen, Antioxidantien und Flavonoiden entstehen als ihre südlichen Verwandten."
+          "Beeren werden für den Winter eingefroren oder zu Konfitüre gekocht. Deshalb stehen sie das ganze Jahr auf den Speisekarten."
         ],
         "quote": "Wer im Spätsommer durch einen lappländischen Wald spaziert, geht durch einen Supermarkt."
       },
@@ -547,10 +547,10 @@
         "title": "Jede Person darf überall sammeln, egal wem das Land gehört",
         "paragraphs": [
           "Spätsommer in einem lappländischen Wald ist praktisch Lebensmitteleinkauf. Das <strong>Jedermannsrecht</strong> (jokamiehenoikeus) macht das möglich: Jede Person, ob Einheimische oder Gast, darf sich in der Natur bewegen, sammeln und pflücken, unabhängig davon, wem das Land gehört.",
-          "Das ist keine bloße Geste. Es prägt die gesamte Esskultur. Finnlands Wälder bringen schätzungsweise 500 Millionen Kilogramm wilde Heidelbeeren pro Jahr hervor, doch nur 5–10 % werden gepflückt. Der Rest ernährt das Wild und erneuert das Ökosystem.",
+          "In Finnlands Wäldern reifen jedes Jahr schätzungsweise 500 Millionen Kilo wilde Beeren. Davon werden 3–10 Prozent gepflückt.",
           "Viele der besten Restaurants Lapplands beschäftigen professionelle Sammler, die den Sommer auf den Fjällwiesen und an den Rändern der Urwälder verbringen. „Farm-to-Table“ trifft das nicht. Hier ist es Wald-zu-Tisch und der Wald beginnt hinter der Küchentür."
         ],
-        "quote": "Heidelbeeren, Preiselbeeren, Walderdbeeren, Pilze und Wildkräuter wachsen in solchen Mengen, dass jeder Finne pflücken lernt, bevor er Auto fahren lernt."
+        "quote": "Sammeln Sie nur Beeren und Pilze, die Sie kennen."
       },
       {
         "title": "Netze am Morgen, Suppe am Abend",
@@ -564,8 +564,8 @@
       {
         "title": "Kein getreidegefüttertes Tier kommt da heran",
         "paragraphs": [
-          "Es gibt keine klassischen Rentierfarmen, die Tiere ziehen über rund 123.000 km² Wildnis und ernähren sich von Flechten, Moos, Wildgräsern und Birkenlaub. Sie sind halbdomestiziert: Hirten verfolgen und betreuen sie, doch die Bewegung gehört dem Tier.",
-          "Das schmeckt man im Fleisch. Ein frei lebendes Rentier, das sein Leben über Fjäll-Landschaften wandernd und Wildpflanzen fressend verbracht hat, liefert Fleisch, das mager ist, reich an Omega-3-Fettsäuren und tief im Geschmack. Kein getreidegefüttertes Stalltier kommt da heran.",
+          "Rentiere ziehen frei durch Wälder und über Fjälls. Sie fressen Flechten, Gras, Blätter und Pilze. Die Rentierhalter treiben sie zu den Rentierscheidungen zusammen.",
+          "Rentierfleisch ist mager und schmeckt ein wenig nach Wild. Daraus macht man Geschnetzeltes, geräuchertes Fleisch, Suppe und Wurst.",
           "Finnlands Rentierwirtschaft wird über 54 Hege-Genossenschaften geführt, mit gesetzlich gedeckelten Herdengrößen. Herbst-Zusammentriebe entscheiden, wie viele geschlachtet werden, um Herden gesund und die Landschaft im Gleichgewicht zu halten. Die Jahresproduktion liegt bei rund 2 Millionen Kilogramm Fleisch."
         ],
         "quote": "Jedes Rentier in Finnisch-Lappland lebt in Freiheit."
@@ -575,7 +575,7 @@
         "paragraphs": [
           "Der Antibiotika-Einsatz in der Tierhaltung gehört zu den niedrigsten Europas. Kalte Winter wirken als natürliche Schädlingsbekämpfung, Insekten, die wärmere Klimazonen plagen, überstehen den arktischen Frost schlicht nicht. Das heißt: weniger chemische Eingriffe, sauberere Erzeugnisse.",
           "Leitungswasser ist im ganzen Land trinkbar. In Lappland kommt es direkt aus einigen der reinsten Grundwasserquellen des Kontinents, oft aus demselben Wasser, das zwei Tage zuvor als Schnee auf einer Hirtenweide gefallen ist.",
-          "Pflanzen, die unter harten Bedingungen wachsen, bilden mehr Schutzstoffe. Eine finnische Wildheidelbeere enthält drei- bis viermal mehr Anthocyane als eine kultivierte Heidelbeere. Moltebeeren sind reich an Vitamin C, Vitamin E und Omega-Fettsäuren. Sanddorn trägt pro Gramm mehr Vitamin C als Orangen. Das ist kein Marketing, das ist Botanik."
+          "Beeren isst man im Brei, im Kuchen und zu Fleisch. Möchten Sie welche mit nach Hause nehmen? Tiefgekühlt und getrocknet gibt es sie im Supermarkt."
         ],
         "quote": "Die finnische Landwirtschaft verwendet weniger Pestizide pro Hektar als fast jedes andere EU-Land."
       }
@@ -586,12 +586,12 @@
     "ingredients": [
       {
         "name": "Rentier",
-        "fact": "Rund 200.000 Rentiere ziehen durch Finnisch-Lappland, verteilt auf 54 Weidegebiete, und grasen frei an Flechten, Moos und Wildpflanzen, ohne Mastbetriebe und ohne Wachstumshormone. Das Fleisch ist mager und eisenreich, und der Klassiker ist poronkäristys: dünn gehobeltes Rentier, angebraten und mit Kartoffelpüree und Preiselbeeren serviert.",
+        "fact": "Rentierfleisch gibt es das ganze Jahr. Das bekannteste Gericht ist Rentiergeschnetzeltes (poronkäristys) mit Kartoffelpüree und Preiselbeeren. Probieren Sie auch getrocknetes und geräuchertes Rentier.",
         "season": "Ganzjährig (Herbstschlachtung)"
       },
       {
-        "name": "Arktischer Saibling & Lachs",
-        "fact": "Aus einigen der saubersten Flüsse und Seen Europas. Allein der Inarisee liefert Saibling, Felchen und Bachforelle, alle wild gefangen, nie in Lapplands Gewässern gezüchtet. Die alte Art, Lachs zu garen, ist loimulohi: ein Filet auf ein Birkenbrett geheftet und langsam neben offener Flamme geröstet.",
+        "name": "Saibling und Lachs",
+        "fact": "Saibling und Felchen werden in Lapplands Seen gefangen. Lachs im Restaurant stammt oft aus Zucht, fragen Sie also nach, wenn Sie Wildfisch möchten. Loimulohi ist Lachs, der auf einem Brett neben dem Feuer gart.",
         "season": "Sommer & Herbst"
       },
       {
@@ -600,28 +600,28 @@
         "season": "Juli–August"
       },
       {
-        "name": "Wilde Heidelbeere",
-        "fact": "Finnische Wildheidelbeeren enthalten drei- bis viermal mehr Anthocyane als Kulturheidelbeeren und färben die Finger beim Pflücken sofort tiefviolett. Die Wälder bringen schätzungsweise 500 Millionen kg im Jahr hervor, von denen nur 5 bis 10 Prozent gesammelt werden.",
+        "name": "Heidelbeere",
+        "fact": "Heidelbeeren wachsen in fast jedem Wald. Sie sind auch innen dunkel. Der klassische Nachtisch ist Heidelbeerkuchen.",
         "season": "Juli–September"
       },
       {
         "name": "Preiselbeere",
-        "fact": "Die am häufigsten gepflückte Wildbeere Finnlands, herb und süß zugleich. Ihre natürliche Benzoesäure hält roh gerührte Preiselbeeren den Winter über frisch, ganz ohne Kochen, weshalb der süßsaure Löffel neben fast jedem Rentiergericht steht.",
+        "fact": "Preiselbeeren sind herb. Zerdrückt halten sie sich lange. Deshalb gibt es sie seit jeher zu Fleisch.",
         "season": "August–Oktober"
       },
       {
-        "name": "Waldpilze",
-        "fact": "Goldene Pfifferlinge, Steinpilze und Trompetenpfifferlinge kommen ab dem Spätsommer reichlich in Lapplands Wäldern hervor. Sammeln darf sie jeder: Das alte Jedermannsrecht erlaubt das Pflücken von Pilzen und Beeren in fast jedem Wald, gleich wem er gehört.",
+        "name": "Pilze",
+        "fact": "In den Wäldern sammelt man Steinpilze, Pfifferlinge und Trompetenpfifferlinge. Pilze darf jeder sammeln, aber essen Sie nur solche, die Sie sicher kennen.",
         "season": "August–Oktober"
       },
       {
-        "name": "Federwild",
-        "fact": "Das Moorschneehuhn, auf Finnisch riekko, ist der begehrteste Wildvogel Lapplands: einst alltägliche Winterkost, im Schnee gefangen, heute eine Delikatesse auf Degustationsmenüs. Es wird wild in der Jagdsaison unter strengen Quoten erlegt und kommt daher nur saisonal auf den Teller.",
+        "name": "Moorschneehuhn",
+        "fact": "Das Moorschneehuhn lebt auf Fjälls und in Mooren. Es wird nur in der Jagdzeit gejagt und steht deshalb selten auf der Karte.",
         "season": "September–März"
       },
       {
         "name": "Wildkräuter",
-        "fact": "Arktische Engelwurz, Mädesüß, Weidenröschen und arktischer Thymian, von Hand von Fjällwiesen und Waldrändern gesammelt. Unter einer Mitternachtssonne, die wochenlang nicht untergeht, bilden sie konzentrierte Aromaöle, sodass schon eine kleine Prise weit reicht.",
+        "fact": "Engelwurz, Mädesüß und Weidenröschen verwendet man als Gewürz, im Tee und in Getränken.",
         "season": "Juni–August"
       }
     ],

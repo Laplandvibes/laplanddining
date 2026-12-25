@@ -31,12 +31,12 @@
     "picksHeadline": "Begin met deze zes",
     "picksLead": "Samische fine dining, kota-vuren en keukens op de fjälltop. Zes plekken die we zelf als eerste zouden boeken.",
     "picksCtaAll": "Bekijk alle {{count}} restaurants",
-    "midnightKicker": "De Laplandse zomer",
-    "midnightHeadline1": "Diner om 1 uur 's nachts.",
-    "midnightHeadline2": "De zon staat nog hoog.",
-    "midnightBadge": "Rovaniemi, 6 juni tot 7 juli",
-    "midnightBody": "In de zomer blijft de zon in Rovaniemi 32 dagen en in Inari twee maanden boven de horizon. Terrassen aan de rivier in Rovaniemi, kota-vuren in Saariselkä, het proefmenu van Aanaar met uitzicht op het meer, alles in een ononderbroken gouden licht. De stilste, beste helft van het Laplandse culinaire jaar.",
-    "midnightCtaGuide": "Lees de gids over de middernachtzon",
+    "midnightKicker": "Zomer in Lapland",
+    "midnightHeadline1": "Buiten dineren,",
+    "midnightHeadline2": "als de zon niet ondergaat.",
+    "midnightBadge": "Rovaniemi, 6 juni tot en met 7 juli",
+    "midnightBody": "In Rovaniemi gaat de zon van 6 juni tot en met 7 juli niet onder. Verder naar het noorden duurt het langer. U kunt dan ’s avonds op het terras eten en de menukaart zonder lamp lezen. Bekijk de openingstijden, want sommige restaurants zijn in de zomer dicht.",
+    "midnightCtaGuide": "Lees de culinaire zomergids",
     "midnightCtaStays": "Vind zomerverblijven",
     "cuisineHeadline": "Pijlers van de Laplandse keuken",
     "cuisineLead": "Drie fundamenten van Laplands unieke culinaire wereld.",
@@ -95,11 +95,11 @@
         },
         {
           "question": "Wanneer eet u in Lapland het best buiten?",
-          "answer": "Midden in de zomer, als de zon niet ondergaat. In Rovaniemi is dat van 6 juni tot 7 juli, in Inari ongeveer van 22 mei tot 22 juli. Terrassen blijven tot middernacht open, kota-vuren blijven branden en de tafels aan het meer in Inari en Saariselkä baden in onafgebroken gouden licht."
+          "answer": "Van juni tot en met augustus, als de avonden licht zijn. In Rovaniemi gaat de zon van 6 juni tot en met 7 juli niet onder, en verder naar het noorden duurt het langer. Vraag het restaurant wanneer het terras open is. Neem een jas mee, want de nachten zijn fris."
         },
         {
           "question": "Op welke lokale ingrediënten is de Laplandse keuken gebouwd?",
-          "answer": "Vrij grazende rendieren, beekridder en marene uit meren als het Inarimeer, wilde blauwe bosbessen en vossenbessen, met de hand geplukte paddenstoelen en kruiden, en de kruipbraam, het ‘goud van de Arctis’, die maar een paar weken in juli rijpt op subarctische venen."
+          "answer": "Rendier, marene, beekridder en zalm. Daarnaast vossenbessen, blauwe bosbessen en kruipbramen, en paddenstoelen uit het bos. Kruipbramen rijpen in juli in het veen en worden in de winter als jam gegeten."
         }
       ]
     }
@@ -132,25 +132,25 @@
     "bottomLead": "Catalogus uit Google Places (rating × aantal reviews, fastfoodketens uitgesloten), vervolgens redactioneel één toppick per stad gekozen. Elk citaat op deze pagina komt uit een echte Google-review. Bijgewerkt op {{date}}.",
     "bottomPartner": "Bent u restauranteigenaar? Vermeldingen van uitgelichte partners krijgen redactionele tekst, menuhoogtepunten en een opgewaardeerde kaart.",
     "cityVibes": {
-      "Rovaniemi": "Hoofdstad van Lapland, waar Arctische cultuur culinaire ambitie ontmoet",
-      "Levi": "Diner aan het vuur na een dag op de fjälls",
-      "Kittilä": "Fjälldorp voorbij de resortzone van Levi",
-      "Inari": "Samisch erfgoed en de zuiverste Arctische ingrediënten",
-      "Saariselkä": "Wildernisdineren onder het noorderlicht",
-      "Kemi": "Waar ijs vuur ontmoet, unieke seizoenservaringen",
-      "Ylläs": "Fjälldorpscharme met authentieke Laplandse smaken",
-      "Tornio": "Karakter van een grensstad en Finse huiskost",
-      "Haparanda": "Steek de grens over voor Zweeds-Noordse fusion",
-      "Sodankylä": "Riviertraditie en het publiek van het Midnight Sun Film Festival",
-      "Pyhätunturi": "Dineren op de fjälltop aan de zuidelijke poort van de wildernis",
-      "Luosto": "Amethist-bergdorp met restaurants van kelo-hout",
-      "Muonio": "Hooglanden in de noorderlichtgordel, boven de boomgrens",
-      "Hetta": "Het centrum van Enontekiö, waar drie landsgrenzen samenkomen",
+      "Rovaniemi": "De grootste stad van Lapland, met de meeste restaurants",
+      "Levi": "Restaurants naast de pistes",
+      "Kittilä": "Een dorp in de buurt van Levi",
+      "Inari": "Samische keuken en vis uit het meer",
+      "Saariselkä": "Een klein fjälldorp met alles dichtbij",
+      "Kemi": "Restaurants aan zee",
+      "Ylläs": "Twee dorpen aan weerszijden van de fjäll",
+      "Tornio": "Een stad aan de Zweedse grens",
+      "Haparanda": "Aan de Zweedse kant, op loopafstand van Tornio",
+      "Sodankylä": "Een goede stop op weg naar het noorden",
+      "Pyhätunturi": "Een dorp naast het nationale park",
+      "Luosto": "Een klein fjälldorp",
+      "Muonio": "Een dorp aan de rivier, vlak bij de fjälls van Pallas",
+      "Hetta": "Het hoofddorp van Enontekiö",
       "Ruka": "Skidorp aan de voet van de Rukatunturi",
       "Kuusamo": "Het stadscentrum, 22 km ten zuiden van de pistes van Ruka",
-      "Kemijärvi": "Noordelijkste spoorwegstad met tafels aan de rivier",
-      "Salla": "Poort naar de wildernis + Finlands oostelijkste skidorp",
-      "Posio": "Hart van meren en ambacht in Riisitunturi"
+      "Kemijärvi": "Een stad aan een meer",
+      "Salla": "Een fjälldorp vlak bij de oostgrens",
+      "Posio": "Meren en ambachten, vlak bij Riisitunturi"
     },
     "editorsPick": "Keuze van de redactie",
     "menuLabel": "Menukaart",
@@ -194,9 +194,9 @@
     "levi": {
       "name": "Levi",
       "title": "Restaurants in Levi: waar u eet",
-      "description": "Acht restaurants in Levi. De panoramazaal op de berg, Italiaans bij de pistes en de eetadressen in het dorp Sirkka.",
+      "description": "Acht restaurants in Levi. De meeste liggen in het centrum van het dorp en één boven op de fjäll. Beoordelingen en links naar de menukaarten.",
       "h1": "Restaurants in Levi",
-      "tagline": "Volle eetzalen, terrassen en een tafel boven op de fjäll.",
+      "tagline": "Restaurants in het dorp en één boven op de fjäll.",
       "intro": "Het dorp aan de voet van de fjäll heet officieel Sirkka, en bijna elk adres zegt dat ook. Panoramic Restaurant TUIKKU ligt boven op de fjäll, 2,4 km van het centrum. Ämmilä en Wanha Hullu Poro zijn buren aan de Rakkavaarantie, Ristorante Renna doet Italiaans een straat verderop, en Saamen Kammi, Boneless en Kekäle vullen het centrum.",
       "know": [
         "Op de postadressen van Levi staat Sirkka of Kittilä. Het is hetzelfde gebied: het dorp is Sirkka, de gemeente Kittilä.",
@@ -391,18 +391,18 @@
   "midnightSunDining": {
     "title": "Dineren onder de middernachtzon in Lapland",
     "description": "Waar u eet onder de middernachtzon. Terrassen, kotavuren en late diners in Rovaniemi, Levi, Inari en Saariselkä als de zon niet ondergaat.",
-    "heroBadge": "Rovaniemi, 6 juni tot 7 juli",
-    "heroH1Line1": "Een bord buiten,",
-    "heroH1Line2": "de zon boven u.",
-    "heroLead": "In Rovaniemi blijft de zon een maand lang boven de horizon, in Inari twee maanden. Terrassen blijven open. Kota-vuren blijven branden. Restaurants schuiven stilletjes naar een zomer-palet van meer en rivier en Lapland wordt de meest onderschatte zomerdining-bestemming van Europa.",
-    "heroCtaWhere": "Waar te eten onder de middernachtzon",
-    "heroCtaStays": "Vind middernachtzon-verblijven",
+    "heroBadge": "Rovaniemi, 6 juni tot en met 7 juli",
+    "heroH1Line1": "Dineren bij middernachtzon",
+    "heroH1Line2": "in Lapland",
+    "heroLead": "In de zomer kunt u tot laat op de avond buiten eten, omdat het licht is. In Rovaniemi gaat de zon van 6 juni tot en met 7 juli niet onder. Verder naar het noorden duurt het langer. Bekijk de zomertijden van het restaurant voordat u gaat.",
+    "heroCtaWhere": "Bekijk de adressen",
+    "heroCtaStays": "Zoek een verblijf voor de zomer",
     "whyKicker": "Wat verandert er",
     "whyHeadline": "Wanneer de zon nooit ondergaat",
     "whyParagraphs": [
       "Noorderlicht, sneeuw en rendieren in het donker: zo is Lapland negen maanden per jaar. De andere drie maanden zijn iets heel anders en de eetcultuur komt eraan tegemoet.",
       "In Rovaniemi gaat de zon van 6 juni tot 7 juli niet onder, en in Inari duurt die periode van eind mei tot eind juli. Om 1 uur 's nachts leest u buiten een menu zonder zaklamp. Terrassen die in de winter om 21.00 uur sluiten, blijven open tot middernacht. Kota-tenten serveren in de zomer diners op uren die onmogelijk lijken.",
-      "Ook de ingrediënten veranderen. Wilde kruiden fotosynthetiseren rond de klok. Meervis voedt zich in ondiep warm water. Bospaddenstoelen zijn er nog niet, maar kruipbramen rijpen op de venen tegen het eind van het venster. Restaurants die hun naam op winterwild bouwden, schuiven stilletjes naar een lichter, meer-en-rivier-palet."
+      "In de zomer staan er vaak vis uit het meer en nieuwe aardappelen op de kaart. Kruipbramen rijpen eind juli, daarna de blauwe bosbessen, en in augustus komen de paddenstoelen."
     ],
     "citiesHeadline": "Vier steden, vier manieren om de zon te eten",
     "citiesLead": "Elke stad biedt een andere invalshoek op dineren onder de middernachtzon. Combineer de maaltijd met een verblijf op loopafstand, dit zijn de momenten waarop het juiste hotel net zo telt als de juiste tafel.",
@@ -451,7 +451,7 @@
         ],
         "figures": [
           {
-            "value": "8",
+            "value": "7",
             "label": "maanden winter"
           },
           {
@@ -470,28 +470,28 @@
         ],
         "figures": [
           {
-            "value": "5.600",
-            "label": "rendierherders"
+            "value": "4.197",
+            "label": "rendiereigenaren in 2024–2025"
           },
           {
-            "value": "200.000",
-            "label": "rendieren"
+            "value": "179.509",
+            "label": "rendieren in 2025"
           },
           {
             "value": "54",
             "label": "herderscoöperaties"
           },
           {
-            "value": "1/3",
+            "value": "meer dan 1/3",
             "label": "van Finland"
           },
           {
-            "value": "2 mln kg",
-            "label": "vlees per jaar"
+            "value": "1,6–2 mln kg",
+            "label": "rendiervlees per jaar"
           },
           {
-            "value": "60 mln €",
-            "label": "waarde per jaar"
+            "value": "27%",
+            "label": "van de eigenaren is jonger dan 25"
           }
         ],
         "figuresLabel": "De rendierhouderij in cijfers"
@@ -508,9 +508,9 @@
       {
         "title": "Het goud van de Arctis rijpt een paar weken per jaar",
         "paragraphs": [
-          "Blauwe bosbessen, vossenbessen, kruipbramen en duindoorn groeien wild. Cantharellen, eekhoorntjesbrood en de gewaardeerde matsutake duwen door het mos omhoog. Wilde kruiden als engelwortel, moerasspirea en Arctische tijm vullen de lucht met hun geur.",
+          "In de bossen groeien blauwe bosbessen en vossenbessen, in het veen kruipbramen. In de nazomer plukt men eekhoorntjesbrood en cantharellen.",
           "De kruipbraam heeft een bijzondere plaats. In het Fins <strong>lakka</strong> genoemd, groeit hij alleen in Arctische en subarctische venen, rijpt een paar weken in juli en is commercieel niet te telen. De amberkleur, honingzoetheid en zeldzaamheid maken er het ‘goud van de Arctis’ van. U vindt het in desserts, likeuren en als garnering in vrijwel elk fine-diningrestaurant in Lapland.",
-          "Wat deze ingrediënten zo bijzonder maakt is niet alleen hun smaak, het is hun omgeving. Arctische omstandigheden en 24-uurs zomerlicht leveren bessen met hogere concentraties vitamines, antioxidanten en flavonoïden dan hun zuidelijke verwanten."
+          "Bessen worden ingevroren of tot jam gekookt voor de winter. Daarom staan ze het hele jaar op de menukaart."
         ],
         "quote": "Loop in de nazomer door een Laplands bos en u loopt door een supermarkt."
       },
@@ -547,10 +547,10 @@
         "title": "Iedereen mag overal plukken, wie de grond ook bezit",
         "paragraphs": [
           "De nazomer in een Laplands bos is in feite boodschappen doen. Het allemansrecht, <strong>jokamiehenoikeus</strong>, maakt het mogelijk: iedereen, lokaal of bezoeker, mag overal in de natuur lopen, foerageren en plukken, ongeacht wie het land bezit.",
-          "Het is geen symbolisch gebaar. Het vormt de hele eetcultuur. Finlands bossen leveren jaarlijks zo'n 500 miljoen kilo wilde bosbessen, maar slechts 5–10 % wordt geplukt. De rest voedt de fauna en vult het ecosysteem opnieuw.",
+          "In de Finse bossen rijpt elk jaar naar schatting 500 miljoen kilo wilde bessen. Daarvan wordt 3–10 procent geplukt.",
           "Veel van de beste restaurants in Lapland hebben professionele plukkers in dienst, die de zomer doorbrengen op de fjälls en aan de randen van oerbos. \"Farm-to-table\" beschrijft het niet. Dit is forest-to-table en het bos begint achter de keukendeur."
         ],
-        "quote": "Blauwe bosbessen, vossenbessen, wilde frambozen, paddenstoelen en wilde kruiden groeien in zulke aantallen dat elke Fin leert plukken voor hij leert rijden."
+        "quote": "Pluk alleen de bessen en paddenstoelen die u kent."
       },
       {
         "title": "Netten 's ochtends, soep 's avonds op tafel",
@@ -564,8 +564,8 @@
       {
         "title": "Geen graangevoerd dier komt in de buurt",
         "paragraphs": [
-          "Er bestaan geen conventionele rendierboerderijen, de dieren trekken over zo'n 123.000 km² wildernis en grazen op korstmos, mos, wilde grassen en berkenbladeren. Ze zijn semi-gedomesticeerd: herders volgen en beheren ze, maar waar ze heen trekken, bepalen de dieren zelf.",
-          "Dat ziet u in het vlees. Een vrij rondtrekkend rendier dat zijn leven op de fjälls doorbracht en wilde planten at, levert vlees dat mager, rijk aan omega-3-vetzuren en diep van smaak is. Geen graangevoerd boerderijdier komt in de buurt.",
+          "Rendieren lopen vrij rond in bossen en op fjälls. Ze eten korstmos, gras, bladeren en paddenstoelen. De herders drijven ze bijeen om de kuddes te scheiden.",
+          "Rendiervlees is mager en smaakt een beetje naar wild. Er wordt roerbakvlees, gerookt vlees, soep en worst van gemaakt.",
           "De Finse rendierindustrie loopt via 54 herderscoöperaties met wettelijk vastgelegde maximumkuddes. Bij het bijeendrijven van de kuddes in het najaar wordt bepaald hoeveel dieren geslacht mogen worden om de kuddes gezond en het landschap in balans te houden. De jaarlijkse productie ligt rond 2 miljoen kilo vlees."
         ],
         "quote": "Elk rendier in Fins Lapland leeft vrij."
@@ -575,7 +575,7 @@
         "paragraphs": [
           "Het antibioticagebruik in de veehouderij is een van de laagste van Europa. Koude winters fungeren als natuurlijke plaagbestrijding, insecten die warmere klimaten teisteren overleven de Arctische vorst gewoon niet. Het resultaat: minder chemische ingrepen en schonere producten.",
           "Kraanwater is in heel het land drinkbaar. In Lapland komt het rechtstreeks uit enkele van de zuiverste grondwaterbronnen van het continent, vaak hetzelfde water dat twee dagen eerder als sneeuw op een herdersweide viel.",
-          "Planten die onder strenge omstandigheden groeien, ontwikkelen meer beschermende verbindingen. Een wilde Finse bosbes bevat 3–4 keer meer anthocyanen dan een gekweekte blauwe bes. Kruipbramen zijn rijk aan vitamine C, vitamine E en omega-vetzuren. Duindoorn heeft per gram meer vitamine C dan sinaasappel. Dat is geen marketing, dat is botanie."
+          "Bessen eet men in pap, in taart en bij vlees. Wilt u bessen mee naar huis nemen? In de supermarkt zijn ze diepgevroren en gedroogd te koop."
         ],
         "quote": "De Finse landbouw gebruikt minder bestrijdingsmiddelen per hectare dan vrijwel elk ander EU-land."
       }
@@ -586,12 +586,12 @@
     "ingredients": [
       {
         "name": "Rendier",
-        "fact": "Zo'n 200.000 rendieren trekken door Fins Lapland, verdeeld over 54 begrazingsdistricten, en grazen vrij op korstmos, mos en wilde planten, zonder mestbedrijven en zonder groeihormonen. Het vlees is mager en ijzerrijk, en het klassieke gerecht is poronkäristys: flinterdun gesneden rendier, aangebakken en geserveerd met aardappelpuree en vossenbessen.",
+        "fact": "Rendiervlees is het hele jaar te krijgen. Het bekendste gerecht is gebakken rendiervlees (poronkäristys) met aardappelpuree en vossenbessen. Probeer ook gedroogd en gerookt rendier.",
         "season": "Het hele jaar (najaarsslacht)"
       },
       {
-        "name": "Beekridder & zalm",
-        "fact": "Gevangen in enkele van de schoonste rivieren en meren van Europa. Alleen al het Inarimeer levert beekridder, marene en beekforel, allemaal wild gevangen, nooit gekweekt in de wateren van Lapland. De oude manier om zalm te bereiden is loimulohi: een filet vastgezet op een berkenplank en langzaam naast een open vlam geroosterd.",
+        "name": "Beekridder en zalm",
+        "fact": "Beekridder en marene worden in de meren van Lapland gevangen. Zalm in restaurants is vaak gekweekt, dus vraag ernaar als u wilde vis wilt. Loimulohi is zalm die op een plank naast het vuur gaart.",
         "season": "Zomer & najaar"
       },
       {
@@ -600,28 +600,28 @@
         "season": "Juli–augustus"
       },
       {
-        "name": "Wilde bosbes",
-        "fact": "Finse wilde bosbessen bevatten drie tot vier keer meer anthocyanen dan gekweekte blauwe bessen, en kleuren de vingers bij het plukken meteen dieppaars. De bossen brengen naar schatting 500 miljoen kg per jaar voort, waarvan slechts 5 tot 10 procent ooit wordt geplukt.",
+        "name": "Blauwe bosbes",
+        "fact": "Blauwe bosbessen groeien in bijna elk bos. Ze zijn ook vanbinnen donker. Het klassieke nagerecht is bosbessentaart.",
         "season": "Juli–september"
       },
       {
         "name": "Vossenbes",
-        "fact": "De meest geplukte wilde bes van Finland, tegelijk zuur en zoet. Door het natuurlijke benzoëzuur blijft een pot rauw geroerde vossenbessen de hele winter goed zonder koken, en daarom staat de zoetzure lepel naast bijna elk rendiergerecht.",
+        "fact": "Vossenbessen zijn zuur. Geplet blijven ze lang goed. Daarom worden ze van oudsher bij vlees geserveerd.",
         "season": "Augustus–oktober"
       },
       {
-        "name": "Wilde paddenstoelen",
-        "fact": "Gouden cantharellen, eekhoorntjesbrood en trechtercantharellen komen vanaf het einde van de zomer volop op in de bossen van Lapland. Iedereen mag ze plukken: het eeuwenoude allemansrecht laat u in vrijwel elk bos paddenstoelen en bessen plukken, wie de grond ook bezit.",
+        "name": "Paddenstoelen",
+        "fact": "In de bossen plukt men eekhoorntjesbrood, cantharellen en trechtercantharellen. Iedereen mag paddenstoelen plukken, maar eet alleen soorten die u zeker kent.",
         "season": "Augustus–oktober"
       },
       {
-        "name": "Wildvogels",
-        "fact": "Het moerassneeuwhoen, riekko in het Fins, is het meest gewaardeerde wildgevogelte van Lapland: ooit alledaagse winterkost, met strikken in de sneeuw gevangen, nu een delicatesse op degustatiemenu's. Het wordt in het jachtseizoen wild gevangen onder strenge quota, en komt dus alleen in het seizoen op het bord.",
+        "name": "Moerassneeuwhoen",
+        "fact": "Het moerassneeuwhoen leeft op fjälls en in het veen. Er wordt alleen in het jachtseizoen op gejaagd, dus het staat zelden op de kaart.",
         "season": "September–maart"
       },
       {
         "name": "Wilde kruiden",
-        "fact": "Arctische engelwortel, moerasspirea, wilgenroosje en arctische tijm, met de hand geplukt van fjällweiden en bosranden. Doordat ze weken onder de nooit ondergaande middernachtzon groeien, bouwen ze geconcentreerde aromatische oliën op, zodat een klein snufje ver reikt.",
+        "fact": "Engelwortel, moerasspirea en wilgenroosje worden gebruikt als smaakmaker, in thee en in drankjes.",
         "season": "Juni–augustus"
       }
     ],

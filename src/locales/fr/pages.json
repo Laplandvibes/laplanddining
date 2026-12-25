@@ -33,12 +33,12 @@
     "picksHeadline": "Commencez par ces six adresses",
     "picksLead": "Gastronomie sâme, feux de kota et cuisines au sommet des fjälls. Six adresses que nous réserverions en premier.",
     "picksCtaAll": "Voir les {{count}} restaurants",
-    "midnightKicker": "L'été en Laponie",
-    "midnightHeadline1": "Dîner à 1 h du matin.",
-    "midnightHeadline2": "Le soleil est toujours là.",
+    "midnightKicker": "L’été en Laponie",
+    "midnightHeadline1": "Dîner dehors,",
+    "midnightHeadline2": "quand le soleil ne se couche pas.",
     "midnightBadge": "Rovaniemi, du 6 juin au 7 juillet",
-    "midnightBody": "En été, le soleil reste au-dessus de l'horizon 32 jours à Rovaniemi et deux mois à Inari. Terrasses au bord du fleuve à Rovaniemi, feux de kota à Saariselkä, menu dégustation face au lac à Aanaar, tout cela se savoure dans une lumière dorée continue. La moitié la plus calme et la plus belle de l'année gastronomique en Laponie.",
-    "midnightCtaGuide": "Lire le guide du soleil de minuit",
+    "midnightBody": "À Rovaniemi, le soleil ne se couche pas du 6 juin au 7 juillet. Plus au nord, cela dure plus longtemps. Vous pouvez alors dîner en terrasse et lire le menu sans lampe. Vérifiez les horaires, car certains restaurants ferment en été.",
+    "midnightCtaGuide": "Lire le guide gourmand de l’été",
     "midnightCtaStays": "Trouver un hébergement d'été",
     "cuisineHeadline": "Les piliers de la cuisine de Laponie",
     "cuisineLead": "Trois fondements de la scène culinaire unique de la Laponie.",
@@ -97,11 +97,11 @@
         },
         {
           "question": "Quelle est la meilleure période pour dîner dehors en Laponie ?",
-          "answer": "En plein été, quand le soleil ne se couche pas. À Rovaniemi, c'est du 6 juin au 7 juillet, à Inari environ du 22 mai au 22 juillet. Les terrasses restent ouvertes jusqu'à minuit, les feux de kota brûlent toujours et les tables au bord du lac, à Inari et Saariselkä, baignent dans une lumière dorée continue."
+          "answer": "De juin à août, quand les soirées sont claires. À Rovaniemi, le soleil ne se couche pas du 6 juin au 7 juillet, et plus au nord cela dure plus longtemps. Demandez au restaurant quand sa terrasse est ouverte. Prenez une veste, car les nuits sont fraîches."
         },
         {
           "question": "Sur quels ingrédients locaux repose la cuisine de Laponie ?",
-          "answer": "Rennes en liberté, omble arctique et corégone des lacs comme l'Inari, myrtilles et airelles sauvages, champignons et herbes cueillis à la main, et la mûre arctique ou plaquebière, l'« or de l'Arctique », qui ne mûrit sur les tourbières subarctiques que quelques semaines en juillet."
+          "answer": "Renne, corégone, omble et saumon. Mais aussi airelles, myrtilles et plaquebières, ainsi que des champignons de la forêt. Les plaquebières mûrissent dans les tourbières en juillet et se mangent en confiture l’hiver."
         }
       ]
     }
@@ -134,25 +134,25 @@
     "bottomLead": "Catalogue issu de Google Places (note × nombre d'avis, chaînes de fast-food exclues), puis choix éditorial du n°1 par ville. Chaque citation de cette page provient d'un avis Google réel. Mise à jour {{date}}.",
     "bottomPartner": "Vous êtes propriétaire d'un restaurant ? Les fiches partenaires bénéficient d'un texte éditorial, de plats mis en avant et d'une carte enrichie.",
     "cityVibes": {
-      "Rovaniemi": "Capitale de la Laponie, où la culture arctique rencontre l'ambition culinaire",
-      "Levi": "Repas au coin du feu après une journée sur les fjälls",
-      "Kittilä": "Village de fjäll au-delà du domaine de Levi",
-      "Inari": "Patrimoine sâme et ingrédients arctiques les plus purs",
-      "Saariselkä": "Dîner en pleine nature sous les aurores boréales",
-      "Kemi": "Là où la glace rencontre le feu, expériences saisonnières uniques",
-      "Ylläs": "Charme de village de fjäll et saveurs authentiques de Laponie",
-      "Tornio": "Caractère de ville-frontière et cuisine réconfortante finlandaise",
-      "Haparanda": "Traversez la frontière pour une fusion suédo-nordique",
-      "Sodankylä": "Traditions de ville fluviale et public du Festival du film du Soleil de Minuit",
-      "Pyhätunturi": "Repas au sommet du fjäll, porte d'entrée sud de la nature sauvage",
-      "Luosto": "Village au pied de la montagne d'améthyste avec restaurants en rondins de kelo",
-      "Muonio": "Hautes terres de la ceinture aurorale au-dessus de la limite des arbres",
-      "Hetta": "Carrefour d'Enontekiö à la jonction de trois frontières",
+      "Rovaniemi": "La plus grande ville de Laponie, avec le plus de restaurants",
+      "Levi": "Des restaurants au bord des pistes",
+      "Kittilä": "Un village près de Levi",
+      "Inari": "Cuisine sâme et poissons du lac",
+      "Saariselkä": "Un petit village de fjäll où tout est proche",
+      "Kemi": "Des restaurants au bord de la mer",
+      "Ylläs": "Deux villages de part et d’autre du fjäll",
+      "Tornio": "Une ville à la frontière suédoise",
+      "Haparanda": "Côté suédois, à pied depuis Tornio",
+      "Sodankylä": "Une bonne étape sur la route du nord",
+      "Pyhätunturi": "Un village à côté du parc national",
+      "Luosto": "Un petit village de fjäll",
+      "Muonio": "Un village au bord de la rivière, près des fjälls de Pallas",
+      "Hetta": "Le village principal d’Enontekiö",
       "Ruka": "Village de ski au pied du Rukatunturi",
       "Kuusamo": "Le centre-ville, à 22 km au sud des pistes de Ruka",
-      "Kemijärvi": "Ville ferroviaire la plus au nord avec tables au bord du fleuve",
-      "Salla": "Col sauvage + village de ski le plus à l'est de la Finlande",
-      "Posio": "Cœur lacustre et artisanal du pays de Riisitunturi"
+      "Kemijärvi": "Une ville au bord d’un lac",
+      "Salla": "Un village de fjäll près de la frontière est",
+      "Posio": "Des lacs et de l’artisanat, près de Riisitunturi"
     },
     "editorsPick": "Choix de la rédaction",
     "menuLabel": "Carte",
@@ -196,9 +196,9 @@
     "levi": {
       "name": "Levi",
       "title": "Restaurants à Levi : où manger",
-      "description": "Huit restaurants à Levi. La salle panoramique sur le mont, l’italien près des pistes et les adresses du village de Sirkka.",
+      "description": "Huit restaurants à Levi. La plupart sont au centre du village et un se trouve en haut du fjäll. Notes et liens vers les menus.",
       "h1": "Restaurants à Levi",
-      "tagline": "Des salles animées, des terrasses et une table en haut du fjäll.",
+      "tagline": "Des restaurants dans le village et un en haut du fjäll.",
       "intro": "Le village au pied du fjäll s'appelle officiellement Sirkka, et presque chaque adresse le dit. Panoramic Restaurant TUIKKU est en haut du fjäll, à 2,4 km du centre. Ämmilä et Wanha Hullu Poro sont voisins sur Rakkavaarantie, Ristorante Renna fait de l'italien une rue plus loin, et Saamen Kammi, Boneless et Kekäle remplissent le centre.",
       "know": [
         "Les adresses postales de Levi indiquent Sirkka ou Kittilä. C'est la même station : le village est Sirkka, la commune Kittilä.",
@@ -394,17 +394,17 @@
     "title": "Dîner sous le soleil de minuit en Laponie",
     "description": "Où manger sous le soleil de minuit. Terrasses, feux de kota et dîners tardifs à Rovaniemi, Levi, Inari et Saariselkä quand le soleil ne se couche pas.",
     "heroBadge": "Rovaniemi, du 6 juin au 7 juillet",
-    "heroH1Line1": "Une assiette dehors,",
-    "heroH1Line2": "le soleil au-dessus.",
-    "heroLead": "À Rovaniemi, le soleil reste au-dessus de l'horizon pendant un mois, à Inari pendant deux. Les terrasses restent ouvertes. Les feux de kota brûlent. Les restaurants glissent discrètement vers une palette d'été lac-et-fleuve et la Laponie devient la destination gastronomique d'été la plus sous-estimée d'Europe.",
-    "heroCtaWhere": "Où manger sous le soleil de minuit",
-    "heroCtaStays": "Trouver un hébergement soleil de minuit",
+    "heroH1Line1": "Dîner au soleil de minuit",
+    "heroH1Line2": "en Laponie",
+    "heroLead": "En été, vous pouvez manger dehors tard le soir, car il fait jour. À Rovaniemi, le soleil ne se couche pas du 6 juin au 7 juillet. Plus au nord, cela dure plus longtemps. Vérifiez les horaires d’été du restaurant avant de partir.",
+    "heroCtaWhere": "Voir les adresses",
+    "heroCtaStays": "Trouver un hébergement pour l’été",
     "whyKicker": "Ce qui change",
     "whyHeadline": "Quand le soleil ne se couche pas",
     "whyParagraphs": [
       "Aurores, neige et rennes dans l'obscurité, voilà la Laponie neuf mois par an. Les trois autres mois sont tout autre chose et la culture culinaire se met à leur hauteur.",
       "À Rovaniemi, le soleil ne se couche pas du 6 juin au 7 juillet, et à Inari cette période va de fin mai à fin juillet. À 1 h du matin, vous pouvez lire un menu dehors sans lampe torche. Des terrasses qui ferment à 21 h en hiver restent ouvertes jusqu'à minuit. Les tentes-kota organisent des services du soir à des heures qui semblent impossibles.",
-      "Les ingrédients changent aussi. Les herbes sauvages photosynthétisent vingt-quatre heures sur vingt-quatre. Les poissons de lac se nourrissent dans des eaux peu profondes et tièdes. Les champignons forestiers ne sont pas encore là, mais les mûres arctiques mûrissent dans les tourbières en fin de fenêtre. Les restaurants qui ont bâti leur réputation sur le gibier d'hiver basculent, discrètement, vers une palette plus légère de lac et de fleuve."
+      "En été, la carte propose souvent du poisson du lac et des pommes de terre nouvelles. Les plaquebières mûrissent fin juillet, puis viennent les myrtilles et, en août, les champignons."
     ],
     "citiesHeadline": "Quatre villes, quatre façons de manger le soleil",
     "citiesLead": "Chacune offre un angle différent sur le dîner sous soleil de minuit. Associez le repas à un séjour à distance de marche, ce sont les fenêtres où le bon hôtel compte autant que la bonne table.",
@@ -453,7 +453,7 @@
         ],
         "figures": [
           {
-            "value": "8",
+            "value": "7",
             "label": "mois d'hiver"
           },
           {
@@ -472,28 +472,28 @@
         ],
         "figures": [
           {
-            "value": "5 600",
-            "label": "éleveurs de rennes"
+            "value": "4 197",
+            "label": "propriétaires de rennes en 2024–2025"
           },
           {
-            "value": "200 000",
-            "label": "rennes"
+            "value": "179 509",
+            "label": "rennes en 2025"
           },
           {
             "value": "54",
             "label": "coopératives d'élevage"
           },
           {
-            "value": "1/3",
+            "value": "plus de 1/3",
             "label": "de la Finlande"
           },
           {
-            "value": "2 M kg",
-            "label": "de viande par an"
+            "value": "1,6–2 M kg",
+            "label": "de viande de renne par an"
           },
           {
-            "value": "60 M€",
-            "label": "de valeur par an"
+            "value": "27 %",
+            "label": "des propriétaires ont moins de 25 ans"
           }
         ],
         "figuresLabel": "L'élevage de rennes en chiffres"
@@ -510,9 +510,9 @@
       {
         "title": "L'or de l'Arctique ne mûrit que quelques semaines par an",
         "paragraphs": [
-          "Myrtilles, airelles, mûres arctiques et argousiers poussent à l'état sauvage. Girolles, cèpes et le précieux matsutake percent à travers la mousse. Les herbes sauvages, angélique, reine-des-prés, thym arctique, parfument l'air.",
+          "Dans les forêts poussent des myrtilles et des airelles, dans les tourbières des plaquebières. En fin d’été, on cueille des cèpes et des girolles.",
           "La mûre arctique, ou plaquebière, occupe une place particulière. Appelée <strong>lakka</strong> en finnois, elle pousse uniquement dans les tourbières arctiques et subarctiques, mûrit pendant quelques semaines en juillet et ne peut pas être cultivée commercialement. Sa couleur ambrée, sa douceur miellée et sa rareté en font l'« or de l'Arctique ». On la trouve en dessert, en liqueur et en garniture dans presque tous les restaurants gastronomiques de Laponie.",
-          "Ce qui rend ces ingrédients extraordinaires, ce n'est pas seulement leur goût, c'est leur environnement. Les conditions arctiques et la lumière estivale de 24 heures produisent des baies aux concentrations en vitamines, antioxydants et flavonoïdes supérieures à celles de leurs cousines du sud."
+          "On congèle les baies ou on en fait de la confiture pour l’hiver. C’est pourquoi elles sont à la carte toute l’année."
         ],
         "quote": "Marcher dans une forêt de Laponie en fin d'été, c'est marcher dans un supermarché."
       },
@@ -549,10 +549,10 @@
         "title": "Chacun peut cueillir partout, quel que soit le propriétaire",
         "paragraphs": [
           "La fin d'été dans une forêt de Laponie, c'est pratiquement faire ses courses. Le droit d'accès, <strong>jokamiehenoikeus</strong>, le permet : n'importe qui, local ou de passage, peut marcher, cueillir et ramasser dans la nature, quel que soit le propriétaire de la terre.",
-          "Ce n'est pas un geste symbolique. Cela façonne toute la culture culinaire. Les forêts de Finlande produisent quelque 500 millions de kilogrammes de myrtilles sauvages par an, mais seulement 5 à 10 % sont cueillis. Le reste nourrit la faune et réalimente l'écosystème.",
+          "Les forêts finlandaises produisent chaque année environ 500 millions de kilos de baies sauvages, selon les estimations. On en cueille 3 à 10 %.",
           "Nombre des meilleurs restaurants de Laponie emploient des cueilleurs professionnels à plein temps, qui passent l'été sur les fjälls et en lisière des forêts primaires. « De la ferme à la table » ne le décrit pas. C'est de la forêt à la table et la forêt commence derrière la porte de la cuisine."
         ],
-        "quote": "Myrtilles, airelles, framboises sauvages, champignons et herbes sauvages poussent en telle quantité que chaque Finlandais apprend à cueillir avant d'apprendre à conduire."
+        "quote": "Ne cueillez que les baies et les champignons que vous connaissez."
       },
       {
         "title": "Filets le matin, soupe sur la table le soir",
@@ -566,8 +566,8 @@
       {
         "title": "Aucun animal nourri au grain n'en approche",
         "paragraphs": [
-          "Il n'existe pas de fermes à rennes conventionnelles, les animaux parcourent environ 123 000 km² de nature sauvage, broutant lichens, mousses, herbes et feuilles de bouleau. Ils sont semi-domestiqués : les éleveurs les suivent et les gèrent, mais le mouvement appartient à l'animal.",
-          "Cela se sent dans la viande. Un renne qui a passé sa vie à arpenter les fjälls et à manger des plantes sauvages donne une viande maigre, riche en oméga-3 et profondément parfumée. Aucun animal d'élevage nourri au grain n'en approche.",
+          "Les rennes circulent librement dans les forêts et sur les fjälls. Ils mangent du lichen, de l’herbe, des feuilles et des champignons. Les éleveurs les rassemblent lors des tris de rennes.",
+          "La viande de renne est maigre et a un léger goût de gibier. On en fait du sauté, de la viande fumée, de la soupe et des saucisses.",
           "L'industrie finlandaise du renne fonctionne via 54 coopératives d'élevage avec des effectifs maximaux fixés par la loi. Les rassemblements d'automne décident combien peuvent être abattus pour maintenir la santé des troupeaux et l'équilibre du paysage. La production annuelle tourne autour de 2 millions de kilogrammes de viande."
         ],
         "quote": "Tout renne en Laponie finlandaise vit libre."
@@ -577,7 +577,7 @@
         "paragraphs": [
           "L'usage d'antibiotiques chez le bétail est parmi les plus faibles d'Europe. Les hivers froids servent de lutte naturelle contre les nuisibles, les insectes qui ravagent les climats chauds ne survivent pas au gel arctique. Le résultat : moins d'intervention chimique et des produits plus propres.",
           "L'eau du robinet est potable partout dans le pays. En Laponie, elle vient directement de certaines des sources souterraines les plus pures du continent, souvent la même eau tombée en neige sur un pâturage d'éleveur deux jours plus tôt.",
-          "Les plantes qui poussent dans des conditions rudes développent davantage de composés protecteurs. Une myrtille sauvage finlandaise contient 3 à 4 fois plus d'anthocyanes qu'une myrtille cultivée. La mûre arctique est riche en vitamine C, vitamine E et acides gras oméga. L'argousier porte plus de vitamine C par gramme que l'orange. Ce n'est pas du marketing, c'est de la botanique."
+          "Les baies se mangent dans le porridge, en tarte et avec la viande. Vous voulez en rapporter chez vous ? Les supermarchés en vendent surgelées et séchées."
         ],
         "quote": "L'agriculture finlandaise utilise moins de pesticides par hectare que presque tout autre pays de l'UE."
       }
@@ -588,12 +588,12 @@
     "ingredients": [
       {
         "name": "Renne",
-        "fact": "Près de 200 000 rennes parcourent la Laponie finlandaise, répartis sur 54 coopératives d'élevage, broutant en liberté lichens, mousses et plantes sauvages, sans parcs d'engraissement ni hormones de croissance. La viande est maigre et riche en fer, et le plat classique est le poronkäristys : du renne coupé très fin, sauté et servi avec purée de pommes de terre et airelle rouge.",
+        "fact": "On trouve du renne toute l’année. Le plat le plus connu est le sauté de renne (poronkäristys), avec purée de pommes de terre et airelles. Goûtez aussi le renne séché et fumé.",
         "season": "Toute l'année (abattage à l'automne)"
       },
       {
-        "name": "Omble arctique & saumon",
-        "fact": "Tirés de quelques-unes des rivières et des lacs les plus propres d'Europe. Le seul lac Inari donne omble arctique, corégone et truite fario, tous pêchés à l'état sauvage, jamais élevés dans les eaux de Laponie. La vieille façon de cuire le saumon est le loimulohi : un filet fixé sur une planche de bouleau et rôti lentement près d'une flamme ouverte.",
+        "name": "Omble arctique et saumon",
+        "fact": "L’omble et le corégone se pêchent dans les lacs de Laponie. Le saumon des restaurants vient souvent d’élevage, demandez donc si vous voulez du poisson sauvage. Le loimulohi est un saumon qui cuit sur une planche à côté du feu.",
         "season": "Été & automne"
       },
       {
@@ -602,28 +602,28 @@
         "season": "Juillet–août"
       },
       {
-        "name": "Myrtille sauvage",
-        "fact": "Les myrtilles sauvages finlandaises renferment trois à quatre fois plus d'anthocyanes que les myrtilles cultivées, et teignent les doigts d'un violet profond dès la cueillette. Les forêts en produisent environ 500 millions de kg par an, dont 5 à 10 pour cent seulement sont ramassés.",
+        "name": "Myrtille",
+        "fact": "Les myrtilles poussent dans presque toutes les forêts. Leur chair aussi est foncée. Le dessert classique est la tarte aux myrtilles.",
         "season": "Juillet–septembre"
       },
       {
         "name": "Airelle",
-        "fact": "La baie sauvage la plus cueillie de Finlande, à la fois acidulée et sucrée. Son acide benzoïque naturel permet à un pot d'airelles écrasées crues de tenir tout l'hiver sans cuisson, et c'est pourquoi la cuillerée aigre-douce accompagne presque chaque assiette de renne.",
+        "fact": "Les airelles sont acidulées. Écrasées, elles se gardent longtemps. C’est pour cela qu’on les sert depuis toujours avec la viande.",
         "season": "Août–octobre"
       },
       {
-        "name": "Champignons sauvages",
-        "fact": "Girolles dorées, cèpes et chanterelles en tube sortent en abondance dans les forêts de Laponie dès la fin de l'été. Chacun peut les ramasser : l'ancien droit d'accès à la nature autorise à cueillir champignons et baies dans presque toute forêt, quel qu'en soit le propriétaire.",
+        "name": "Champignons",
+        "fact": "Dans les forêts, on cueille des cèpes, des girolles et des chanterelles en tube. Tout le monde peut cueillir des champignons, mais ne mangez que ceux que vous connaissez avec certitude.",
         "season": "Août–octobre"
       },
       {
-        "name": "Gibier à plumes",
-        "fact": "Le lagopède des saules, riekko en finnois, est le gibier à plumes le plus prisé de Laponie : jadis nourriture ordinaire d'hiver, pris au collet dans la neige, aujourd'hui mets de choix des menus dégustation. Il est chassé à l'état sauvage en saison sous des quotas stricts, et n'arrive donc dans l'assiette qu'à la bonne période.",
+        "name": "Lagopède des saules",
+        "fact": "Le lagopède des saules vit sur les fjälls et dans les tourbières. On ne le chasse qu’en saison, il est donc rarement à la carte.",
         "season": "Septembre–mars"
       },
       {
         "name": "Herbes sauvages",
-        "fact": "Angélique arctique, reine-des-prés, épilobe et thym arctique, cueillis à la main dans les prairies des fjälls et à la lisière des forêts. Poussant sous des semaines de soleil de minuit qui ne se couche jamais, ils concentrent des huiles aromatiques : une petite pincée porte donc loin.",
+        "fact": "L’angélique, la reine-des-prés et l’épilobe s’utilisent comme aromates, en tisane et dans des boissons.",
         "season": "Juin–août"
       }
     ],

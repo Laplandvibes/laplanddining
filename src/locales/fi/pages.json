@@ -31,12 +31,12 @@
     "picksHeadline": "Aloita näistä kuudesta",
     "picksLead": "Saamelaista fine diningia, kota-illallisia ja tunturikeittiöitä. Kuusi paikkaa, joista aloittaisimme itse.",
     "picksCtaAll": "Selaa kaikkia {{count}} ravintolaa",
-    "midnightKicker": "Kesän Lappi",
-    "midnightHeadline1": "Illallinen kello yhdeltä yöllä.",
-    "midnightHeadline2": "Aurinko ei laske.",
-    "midnightBadge": "Rovaniemi 6.6.–7.7.",
-    "midnightBody": "Kesällä aurinko pysyy horisontin yläpuolella Rovaniemellä 32 vuorokautta ja Inarissa kaksi kuukautta. Rovaniemen jokirannan terassit, Saariselän kotanuotiot, Aanaarin järvelle avautuva tasting-menu: kaikki syödään yhtäjaksoisessa kultaisessa valossa. Lapin ruokavuoden hiljaisin ja paras puoli.",
-    "midnightCtaGuide": "Lue keskiyön auringon opas",
+    "midnightKicker": "Kesä Lapissa",
+    "midnightHeadline1": "Illallinen ulkona,",
+    "midnightHeadline2": "kun aurinko ei laske.",
+    "midnightBadge": "Rovaniemellä 6.6.–7.7.",
+    "midnightBody": "Rovaniemellä aurinko ei laske 6.6.–7.7. Pohjoisempana aika on pidempi. Silloin voit syödä terassilla illalla ja lukea ruokalistan ilman lamppua. Tarkista aukioloajat, sillä osa ravintoloista on kesällä kiinni.",
+    "midnightCtaGuide": "Lue kesän ruokaopas",
     "midnightCtaStays": "Etsi kesän yöpaikat",
     "cuisineHeadline": "Keittiön kohokohdat",
     "cuisineLead": "Kolme asiaa, joiden ympärille Lapin ruokakulttuuri rakentuu.",
@@ -95,11 +95,11 @@
         },
         {
           "question": "Milloin Lapissa kannattaa syödä ulkona?",
-          "answer": "Keskikesällä, kun aurinko ei laske. Rovaniemellä jakso on 6.6.–7.7. ja Inarissa noin 22.5.–22.7. Terassit ovat auki keskiyöhön, kotanuotiot palavat ja Inarin ja Saariselän järvenrantapöydät kylpevät yhtäjaksoisessa kultaisessa valossa."
+          "answer": "Kesäkuusta elokuuhun, kun illat ovat valoisia. Rovaniemellä aurinko ei laske 6.6.–7.7., ja pohjoisempana aika on pidempi. Tarkista ravintolasta, milloin terassi on auki. Ota takki, sillä yöt ovat viileitä."
         },
         {
           "question": "Mistä raaka-aineista Lapin ruoka rakentuu?",
-          "answer": "Vapaana laiduntava poro, nieriä ja siika Inarin kaltaisista järvistä, metsän mustikat ja puolukat, käsin kerätyt sienet ja villiyrtit sekä hilla, \"arktinen kulta\", joka kypsyy soilla vain muutaman viikon heinäkuussa."
+          "answer": "Poroa, siikaa, nieriää ja lohta. Lisäksi puolukkaa, mustikkaa ja hillaa sekä metsän sieniä. Hilla kypsyy soilla heinäkuussa, ja sitä saa talvella hillona."
         }
       ]
     }
@@ -132,25 +132,25 @@
     "bottomLead": "Lista pohjautuu Google Places -dataan (arvio × arvostelujen määrä, pikaruokaketjut suodatettu pois) ja toimitukselliseen valintaan: yksi ykkönen per kaupunki. Jokainen sitaatti on aito Google-arvostelu. Päivitetty {{date}}.",
     "bottomPartner": "Oletko ravintolan omistaja? Kumppanilistaukseen kuuluu käsin kirjoitettu esittely, ruokalistan kohokohdat ja laajennettu kortti.",
     "cityVibes": {
-      "Rovaniemi": "Lapin pääkaupunki, jossa arktinen kulttuuri ja kunnianhimoinen keittiö kohtaavat",
-      "Levi": "Takan ääressä, kun rinteet ovat takana",
-      "Kittilä": "Tunturikylä Levin keskuksen tuolla puolen",
-      "Inari": "Saamelaisperintö ja Lapin puhtaimmat raaka-aineet",
-      "Saariselkä": "Erämaaruokailua revontulten alla",
-      "Kemi": "Jää ja tuli kohtaavat: talven sesonkielämyksiä",
-      "Ylläs": "Tunturikylän tunnelmaa ja vahvoja lappilaisia makuja",
-      "Tornio": "Rajakaupungin luonnetta ja suomalaista sielunruokaa",
-      "Haparanda": "Käy rajan toisella puolella: ruotsalais-pohjoismaista fuusiota",
-      "Sodankylä": "Jokikaupungin perinteitä ja Sodankylän elokuvajuhlien yleisöä",
-      "Pyhätunturi": "Ruokaa tunturin huipulla, erämaan eteläportilla",
-      "Luosto": "Ametistitunturin kylä ja kelohirsiravintoloita",
-      "Muonio": "Revontulivyöhykkeen ylätasankoja puurajan yläpuolella",
-      "Hetta": "Enontekiö kolmen valtakunnan rajan tuntumassa",
+      "Rovaniemi": "Lapin suurin kaupunki, eniten ravintoloita",
+      "Levi": "Ravintoloita rinteiden vieressä",
+      "Kittilä": "Kylä Levin lähellä",
+      "Inari": "Saamelaista ruokaa ja järvikalaa",
+      "Saariselkä": "Pieni tunturikylä, kaikki lähellä",
+      "Kemi": "Ravintoloita meren rannalla",
+      "Ylläs": "Kaksi kylää tunturin eri puolilla",
+      "Tornio": "Kaupunki Ruotsin rajalla",
+      "Haparanda": "Ruotsin puolella, kävelymatkan päässä Torniosta",
+      "Sodankylä": "Hyvä pysähdys matkalla pohjoiseen",
+      "Pyhätunturi": "Kylä kansallispuiston vieressä",
+      "Luosto": "Pieni tunturikylä",
+      "Muonio": "Kylä joen varrella lähellä Pallastuntureita",
+      "Hetta": "Enontekiön kirkonkylä",
       "Ruka": "Hiihtokylä Rukatunturin juurella",
       "Kuusamo": "Kuusamon keskusta, 22 km Rukan rinteistä etelään",
-      "Kemijärvi": "Pohjoisin rautatiekaupunki ja jokirannan pöydät",
-      "Salla": "Erämaasola ja Suomen itäisin hiihtokylä",
-      "Posio": "Järvien ja käsityön sydän Riisitunturin maisemissa"
+      "Kemijärvi": "Kaupunki järven rannalla",
+      "Salla": "Tunturikylä itärajan lähellä",
+      "Posio": "Järviä ja käsityötä, lähellä Riisitunturi"
     },
     "editorsPick": "Toimituksen valinta",
     "menuLabel": "Ruokalista",
@@ -194,9 +194,9 @@
     "levi": {
       "name": "Levi",
       "title": "Ravintolat Levillä: missä syödä",
-      "description": "Kahdeksan ravintolaa Levillä. Panoraamasali tunturissa, italialainen rinteiden kupeessa ja Sirkan kylän omat paikat.",
+      "description": "Kahdeksan ravintolaa Levillä. Useimmat ovat kylän keskustassa ja yksi ylhäällä tunturissa. Arviot ja linkit ruokalistoihin.",
       "h1": "Ravintolat Levillä",
-      "tagline": "Vilkkaita ravintolasaleja, terasseja ja pöytä ylhäällä tunturissa.",
+      "tagline": "Ravintoloita kylässä ja yksi ylhäällä tunturissa.",
       "intro": "Tunturin juurella oleva kylä on virallisesti Sirkka, ja lähes jokainen osoite kertoo sen. Panoramic Restaurant TUIKKU on ylhäällä tunturissa, 2,4 km keskustasta. Ämmilä ja Wanha Hullu Poro ovat naapureita Rakkavaarantiellä, Ristorante Renna tekee italialaista kadun päässä, ja Saamen Kammi, Boneless ja Kekäle täyttävät keskustan.",
       "know": [
         "Levin postiosoitteissa lukee Sirkka tai Kittilä. Kyse on samasta keskuksesta: kylä on Sirkka, kunta Kittilä.",
@@ -391,18 +391,18 @@
   "midnightSunDining": {
     "title": "Illallinen yöttömän yön aikaan Lapissa",
     "description": "Missä syöt yöttömän yön aikaan. Terassit, kotatulet ja myöhäiset illalliset Rovaniemellä, Levillä, Inarissa ja Saariselällä, kun aurinko ei laske.",
-    "heroBadge": "Rovaniemi 6.6.–7.7.",
-    "heroH1Line1": "Lautanen ulkona,",
-    "heroH1Line2": "aurinko korkealla.",
-    "heroLead": "Rovaniemellä aurinko pysyy horisontin yläpuolella kuukauden ja Inarissa kaksi. Terassit pysyvät auki. Kotanuotiot palavat. Ravintolat siirtyvät hiljaisesti kesän järvi- ja jokipalettiin, ja Lapista tulee Euroopan aliarvostetuin kesän ruokakohde.",
-    "heroCtaWhere": "Missä syöt keskiyön auringon alla",
-    "heroCtaStays": "Etsi kesäkuun yöpaikat",
+    "heroBadge": "Rovaniemellä 6.6.–7.7.",
+    "heroH1Line1": "Illallinen yöttömän",
+    "heroH1Line2": "yön aikaan Lapissa",
+    "heroLead": "Kesällä voit syödä ulkona vielä myöhään illalla, koska on valoisaa. Rovaniemellä aurinko ei laske 6.6.–7.7. Pohjoisempana aika on pidempi. Tarkista ravintolan kesäajat ennen kuin lähdet.",
+    "heroCtaWhere": "Katso paikat",
+    "heroCtaStays": "Etsi majoitus kesäksi",
     "whyKicker": "Mikä muuttuu",
     "whyHeadline": "Kun aurinko ei laske",
     "whyParagraphs": [
       "Revontulet, lumi ja pimeässä liikkuvat porot: sellainen Lappi on yhdeksän kuukautta vuodesta. Jäljelle jää kolme kuukautta, jolloin maa muuttuu täysin ja ruokakulttuuri muuttuu sen mukana.",
       "Rovaniemellä aurinko ei laske 6.6.–7.7., ja Inarissa yötön yö kestää toukokuun lopulta heinäkuun loppupuolelle. Kello yhdeltä yöllä menun voi lukea ulkona ilman taskulamppua. Terassit, jotka talvella sulkeutuvat yhdeksältä, ovat nyt auki keskiyöhön. Kodassa syödään kesäillallisia aikoina, jotka tuntuvat järjettömiltä.",
-      "Raaka-aineet vaihtuvat samalla. Villiyrtit yhteyttävät vuorokauden ympäri. Järvikalat ruokailevat matalassa lämpimässä vedessä. Metsäsienet eivät ole vielä liikkeellä, mutta hillat kypsyvät soilla jakson lopussa. Talven riistamenuihin tottuneet ravintolat siirtyvät vähitellen keveämpään, järvi- ja jokipainotteiseen palettiin."
+      "Kesällä listalla on usein järvikalaa ja uusia perunoita. Hilla kypsyy heinäkuun lopulla, mustikka sen jälkeen ja sienet elokuussa."
     ],
     "citiesHeadline": "Neljä kaupunkia, neljä tapaa syödä auringon alla",
     "citiesLead": "Jokainen niistä tarjoaa keskiyön auringon ruokailuun oman näkökulmansa. Yhdistä ateria kävelymatkan päässä olevaan yöpaikkaan: näinä viikkoina oikea hotelli on yhtä tärkeä kuin oikea pöytä.",
@@ -451,7 +451,7 @@
         ],
         "figures": [
           {
-            "value": "8",
+            "value": "7",
             "label": "kuukautta talvea"
           },
           {
@@ -470,28 +470,28 @@
         ],
         "figures": [
           {
-            "value": "5 600",
-            "label": "poronhoitajaa"
+            "value": "4 197",
+            "label": "poronomistajaa vuonna 2024–2025"
           },
           {
-            "value": "200 000",
-            "label": "poroa"
+            "value": "179 509",
+            "label": "eloporoa vuonna 2025"
           },
           {
             "value": "54",
             "label": "paliskuntaa"
           },
           {
-            "value": "1/3",
+            "value": "yli 1/3",
             "label": "Suomen pinta-alasta"
           },
           {
-            "value": "2 milj. kg",
-            "label": "lihaa vuodessa"
+            "value": "1,6–2 milj. kg",
+            "label": "poronlihaa vuodessa"
           },
           {
-            "value": "60 M€",
-            "label": "elinkeinon arvo vuodessa"
+            "value": "27 %",
+            "label": "omistajista alle 25-vuotiaita"
           }
         ],
         "figuresLabel": "Poronhoito lukuina"
@@ -508,9 +508,9 @@
       {
         "title": "Arktinen kulta kypsyy kaksi viikkoa vuodessa",
         "paragraphs": [
-          "Mustikkaa, puolukkaa, hillaa ja tyrniä kasvaa villinä. Sieniä nousee maasta: kantarelleja, herkkutatteja, suppilo­vahveroita ja matsutakea. Villiyrtit, kuten väinönputki, mesiangervo ja kangasajuruoho, tuoksuvat ilmassa.",
+          "Metsissä kasvaa mustikkaa ja puolukkaa, soilla hillaa. Loppukesällä kerätään tatteja ja kantarelleja.",
           "Hillalla on oma erityinen paikkansa lappilaisessa ruokakulttuurissa. <strong>Lakka</strong> kasvaa vain arktisilla ja subarktisilla soilla, kypsyy parin viikon ajan heinäkuussa, eikä sitä voi viljellä kaupallisesti. Sen meripihkanvärinen sävy, hunajainen makeus ja harvinaisuus tekevät siitä \"arktisen kullan\". Sitä löytyy jälkiruoista, likööreistä ja koristeena lähes joka fine dining -ravintolasta.",
-          "Villi raaka-aine on poikkeuksellinen myös ympäristönsä takia. Arktinen ilmasto ja kesän ympärivuorokautinen valo tuottavat marjoja, joissa on enemmän vitamiineja, antioksidantteja ja flavonoideja kuin etelämpänä."
+          "Marjat pakastetaan tai keitetään hilloksi talvea varten. Siksi niitä on ruokalistoilla ympäri vuoden."
         ],
         "quote": "Käy lappilaisessa metsässä loppukesästä, niin kävelet ruokakaupassa."
       },
@@ -547,10 +547,10 @@
         "title": "Kuka tahansa saa poimia missä tahansa, omisti maan kuka hyvänsä",
         "paragraphs": [
           "Loppukesästä lappilainen metsä on käytännössä ruokakauppa. Jokamiehenoikeus tekee tämän mahdolliseksi: kuka tahansa, paikallinen tai vieras, saa kävellä, sienestää ja marjastaa metsässä riippumatta siitä, kuka maan omistaa.",
-          "Tämä ei ole pelkkä mukava lakipykälä: se muovaa koko ruokakulttuurin. Suomen metsät tuottavat arviolta 500 miljoonaa kiloa villimustikkaa vuosittain, mutta vain 5–10 prosenttia poimitaan. Loput ruokkivat metsän eläimiä ja palautuvat ekosysteemin kiertoon.",
+          "Suomen metsissä kypsyy joka vuosi arviolta noin 500 miljoonaa kiloa luonnonmarjoja. Niistä poimitaan 3–10 prosenttia.",
           "Monet Lapin parhaista ravintoloista pitävät palkkalistallaan ammatti­keräilijöitä, jotka viettävät kesän tunturiniityillä ja vanhojen metsien laidoilla. \"Pellolta pöytään\" ei kuvaa tätä. Täällä ruoka kulkee metsästä pöytään, ja metsä alkaa heti keittiön oven takaa."
         ],
-        "quote": "Mustikkaa, puolukkaa, vatukkaa, sieniä ja villiyrttejä on niin paljon, että jokainen suomalainen oppii poimimaan ennen kuin oppii ajamaan."
+        "quote": "Poimi vain ne marjat ja sienet, jotka tunnet."
       },
       {
         "title": "Verkot aamulla, keitto pöydässä illalla",
@@ -564,8 +564,8 @@
       {
         "title": "Mikään viljalla ruokittu eläin ei pääse lähellekään",
         "paragraphs": [
-          "Porotiloja ei tavanomaisessa mielessä ole: eläimet vaeltavat noin 123 000 neliökilometrin alueella ja syövät jäkälää, sammalta, villiheinää ja koivun lehtiä. Ne ovat puolikesyjä: poronhoitajat seuraavat ja paimentavat niitä, mutta liikkuminen on poron oma asia.",
-          "Tämä näkyy lihassa. Vapaasti laiduntava poro, joka on viettänyt elämänsä tunturimaisemissa kävellen ja villikasveja syöden, tuottaa vähärasvaista lihaa, jossa on runsaasti omega-3-rasvahappoja ja syvä maku. Mikään viljalla ruokittu tuotantoeläin ei pääse lähellekään.",
+          "Porot kulkevat vapaana metsissä ja tuntureilla. Ne syövät jäkälää, heinää, lehtiä ja sieniä. Poronhoitajat kokoavat ne yhteen erotuksissa.",
+          "Poronliha on vähärasvaista ja maistuu vähän riistalta. Siitä tehdään käristystä, savulihaa, keittoa ja makkaraa.",
           "Suomen porotalous on järjestetty 54 paliskuntaan, joiden suurimmat sallitut poromäärät on rajattu laissa. Syksyiset erotukset määrittävät, kuinka monta poroa teurastetaan, jotta tokat pysyvät terveinä ja maisema tasapainossa. Vuosituotto on noin 2 miljoonaa kiloa lihaa."
         ],
         "quote": "Jokainen poro Suomen Lapissa elää vapaana."
@@ -575,7 +575,7 @@
         "paragraphs": [
           "Antibioottien käyttö kotieläintaloudessa on Euroopan alhaisimpia. Kylmät talvet toimivat luonnollisena tuholaistorjuntana: lämpimämmän ilmaston tuhohyönteiset eivät selviä arktisesta pakkasesta. Tuloksena on vähemmän kemiallista torjuntaa ja puhtaampaa satoa.",
           "Hanavesi on juotavaa kaikkialla maassa. Lapissa se tulee suoraan Euroopan puhtaimpiin kuuluvista pohjavesilähteistä, usein samasta vedestä, joka pari vuorokautta aiemmin satoi lumena porolaitumelle.",
-          "Ankarissa olosuhteissa kasvavat kasvit kehittävät enemmän suojayhdisteitä. Suomalaisessa villimustikassa on 3–4 kertaa enemmän antosyaaneja kuin lauhkean ilmaston viljellyssä pensasmustikassa. Hillassa on runsaasti C- ja E-vitamiinia sekä omegarasvahappoja. Tyrnissä on grammaa kohden enemmän C-vitamiinia kuin appelsiineissa. Tämä ei ole markkinointia, vaan kasvitiedettä."
+          "Marjoja syödään puurossa, piirakassa ja lihan kanssa. Ostatko marjoja kotiin? Pakastettuja ja kuivattuja saa ruokakaupasta."
         ],
         "quote": "Suomalainen maatalous käyttää torjunta-aineita hehtaaria kohden vähemmän kuin lähes mikään muu EU-maa."
       }
@@ -586,12 +586,12 @@
     "ingredients": [
       {
         "name": "Poro",
-        "fact": "Noin 200 000 poroa kulkee Suomen Lapissa 54 paliskunnassa, vapaana laiduntaen jäkälää, sammalta ja villikasveja, ilman tehotuotantoa ja kasvuhormoneja. Liha on vähärasvaista ja rautapitoista, ja klassikkoannos on poronkäristys: ohueksi höylättyä poroa paistettuna, lisänä perunamuusi ja puolukka.",
+        "fact": "Poronlihaa saa ympäri vuoden. Tutuin annos on poronkäristys perunamuusin ja puolukan kanssa. Kokeile myös kuivalihaa ja savuporoa.",
         "season": "Ympäri vuoden (syksyn teurastus)"
       },
       {
         "name": "Nieriä ja lohi",
-        "fact": "Nostettu Euroopan puhtaimpiin kuuluvista joista ja järvistä. Pelkkä Inarijärvi antaa nieriää, siikaa ja taimenta, kaikki villinä pyydettyä, ei koskaan Lapin vesissä kasvatettua. Vanha tapa kypsentää lohta on loimulohi: filee kiinnitetään koivulautaan ja paistetaan hitaasti avotulen vieressä.",
+        "fact": "Nieriää ja siikaa pyydetään Lapin järvistä. Ravintolan lohi on usein kasvatettua, joten kysy, jos haluat villiä kalaa. Loimulohi kypsyy laudalla tulen vieressä.",
         "season": "Kesä ja syksy"
       },
       {
@@ -600,28 +600,28 @@
         "season": "Heinä–elokuu"
       },
       {
-        "name": "Villimustikka",
-        "fact": "Suomalaisissa villimustikoissa on kolmesta neljään kertaa enemmän antosyaaneja kuin viljellyissä pensasmustikoissa, ja ne värjäävät sormet tummanvioleteiksi heti poiminnassa. Metsät tuottavat arviolta 500 miljoonaa kiloa vuodessa, josta vain 5–10 prosenttia kerätään talteen.",
+        "name": "Mustikka",
+        "fact": "Mustikkaa kasvaa melkein joka metsässä. Se on tumma myös sisältä. Klassinen jälkiruoka on mustikkapiirakka.",
         "season": "Heinä–syyskuu"
       },
       {
         "name": "Puolukka",
-        "fact": "Suomen poimituin villimarja, yhtä aikaa kirpeä ja makea. Luontaisen bentsoehapon ansiosta raakasurvottu puolukka säilyy läpi talven ilman keittämistä, ja siksi makeankirpeä lusikallinen kuuluu lähes jokaisen poroannoksen viereen.",
+        "fact": "Puolukka on kirpeä. Se säilyy survottuna pitkään. Siksi sitä on ollut aina lihan vieressä.",
         "season": "Elo–lokakuu"
       },
       {
-        "name": "Villisienet",
-        "fact": "Keltaisia kantarelleja, herkkutatteja ja suppilovahveroita nousee Lapin metsissä runsaasti loppukesästä alkaen. Kuka tahansa saa kerätä niitä: ikivanha jokamiehenoikeus sallii sienten ja marjojen poiminnan lähes kaikissa metsissä, omistajasta riippumatta.",
+        "name": "Sienet",
+        "fact": "Metsistä kerätään tatteja, kantarelleja ja suppilovahveroita. Sieniä saa poimia vapaasti, mutta syö vain niitä, jotka tunnet varmasti.",
         "season": "Elo–lokakuu"
       },
       {
-        "name": "Riistalinnut",
-        "fact": "Riekko on Lapin arvostetuin riistalintu: ennen jokapäiväistä talviruokaa, joka pyydettiin ansoilla hangesta, nykyään maistelumenujen herkku. Se pyydetään villinä metsästyskaudella tarkkojen kiintiöiden mukaan, joten se päätyy lautaselle vain sesonkina.",
+        "name": "Riekko",
+        "fact": "Riekko on tunturien ja soiden lintu. Sitä metsästetään vain metsästysaikana, joten sitä on harvoin ruokalistalla.",
         "season": "Syys–maaliskuu"
       },
       {
         "name": "Villiyrtit",
-        "fact": "Väinönputkea, mesiangervoa, maitohorsmaa ja kangasajuruohoa, kerättynä käsin tunturiniityiltä ja metsänreunoilta. Viikkoja kestävän keskiyön auringon alla ne kehittävät väkeviä aromiöljyjä, joten pienikin ripaus riittää pitkälle.",
+        "fact": "Väinönputkea, mesiangervoa ja maitohorsmaa käytetään mausteena, teessä ja juomissa.",
         "season": "Kesä–elokuu"
       }
     ],

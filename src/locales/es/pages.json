@@ -33,12 +33,12 @@
     "picksHeadline": "Empiece por estos seis",
     "picksLead": "Alta cocina sami, fuegos de kota y cocinas en lo alto del fell. Seis lugares que nosotros reservaríamos primero.",
     "picksCtaAll": "Ver los {{count}} restaurantes",
-    "midnightKicker": "El verano de Laponia",
-    "midnightHeadline1": "Cena a la 1 de la madrugada.",
-    "midnightHeadline2": "El sol sigue en lo alto.",
+    "midnightKicker": "Verano en Laponia",
+    "midnightHeadline1": "Cena al aire libre,",
+    "midnightHeadline2": "cuando el sol no se pone.",
     "midnightBadge": "Rovaniemi, del 6 jun al 7 jul",
-    "midnightBody": "En verano, el sol permanece sobre el horizonte 32 días en Rovaniemi y dos meses en Inari. Terrazas a orillas del río en Rovaniemi, fuegos de kota en Saariselkä, el menú degustación con vistas al lago, en Aanaar, todo se come bajo una luz dorada continua. La mitad más tranquila, y mejor, del año gastronómico de Laponia.",
-    "midnightCtaGuide": "Lea la guía del sol de medianoche",
+    "midnightBody": "En Rovaniemi el sol no se pone del 6 de junio al 7 de julio. Más al norte dura más tiempo. Entonces puede cenar en la terraza y leer la carta sin lámpara. Consulte los horarios, porque algunos restaurantes cierran en verano.",
+    "midnightCtaGuide": "Lea la guía gastronómica del verano",
     "midnightCtaStays": "Buscar alojamiento de verano",
     "cuisineHeadline": "Lo más destacado de la cocina",
     "cuisineLead": "Tres pilares de la singular escena culinaria de Laponia.",
@@ -97,11 +97,11 @@
         },
         {
           "question": "¿Cuándo es la mejor época para comer al aire libre en Laponia?",
-          "answer": "En pleno verano, cuando el sol no se pone. En Rovaniemi es del 6 de junio al 7 de julio y en Inari, aproximadamente del 22 de mayo al 22 de julio. Las terrazas permanecen abiertas hasta la medianoche, los fuegos de kota siguen encendidos y las mesas junto al lago en Inari y Saariselkä se bañan en una luz dorada continua."
+          "answer": "De junio a agosto, cuando las tardes son claras. En Rovaniemi el sol no se pone del 6 de junio al 7 de julio, y más al norte dura más tiempo. Pregunte al restaurante cuándo abre la terraza. Lleve una chaqueta, porque las noches son frescas."
         },
         {
           "question": "¿Sobre qué ingredientes locales se construye la cocina de Laponia?",
-          "answer": "Renos en libertad, salvelino ártico y corégono de lagos como el Inari, arándanos azules y arándanos rojos silvestres, hongos y hierbas recogidos a mano, y la mora de los pantanos, el \"oro del Ártico\", que madura en las turberas subárticas solo unas semanas en julio."
+          "answer": "Reno, corégono, salvelino ártico y salmón. También arándanos rojos, arándanos azules y moras de los pantanos, y setas del bosque. Las moras de los pantanos maduran en las turberas en julio y en invierno se comen en mermelada."
         }
       ]
     }
@@ -134,25 +134,25 @@
     "bottomLead": "Catálogo extraído de Google Places (valoración × número de reseñas, cadenas de comida rápida excluidas) y, después, elegido editorialmente el mejor de cada ciudad. Cada cita de esta página procede de una reseña real de Google. Actualizado el {{date}}.",
     "bottomPartner": "¿Es propietario de un restaurante? Las fichas de Socio Destacado incluyen textos redactados a mano, lo más destacado del menú y una tarjeta mejorada.",
     "cityVibes": {
-      "Rovaniemi": "Capital de Laponia, donde la cultura ártica se encuentra con la ambición culinaria",
-      "Levi": "Cenar junto al fuego tras una jornada en los fells",
-      "Kittilä": "Pueblo de montaña más allá del bullicio de la estación de Levi",
-      "Inari": "Herencia sami y los ingredientes árticos más puros",
-      "Saariselkä": "Cenar en plena naturaleza bajo la aurora boreal",
-      "Kemi": "Donde el hielo se encuentra con el fuego, experiencias de temporada únicas",
-      "Ylläs": "El encanto de un pueblo de montaña con auténticos sabores de Laponia",
-      "Tornio": "Carácter de ciudad fronteriza y cocina casera finlandesa",
-      "Haparanda": "Cruce la frontera para una fusión sueco-nórdica",
-      "Sodankylä": "Tradiciones de pueblo ribereño y el público del Festival de Cine del Sol de Medianoche",
-      "Pyhätunturi": "Cenar en lo alto del fell, en la puerta sur a la naturaleza salvaje",
-      "Luosto": "Pueblo de la montaña de amatista con restaurantes de troncos de kelo",
-      "Muonio": "Tierras altas del cinturón de auroras, por encima del límite del bosque",
-      "Hetta": "Centro de Enontekiö en el cruce de tres fronteras",
+      "Rovaniemi": "La ciudad más grande de Laponia, con más restaurantes",
+      "Levi": "Restaurantes junto a las pistas",
+      "Kittilä": "Un pueblo cerca de Levi",
+      "Inari": "Cocina sami y pescado de lago",
+      "Saariselkä": "Un pequeño pueblo de fell con todo cerca",
+      "Kemi": "Restaurantes junto al mar",
+      "Ylläs": "Dos pueblos a ambos lados del fell",
+      "Tornio": "Una ciudad en la frontera con Suecia",
+      "Haparanda": "En el lado sueco, a pie desde Tornio",
+      "Sodankylä": "Una buena parada de camino al norte",
+      "Pyhätunturi": "Un pueblo junto al parque nacional",
+      "Luosto": "Un pequeño pueblo de fell",
+      "Muonio": "Un pueblo junto al río, cerca de los fells de Pallas",
+      "Hetta": "El pueblo principal de Enontekiö",
       "Ruka": "Pueblo de esquí al pie del Rukatunturi",
       "Kuusamo": "Centro de la ciudad, 22 km al sur de las pistas de Ruka",
-      "Kemijärvi": "La ciudad ferroviaria más septentrional, con mesas a orillas del río",
-      "Salla": "Paso natural y el pueblo de esquí más oriental de Finlandia",
-      "Posio": "Corazón de lagos y artesanía en la región de Riisitunturi"
+      "Kemijärvi": "Una ciudad a orillas de un lago",
+      "Salla": "Un pueblo de fell cerca de la frontera oriental",
+      "Posio": "Lagos y artesanía, cerca de Riisitunturi"
     },
     "editorsPick": "Elección de la redacción",
     "menuLabel": "Carta",
@@ -196,9 +196,9 @@
     "levi": {
       "name": "Levi",
       "title": "Restaurantes en Levi: dónde comer",
-      "description": "Ocho restaurantes en Levi. El comedor panorámico en el monte, un italiano junto a las pistas y los locales del pueblo de Sirkka.",
+      "description": "Ocho restaurantes en Levi. La mayoría está en el centro del pueblo y uno, en lo alto del fell. Valoraciones y enlaces a las cartas.",
       "h1": "Restaurantes en Levi",
-      "tagline": "Salas llenas, terrazas y una mesa arriba en el fell.",
+      "tagline": "Restaurantes en el pueblo y uno en lo alto del fell.",
       "intro": "El pueblo al pie del fell se llama oficialmente Sirkka, y casi todas las direcciones lo dicen. Panoramic Restaurant TUIKKU está arriba en el fell, a 2,4 km del centro. Ämmilä y Wanha Hullu Poro son vecinos en Rakkavaarantie, Ristorante Renna hace italiano una calle más allá, y Saamen Kammi, Boneless y Kekäle completan el centro.",
       "know": [
         "En las direcciones postales de Levi pone Sirkka o Kittilä. Es la misma estación: el pueblo es Sirkka, el municipio Kittilä.",
@@ -394,17 +394,17 @@
     "title": "Cenas bajo el sol de medianoche en Laponia",
     "description": "Dónde comer bajo el sol de medianoche. Terrazas, fuegos de kota y cenas tardías en Rovaniemi, Levi, Inari y Saariselkä cuando el sol no se pone.",
     "heroBadge": "Rovaniemi, del 6 jun al 7 jul",
-    "heroH1Line1": "Un plato al aire libre,",
-    "heroH1Line2": "el sol en lo alto.",
-    "heroLead": "En Rovaniemi el sol no baja del horizonte durante un mes, y en Inari durante dos. Las terrazas siguen abiertas. Los fuegos de kota siguen encendidos. Los restaurantes pasan, sin alharacas, a una paleta veraniega de lago y río y Laponia se convierte en el destino gastronómico de verano más infravalorado de Europa.",
-    "heroCtaWhere": "Dónde comer bajo el sol de medianoche",
-    "heroCtaStays": "Buscar alojamientos con sol de medianoche",
+    "heroH1Line1": "Cenar con sol de medianoche",
+    "heroH1Line2": "en Laponia",
+    "heroLead": "En verano puede comer al aire libre hasta tarde, porque hay luz. En Rovaniemi el sol no se pone del 6 de junio al 7 de julio. Más al norte dura más tiempo. Consulte el horario de verano del restaurante antes de salir.",
+    "heroCtaWhere": "Ver los sitios",
+    "heroCtaStays": "Buscar alojamiento para el verano",
     "whyKicker": "Qué cambia",
     "whyHeadline": "Cuando el sol nunca se pone",
     "whyParagraphs": [
       "Aurora, nieve y renos en la oscuridad: así es Laponia nueve meses al año. Los otros tres son algo completamente distinto y la cultura gastronómica está a la altura.",
       "En Rovaniemi el sol no se pone entre el 6 de junio y el 7 de julio, y en Inari las noches blancas van de finales de mayo a finales de julio. A la 1 de la madrugada usted puede leer un menú al aire libre sin linterna. Las terrazas que en invierno cierran a las 9 de la noche siguen abiertas hasta medianoche. Las tiendas kota sirven cenas de verano a horas que parecen imposibles.",
-      "Los ingredientes también cambian. Las hierbas silvestres hacen la fotosíntesis las 24 horas. Los peces de lago se alimentan en aguas someras y templadas. Las setas del bosque aún no han salido, pero las moras de los pantanos maduran al final de la ventana. Los restaurantes que se hicieron un nombre con la caza de invierno pasan, discretamente, a una paleta más ligera de lago y río."
+      "En verano la carta suele tener pescado de lago y patatas nuevas. Las moras de los pantanos maduran a finales de julio, después los arándanos azules y, en agosto, las setas."
     ],
     "citiesHeadline": "Cuatro ciudades, cuatro maneras de comerse el sol",
     "citiesLead": "Cada una le ofrece una mirada distinta sobre las cenas bajo el sol de medianoche. Combine la comida con un alojamiento a pocos pasos, estas son las semanas en que el hotel acertado importa tanto como la mesa acertada.",
@@ -453,7 +453,7 @@
         ],
         "figures": [
           {
-            "value": "8",
+            "value": "7",
             "label": "meses de invierno"
           },
           {
@@ -472,28 +472,28 @@
         ],
         "figures": [
           {
-            "value": "5.600",
-            "label": "pastores de renos"
+            "value": "4.197",
+            "label": "propietarios de renos en 2024–2025"
           },
           {
-            "value": "200.000",
-            "label": "renos"
+            "value": "179.509",
+            "label": "renos en 2025"
           },
           {
             "value": "54",
             "label": "cooperativas de pastoreo"
           },
           {
-            "value": "1/3",
+            "value": "más de 1/3",
             "label": "de Finlandia"
           },
           {
-            "value": "2 M kg",
-            "label": "de carne al año"
+            "value": "1,6–2 M kg",
+            "label": "de carne de reno al año"
           },
           {
-            "value": "60 M€",
-            "label": "de valor al año"
+            "value": "27 %",
+            "label": "de los propietarios tiene menos de 25 años"
           }
         ],
         "figuresLabel": "La cría de renos en cifras"
@@ -510,9 +510,9 @@
       {
         "title": "El oro del Ártico madura un par de semanas al año",
         "paragraphs": [
-          "El arándano azul, el arándano rojo, la mora de los pantanos y el espino amarillo crecen silvestres. Rebozuelos, boletus y el preciado matsutake brotan entre el musgo. Hierbas silvestres, angélica, reina de los prados, tomillo ártico, perfuman el aire.",
+          "En los bosques crecen arándanos azules y rojos, y en las turberas, moras de los pantanos. A finales del verano se recogen boletus y rebozuelos.",
           "La mora de los pantanos ocupa un lugar especial. Llamada <strong>lakka</strong> en finlandés, crece solo en las turberas árticas y subárticas, madura durante un par de semanas en julio y no puede cultivarse comercialmente. Su color ámbar, su dulzor de miel y su rareza la convierten en el \"oro del Ártico\". La encontrará en postres, licores y como guarnición en casi todos los restaurantes de alta cocina de Laponia.",
-          "Lo que hace extraordinarios a estos ingredientes no es solo su sabor, es su entorno. Las condiciones árticas y las 24 horas de luz veraniega producen bayas con mayores concentraciones de vitaminas, antioxidantes y flavonoides que sus homólogas del sur."
+          "Las bayas se congelan o se hacen mermelada para el invierno. Por eso están en las cartas todo el año."
         ],
         "quote": "Camine por un bosque de Laponia a finales de verano y estará caminando por un supermercado."
       },
@@ -549,10 +549,10 @@
         "title": "Cualquiera puede recolectar en cualquier lugar, sea de quien sea la tierra",
         "paragraphs": [
           "El final del verano en un bosque de Laponia es, en la práctica, ir a la compra. El derecho de todos, <strong>jokamiehenoikeus</strong>, lo hace posible: cualquiera, residente o de visita, puede caminar, recolectar y recoger por toda la naturaleza, sea de quien sea la tierra.",
-          "No es un gesto simbólico. Da forma a toda la cultura gastronómica. Los bosques de Finlandia producen unos 500 millones de kilogramos de arándanos azules silvestres al año, pero solo se recoge entre el 5 y el 10 %. El resto alimenta a la fauna y repone el ecosistema.",
+          "En los bosques de Finlandia maduran cada año unos 500 millones de kilos de bayas silvestres, según las estimaciones. Se recoge entre el 3 y el 10 %.",
           "Muchos de los mejores restaurantes de Laponia tienen recolectores profesionales en nómina, que pasan el verano en los fells y en los lindes del bosque maduro. \"De la granja a la mesa\" no lo describe. Esto es del bosque a la mesa y el bosque empieza detrás de la puerta de la cocina."
         ],
-        "quote": "El arándano azul, el arándano rojo, la frambuesa silvestre, las setas y las hierbas silvestres crecen en tal cantidad que todo finlandés aprende a recolectar antes que a conducir."
+        "quote": "Recoja solo las bayas y setas que conozca."
       },
       {
         "title": "Las redes por la mañana, la sopa en la mesa al anochecer",
@@ -566,8 +566,8 @@
       {
         "title": "Ningún animal alimentado con grano se le acerca",
         "paragraphs": [
-          "No hay granjas de renos convencionales, los animales recorren unos 123.000 km² de naturaleza salvaje, pastando líquenes, musgo, hierbas silvestres y hojas de abedul. Están semidomesticados: los pastores los rastrean y gestionan, pero el movimiento es del propio animal.",
-          "Se nota en la carne. Un reno en libertad que ha pasado la vida recorriendo los fells y comiendo plantas silvestres da una carne magra, rica en ácidos grasos omega-3 y de sabor profundo. Ningún animal de granja alimentado con grano se le acerca.",
+          "Los renos andan libres por bosques y fells. Comen líquenes, hierba, hojas y setas. Los pastores los reúnen en las separaciones de renos.",
+          "La carne de reno es magra y sabe un poco a caza. Con ella se preparan salteados, carne ahumada, sopa y salchichas.",
           "El sector finlandés del reno se gestiona a través de 54 cooperativas de pastoreo con tamaños máximos de rebaño limitados por ley. Los rodeos de otoño deciden cuántos pueden sacrificarse para mantener los rebaños sanos y el paisaje en equilibrio. La producción anual ronda los 2 millones de kilogramos de carne."
         ],
         "quote": "Todos los renos de la Laponia finlandesa viven en libertad."
@@ -577,7 +577,7 @@
         "paragraphs": [
           "El uso de antibióticos en el ganado es de los más bajos de Europa. Los inviernos fríos actúan como control natural de plagas, los insectos que asolan los climas más cálidos sencillamente no sobreviven a la helada ártica. El resultado es menos intervención química y productos más limpios.",
           "El agua del grifo es potable en todo el país. En Laponia procede directamente de algunas de las fuentes de aguas subterráneas más puras del continente, a menudo la misma agua que cayó como nieve sobre un pasto de renos dos días antes.",
-          "Las plantas que crecen en condiciones duras desarrollan más compuestos protectores. Un arándano azul silvestre finlandés contiene de 3 a 4 veces más antocianinas que un arándano cultivado. Las moras de los pantanos son ricas en vitamina C, vitamina E y ácidos grasos omega. El espino amarillo lleva más vitamina C por gramo que la naranja. Esto no es marketing, es botánica."
+          "Las bayas se comen con gachas, en tartas y con carne. ¿Quiere llevarse algunas a casa? En los supermercados las hay congeladas y secas."
         ],
         "quote": "La agricultura finlandesa usa menos pesticida por hectárea que casi cualquier otro país de la UE."
       }
@@ -588,12 +588,12 @@
     "ingredients": [
       {
         "name": "Reno",
-        "fact": "Cerca de 200.000 renos recorren la Laponia finlandesa repartidos en 54 distritos de pastoreo, alimentándose en libertad de líquenes, musgo y plantas silvestres, sin corrales de engorde ni hormonas de crecimiento. La carne es magra y rica en hierro, y el plato clásico es el poronkäristys: reno cortado muy fino, salteado y servido con puré de patata y arándano rojo.",
+        "fact": "Hay carne de reno todo el año. El plato más conocido es el reno salteado (poronkäristys) con puré de patatas y arándanos rojos. Pruebe también el reno seco y el ahumado.",
         "season": "Todo el año (sacrificio en otoño)"
       },
       {
-        "name": "Trucha alpina y salmón",
-        "fact": "Sacados de algunos de los ríos y lagos más limpios de Europa. Solo el lago Inari da salvelino ártico, corégono y trucha común, todos de captura salvaje, nunca criados en las aguas de Laponia. La forma antigua de cocinar el salmón es el loimulohi: un filete fijado a una tabla de abedul y asado despacio junto a una llama abierta.",
+        "name": "Salvelino ártico y salmón",
+        "fact": "El salvelino ártico y el corégono se pescan en los lagos de Laponia. El salmón de los restaurantes suele ser de piscifactoría, así que pregunte si quiere pescado salvaje. El loimulohi es salmón hecho sobre una tabla junto al fuego.",
         "season": "Verano y otoño"
       },
       {
@@ -603,27 +603,27 @@
       },
       {
         "name": "Arándano azul silvestre",
-        "fact": "Los arándanos silvestres finlandeses contienen de tres a cuatro veces más antocianinas que los cultivados, y tiñen los dedos de morado intenso nada más recogerlos. Los bosques producen unos 500 millones de kg al año, de los que solo se recolecta entre el 5 y el 10 por ciento.",
+        "fact": "El arándano azul crece en casi todos los bosques. También es oscuro por dentro. El postre clásico es la tarta de arándanos.",
         "season": "Julio–septiembre"
       },
       {
         "name": "Arándano rojo",
-        "fact": "La baya silvestre que más se recoge en Finlandia, ácida y dulce a la vez. Su ácido benzoico natural permite que un tarro de arándanos rojos triturados en crudo aguante todo el invierno sin cocción, y por eso la cucharada agridulce acompaña a casi todos los platos de reno.",
+        "fact": "Los arándanos rojos son ácidos. Machacados se conservan mucho tiempo. Por eso siempre se han servido con carne.",
         "season": "Agosto–octubre"
       },
       {
-        "name": "Setas silvestres",
-        "fact": "Rebozuelos dorados, boletos y rebozuelos atrompetados brotan en abundancia por los bosques de Laponia desde finales de verano. Recogerlos está al alcance de cualquiera: el antiguo derecho de acceso a la naturaleza permite coger setas y bayas en casi cualquier bosque, sea de quien sea.",
+        "name": "Setas",
+        "fact": "En los bosques se recogen boletus, rebozuelos y rebozuelos atrompetados. Cualquiera puede recoger setas, pero coma solo las que conozca con seguridad.",
         "season": "Agosto–octubre"
       },
       {
-        "name": "Aves de caza",
-        "fact": "La perdiz nival, riekko en finlandés, es el ave de caza más apreciada de Laponia: antes comida corriente de invierno, atrapada con lazos en la nieve, hoy un manjar en los menús de degustación. Se caza en libertad durante la temporada bajo cupos estrictos, así que llega al plato solo en su época.",
+        "name": "Lagópodo común",
+        "fact": "El lagópodo común vive en fells y turberas. Solo se caza en temporada, así que pocas veces está en la carta.",
         "season": "Septiembre–marzo"
       },
       {
         "name": "Hierbas silvestres",
-        "fact": "Angélica ártica, reina de los prados, epilobio y tomillo ártico, recogidos a mano en los prados de los fells y las lindes del bosque. Al crecer bajo semanas de sol de medianoche que no se pone, concentran aceites aromáticos, y por eso una pizca pequeña rinde mucho.",
+        "fact": "La angélica, la reina de los prados y el epilobio se usan como condimento, en infusiones y en bebidas.",
         "season": "Junio–agosto"
       }
     ],

@@ -33,12 +33,12 @@
     "picksHeadline": "Börja med dessa sex",
     "picksLead": "Samisk fine dining, kåtaeldar och kök uppe på fjället. Sex ställen vi själva skulle boka först.",
     "picksCtaAll": "Se alla {{count}} restauranger",
-    "midnightKicker": "Lapplands sommar",
-    "midnightHeadline1": "Middag klockan ett på natten",
-    "midnightHeadline2": "Solen är fortfarande uppe.",
+    "midnightKicker": "Sommar i Lappland",
+    "midnightHeadline1": "Middag utomhus,",
+    "midnightHeadline2": "när solen inte går ner.",
     "midnightBadge": "Rovaniemi, 6 juni–7 juli",
-    "midnightBody": "På sommaren håller sig solen ovanför horisonten i 32 dygn i Rovaniemi och i två månader i Enare. Terrasser vid älven i Rovaniemi, kåtaeldar i Saariselkä, Aanaars avsmakningsmeny med utsikt över sjön – allt äts i oavbrutet gyllene ljus. Den lugnaste och bästa halvan av Lapplands matår.",
-    "midnightCtaGuide": "Läs guiden till midnattssolen",
+    "midnightBody": "I Rovaniemi går solen inte ner från 6 juni till 7 juli. Längre norrut varar det längre. Då kan du äta på terrassen på kvällen och läsa menyn utan lampa. Kolla öppettiderna, för en del restauranger har stängt på sommaren.",
+    "midnightCtaGuide": "Läs sommarens matguide",
     "midnightCtaStays": "Hitta sommarboenden",
     "cuisineHeadline": "Höjdpunkter i köket",
     "cuisineLead": "Tre pelare i Lapplands unika matscen.",
@@ -97,11 +97,11 @@
         },
         {
           "question": "När är bästa tiden att äta utomhus i Lappland?",
-          "answer": "Mitt i sommaren, när solen inte går ner. I Rovaniemi är det 6 juni–7 juli, i Enare ungefär 22 maj–22 juli. Terrasserna håller öppet till midnatt, kåtaeldarna hålls tända och borden vid sjön i Enare och Saariselkä ligger i oavbrutet gyllene ljus."
+          "answer": "Från juni till augusti, när kvällarna är ljusa. I Rovaniemi går solen inte ner från 6 juni till 7 juli, och längre norrut varar det längre. Fråga restaurangen när terrassen är öppen. Ta med en jacka, för nätterna är svala."
         },
         {
           "question": "Vilka lokala råvaror bygger Lapplands mat på?",
-          "answer": "Frigående ren, röding och sik från sjöar som Enare träsk, vilda blåbär och lingon, handplockad svamp och örter, och hjortronet – ”Arktis guld” – som mognar på subarktiska myrar bara några veckor i juli."
+          "answer": "Ren, sik, röding och lax. Dessutom lingon, blåbär och hjortron samt svamp från skogen. Hjortronen mognar på myrarna i juli och äts som sylt på vintern."
         }
       ]
     }
@@ -134,25 +134,25 @@
     "bottomLead": "Katalogen är hämtad från Google Places (betyg × antal recensioner, snabbmatskedjor borträknade) och sedan redaktionellt topp-1-utvald per stad. Varje citat på den här sidan kommer från en riktig Google-recension. Uppdaterad {{date}}.",
     "bottomPartner": "Är du restaurangägare? Annonser märkta Utvald partner får redaktionell text, menytips och ett uppgraderat kort.",
     "cityVibes": {
-      "Rovaniemi": "Lapplands huvudstad, där arktisk kultur möter kulinarisk ambition",
-      "Levi": "Middag vid elden efter en dag på fjället",
-      "Kittilä": "Fjällby en bit utanför Levis stora skidanläggning",
-      "Inari": "Samiskt arv och de renaste arktiska råvarorna",
-      "Saariselkä": "Vildmarksmiddag under norrskenet",
-      "Kemi": "Där is möter eld – unika säsongsupplevelser",
-      "Ylläs": "Fjällbycharm med äkta lappländska smaker",
-      "Tornio": "Gränsstadskaraktär och finsk husmanskost",
-      "Haparanda": "Ta steget över gränsen till svensk-nordiskt fusionskök",
-      "Sodankylä": "Älvstadstraditioner och publiken från Midnight Sun Film Festival",
-      "Pyhätunturi": "Middag på fjälltopp vid den södra porten till vildmarken",
-      "Luosto": "Ametistbergsby med restauranger i kelotimmer",
-      "Muonio": "Norrskensbältets höglänta trakter ovanför trädgränsen",
-      "Hetta": "Enontekiös centrum där tre riksgränser möts",
+      "Rovaniemi": "Lapplands största stad, flest restauranger",
+      "Levi": "Restauranger intill backarna",
+      "Kittilä": "En by nära Levi",
+      "Inari": "Samisk mat och insjöfisk",
+      "Saariselkä": "En liten fjällby, allt ligger nära",
+      "Kemi": "Restauranger vid havet",
+      "Ylläs": "Två byar på var sin sida av fjället",
+      "Tornio": "En stad vid gränsen till Sverige",
+      "Haparanda": "På svenska sidan, gångavstånd från Torneå",
+      "Sodankylä": "Ett bra stopp på vägen norrut",
+      "Pyhätunturi": "En by intill nationalparken",
+      "Luosto": "En liten fjällby",
+      "Muonio": "En by vid älven nära Pallasfjällen",
+      "Hetta": "Kyrkbyn i Enontekis",
       "Ruka": "Skidby vid foten av Rukatunturi",
       "Kuusamo": "Kuusamo centrum, 22 km söder om Rukas backar",
-      "Kemijärvi": "Nordligaste järnvägsstaden med bord vid älven",
-      "Salla": "Porten till vildmarken + Finlands östligaste skidby",
-      "Posio": "Sjö- och hantverkshjärtat i Riisitunturitrakten"
+      "Kemijärvi": "En stad vid en sjö",
+      "Salla": "En fjällby nära östgränsen",
+      "Posio": "Sjöar och hantverk, nära Riisitunturi"
     },
     "editorsPick": "Redaktionens val",
     "menuLabel": "Meny",
@@ -196,9 +196,9 @@
     "levi": {
       "name": "Levi",
       "title": "Restauranger i Levi: var man äter",
-      "description": "Åtta restauranger i Levi. Panoramasalen på fjället, italienskt vid backarna och Sirkka bys egna ställen.",
+      "description": "Åtta restauranger i Levi. De flesta ligger i byns centrum och en uppe på fjället. Betyg och länkar till menyerna.",
       "h1": "Restauranger i Levi",
-      "tagline": "Fulla matsalar, terrasser och ett bord uppe på fjället.",
+      "tagline": "Restauranger i byn och en uppe på fjället.",
       "intro": "Byn vid fjällets fot heter officiellt Sirkka, och nästan varje adress säger det. Panoramic Restaurant TUIKKU ligger uppe på fjället, 2,4 km från centrum. Ämmilä och Wanha Hullu Poro är grannar på Rakkavaarantie, Ristorante Renna gör italienskt en gata bort, och Saamen Kammi, Boneless och Kekäle fyller centrum.",
       "know": [
         "På Levis postadresser står Sirkka eller Kittilä. Det är samma ort: byn heter Sirkka, kommunen Kittilä.",
@@ -394,17 +394,17 @@
     "title": "Middag i midnattssol i Lappland",
     "description": "Var du äter under midnattssolen. Terrasser, kåtaeldar och sena middagar i Rovaniemi, Levi, Enare och Saariselkä när solen inte går ner.",
     "heroBadge": "Rovaniemi, 6 juni–7 juli",
-    "heroH1Line1": "En tallrik ute,",
-    "heroH1Line2": "solen ovanför.",
-    "heroLead": "I Rovaniemi stannar solen ovanför horisonten i en månad, i Enare i två. Terrasserna håller öppet. Kåtaeldarna hålls tända. Restaurangerna växlar stillsamt till en sommarpalett av sjö och älv, och Lappland blir Europas mest underskattade sommarmatdestination.",
-    "heroCtaWhere": "Var du äter under midnattssolen",
-    "heroCtaStays": "Hitta boenden i midnattssol",
+    "heroH1Line1": "Middag i midnattssol",
+    "heroH1Line2": "i Lappland",
+    "heroLead": "På sommaren kan du äta ute långt in på kvällen, eftersom det är ljust. I Rovaniemi går solen inte ner från 6 juni till 7 juli. Längre norrut varar det längre. Kolla restaurangens sommartider innan du åker.",
+    "heroCtaWhere": "Se ställena",
+    "heroCtaStays": "Hitta boende för sommaren",
     "whyKicker": "Vad som förändras",
     "whyHeadline": "När solen aldrig går ner",
     "whyParagraphs": [
       "Norrsken, snö och ren i mörkret: så är Lappland nio månader om året. De andra tre månaderna är något helt annat – och matkulturen reser sig för att möta dem.",
       "I Rovaniemi går solen inte ner mellan 6 juni och 7 juli, och i Enare varar den nattlösa tiden från slutet av maj till slutet av juli. Klockan ett på natten kan du läsa en meny utomhus utan ficklampa. Terrasser som stänger klockan 21 på vintern håller öppet till midnatt. Kåtor kör sommarmiddagar vid tider som känns omöjliga.",
-      "Råvarorna förändras också. Vilda örter fotosyntetiserar dygnet runt. Insjöfisken äter i grunt, varmt vatten. Skogssvampen har inte börjat än, men hjortronen mognar på myrarna mot slutet av fönstret. Restauranger som byggt sitt rykte på vinterns vilt växlar, stillsamt, till en lättare palett av sjö och älv."
+      "På sommaren finns det ofta insjöfisk och färskpotatis på menyn. Hjortronen mognar i slutet av juli, sedan blåbären och svampen i augusti."
     ],
     "citiesHeadline": "Fyra städer, fyra sätt att äta solen",
     "citiesLead": "Var och en ger dig en egen vinkel på middag i midnattssol. Kombinera måltiden med ett boende inom gångavstånd – det här är fönstren då rätt hotell betyder lika mycket som rätt bord.",
@@ -453,7 +453,7 @@
         ],
         "figures": [
           {
-            "value": "8",
+            "value": "7",
             "label": "månader vinter"
           },
           {
@@ -472,28 +472,28 @@
         ],
         "figures": [
           {
-            "value": "5 600",
-            "label": "renskötare"
+            "value": "4 197",
+            "label": "renägare 2024–2025"
           },
           {
-            "value": "200 000",
-            "label": "renar"
+            "value": "179 509",
+            "label": "livrenar 2025"
           },
           {
             "value": "54",
             "label": "renbeteslag"
           },
           {
-            "value": "1/3",
+            "value": "över 1/3",
             "label": "av Finlands yta"
           },
           {
-            "value": "2 milj. kg",
-            "label": "kött per år"
+            "value": "1,6–2 milj. kg",
+            "label": "renkött per år"
           },
           {
-            "value": "60 milj. €",
-            "label": "i värde per år"
+            "value": "27 %",
+            "label": "av ägarna är under 25 år"
           }
         ],
         "figuresLabel": "Renskötseln i siffror"
@@ -510,9 +510,9 @@
       {
         "title": "Arktis guld mognar ett par veckor om året",
         "paragraphs": [
-          "Blåbär, lingon, hjortron och havtorn växer vilt. Kantareller, karljohan och den eftertraktade matsutaken tränger upp genom mossan. Vilda örter – kvanne, älggräs, arktisk timjan – parfymerar luften.",
+          "I skogarna växer blåbär och lingon, på myrarna hjortron. På sensommaren plockar man karljohan och kantareller.",
           "Hjortronet har en särskild plats. Kallat <strong>lakka</strong> på finska växer det bara på arktiska och subarktiska myrar, mognar under ett par veckor i juli och går inte att odla kommersiellt. Dess bärnstensfärg, honungssötma och sällsynthet gör det till \"Arktis guld\". Du hittar det i desserter, likörer och som garnering på nästan varje fine dining-restaurang i Lappland.",
-          "Det som gör de här råvarorna exceptionella är inte bara smaken – det är miljön. Arktiska förhållanden och sommarljus dygnet runt ger bär med högre halter av vitaminer, antioxidanter och flavonoider än sina sydligare motsvarigheter."
+          "Bären fryses in eller kokas till sylt inför vintern. Därför finns de på menyerna året runt."
         ],
         "quote": "Gå genom en lappländsk skog i sensommaren och du går genom en mataffär."
       },
@@ -549,10 +549,10 @@
         "title": "Vem som helst får plocka var som helst, oavsett vem som äger marken",
         "paragraphs": [
           "Sensommaren i en lappländsk skog är, i praktiken, matinköp. Allemansrätten, <strong>jokamiehenoikeus</strong>, gör det möjligt: vem som helst, lokalbo eller besökare, får gå, plocka och samla var som helst i naturen oavsett vem som äger marken.",
-          "Det är ingen symbolisk gest. Den formar hela matkulturen. Finlands skogar ger uppskattningsvis 500 miljoner kilo vilda blåbär om året, men bara 5–10 % plockas. Resten föder viltet och fyller på ekosystemet.",
+          "I Finlands skogar mognar varje år uppskattningsvis 500 miljoner kilo vilda bär. Av dem plockas 3–10 procent.",
           "Många av Lapplands bästa restauranger har professionella plockare på lönelistan, som tillbringar sommaren på fjället och i kanten av gammelskogen. \"Farm-to-table\" beskriver det inte. Det här är skog-till-bord – och skogen börjar bakom köksdörren."
         ],
-        "quote": "Blåbär, lingon, vilda hallon, svamp och vilda örter växer i sådan mängd att varje finländare lär sig plocka innan hen lär sig köra bil."
+        "quote": "Plocka bara de bär och svampar som du känner till."
       },
       {
         "title": "Nät på morgonen, soppa på bordet till kvällen",
@@ -566,8 +566,8 @@
       {
         "title": "Inget spannmålsuppfött djur kommer i närheten",
         "paragraphs": [
-          "Det finns inga vanliga rengårdar – djuren strövar över ungefär 123 000 km² vildmark och betar lav, mossa, vilda gräs och björklöv. De är halvtama: skötare spårar och sköter dem, men rörelsen är djurets egen.",
-          "Det syns i köttet. En frigående ren som tillbringat livet med att vandra på fjället och äta vilda växter ger kött som är magert, rikt på omega-3-fettsyror och djupt smakrikt. Inget spannmålsuppfött gårdsdjur kommer i närheten.",
+          "Renarna går fritt i skogar och på fjäll. De äter lav, gräs, löv och svamp. Renskötarna samlar ihop dem vid renskiljningar.",
+          "Renkött är magert och smakar lite som vilt. Av det gör man renskav, rökt kött, soppa och korv.",
           "Finlands rennäring drivs genom 54 renbeteslag med lagstadgade maxantal för hjordarna. Höstens skiljningar avgör hur många som kan slaktas för att hålla hjordarna friska och landskapet i balans. Den årliga produktionen ligger runt 2 miljoner kilo kött."
         ],
         "quote": "Varenda ren i finska Lappland lever fritt."
@@ -577,7 +577,7 @@
         "paragraphs": [
           "Antibiotikaanvändningen i djurhållningen är bland de lägsta i Europa. Kalla vintrar fungerar som naturlig skadedjursbekämpning – insekter som plågar varmare klimat överlever helt enkelt inte den arktiska kylan. Resultatet är mindre kemiska ingrepp och renare råvaror.",
           "Kranvattnet går att dricka överallt i landet. I Lappland kommer det direkt från några av de renaste grundvattenkällorna på kontinenten – ofta samma vatten som föll som snö på en renbetesmark två dagar tidigare.",
-          "Växter som växer under hårda förhållanden utvecklar fler skyddande ämnen. Ett vilt finskt blåbär innehåller 3–4 gånger mer antocyaniner än ett odlat blåbär. Hjortron är rika på C-vitamin, E-vitamin och omegafettsyror. Havtorn bär mer C-vitamin per gram än apelsiner. Det här är ingen marknadsföring – det är botanik."
+          "Bären äts i gröt, i paj och till kött. Vill du köpa med dig bär hem? Frysta och torkade finns i mataffären."
         ],
         "quote": "Finskt jordbruk använder mindre bekämpningsmedel per hektar än nästan något annat EU-land."
       }
@@ -588,12 +588,12 @@
     "ingredients": [
       {
         "name": "Ren",
-        "fact": "Omkring 200 000 renar strövar över finska Lappland fördelade på 54 renbeteslag, och betar fritt på lav, mossa och vilda växter, utan gödningsanläggningar och utan tillväxthormoner. Köttet är magert och järnrikt, och klassikern är poronkäristys: tunt skavd ren, stekt och serverad med potatismos och lingon.",
+        "fact": "Renkött finns året runt. Den mest kända rätten är renskav med potatismos och lingon. Prova även torkat och rökt renkött.",
         "season": "Året runt (höstslakt)"
       },
       {
-        "name": "Röding & lax",
-        "fact": "Tagna ur några av Europas renaste älvar och sjöar. Enbart Enare träsk ger röding, sik och bäcköring, alla vildfångade, aldrig odlade i Lapplands vatten. Det gamla sättet att tillaga lax är loimulohi: en filé fäst på en björkplanka och långsamt rostad intill en öppen låga.",
+        "name": "Röding och lax",
+        "fact": "Röding och sik fiskas i Lapplands sjöar. Laxen på restaurang är ofta odlad, så fråga om du vill ha vild fisk. Loimulohi är lax som tillagas på en bräda bredvid elden.",
         "season": "Sommar & höst"
       },
       {
@@ -602,28 +602,28 @@
         "season": "juli–augusti"
       },
       {
-        "name": "Vilt blåbär",
-        "fact": "Finska vilda blåbär innehåller tre till fyra gånger mer antocyaniner än odlade blåbär, och färgar fingrarna djupt lila i samma stund du plockar dem. Skogarna ger uppskattningsvis 500 miljoner kg om året, varav bara 5 till 10 procent någonsin plockas.",
+        "name": "Blåbär",
+        "fact": "Blåbär växer i nästan varje skog. De är mörka även inuti. Den klassiska efterrätten är blåbärspaj.",
         "season": "juli–september"
       },
       {
         "name": "Lingon",
-        "fact": "Det mest plockade vilda bäret i Finland, syrligt och sött på en gång. Den naturliga bensoesyran gör att en burk rårörda lingon håller vintern ut utan kokning, och därför står den sötsyrliga skeden bredvid nästan varje renrätt.",
+        "fact": "Lingon är syrliga. Krossade håller de länge. Därför har de alltid serverats till kött.",
         "season": "augusti–oktober"
       },
       {
-        "name": "Vild svamp",
-        "fact": "Gyllene kantareller, stensopp och trattkantareller kommer upp rikligt i Lapplands skogar från sensommaren. Vem som helst får plocka dem: den gamla allemansrätten låter dig plocka svamp och bär i nästan varje skog, oavsett vem som äger marken.",
+        "name": "Svamp",
+        "fact": "I skogarna plockar man karljohan, kantareller och trattkantareller. Alla får plocka svamp, men ät bara sådan som du är helt säker på.",
         "season": "augusti–oktober"
       },
       {
-        "name": "Skogsfågel",
-        "fact": "Dalripan, riekko på finska, är Lapplands mest uppskattade matfågel: förr vardaglig vinterkost, snarad i snön, i dag en delikatess på avsmakningsmenyer. Den fångas vild under jaktsäsongen med strikta kvoter, och når därför tallriken bara i säsong.",
+        "name": "Dalripa",
+        "fact": "Dalripan lever på fjäll och myrar. Den jagas bara under jaktsäsongen, så den finns sällan på menyn.",
         "season": "september–mars"
       },
       {
         "name": "Vilda örter",
-        "fact": "Kvanne, älgört, mjölkört och backtimjan, plockade för hand från fjällängar och skogsbryn. När de växer under veckor av midnattssol som aldrig går ner samlar de på sig koncentrerade aromoljor, så en liten nypa räcker långt.",
+        "fact": "Kvanne, älgört och mjölkört används som krydda, i te och i drycker.",
         "season": "juni–augusti"
       }
     ],
