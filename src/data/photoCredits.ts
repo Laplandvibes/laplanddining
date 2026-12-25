@@ -88,6 +88,7 @@ export const PHOTO_CREDITS: Record<string, PhotoCreditEntry> = {
     title: "Sodankylä, Luosto (RHO469737:19)",
     taken: "2008-04-21",
     changes: "Hubin versio (alalaita rajattu, 16:9) pienennettynä, WebP 800/1280/1920 px. Sama kuva laplandvibes.comissa (locality/luosto).",
+    sha1: "f3bd54c683fc394b87aab942edf053ed848b095e", // hubin 2400 px:n tiedosto, josta koot on tehty
     source: 'Finna',
     modified: true,
     fetched: '2026-12-25',
@@ -101,6 +102,7 @@ export const PHOTO_CREDITS: Record<string, PhotoCreditEntry> = {
     title: "Luosto, Lapland",
     taken: "2025-06-19",
     changes: "Hubin versio (16:9-rajaus) pienennettynä, WebP 800/1280/1920 px. Sama kuva laplandvibes.comissa (locality/luosto).",
+    sha1: "5887bba7de54455ba12732ecd0cb1532d1ea760f", // hubin 2400 px:n tiedosto, josta koot on tehty
     source: 'Flickr',
     modified: true,
     fetched: '2026-12-25',

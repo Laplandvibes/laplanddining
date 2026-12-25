@@ -8,9 +8,22 @@
     "jsonKey": "restaurants",
     "ogImage": "/og/restaurants.jpg",
     "ogCard": {
-      "heroKesa": "/images/drive/pyhaSummer.webp",
-      "heroTalvi": "/images/commons/kemi-lumikki-winter-1920.webp",
-      "line": "Ratings, review quotes and menu links"
+      "hero": "/images/own/ruka-riipinen-hearth-1920.webp",
+      "line": "All restaurants in Lapland",
+      "lineFi": "Kaikki ravintolat Lapissa\nArviot ja ruokalistat",
+      "lines": {
+        "sv": "Alla restauranger i Lappland\nBetyg och menyer",
+        "de": "Alle Restaurants in Lappland\nBewertungen und Speisekarten",
+        "fr": "Tous les restaurants de Laponie\nAvis et cartes",
+        "it": "Tutti i ristoranti della Lapponia\nRecensioni e menu",
+        "nl": "Alle restaurants in Lapland\nBeoordelingen en menukaarten",
+        "es": "Todos los restaurantes de Laponia\nOpiniones y cartas",
+        "pt-BR": "Todos os restaurantes da Lapônia\nAvaliações e cardápios",
+        "ja": "ラップランドのレストラン一覧\n評価とメニュー",
+        "ko": "라플란드 레스토랑 전체 목록\n평점과 메뉴",
+        "zh-CN": "拉普兰餐厅大全\n评分与菜单"
+      },
+      "focus": "50% 60%"
     },
     "harvestRecord": [
       {
@@ -26,9 +39,23 @@
     "jsonKey": "cities",
     "ogImage": "/og/cities.jpg",
     "ogCard": {
-      "heroKesa": "/images/cities/pyhatunturi.webp",
-      "heroTalvi": "/images/commons/kemi-lumikki-winter-1920.webp",
-      "line": "Lapland restaurants, town by town"
+      "heroTalvi": "/images/own/rovaniemi-kota-winter-1200.webp",
+      "heroKesa": "/images/news/levi-village-centre-2026.webp",
+      "line": "Where to eat in Lapland",
+      "lineFi": "Missä syödä Lapissa\nRavintolat paikkakunnittain",
+      "lines": {
+        "sv": "Var man äter i finska Lappland\nOrt för ort",
+        "de": "Wo man in Lappland isst\nOrt für Ort",
+        "fr": "Où manger en Laponie\nVille par ville",
+        "it": "Dove mangiare in Lapponia\nPaese per paese",
+        "nl": "Waar u eet in Lapland\nPlaats voor plaats",
+        "es": "Dónde comer en Laponia\nPueblo a pueblo",
+        "pt-BR": "Onde comer na Lapônia\nCidade por cidade",
+        "ja": "ラップランドの食事、町ごとに",
+        "ko": "라플란드에서 어디서 먹을까\n마을별로",
+        "zh-CN": "在拉普兰去哪里吃"
+      },
+      "focus": "50% 64%"
     }
   },
   {
@@ -37,7 +64,20 @@
     "ogImage": "/og/city-rovaniemi.jpg",
     "ogCard": {
       "hero": "/images/cities/rovaniemi.webp",
-      "line": "Where to eat in Rovaniemi",
+      "line": "Restaurants in Rovaniemi\nFinland. Where to Eat",
+      "lineFi": "Rovaniemen ravintolat",
+      "lines": {
+        "sv": "Restauranger i Rovaniemi\nFinland. Var man äter",
+        "de": "Restaurants in Rovaniemi\nFinnland. Wo man gut isst",
+        "fr": "Restaurants à Rovaniemi\nFinlande. Où manger",
+        "it": "Ristoranti a Rovaniemi\nFinlandia. Dove mangiare",
+        "nl": "Restaurants in Rovaniemi\nFinland. Waar u goed eet",
+        "es": "Restaurantes en Rovaniemi\nFinlandia. Dónde comer",
+        "pt-BR": "Restaurantes em Rovaniemi\nFinlândia. Onde comer",
+        "ja": "ロヴァニエミのレストラン",
+        "ko": "로바니에미 레스토랑",
+        "zh-CN": "罗瓦涅米餐厅"
+      },
       "focus": "50% 15%"
     },
     "harvestRecord": [
@@ -54,8 +94,23 @@
     "jsonKey": "cities.levi",
     "ogImage": "/og/city-levi.jpg",
     "ogCard": {
-      "hero": "/images/cities/levi.webp",
-      "line": "Where to eat in Levi"
+      "heroTalvi": "/images/own/levi-lit-slopes-october-1920.webp",
+      "heroKesa": "/images/cities/levi.webp",
+      "line": "Restaurants in Levi\nFinland. Where to Eat",
+      "lineFi": "Levin ravintolat",
+      "lines": {
+        "sv": "Restauranger i Levi\nFinland. Var man äter",
+        "de": "Restaurants in Levi\nFinnland. Wo man gut isst",
+        "fr": "Restaurants à Levi\nFinlande. Où manger",
+        "it": "Ristoranti a Levi\nFinlandia. Dove mangiare",
+        "nl": "Restaurants in Levi\nFinland. Waar u goed eet",
+        "es": "Restaurantes en Levi\nFinlandia. Dónde comer",
+        "pt-BR": "Restaurantes em Levi\nFinlândia. Onde comer",
+        "ja": "レヴィのレストラン",
+        "ko": "레비 레스토랑",
+        "zh-CN": "莱维餐厅"
+      },
+      "focus": "50% 60%"
     },
     "harvestRecord": [
       {
@@ -76,7 +131,27 @@
         "mode": "jsonFile"
       }
     ],
-    "harvestMinLen": 20
+    "harvestMinLen": 20,
+    "ogImage": "/og/city-yllas.jpg",
+    "ogCard": {
+      "heroTalvi": "/images/commons/yllas-ski-lodge-winter-1920.webp",
+      "heroKesa": "/images/commons/yllas-fell-lake-summer-1920.webp",
+      "line": "Restaurants in Ylläs\nFinland. Where to Eat",
+      "lineFi": "Ylläksen ravintolat",
+      "lines": {
+        "sv": "Restauranger i Ylläs\nFinland. Var man äter",
+        "de": "Restaurants in Ylläs\nFinnland. Wo man gut isst",
+        "fr": "Restaurants à Ylläs\nFinlande. Où manger",
+        "it": "Ristoranti a Ylläs\nFinlandia. Dove mangiare",
+        "nl": "Restaurants in Ylläs\nFinland. Waar u goed eet",
+        "es": "Restaurantes en Ylläs\nFinlandia. Dónde comer",
+        "pt-BR": "Restaurantes em Ylläs\nFinlândia. Onde comer",
+        "ja": "ユッラスのレストラン",
+        "ko": "윌래스 레스토랑",
+        "zh-CN": "于拉斯餐厅"
+      },
+      "focus": "50% 55%"
+    }
   },
   {
     "path": "/city/saariselka",
@@ -88,7 +163,27 @@
         "mode": "jsonFile"
       }
     ],
-    "harvestMinLen": 20
+    "harvestMinLen": 20,
+    "ogImage": "/og/city-saariselka.jpg",
+    "ogCard": {
+      "heroTalvi": "/images/commons/saariselka-huippu-winter-1920.webp",
+      "heroKesa": "/images/commons/saariselka-kaunispaa-summer-1280.webp",
+      "line": "Restaurants in Saariselkä\nFinland. Where to Eat",
+      "lineFi": "Saariselän ravintolat",
+      "lines": {
+        "sv": "Restauranger i Saariselkä\nFinland. Var man äter",
+        "de": "Restaurants in Saariselkä\nFinnland. Wo man gut isst",
+        "fr": "Restaurants à Saariselkä\nFinlande. Où manger",
+        "it": "Ristoranti a Saariselkä\nFinlandia. Dove mangiare",
+        "nl": "Restaurants in Saariselkä\nFinland. Waar u goed eet",
+        "es": "Restaurantes en Saariselkä\nFinlandia. Dónde comer",
+        "pt-BR": "Restaurantes em Saariselkä\nFinlândia. Onde comer",
+        "ja": "サーリセルカのレストラン",
+        "ko": "사리셀카 레스토랑",
+        "zh-CN": "萨利色尔卡餐厅"
+      },
+      "focus": "50% 60%"
+    }
   },
   {
     "path": "/city/inari",
@@ -100,7 +195,27 @@
         "mode": "jsonFile"
       }
     ],
-    "harvestMinLen": 20
+    "harvestMinLen": 20,
+    "ogImage": "/og/city-inari.jpg",
+    "ogCard": {
+      "heroTalvi": "/images/stock/pexels-4993192-inari-winter-1200.webp",
+      "heroKesa": "/images/commons/inari-juutua-river-summer-1920.webp",
+      "line": "Restaurants in Inari\nFinland. Where to Eat",
+      "lineFi": "Inarin ravintolat",
+      "lines": {
+        "sv": "Restauranger i Enare\nFinland. Var man äter",
+        "de": "Restaurants in Inari\nFinnland. Wo man gut isst",
+        "fr": "Restaurants à Inari\nFinlande. Où manger",
+        "it": "Ristoranti a Inari\nFinlandia. Dove mangiare",
+        "nl": "Restaurants in Inari\nFinland. Waar u goed eet",
+        "es": "Restaurantes en Inari\nFinlandia. Dónde comer",
+        "pt-BR": "Restaurantes em Inari\nFinlândia. Onde comer",
+        "ja": "イナリのレストラン",
+        "ko": "이나리 레스토랑",
+        "zh-CN": "伊纳里餐厅"
+      },
+      "focus": "50% 45%"
+    }
   },
   {
     "path": "/city/kemi",
@@ -112,7 +227,27 @@
         "mode": "jsonFile"
       }
     ],
-    "harvestMinLen": 20
+    "harvestMinLen": 20,
+    "ogImage": "/og/city-kemi.jpg",
+    "ogCard": {
+      "heroTalvi": "/images/commons/kemi-lumikki-winter-1920.webp",
+      "heroKesa": "/images/commons/kemi-meripuisto-pavilion-summer-1920.webp",
+      "line": "Restaurants in Kemi\nFinland. Where to Eat",
+      "lineFi": "Kemin ravintolat",
+      "lines": {
+        "sv": "Restauranger i Kemi\nFinland. Var man äter",
+        "de": "Restaurants in Kemi\nFinnland. Wo man gut isst",
+        "fr": "Restaurants à Kemi\nFinlande. Où manger",
+        "it": "Ristoranti a Kemi\nFinlandia. Dove mangiare",
+        "nl": "Restaurants in Kemi\nFinland. Waar u goed eet",
+        "es": "Restaurantes en Kemi\nFinlandia. Dónde comer",
+        "pt-BR": "Restaurantes em Kemi\nFinlândia. Onde comer",
+        "ja": "ケミのレストラン",
+        "ko": "케미 레스토랑",
+        "zh-CN": "凯米餐厅"
+      },
+      "focus": "50% 55%"
+    }
   },
   {
     "path": "/city/tornio",
@@ -124,7 +259,27 @@
         "mode": "jsonFile"
       }
     ],
-    "harvestMinLen": 20
+    "harvestMinLen": 20,
+    "ogImage": "/og/city-tornio.jpg",
+    "ogCard": {
+      "heroTalvi": "/images/commons/tornio-railway-bridge-winter-1920.webp",
+      "heroKesa": "/images/cities/tornio.webp",
+      "line": "Restaurants in Tornio\nFinland. Where to Eat",
+      "lineFi": "Tornion ravintolat",
+      "lines": {
+        "sv": "Restauranger i Torneå\nFinland. Var man äter",
+        "de": "Restaurants in Tornio\nFinnland. Wo man gut isst",
+        "fr": "Restaurants à Tornio\nFinlande. Où manger",
+        "it": "Ristoranti a Tornio\nFinlandia. Dove mangiare",
+        "nl": "Restaurants in Tornio\nFinland. Waar u goed eet",
+        "es": "Restaurantes en Tornio\nFinlandia. Dónde comer",
+        "pt-BR": "Restaurantes em Tornio\nFinlândia. Onde comer",
+        "ja": "トルニオのレストラン",
+        "ko": "토르니오 레스토랑",
+        "zh-CN": "托尔尼奥餐厅"
+      },
+      "focus": "50% 45%"
+    }
   },
   {
     "path": "/city/haparanda",
@@ -136,7 +291,26 @@
         "mode": "jsonFile"
       }
     ],
-    "harvestMinLen": 20
+    "harvestMinLen": 20,
+    "ogImage": "/og/city-haparanda.jpg",
+    "ogCard": {
+      "hero": "/images/commons/haparanda-stadshotell-winter-1920.webp",
+      "line": "Restaurants in Haparanda\nSweden. Where to Eat",
+      "lineFi": "Haaparannan ravintolat",
+      "lines": {
+        "sv": "Restauranger i Haparanda\nVar man äter",
+        "de": "Restaurants in Haparanda\nSchweden. Wo man gut isst",
+        "fr": "Restaurants à Haparanda\nSuède. Où manger",
+        "it": "Ristoranti a Haparanda\nSvezia. Dove mangiare",
+        "nl": "Restaurants in Haparanda\nZweden. Waar u goed eet",
+        "es": "Restaurantes en Haparanda\nSuecia. Dónde comer",
+        "pt-BR": "Restaurantes em Haparanda\nSuécia. Onde comer",
+        "ja": "ハパランダのレストラン",
+        "ko": "하파란다 레스토랑",
+        "zh-CN": "哈帕兰达餐厅"
+      },
+      "focus": "50% 55%"
+    }
   },
   {
     "path": "/city/sodankyla",
@@ -148,7 +322,26 @@
         "mode": "jsonFile"
       }
     ],
-    "harvestMinLen": 20
+    "harvestMinLen": 20,
+    "ogImage": "/og/city-sodankyla.jpg",
+    "ogCard": {
+      "hero": "/images/own/sodankyla-lake-october-1600.webp",
+      "line": "Restaurants in Sodankylä\nFinland. Where to Eat",
+      "lineFi": "Sodankylän ravintolat",
+      "lines": {
+        "sv": "Restauranger i Sodankylä\nFinland. Var man äter",
+        "de": "Restaurants in Sodankylä\nFinnland. Wo man gut isst",
+        "fr": "Restaurants à Sodankylä\nFinlande. Où manger",
+        "it": "Ristoranti a Sodankylä\nFinlandia. Dove mangiare",
+        "nl": "Restaurants in Sodankylä\nFinland. Waar u goed eet",
+        "es": "Restaurantes en Sodankylä\nFinlandia. Dónde comer",
+        "pt-BR": "Restaurantes em Sodankylä\nFinlândia. Onde comer",
+        "ja": "ソダンキュラのレストラン",
+        "ko": "소단퀼래 레스토랑",
+        "zh-CN": "索丹屈莱餐厅"
+      },
+      "focus": "50% 72%"
+    }
   },
   {
     "path": "/city/pyhatunturi",
@@ -160,7 +353,27 @@
         "mode": "jsonFile"
       }
     ],
-    "harvestMinLen": 20
+    "harvestMinLen": 20,
+    "ogImage": "/og/city-pyhatunturi.jpg",
+    "ogCard": {
+      "heroTalvi": "/images/own/pyhatunturi-fell-february-1080.webp",
+      "heroKesa": "/images/own/pyhatunturi-fell-july-1200.webp",
+      "line": "Restaurants in Pyhätunturi",
+      "lineFi": "Pyhätunturin ravintolat",
+      "lines": {
+        "sv": "Restauranger i Pyhätunturi",
+        "de": "Restaurants in Pyhätunturi",
+        "fr": "Restaurants à Pyhätunturi",
+        "it": "Ristoranti a Pyhätunturi",
+        "nl": "Restaurants in Pyhätunturi",
+        "es": "Restaurantes en Pyhätunturi",
+        "pt-BR": "Restaurantes em Pyhätunturi",
+        "ja": "ピュハトゥントゥリのレストラン",
+        "ko": "퓌해툰투리 레스토랑",
+        "zh-CN": "皮哈图恩图里餐厅"
+      },
+      "focus": "50% 45%"
+    }
   },
   {
     "path": "/city/luosto",
@@ -172,7 +385,27 @@
         "mode": "jsonFile"
       }
     ],
-    "harvestMinLen": 20
+    "harvestMinLen": 20,
+    "ogImage": "/og/city-luosto.jpg",
+    "ogCard": {
+      "heroTalvi": "/images/commons/luosto-village-winter-1920.webp",
+      "heroKesa": "/images/commons/luosto-ukko-luosto-summer-1920.webp",
+      "line": "Restaurants in Luosto\nFinland. Where to Eat",
+      "lineFi": "Luoston ravintolat",
+      "lines": {
+        "sv": "Restauranger i Luosto\nFinland. Var man äter",
+        "de": "Restaurants in Luosto\nFinnland. Wo man gut isst",
+        "fr": "Restaurants à Luosto\nFinlande. Où manger",
+        "it": "Ristoranti a Luosto\nFinlandia. Dove mangiare",
+        "nl": "Restaurants in Luosto\nFinland. Waar u goed eet",
+        "es": "Restaurantes en Luosto\nFinlandia. Dónde comer",
+        "pt-BR": "Restaurantes em Luosto\nFinlândia. Onde comer",
+        "ja": "ルオストのレストラン",
+        "ko": "루오스토 레스토랑",
+        "zh-CN": "卢奥斯托餐厅"
+      },
+      "focus": "50% 62%"
+    }
   },
   {
     "path": "/city/ruka",
@@ -180,7 +413,21 @@
     "ogImage": "/og/city-ruka.jpg",
     "ogCard": {
       "hero": "/images/cities/ruka.webp",
-      "line": "Where to eat in Ruka"
+      "line": "Restaurants in Ruka\nFinland. Where to Eat",
+      "lineFi": "Rukan ravintolat",
+      "lines": {
+        "sv": "Restauranger i Ruka\nFinland. Var man äter",
+        "de": "Restaurants in Ruka\nFinnland. Wo man gut isst",
+        "fr": "Restaurants à Ruka\nFinlande. Où manger",
+        "it": "Ristoranti a Ruka\nFinlandia. Dove mangiare",
+        "nl": "Restaurants in Ruka\nFinland. Waar u goed eet",
+        "es": "Restaurantes en Ruka\nFinlandia. Dónde comer",
+        "pt-BR": "Restaurantes em Ruka\nFinlândia. Onde comer",
+        "ja": "ルカのレストラン",
+        "ko": "루카 레스토랑",
+        "zh-CN": "鲁卡餐厅"
+      },
+      "focus": "50% 50%"
     },
     "harvestRecord": [
       {
@@ -201,7 +448,27 @@
         "mode": "jsonFile"
       }
     ],
-    "harvestMinLen": 20
+    "harvestMinLen": 20,
+    "ogImage": "/og/city-kuusamo.jpg",
+    "ogCard": {
+      "heroTalvi": "/images/commons/kuusamo-church-winter-1920.webp",
+      "heroKesa": "/images/commons/kuusamo-cloudberry-1920.webp",
+      "line": "Restaurants in Kuusamo\nFinland. Where to Eat",
+      "lineFi": "Kuusamon ravintolat\nMissä syödä Kuusamon keskustassa",
+      "lines": {
+        "sv": "Restauranger i Kuusamo\nFinland. Var man äter",
+        "de": "Restaurants in Kuusamo\nFinnland. Wo man gut isst",
+        "fr": "Restaurants à Kuusamo\nFinlande. Où manger",
+        "it": "Ristoranti a Kuusamo\nFinlandia. Dove mangiare",
+        "nl": "Restaurants in Kuusamo\nFinland. Waar u goed eet",
+        "es": "Restaurantes en Kuusamo\nFinlandia. Dónde comer",
+        "pt-BR": "Restaurantes em Kuusamo\nFinlândia. Onde comer",
+        "ja": "クーサモのレストラン",
+        "ko": "쿠사모 레스토랑",
+        "zh-CN": "库萨莫餐厅"
+      },
+      "focus": "50% 27%"
+    }
   },
   {
     "path": "/city/kemijarvi",
@@ -213,7 +480,26 @@
         "mode": "jsonFile"
       }
     ],
-    "harvestMinLen": 20
+    "harvestMinLen": 20,
+    "ogImage": "/og/city-kemijarvi.jpg",
+    "ogCard": {
+      "hero": "/images/cities/kemijarvi.webp",
+      "line": "Restaurants in Kemijärvi\nFinland. Where to Eat",
+      "lineFi": "Kemijärven ravintolat",
+      "lines": {
+        "sv": "Restauranger i Kemijärvi\nFinland. Var man äter",
+        "de": "Restaurants in Kemijärvi\nFinnland. Wo man gut isst",
+        "fr": "Restaurants à Kemijärvi\nFinlande. Où manger",
+        "it": "Ristoranti a Kemijärvi\nFinlandia. Dove mangiare",
+        "nl": "Restaurants in Kemijärvi\nFinland. Waar u goed eet",
+        "es": "Restaurantes en Kemijärvi\nFinlandia. Dónde comer",
+        "pt-BR": "Restaurantes em Kemijärvi\nFinlândia. Onde comer",
+        "ja": "ケミヤルヴィのレストラン",
+        "ko": "케미야르비 레스토랑",
+        "zh-CN": "凯米耶尔维餐厅"
+      },
+      "focus": "50% 58%"
+    }
   },
   {
     "path": "/fine-dining",
@@ -225,7 +511,26 @@
         "mode": "jsonFile"
       }
     ],
-    "harvestMinLen": 20
+    "harvestMinLen": 20,
+    "ogImage": "/og/fine-dining.jpg",
+    "ogCard": {
+      "hero": "/images/own/kieppi-dessert-october-1600.webp",
+      "line": "Fine dining in and around Lapland",
+      "lineFi": "Fine dining Lapissa ja lähialueilla",
+      "lines": {
+        "sv": "Fine dining i och kring Lappland",
+        "de": "Fine Dining in und um Lappland",
+        "fr": "Haute gastronomie en Laponie et alentours",
+        "it": "Alta cucina in Lapponia e dintorni",
+        "nl": "Fine dining in en rond Lapland",
+        "es": "Alta cocina en Laponia y alrededores",
+        "pt-BR": "Alta gastronomia na Lapônia e arredores",
+        "ja": "ラップランドと近郊のファインダイニング",
+        "ko": "라플란드와 인근 지역 파인 다이닝",
+        "zh-CN": "拉普兰及周边的高级餐饮"
+      },
+      "focus": "50% 62%"
+    }
   },
   {
     "path": "/midnight-sun-dining",
@@ -233,21 +538,91 @@
     "ogImage": "/og/midnight-sun-dining.jpg",
     "ogCard": {
       "hero": "/images/commons/inari-midnight-sun-lake-1920.webp",
-      "line": "Eating out under the midnight sun",
+      "line": "Midnight sun dining in Lapland",
+      "lineFi": "Illallinen yöttömän yön aikaan Lapissa",
+      "lines": {
+        "sv": "Middag i midnattssol i Lappland",
+        "de": "Essen unter der Mitternachtssonne in Lappland",
+        "fr": "Dîner sous le soleil de minuit en Laponie",
+        "it": "Cena sotto il sole di mezzanotte in Lapponia",
+        "nl": "Dineren onder de middernachtzon in Lapland",
+        "es": "Cenas bajo el sol de medianoche en Laponia",
+        "pt-BR": "Jantar sob o sol da meia-noite na Lapônia",
+        "ja": "ラップランドの白夜ダイニング",
+        "ko": "라플란드 백야 다이닝",
+        "zh-CN": "拉普兰午夜太阳下的用餐"
+      },
       "focus": "50% 30%"
     }
   },
   {
     "path": "/food-history",
-    "jsonKey": "foodHistory"
+    "jsonKey": "foodHistory",
+    "ogImage": "/og/food-history.jpg",
+    "ogCard": {
+      "hero": "/images/commons/rovaniemi-pohjanhovi-cooks-1936-1920.webp",
+      "line": "Lapland food history and Sámi cuisine",
+      "lineFi": "Lapin ruokahistoria ja saamelainen keittiö",
+      "lines": {
+        "sv": "Lapplands mathistoria och det samiska köket",
+        "de": "Lapplands Esskultur und samische Küche",
+        "fr": "Histoire culinaire de Laponie et cuisine sâme",
+        "it": "Storia gastronomica della Lapponia e cucina sami",
+        "nl": "Laplands eetgeschiedenis en Samische keuken",
+        "es": "Historia gastronómica de Laponia y cocina sami",
+        "pt-BR": "História gastronômica da Lapônia e cozinha sámi",
+        "ja": "ラップランドの食の歴史とサーミ料理",
+        "ko": "라플란드 음식의 역사와 사미 요리",
+        "zh-CN": "拉普兰美食史与萨米料理"
+      },
+      "focus": "50% 34%"
+    }
   },
   {
     "path": "/local-food",
-    "jsonKey": "localFood"
+    "jsonKey": "localFood",
+    "ogImage": "/og/local-food.jpg",
+    "ogCard": {
+      "hero": "/images/own/kieppi-lappish-plate-1920.webp",
+      "line": "Local food in Lapland",
+      "lineFi": "Lapin lähiruoka\nPoro, marjat ja kala",
+      "lines": {
+        "sv": "Lokal mat i Lappland\nRen, bär och fisk",
+        "de": "Regionale Küche in Lappland\nRentier, Beeren und Fisch",
+        "fr": "Cuisine locale de Laponie\nRenne, baies et poisson",
+        "it": "Cucina locale della Lapponia\nRenna, bacche e pesce",
+        "nl": "Lokaal eten in Lapland\nRendier, bessen en vis",
+        "es": "Comida local de Laponia\nReno, bayas y pescado",
+        "pt-BR": "Comida local da Lapônia\nRena, frutas silvestres e peixe",
+        "ja": "ラップランドの地元料理\nトナカイ、ベリー、魚",
+        "ko": "라플란드 향토 음식\n순록과 베리와 생선",
+        "zh-CN": "拉普兰本地美食\n驯鹿、浆果与鱼"
+      },
+      "focus": "50% 50%"
+    }
   },
   {
     "path": "/about",
-    "jsonKey": "about"
+    "jsonKey": "about",
+    "ogImage": "/og/about.jpg",
+    "ogCard": {
+      "hero": "/images/own/vesa-kultahippu-ivalo-1920.webp",
+      "line": "About LaplandDining",
+      "lineFi": "Tietoa LaplandDiningista",
+      "lines": {
+        "sv": "Om LaplandDining",
+        "de": "Über LaplandDining",
+        "fr": "À propos de LaplandDining",
+        "it": "Chi siamo, LaplandDining",
+        "nl": "Over LaplandDining",
+        "es": "Sobre LaplandDining",
+        "pt-BR": "Sobre o LaplandDining",
+        "ja": "LaplandDiningについて",
+        "ko": "LaplandDining 소개",
+        "zh-CN": "关于 LaplandDining"
+      },
+      "focus": "50% 64%"
+    }
   },
   {
     "path": "/privacy",
@@ -255,7 +630,27 @@
     "fallbackTitle": "Privacy Policy",
     "harvestFiles": [
       "src/shared/Legal/PrivacyContent.tsx"
-    ]
+    ],
+    "ogImage": "/og/privacy.jpg",
+    "ogCard": {
+      "heroTalvi": "/images/commons/kemi-meripuisto-pavilion-winter-1920.webp",
+      "heroKesa": "/images/own/ruka-terrace-july-1920.webp",
+      "line": "Privacy policy",
+      "lineFi": "Tietosuojaseloste",
+      "lines": {
+        "sv": "Integritetspolicy",
+        "de": "Datenschutz",
+        "fr": "Politique de confidentialité",
+        "it": "Informativa sulla privacy",
+        "nl": "Privacybeleid",
+        "es": "Política de privacidad",
+        "pt-BR": "Política de Privacidade",
+        "ja": "プライバシーポリシー",
+        "ko": "개인정보처리방침",
+        "zh-CN": "隐私政策"
+      },
+      "focus": "50% 66%"
+    }
   },
   {
     "path": "/terms",
@@ -263,7 +658,27 @@
     "fallbackTitle": "Terms of Use",
     "harvestFiles": [
       "src/shared/Legal/TermsContent.tsx"
-    ]
+    ],
+    "ogImage": "/og/terms.jpg",
+    "ogCard": {
+      "heroTalvi": "/images/commons/kemi-meripuisto-pavilion-winter-1920.webp",
+      "heroKesa": "/images/own/ruka-terrace-july-1920.webp",
+      "line": "Terms of use",
+      "lineFi": "Käyttöehdot",
+      "lines": {
+        "sv": "Användarvillkor",
+        "de": "Nutzungsbedingungen",
+        "fr": "Conditions d'utilisation",
+        "it": "Termini di servizio",
+        "nl": "Gebruiksvoorwaarden",
+        "es": "Términos de servicio",
+        "pt-BR": "Termos de Uso",
+        "ja": "利用規約",
+        "ko": "이용 약관",
+        "zh-CN": "使用条款"
+      },
+      "focus": "50% 66%"
+    }
   },
   {
     "path": "/cookie-policy",
@@ -271,7 +686,27 @@
     "fallbackTitle": "Cookie Policy",
     "harvestFiles": [
       "src/shared/Legal/CookieContent.tsx"
-    ]
+    ],
+    "ogImage": "/og/cookie-policy.jpg",
+    "ogCard": {
+      "heroTalvi": "/images/commons/kemi-meripuisto-pavilion-winter-1920.webp",
+      "heroKesa": "/images/own/ruka-terrace-july-1920.webp",
+      "line": "Cookie policy",
+      "lineFi": "Evästekäytäntö",
+      "lines": {
+        "sv": "Cookiepolicy",
+        "de": "Cookie-Richtlinie",
+        "fr": "Politique des cookies",
+        "it": "Informativa sui cookie",
+        "nl": "Cookiebeleid",
+        "es": "Política de cookies y consentimiento",
+        "pt-BR": "Política de Cookies",
+        "ja": "クッキーポリシー",
+        "ko": "쿠키 정책",
+        "zh-CN": "Cookie 政策"
+      },
+      "focus": "50% 66%"
+    }
   },
   {
     "path": "/news",
@@ -279,8 +714,23 @@
     "fallbackDescription": "News that changes where you book a table in Finnish Lapland. Every story is written from the original source, which is named, dated and linked.",
     "ogImage": "/og/news.jpg",
     "ogCard": {
-      "hero": "/images/news/kemi-lumilinna-snow-chapel-2013-1600.webp",
-      "line": "Moomin boba arrives at Kemi SnowCastle"
+      "heroTalvi": "/images/news/kemi-lumilinna-snow-chapel-2013-1600.webp",
+      "heroKesa": "/images/news/levi-village-centre-2026.webp",
+      "line": "Lapland restaurant news\nWith sources",
+      "lineFi": "Lapin ravintolauutiset lähteineen",
+      "lines": {
+        "sv": "Restaurangnyheter från Lappland\nMed källor",
+        "de": "Restaurantnews aus Lappland\nMit Quellen",
+        "fr": "Actualité des restaurants de Laponie\nSourcée",
+        "it": "Notizie sui ristoranti della Lapponia\nCon fonti",
+        "nl": "Restaurantnieuws uit Lapland\nMet bronnen",
+        "es": "Noticias de restaurantes de Laponia\nCon fuentes",
+        "pt-BR": "Notícias de restaurantes da Lapônia\nCom fontes",
+        "ja": "ラップランドのレストランニュース（出典つき）",
+        "ko": "라플란드 레스토랑 뉴스\n출처 표기",
+        "zh-CN": "拉普兰餐厅新闻（附出处）"
+      },
+      "focus": "50% 55%"
     },
     "harvestRecord": {
       "file": "node_modules/.cache/lv-news/_index/{lang}.json",
@@ -295,7 +745,21 @@
     "ogImage": "/og/news-kemi-snowcastle-moomin-cafe-opens.jpg",
     "ogCard": {
       "hero": "/images/news/kemi-lumilinna-snow-chapel-2013-1600.webp",
-      "line": "Moomin boba arrives at Kemi SnowCastle"
+      "line": "A Moomin café opens at Kemi SnowCastle, Finland's second",
+      "lineFi": "Kemin LumiLinnaan avautui Muumi-kahvila, Suomen toinen",
+      "lines": {
+        "sv": "Muminkafé öppnade i SnowCastle i Kemi, det andra i Finland",
+        "de": "Mumin-Café im SnowCastle in Kemi, Finnlands zweites",
+        "fr": "Un café Moomin ouvre au SnowCastle de Kemi, le deuxième en Finlande",
+        "it": "Apre un caffè Moomin allo SnowCastle di Kemi, il secondo in Finlandia",
+        "nl": "Moemin-café opent in SnowCastle in Kemi, het tweede van Finland",
+        "es": "Cafetería Moomin en el SnowCastle de Kemi, segunda de Finlandia",
+        "pt-BR": "Café Moomin abre no SnowCastle de Kemi, o segundo da Finlândia",
+        "ja": "ケミのスノーキャッスルにムーミンカフェ",
+        "ko": "케미 스노우캐슬에 무민 카페 개점, 핀란드 두 번째",
+        "zh-CN": "凯米SnowCastle开出姆明咖啡馆，芬兰第二家"
+      },
+      "focus": "50% 55%"
     },
     "harvestRecord": {
       "file": "node_modules/.cache/lv-news/kemi-snowcastle-moomin-cafe-opens/{lang}.json",
@@ -310,7 +774,21 @@
     "ogImage": "/og/news-gallis-rovaniemi-bon-bistro-levi.jpg",
     "ogCard": {
       "hero": "/images/news/levi-village-centre-2026.webp",
-      "line": "Two openings, two different stages"
+      "line": "Gallis wants Rovaniemi locals at the table, and Levi has a new French bistro",
+      "lineFi": "Gallis houkuttelee rovaniemeläisiä, Leville avautui Bon Bistro",
+      "lines": {
+        "sv": "Bon Bistro Levi och Gallis Rovaniemi",
+        "de": "Bon Bistro Levi und Gallis Rovaniemi",
+        "fr": "Gallis veut les habitants de Rovaniemi à table, et Levi a son bistrot français",
+        "it": "Gallis vuole i rovaniemesi a tavola, e a Levi è arrivato un bistrot francese",
+        "nl": "Bon Bistro Levi en Gallis Rovaniemi",
+        "es": "Bon Bistro Levi y Gallis Rovaniemi",
+        "pt-BR": "Gallis quer os moradores de Rovaniemi à mesa, e Levi já tem um bistrô francês",
+        "ja": "ロヴァニエミのガリスは地元客を歓迎、レヴィにはフランス風ビストロが開店",
+        "ko": "로바니에미 갈리스는 현지 손님을, 레비에는 프랑스식 비스트로 개업",
+        "zh-CN": "罗瓦涅米的Gallis想请本地人上桌，莱维的法式小酒馆已开业"
+      },
+      "focus": "50% 55%"
     },
     "harvestRecord": {
       "file": "node_modules/.cache/lv-news/gallis-rovaniemi-bon-bistro-levi/{lang}.json",
