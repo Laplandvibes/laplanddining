@@ -146,13 +146,8 @@ export interface Restaurant {
   shortAddress?: string;            // e.g. "Valtakatu 20, Rovaniemi"
   location: { latitude: number; longitude: number };
   /**
-   * Weekday descriptions from the Maps sync. Deliberately NOT rendered, and the
-   * copy must not promise opening hours (2026-08-24): the rows carry
-   * `lastVerified: 2026-05-03`, the strings are English-only 12-hour clock, and
-   * Places terms allow storing `place_id` only — not cached content. Send the
-   * reader to the restaurant's own page instead, as `restaurants.introP2` does.
-   * The front-page hero (8.12.2026, components/heroRavintolat) shows open now from the app's weekly opening-hours snapshot
-   * via /api/ravintolat-nyt, not from this field.
+   * Weekday descriptions from the Maps sync. Not rendered: `lastVerified: 2026-05-03`, English-only 12-hour clock. Hours, rating and
+   * review count on the page come from the app's weekly snapshot via /api/ravintolat-nyt (components/aukiolo), never from these fields.
    */
   openingHours?: string[];
   photo?: string;                   // /images/restaurants/{slug}.webp
@@ -320,14 +315,6 @@ export function getRestaurantsByCity(city: string): Restaurant[] {
   return restaurants.filter((r) => r.city === city);
 }
 
-/** Legacy helper kept for /Home `Featured Restaurants` section — top picks of tier-1 cities. */
-export function getFeaturedRestaurants(): Restaurant[] {
-  const tier1 = ['Rovaniemi', 'Levi', 'Inari', 'Saariselkä', 'Kemi', 'Ylläs'];
-  return tier1
-    .map((c) => restaurants.find((r) => r.city === c && r.topPick))
-    .filter((r): r is Restaurant => Boolean(r));
-}
-
 /**
  * Direct link to the Google reviews viewer for a Place. Always opens the
  * full reviews list (not just the place's main panel) so a "627 reviews"
@@ -335,16 +322,6 @@ export function getFeaturedRestaurants(): Restaurant[] {
  */
 export function googleReviewsUrl(placeId: string): string {
   return `https://search.google.com/local/reviews?placeid=${encodeURIComponent(placeId)}`;
-}
-
-/** Partnership tier helpers for B2B logic + UI badges. */
-export function partnershipBadge(tier: PartnershipTier): string | null {
-  switch (tier) {
-    case 'gold': return '★ Featured Partner';
-    case 'premium': return 'Featured Partner';
-    case 'verified': return 'Featured Listing';
-    default: return null;
-  }
 }
 
 /**
@@ -361,7 +338,7 @@ const TYPE_LABELS: Record<string, Record<Locale, string>> = {
   scandinavian_restaurant: { en: 'Scandinavian', fi: 'Skandinaavinen', de: 'Skandinavisch', ja: '北欧料理', nl: 'Scandinavisch', es: 'Escandinava', 'pt-BR': 'Escandinava', 'zh-CN': '北欧菜', ko: '북유럽 요리', fr: 'Scandinave', it: 'Scandinava', sv: 'Skandinaviskt' },
   fine_dining_restaurant: { en: 'Fine dining', fi: 'Fine dining', de: 'Fine Dining', ja: 'ファインダイニング', nl: 'Fine dining', es: 'Alta cocina', 'pt-BR': 'Alta gastronomia', 'zh-CN': '高级餐厅', ko: '파인 다이닝', fr: 'Haute gastronomie', it: 'Alta cucina', sv: 'Fine dining' },
   steak_house: { en: 'Steakhouse', fi: 'Pihviravintola', de: 'Steakhouse', ja: 'ステーキハウス', nl: 'Steakhouse', es: 'Asador', 'pt-BR': 'Carnes grelhadas', 'zh-CN': '牛排馆', ko: '스테이크하우스', fr: 'Grill', it: 'Bisteccheria', sv: 'Stekhus' },
-  seafood_restaurant: { en: 'Seafood', fi: 'Merenherkut', de: 'Meeresfrüchte', ja: 'シーフード', nl: 'Vis en zeevruchten', es: 'Pescados y mariscos', 'pt-BR': 'Frutos do mar', 'zh-CN': '海鲜', ko: '해산물', fr: 'Poissons et fruits de mer', it: 'Pesce', sv: 'Fisk och skaldjur' },
+  seafood_restaurant: { en: 'Fish and seafood', fi: 'Kala ja äyriäiset', sv: 'Fisk och skaldjur', de: 'Fisch und Meeresfrüchte', es: 'Pescado y marisco', fr: 'Poisson et fruits de mer', it: 'Pesce e frutti di mare', nl: 'Vis en zeevruchten', 'pt-BR': 'Peixes e frutos do mar', ja: '魚介料理', ko: '생선과 해산물', 'zh-CN': '鱼和海鲜' },
   asian_restaurant: { en: 'Asian', fi: 'Aasialainen', de: 'Asiatisch', ja: 'アジア料理', nl: 'Aziatisch', es: 'Asiática', 'pt-BR': 'Asiática', 'zh-CN': '亚洲菜', ko: '아시아 요리', fr: 'Asiatique', it: 'Asiatica', sv: 'Asiatiskt' },
   chinese_restaurant: { en: 'Chinese', fi: 'Kiinalainen', de: 'Chinesisch', ja: '中華料理', nl: 'Chinees', es: 'China', 'pt-BR': 'Chinesa', 'zh-CN': '中餐', ko: '중국 요리', fr: 'Chinoise', it: 'Cinese', sv: 'Kinesiskt' },
   japanese_restaurant: { en: 'Japanese', fi: 'Japanilainen', de: 'Japanisch', ja: '日本料理', nl: 'Japans', es: 'Japonesa', 'pt-BR': 'Japonesa', 'zh-CN': '日本料理', ko: '일본 요리', fr: 'Japonaise', it: 'Giapponese', sv: 'Japanskt' },
@@ -371,10 +348,10 @@ const TYPE_LABELS: Record<string, Record<Locale, string>> = {
   hamburger_restaurant: { en: 'Burger', fi: 'Burger', de: 'Burger', ja: 'バーガー', nl: 'Burgers', es: 'Hamburguesas', 'pt-BR': 'Hambúrgueres', 'zh-CN': '汉堡', ko: '버거', fr: 'Burgers', it: 'Hamburger', sv: 'Hamburgare' },
   cafe: { en: 'Café', fi: 'Kahvila', de: 'Café', ja: 'カフェ', nl: 'Café', es: 'Café', 'pt-BR': 'Café', 'zh-CN': '咖啡馆', ko: '카페', fr: 'Café', it: 'Caffè', sv: 'Kafé' },
   coffee_shop: { en: 'Café', fi: 'Kahvila', de: 'Café', ja: 'カフェ', nl: 'Café', es: 'Café', 'pt-BR': 'Café', 'zh-CN': '咖啡馆', ko: '카페', fr: 'Café', it: 'Caffè', sv: 'Kafé' },
-  bar: { en: 'Bar & restaurant', fi: 'Baari & ravintola', de: 'Bar & Restaurant', ja: 'バー & レストラン', nl: 'Bar & restaurant', es: 'Bar y restaurante', 'pt-BR': 'Bar e restaurante', 'zh-CN': '酒吧餐厅', ko: '바 & 레스토랑', fr: 'Bar-restaurant', it: 'Bar e ristorante', sv: 'Bar och restaurang' },
-  pub: { en: 'Pub & restaurant', fi: 'Pubi & ravintola', de: 'Pub & Restaurant', ja: 'パブ & レストラン', nl: 'Pub & restaurant', es: 'Pub y restaurante', 'pt-BR': 'Pub e restaurante', 'zh-CN': '酒馆餐厅', ko: '펍 & 레스토랑', fr: 'Pub-restaurant', it: 'Pub e ristorante', sv: 'Pub och restaurang' },
-  fast_food_restaurant: { en: 'Casual', fi: 'Casual', de: 'Casual', ja: 'カジュアル', nl: 'Casual', es: 'Informal', 'pt-BR': 'Casual', 'zh-CN': '休闲餐饮', ko: '캐주얼', fr: 'Décontracté', it: 'Informale', sv: 'Avslappnat' },
-  meal_takeaway: { en: 'Takeaway', fi: 'Take away', de: 'Zum Mitnehmen', ja: 'テイクアウト', nl: 'Afhaal', es: 'Para llevar', 'pt-BR': 'Para viagem', 'zh-CN': '外卖', ko: '테이크아웃', fr: 'À emporter', it: 'Da asporto', sv: 'Avhämtning' },
+  bar: { en: 'Bar and restaurant', fi: 'Baari ja ravintola', sv: 'Bar och restaurang', de: 'Bar und Restaurant', es: 'Bar y restaurante', fr: 'Bar et restaurant', it: 'Bar e ristorante', nl: 'Bar en restaurant', 'pt-BR': 'Bar e restaurante', ja: 'バー＆レストラン', ko: '바 겸 레스토랑', 'zh-CN': '酒吧兼餐厅' },
+  pub: { en: 'Pub and restaurant', fi: 'Pubi ja ravintola', sv: 'Pub och restaurang', de: 'Pub und Restaurant', es: 'Pub y restaurante', fr: 'Pub et restaurant', it: 'Pub e ristorante', nl: 'Pub en restaurant', 'pt-BR': 'Pub e restaurante', ja: 'パブ＆レストラン', ko: '펍 겸 레스토랑', 'zh-CN': '酒馆兼餐厅' },
+  fast_food_restaurant: { en: 'Fast food', fi: 'Pikaruoka', sv: 'Snabbmat', de: 'Fast Food', es: 'Comida rápida', fr: 'Restauration rapide', it: 'Fast food', nl: 'Fastfood', 'pt-BR': 'Fast-food', ja: 'ファストフード', ko: '패스트푸드', 'zh-CN': '快餐' },
+  meal_takeaway: { en: 'Takeaway', fi: 'Ruoka mukaan', sv: 'Hämtmat', de: 'Zum Mitnehmen', es: 'Comida para llevar', fr: 'À emporter', it: 'Da asporto', nl: 'Afhaal', 'pt-BR': 'Comida para viagem', ja: 'テイクアウト', ko: '테이크아웃', 'zh-CN': '外带' },
   meal_delivery: { en: 'Delivery', fi: 'Kotiinkuljetus', de: 'Lieferung', ja: 'デリバリー', nl: 'Bezorging', es: 'A domicilio', 'pt-BR': 'Entrega', 'zh-CN': '外送', ko: '배달', fr: 'Livraison', it: 'Consegna a domicilio', sv: 'Hemleverans' },
   bakery: { en: 'Bakery', fi: 'Leipomo', de: 'Bäckerei', ja: 'ベーカリー', nl: 'Bakkerij', es: 'Panadería', 'pt-BR': 'Padaria', 'zh-CN': '面包店', ko: '베이커리', fr: 'Boulangerie', it: 'Panetteria', sv: 'Bageri' },
 };
@@ -392,192 +369,12 @@ export function cuisineLabel(r: Restaurant, locale: Locale = 'en'): string | nul
 }
 
 /**
- * Compose a 1-2 sentence card body. Priority order:
- *   1. curatedDescription (editorial override)
- *   2. editorialSummary (Google's blurb, only ~10% have it)
- *   3. reviewQuote (real customer voice, in italics, 80%+ have it)
- *   4. synthesized factual line (rating + reviews + cuisine)
- *      🔴 EI hintaluokkaa: Googlen €–€€€€ pois näkyviltä pinnoilta (Vesa 7.9.2026:
- *      "nämä google € merkit … on tyhmän näköinen"). Sama päätös tehtiin appiin
- *      6.9. (commit 4dc1001). Kenttä jää dataan JSON-LD:tä ja fine dining
- *      -suodatinta varten, mutta sitä ei renderöidä lukijalle.
- */
-export interface CardBody {
-  text: string;
-  isQuote: boolean;
-}
-
-/**
- * Kortin varateksti, kun kuratoitua kuvausta ei ole.
+ * Kortin kuvaus lukijan kielellä, tai null kun ravintolasta ei ole omaa kuvausta (kortti näyttää silloin osoitteen, tämän päivän ajat ja
+ * Googlen arvosanan ilman kuvausriviä).
  *
- * 🔴 Vesa 2026-09-08: *"miksi ei ole mitään kerrottu paikoista kahdessa
- * kohdassa"* — suomenkielisellä sivulla kortissa luki vain "4.6 tähden arvio •
- * 2 394 arvostelua • kahvila". Kaksi vikaa yhdessä rivissä:
- *
- * 1. Se ei kertonut paikasta mitään. Nyt rivi on OSOITE, joka on datassa
- *    kaikilla 81 ravintolalla (`shortAddress`): "Rovakatu 21, Rovaniemi."
- *    (Arvio poistettiin rivistä 18.10.2026, ks. alla.)
- * 2. Keittiö toistui: se renderöidään jo omalla rivillään kortin otsikon alla.
- *    Poistettu tästä.
- *
- * 🔴 Lisäksi korjattu kielivuoto: haaraketju oli en → fi → ja → es → pt-BR →
- * zh-CN → sv → nl → "// de", joten **ranska, italia ja korea putosivat läpi
- * saksankieliseen tekstiin**. Nyt jokaisella kielellä on oma rivinsä.
- *
- * 🔴 Tämä EI korvaa oikeaa kuvausta. 86 ravintolasta 35:llä on kuratoitu
- * kuvaus; loput 51 näyttävät tämän rivin muilla kielillä kuin englanniksi
- * (englanniksi Googlen arviositaatti täyttää paikan). Aitojen esittelyjen
- * kirjoittaminen on oma sisältötyönsä eikä sitä saa keksiä tästä datasta.
+ * 🔴 25.12.2026: Googlen tiivistelmää (editorialSummary) ja asiakkaan arvostelua (reviewQuote) ei enää näytetä. Ne olivat vain englanniksi,
+ * toukokuulta 2026, ja osa kuvauksista oli muokattu arvosteluista, vaikka sivu lupasi sitaattien olevan aitoja.
  */
-// 🔴 Vesa 2026-10-18 (Ylläskammi, Salla, Posio): *"googlen arvio … miksi se on tekstissä?"* Rivissä oli
-// osoitteen perässä "4,4 tähteä 850 arvostelusta.", vaikka sama luku on jo kortin kulmamerkissä. Toisto ei
-// kerro lukijalle mitään uutta, ja tekstiin jäädytetty luku vanhenee Googlen arvion muuttuessa. Arvio näkyy
-// nyt vain merkissä (linkki Googleen); varateksti on pelkkä osoite.
-function factualLine(r: Restaurant, locale: Locale): string | null {
-  const place = r.shortAddress?.trim();
-  if (!place) return null;
-  // CJK: piste kuuluu täysleveänä.
-  return `${place}${locale === 'ja' || locale === 'zh-CN' ? '。' : '.'}`;
-}
-
-export function composeCardBody(r: Restaurant, locale: Locale = 'en'): CardBody | null {
-  // Always prefer a localized curated description if present
-  const curated = localizedStr(r.curatedDescription, locale);
-  if (curated) return { text: curated, isQuote: false };
-
-  if (locale === 'en') {
-    if (r.editorialSummary) return { text: r.editorialSummary, isQuote: false };
-    if (r.reviewQuote) return { text: r.reviewQuote, isQuote: true };
-  }
-  // FI / DE: editorialSummary + reviewQuote are English-only Google data —
-  // skip them and fall through to the synthesised factual line so the card
-  // body stays in the user's language.
-
-  const line = factualLine(r, locale);
-  if (line) return { text: line, isQuote: false };
-  return null;
-}
-
-/**
- * Partnership badges. Localized so the FI/DE cards don't show English chrome.
- */
-const PARTNERSHIP_LABELS: Record<Locale, Record<Exclude<PartnershipTier, 'editorial'>, string>> = {
-  en: {
-    gold: '★ Featured Partner',
-    premium: 'Featured Partner',
-    verified: 'Featured Listing',
-  },
-  fi: {
-    gold: '★ Yhteistyökumppani',
-    premium: 'Yhteistyökumppani',
-    verified: 'Esittelyssä',
-  },
-  de: {
-    gold: '★ Empfohlener Partner',
-    premium: 'Empfohlener Partner',
-    verified: 'Empfohlener Eintrag',
-  },
-  ja: {
-    gold: '★ おすすめパートナー',
-    premium: 'おすすめパートナー',
-    verified: 'おすすめ掲載',
-  },
-  es: {
-    gold: '★ Socio destacado',
-    premium: 'Socio destacado',
-    verified: 'Ficha destacada',
-  },
-  'pt-BR': {
-    gold: '★ Parceiro em destaque',
-    premium: 'Parceiro em destaque',
-    verified: 'Listagem em destaque',
-  },
-  'zh-CN': {
-    gold: '★ 推荐合作伙伴',
-    premium: '推荐合作伙伴',
-    verified: '推荐条目',
-  },
-  ko: {
-    gold: '★ 추천 파트너',
-    premium: '추천 파트너',
-    verified: '추천 등재',
-  },
-  fr: {
-    gold: '★ Partenaire en vedette',
-    premium: 'Partenaire en vedette',
-    verified: 'Fiche en vedette',
-  },
-  it: {
-    gold: '★ Partner in evidenza',
-    premium: 'Partner in evidenza',
-    verified: 'Scheda in evidenza',
-  },
-  nl: {
-    gold: '★ Uitgelichte partner',
-    premium: 'Uitgelichte partner',
-    verified: 'Uitgelichte vermelding',
-  },
-  sv: {
-    gold: '★ Utvald partner',
-    premium: 'Utvald partner',
-    verified: 'Utvald listning',
-  },
-};
-export function partnershipBadgeLocalized(tier: PartnershipTier, locale: Locale): string | null {
-  if (tier === 'editorial') return null;
-  return PARTNERSHIP_LABELS[locale][tier];
-}
-
-/**
- * Kuvituskuvan merkintä. AI-kuvituskuva merkitään aina, jotta kortti ei väitä
- * esittävänsä juuri tätä ravintolaa (Vesa 9.8.2026). Merkintä kulkee kortin mukana,
- * mutta 28.9.2026 alkaen kuvan ALLA eikä sen päällä (Vesa: "Kuvan alle kortissa"),
- * ks. components/IllustrationNote.tsx.
- */
-const ILLUSTRATION_LABEL: Record<Locale, string> = {
-  en: 'Illustration',
-  fi: 'Kuvituskuva',
-  de: 'Symbolbild',
-  ja: 'イメージ画像',
-  es: 'Imagen ilustrativa',
-  'pt-BR': 'Imagem ilustrativa',
-  'zh-CN': '示意图',
-  ko: '이미지 사진',
-  fr: "Image d'illustration",
-  it: 'Immagine illustrativa',
-  nl: 'Illustratiebeeld',
-  sv: 'Illustrationsbild',
-};
-
-/** Kuvaajamerkinnän sana. Kaksoispiste välimerkkeineen: `creditPrefix` (photoCredit.ts). */
-export const PHOTO_BY: Record<Locale, string> = {
-  en: 'Photo', fi: 'Kuva', de: 'Foto', ja: '写真', es: 'Foto', 'pt-BR': 'Foto',
-  'zh-CN': '图片', ko: '사진', fr: 'Photo', it: 'Foto', nl: 'Foto', sv: 'Foto',
-};
-
-/**
- * Monikko ruudukon alle koottuun lähderiviin ("Kuvat: Nili (nili.fi) · …").
- * Sama sanasto kuin laplandworkin ExploreGridin rivissä. Kaksoispiste: `creditPrefix`.
- */
-export const PHOTOS_BY: Record<Locale, string> = {
-  en: 'Photos', fi: 'Kuvat', de: 'Fotos', ja: '写真', es: 'Fotos', 'pt-BR': 'Fotos',
-  'zh-CN': '图片', ko: '사진', fr: 'Photos', it: 'Foto', nl: "Foto's", sv: 'Foton',
-};
-
-/** "Kuvituskuva" kortin kuvan alle, tai null jos kuva ei ole kuvitusta. */
-export function illustrationNote(r: Restaurant, locale: Locale): string | null {
-  return r.photoKind === 'illustration' ? ILLUSTRATION_LABEL[locale] : null;
-}
-
-/**
- * Kuvan lähde ruudukon alle koottavaan riviin: kumppanin domain ("nili.fi") tai
- * "LaplandVibes". 'partner' = kumppanin oma kuva, 'photo' = LV:n itse paikan päällä
- * ottama aito valokuva kohteesta (Vesa 30.8.2026: "oma aito valokuva voittaa").
- * Molemmat esittävät juuri tätä ravintolaa, joten Kuvituskuva-merkintää ei näytetä.
- *
- * Korttiruudukossa lähde ei ole kuvan päällä vaan yhtenä rivinä ruudukon alla
- * korttien järjestyksessä (Vesa 26.9.2026), ks. components/GridPhotoCredits.tsx.
- */
-export function photoSource(r: Restaurant): string | null {
-  return (r.photoKind === 'partner' || r.photoKind === 'photo') && r.photoCredit ? r.photoCredit : null;
+export function composeCardBody(r: Restaurant, locale: Locale = 'en'): string | null {
+  return localizedStr(r.curatedDescription, locale) ?? null;
 }

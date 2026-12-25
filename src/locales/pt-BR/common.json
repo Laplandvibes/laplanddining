@@ -1,8 +1,4 @@
 {
-  "site": {
-    "name": "LaplandDining",
-    "tagline": "Onde se come de verdade na Lapônia"
-  },
   "lang": {
     "currentEN": "EN",
     "currentFI": "FI",
@@ -10,7 +6,7 @@
   },
   "footer": {
     "networkBadge": "Rede da Lapônia finlandesa",
-    "tagline": "O lar digital definitivo das viagens pela Lapônia finlandesa.",
+    "tagline": "Guia de viagem da Lapônia finlandesa na internet.",
     "groups": {
       "stay": "Hospedagem",
       "eatDrink": "Comer e beber",
@@ -29,12 +25,12 @@
     },
     "about": {
       "eyebrow": "Sobre o LaplandVibes",
-      "body": "O guia definitivo da Lapônia finlandesa, das revontulet (aurora boreal) ao sol da meia-noite. Experiências selecionadas, dicas de quem conhece e o básico para planejar sua aventura no Ártico.",
-      "badge": "Mantido de forma independente · fontes citadas"
+      "body": "Um guia de viagem da Lapônia finlandesa, da aurora boreal ao sol da meia-noite. Você encontra lugares e conselhos práticos, e as fontes ficam à vista.",
+      "badge": "Guia independente, com as fontes à vista"
     },
     "spottedError": {
       "title": "Viu um erro?",
-      "body": "Encontrou algo que precisa de correção? Conte para a gente, corrigimos na hora.",
+      "body": "Se algo estiver errado, avise-nos. Vamos corrigir.",
       "cta": "Relatar um erro →"
     },
     "partner": {
@@ -62,7 +58,7 @@
       "whereToStay": "Onde ficar",
       "familyFriendly": "Para famílias",
       "localFood": "Cozinha local",
-      "fineDining": "Alta gastronomia",
+      "fineDining": "Restaurantes",
       "barsPubs": "Bares e pubs",
       "activities": "Atividades",
       "huskySafaris": "Safáris com huskies",

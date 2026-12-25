@@ -1,4 +1,4 @@
-import { DINING, PHOTO, seasonal } from './images';
+import { isSummerSeason, seasonal } from './images';
 import { restaurants } from './restaurants';
 
 /**
@@ -38,63 +38,39 @@ export interface DiningCity {
   /** Näyttönimi otsikossa (EN-perusta; lokalisoidaan pages.json:issa). */
   name: string;
   /**
-   * Kortin ja sivun kuva. Talvi/kesä `seasonal()`-kytkimellä (1.10.–30.4. talvi), jotta
-   * talvella ei näy kesäkuvaa (4.10.2026: Sodankylän sivulla oli lokakuussa ruskakuva).
-   * Wikimedia Commons -kuvan tekijä ja lisenssi piirtyvät kuvan päälle polun perusteella
-   * (photoCredits.ts `creditFor`). Luoston talvikuva on yhä tekoälykuvitus: Commonsissa
-   * ei ole yhtään talvikuvaa Luostosta (haettu 4.10.2026).
+   * Kortin ja sivun kuva (images.ts:n nimi), talvi ja kesä `seasonal()`-kytkimellä (1.10.–30.4. talvi). Kaikki ovat aitoja valokuvia
+   * juuri siltä paikkakunnalta: oma kuva ensin, muuten avoimen lisenssin kuva. Tekijä ja lisenssi ovat sivun lopun rivissä
+   * "Kuvien tekijät" (KuvienTekijat.tsx), eivät kuvan päällä.
    */
-  img: string;
-  /**
-   * LV:n oma valokuva paikan päältä. Kun tämä on asetettu, se AJAA `img`:n yli
-   * herossa ja kortissa — CLAUDE.md: "Own footage outranks stock."
-   */
-  photo?: string;
-  /**
-   * Oman valokuvan kuvauspaikka ja -kuukausi ('YYYY-MM'). Heron kuvateksti
-   * rakennetaan näistä lukijan kielellä (`ownPhotoCredit`, photoCredit.ts):
-   * tekstiä ei kirjoiteta tähän millään kielellä.
-   *
-   * 🔴 `place` kertoo TARKAN paikan, ei kaupunkisivun nimeä: kaupunkisivun slug
-   * (nimi tulee sen omasta `cities.<slug>.name`-käännöksestä) tai
-   * `OTHER_PHOTO_PLACES`-avain. Kuusamon sivu kattaa sekä Rukan että
-   * kirkonkylän 22 km:n päässä, ja Vesa 7.9.: *"riistaravintola on rukalla, ei
-   * kuusamossa, ettei sekoitu"*. Kuva kertoo itse missä se on otettu.
-   */
+  kuva: string;
+  /** Kuvan `object-position`, kun aihe ei ole keskellä. */
+  kohta?: string;
+  /** Oman kuvan kuvauspaikka (cities-slug tai OTHER_PHOTO_PLACES) ja kuukausi. Vain LaplandVibesin omille kuville. */
   photoCredit?: { place: string; month: string };
-  /**
-   * Oman kuvan `object-position` herossa, kun kuvan aihe ei ole keskellä. Leveä hero
-   * (2000 px:llä noin 4,4:1) näyttää kuvasta vain keskikaistan: Rovaniemen kuvassa
-   * Nilin kyltti on yläreunassa ja leikkautui puoliksi (17.10.2026).
-   */
-  photoPosition?: string;
-  /**
-   * Kuvan `object-position` /restaurants-kaistassa (n. 3,8:1) ja /cities-kortissa (n. 1,4:1), kun aihe ei ole
-   * keskellä. Vesa 18.10.2026: *"nämä pitää kohdentaa paremmin kuvat ja katso että ne näkyy kirkkaasti"*.
-   */
-  focus?: string;
   /** Sitemapin prioriteetti: iso keskus 0.8, pieni kylä 0.6. */
   priority: number;
 }
 
+const TALVI = !isSummerSeason();
+
 export const DINING_CITIES: DiningCity[] = [
-  { slug: 'rovaniemi',   city: 'Rovaniemi',   name: 'Rovaniemi',   img: seasonal(PHOTO.rovaniemiWinter, PHOTO.rovaniemiSummer), photo: '/images/cities/rovaniemi.webp', photoCredit: { place: 'rovaniemi', month: '2026-10' }, photoPosition: 'center 15%', focus: 'center 12%', priority: 0.8 },
-  { slug: 'levi',        city: 'Levi',        name: 'Levi',        img: DINING.kotaInside,      photo: '/images/cities/levi.webp', photoCredit: { place: 'levi', month: '2026-07' }, priority: 0.8 },
-  { slug: 'yllas',       city: 'Ylläs',       name: 'Ylläs',       img: seasonal(PHOTO.yllasWinter, PHOTO.yllasSummer), focus: seasonal('center 70%', 'center 35%'), priority: 0.8 }, // 18.10.2026: oma pubikuva pois (viskikyltti), Commons talvi/kesä
-  { slug: 'saariselka',  city: 'Saariselkä',  name: 'Saariselkä',  img: seasonal(PHOTO.saariselkaWinter, DINING.saariselkaSummer), priority: 0.8 },
-  { slug: 'inari',       city: 'Inari',       name: 'Inari',       img: seasonal(PHOTO.inariWinter, PHOTO.inariSummer), priority: 0.7 },
-  { slug: 'kemi',        city: 'Kemi',        name: 'Kemi',        img: seasonal(PHOTO.kemiWinter, DINING.kemiSummer), priority: 0.7 },
-  { slug: 'tornio',      city: 'Tornio',      name: 'Tornio',      img: DINING.ingredients,     photo: '/images/cities/tornio.webp', photoCredit: { place: 'tornio', month: '2026-07' }, focus: 'center 35%', priority: 0.7 },
-  { slug: 'haparanda',   city: 'Haparanda',   name: 'Haparanda',   img: seasonal(PHOTO.haparandaWinter, PHOTO.haparandaSummer), priority: 0.6 },
-  { slug: 'sodankyla',   city: 'Sodankylä',   name: 'Sodankylä',   img: seasonal(PHOTO.sodankylaWinter, PHOTO.sodankylaSummer), priority: 0.6 },
-  { slug: 'pyhatunturi', city: 'Pyhätunturi', name: 'Pyhätunturi', img: seasonal(DINING.snowVillage, DINING.pyhaSummer), photo: '/images/cities/pyhatunturi.webp', photoCredit: { place: 'pyhatunturi', month: '2026-07' }, priority: 0.6 },
-  { slug: 'luosto',      city: 'Luosto',      name: 'Luosto',      img: seasonal(DINING.luostoWinter, DINING.luostoSummer), priority: 0.6 },
+  { slug: 'rovaniemi',   city: 'Rovaniemi',   name: 'Rovaniemi',   kuva: 'cities/rovaniemi', kohta: '38% 20%', photoCredit: { place: 'rovaniemi', month: '2026-10' }, priority: 0.8 },
+  { slug: 'levi',        city: 'Levi',        name: 'Levi',        ...(TALVI ? { kuva: 'own/levi-lit-slopes-october', kohta: '62% 50%', photoCredit: { place: 'levi', month: '2026-10' } } : { kuva: 'cities/levi', photoCredit: { place: 'levi', month: '2026-07' } }), priority: 0.8 },
+  { slug: 'yllas',       city: 'Ylläs',       name: 'Ylläs',       kuva: seasonal('commons/yllas-ski-lodge-winter', 'commons/yllas-fell-lake-summer'), kohta: seasonal('62% 60%', 'center 35%'), priority: 0.8 },
+  { slug: 'saariselka',  city: 'Saariselkä',  name: 'Saariselkä',  kuva: seasonal('commons/saariselka-huippu-winter', 'commons/saariselka-kaunispaa-summer'), priority: 0.8 },
+  { slug: 'inari',       city: 'Inari',       name: 'Inari',       kuva: seasonal('commons/inari-sajos-winter', 'commons/inari-juutua-river-summer'), priority: 0.7 },
+  { slug: 'kemi',        city: 'Kemi',        name: 'Kemi',        kuva: seasonal('commons/kemi-lumilinna-entrance-winter', 'commons/kemi-meripuisto-pavilion-summer'), priority: 0.7 },
+  { slug: 'tornio',      city: 'Tornio',      name: 'Tornio',      ...(TALVI ? { kuva: 'commons/tornio-railway-bridge-winter' } : { kuva: 'cities/tornio', kohta: 'center 35%', photoCredit: { place: 'tornio', month: '2026-07' } }), priority: 0.7 },
+  { slug: 'haparanda',   city: 'Haparanda',   name: 'Haparanda',   kuva: seasonal('commons/haparanda-stadshotell-winter', 'commons/haparanda-stadshotell-summer'), priority: 0.6 },
+  { slug: 'sodankyla',   city: 'Sodankylä',   name: 'Sodankylä',   kuva: seasonal('commons/sodankyla-old-church-winter', 'commons/sodankyla-old-church-summer'), priority: 0.6 },
+  { slug: 'pyhatunturi', city: 'Pyhätunturi', name: 'Pyhätunturi', kuva: 'cities/pyhatunturi', photoCredit: { place: 'pyhatunturi', month: '2026-07' }, priority: 0.6 },
+  { slug: 'luosto',      city: 'Luosto',      name: 'Luosto',      kuva: 'commons/luosto-slope-winter', priority: 0.6 },
   // 20.10.2026: Ruka omaksi sivuksi. Haku *ravintolat ruka* 1 300/kk vs *ravintolat kuusamo* 720/kk (OpenSEO 19.10.),
   // ja yhteinen sivu sai Ruka-haut vain sijoille 30–70 kun Kuusamo-haut olivat 11–25 (GSC 16.7.–16.10.).
   // Ruka ja Kuusamon keskusta ovat 22 km:n päässä toisistaan; kortti kuuluu sille sivulle, jonka kylässä se on.
-  { slug: 'ruka',        city: 'Ruka',        name: 'Ruka',        img: '/images/cities/ruka.webp', photo: '/images/cities/ruka.webp', photoCredit: { place: 'ruka', month: '2026-10' }, priority: 0.8 },
-  { slug: 'kuusamo',     city: 'Kuusamo',     name: 'Kuusamo',     img: seasonal(PHOTO.kuusamoWinter, PHOTO.kuusamoSummer), priority: 0.7 },
-  { slug: 'kemijarvi',   city: 'Kemijärvi',   name: 'Kemijärvi',   img: DINING.exteriorAlt,     photo: '/images/cities/kemijarvi.webp', photoCredit: { place: 'kemijarvi', month: '2026-10' }, photoPosition: 'center 58%', focus: 'center 58%', priority: 0.6 },
+  { slug: 'ruka',        city: 'Ruka',        name: 'Ruka',        kuva: 'cities/ruka', photoCredit: { place: 'ruka', month: '2026-10' }, priority: 0.8 },
+  { slug: 'kuusamo',     city: 'Kuusamo',     name: 'Kuusamo',     kuva: seasonal('commons/kuusamo-church-winter', 'commons/kuusamo-keskusta-summer'), priority: 0.7 },
+  { slug: 'kemijarvi',   city: 'Kemijärvi',   name: 'Kemijärvi',   kuva: 'cities/kemijarvi', kohta: 'center 58%', photoCredit: { place: 'kemijarvi', month: '2026-10' }, priority: 0.6 },
 ];
 
 /** Alaraja omalle kaupunkisivulle. Ks. tiedoston yläkommentti. */

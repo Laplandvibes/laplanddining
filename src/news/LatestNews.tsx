@@ -1,14 +1,14 @@
 import { use } from 'react';
 import { Link } from 'react-router-dom';
 import { useLang, useLocalePath } from '../i18n/useLang';
+import { Nuoli, OsionOtsikko, taustat } from '../components/evOsat';
 import { ARTICLES, loadAllTexts, loadUi } from './registry';
 import NewsCard from './NewsCard';
 import { SITE } from './site';
 
 /**
- * Etusivun nosto "Uusimmat lentouutiset" — kaksi uusinta juttua + linkki osioon.
- * Ladataan laiskasti (Home.tsx: lazy + Suspense varatulla korkeudella), joten
- * etusivun nippu ei kanna uutisosion koodia eikä tekstejä.
+ * Etusivun nosto: kaksi uusinta juttua ja linkki uutisiin. Ladataan laiskasti (Home.tsx: lazy ja Suspense varatulla korkeudella), joten
+ * etusivun nippu ei kanna uutisosion koodia eikä tekstejä. Kortti on sama kuin uutisluettelossa (NewsCard, tyylit .nw).
  */
 export default function LatestNews() {
   const lang = useLang();
@@ -18,22 +18,16 @@ export default function LatestNews() {
   const items = ARTICLES.slice(0, 2);
   if (!items.length) return null;
   return (
-    <section className="nw-teaser" id="news">
-      <div className="wrap">
-        <div className="sechead">
-          <span className="eyebrow">{ui.section}</span>
-          <h2 className="serif">{ui.ui.latest}</h2>
-        </div>
-        {items.length === 1 ? (
-          <NewsCard meta={items[0]} text={texts[items[0].slug]} ui={ui} surface="home" wide level={3} />
-        ) : (
-          <div className="nw-grid nw-grid-2">
-            {items.map((a) => <NewsCard key={a.slug} meta={a} text={texts[a.slug]} ui={ui} surface="home" level={3} />)}
+    <section className="ev-osio" id="news" style={taustat('jaa', 'lumi')}>
+      <div className="ev-sisus">
+        <OsionOtsikko otsikko={ui.ui.latest}>
+          <Link to={to(SITE.path)} className="ev-nappi ev-nappi--toinen" data-umami-event="news_open" data-umami-event-surface="home_all">{ui.ui.allNews}<Nuoli /></Link>
+        </OsionOtsikko>
+        <div className="nw ld-uutiset">
+          <div className={`nw-grid${items.length > 1 ? ' nw-grid-2' : ''}`}>
+            {items.map((a) => <NewsCard key={a.slug} meta={a} text={texts[a.slug]} ui={ui} surface="home" wide={items.length === 1} level={3} />)}
           </div>
-        )}
-        <p className="nw-more">
-          <Link to={to(SITE.path)} className="nw-inlink" data-umami-event="news_open" data-umami-event-surface="home_all">{ui.ui.allNews} →</Link>
-        </p>
+        </div>
       </div>
     </section>
   );

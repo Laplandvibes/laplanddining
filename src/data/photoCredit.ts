@@ -1,29 +1,16 @@
 import type { Locale } from '../i18n/config';
 
 /**
- * Oman valokuvan kuvateksti lukijan kielellä: "Kuva: LaplandVibes · Levi, heinäkuu 2026",
- * "写真：LaplandVibes · レヴィ、2026年7月", "Photo : LaplandVibes · Ruka, juillet 2026".
+ * Oman valokuvan tekijärivi lukijan kielellä sivun lopussa (KuvienTekijat.tsx): "Levi, LaplandVibes, heinäkuu 2026".
  *
- * Jokainen osa tulee kielestä: sana (`PHOTO_BY`, restaurants.ts), paikka (kaupunkisivun
- * oma `cities.<slug>.name` tai `OTHER_PHOTO_PLACES`) ja kuukausi (Intl). Kaupunkisivujen
- * herossa rivi oli kirjoitettu JSX:ään suomeksi ja näkyi suomeksi kaikilla 12 kielellä.
+ * Jokainen osa tulee kielestä: paikka (kaupunkisivun oma `cities.<slug>.name` tai `OTHER_PHOTO_PLACES`) ja kuukausi (Intl).
+ * Kaupunkisivujen herossa rivi oli kirjoitettu JSX:ään suomeksi ja näkyi suomeksi kaikilla 12 kielellä.
  * Kielipuhtausportti lukee esirenderöityä HTML:ää, eikä tämä rivi ole siellä: se piirtyy
  * vasta selaimessa. Siksi rakenne pakottaa kielen, ja `scripts/lib/photo-credit.test.mjs`
  * vahtii jokaisen kielen tuloksen.
  *
  * Moduulissa ei ole ajonaikaisia importteja, jotta Node voi testata sen suoraan.
  */
-
-/**
- * Kaksoispiste kielen omin välimerkein: ja/zh täysleveä "：" ilman väliä (ja- ja
- * cn-kielipassi), ranskassa sitova väli ennen kaksoispistettä (rivi ei katkea
- * "Photo"- ja ":"-merkkien väliin), muissa "Kuva: ".
- */
-export function creditPrefix(word: string, locale: Locale): string {
-  if (locale === 'ja' || locale === 'zh-CN') return `${word}：`;
-  if (locale === 'fr') return `${word}\u00A0: `;
-  return `${word}: `;
-}
 
 /**
  * Kuvauskuukausi 'YYYY-MM' kuukautena ja vuotena lukijan kielellä: "heinäkuu 2026",
@@ -43,18 +30,32 @@ export function monthYear(month: string, locale: Locale): string {
     .format(Date.UTC(Number(m[1]), monthIndex, 15));
 }
 
-/** Paikan ja kuukauden väli: japanissa "、", kiinassa "，", muissa ", ". */
-const PLACE_MONTH_SEP: Partial<Record<Locale, string>> = { ja: '、', 'zh-CN': '，' };
+/** Osien väli: japanissa ja kiinassa "、", muissa ", ". */
+const VALI: Partial<Record<Locale, string>> = { ja: '、', 'zh-CN': '、' };
 
 /**
- * Koko kuvateksti. `word` = `PHOTO_BY[locale]`, `place` = paikan nimi jo lukijan
- * kielellä, `month` = 'YYYY-MM'.
+ * Oman kuvan rivi sivun lopussa: "Levi, LaplandVibes, heinäkuu 2026", "レヴィ、LaplandVibes、2026年7月".
+ * `place` = paikan nimi jo lukijan kielellä, `month` = 'YYYY-MM'. Virheellinen kuukausi jää pois.
  */
-export function ownPhotoCredit(word: string, place: string, month: string, locale: Locale): string {
-  const when = monthYear(month, locale);
-  const where = when ? `${place}${PLACE_MONTH_SEP[locale] ?? ', '}${when}` : place;
-  return `${creditPrefix(word, locale)}LaplandVibes · ${where}`;
+export function omaKuvaTeksti(place: string, month: string, locale: Locale): string {
+  return [place, 'LaplandVibes', monthYear(month, locale)].filter(Boolean).join(VALI[locale] ?? ', ');
 }
+
+/** LaplandVibesin omat valokuvat: images.ts:n nimi, kuvauspaikka (cities-slug tai OTHER_PHOTO_PLACES) ja kuukausi. */
+export const OMAT_KUVAT: Record<string, { place?: string; month: string }> = {
+  'cities/rovaniemi': { place: 'rovaniemi', month: '2026-10' },
+  'cities/levi': { place: 'levi', month: '2026-07' },
+  'cities/tornio': { place: 'tornio', month: '2026-07' },
+  'cities/pyhatunturi': { place: 'pyhatunturi', month: '2026-07' },
+  'cities/ruka': { place: 'ruka', month: '2026-10' },
+  'cities/kemijarvi': { place: 'kemijarvi', month: '2026-10' },
+  'own/levi-lit-slopes-october': { place: 'levi', month: '2026-10' },
+  'own/ruka-riipinen-hearth': { place: 'ruka', month: '2026-10' },
+  'own/ruka-terrace-july': { place: 'ruka', month: '2026-07' },
+  'own/kieppi-lappish-plate': { place: 'saariselka', month: '2026-10' },
+  'own/vesa-kultahippu-ivalo': { place: 'ivalo', month: '2026-10' },
+  'own/lapland-river-july': { month: '2026-07' },
+};
 
 /**
  * Kuvauspaikat, joilla ei ole omaa kaupunkisivua. Kaupunkisivun paikan nimi luetaan

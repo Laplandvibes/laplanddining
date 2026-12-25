@@ -1,8 +1,4 @@
 {
-  "site": {
-    "name": "LaplandDining",
-    "tagline": "Wo man in Lappland wirklich isst"
-  },
   "lang": {
     "currentEN": "EN",
     "currentFI": "FI",
@@ -11,7 +7,7 @@
   },
   "footer": {
     "networkBadge": "Finnisch-Lappland-Netzwerk",
-    "tagline": "Der umfassendste Reiseführer für Finnisch-Lappland im Netz.",
+    "tagline": "Der Online-Reiseführer für Finnisch-Lappland.",
     "groups": {
       "stay": "Übernachten",
       "eatDrink": "Essen & Trinken",
@@ -30,12 +26,12 @@
     },
     "about": {
       "eyebrow": "Über LaplandVibes",
-      "body": "Der umfassende Reiseführer für Finnisch-Lappland, vom Nordlicht bis zur Mitternachtssonne. Sorgfältig ausgewählte Erlebnisse, praktische Tipps und alles, was Sie für die Planung Ihrer arktischen Reise brauchen.",
-      "badge": "Unabhängig gepflegt · Quellen offengelegt"
+      "body": "Ein Reiseführer für Finnisch-Lappland, von den Nordlichtern bis zur Mitternachtssonne. Sie finden Reiseziele und praktische Tipps, und wir zeigen unsere Quellen.",
+      "badge": "Unabhängiger Reiseführer mit Quellenangaben"
     },
     "spottedError": {
       "title": "Einen Fehler entdeckt?",
-      "body": "Etwas, das nicht stimmt? Schreiben Sie uns, wir korrigieren es umgehend.",
+      "body": "Wenn etwas falsch ist, sagen Sie es uns. Wir korrigieren es.",
       "cta": "Fehler melden →"
     },
     "partner": {
@@ -63,7 +59,7 @@
       "whereToStay": "Wo übernachten",
       "familyFriendly": "Familienfreundlich",
       "localFood": "Lokale Küche",
-      "fineDining": "Gehobene Küche",
+      "fineDining": "Restaurants",
       "barsPubs": "Bars & Pubs",
       "activities": "Aktivitäten",
       "huskySafaris": "Husky-Safaris",

@@ -1,9 +1,8 @@
 {
   "home": {
-    "title": "Restaurants in Rovaniemi, Levi und Lappland: wo man isst",
-    "description": "Handverlesene Restaurants in Finnisch-Lappland: Kota-Feuer, samische Küche und Fine Dining in Rovaniemi, Levi und Inari, mit Gästezitaten und Menülinks.",
-    "heroH1": "Entdecken Sie Lapplands beste Restaurants",
-    "heroLead": "Echte, handverlesene Restaurants in ganz Finnisch-Lappland, von traditioneller samischer Spitzenküche über Feuerstellen-Küche in der Kota bis zu arktischen Zutaten, die Sie nirgends sonst finden.",
+    "title": "Restaurants in Rovaniemi, Levi und Lappland, wo man isst",
+    "description": "Restaurants in Lappland. Essen am Feuer in der Kota, samische Küche und Fine Dining in Rovaniemi, Levi und Inari. Google-Bewertungen, Öffnungszeiten, Menülinks.",
+    "heroH1": "Restaurants in Rovaniemi, Levi und Lappland",
     "heroCities": {
       "title": "Wo gehen wir essen?",
       "lead": "Wählen Sie einen Ort und sehen Sie, welche Restaurants aus unserem Guide gerade geöffnet haben.",
@@ -11,126 +10,90 @@
       "openCount": "{{count}} geöffnet",
       "openNow": "Jetzt geöffnet",
       "until": "bis {{time}}",
-      "andMore_one": "und ein weiteres",
-      "andMore_other": "und {{count}} weitere",
       "nextOpen": "Öffnet als Nächstes",
       "at": "um {{time}}",
       "tomorrowAt": "morgen um {{time}}",
       "dayAt": "am {{day}} um {{time}}",
       "noHours": "Öffnungszeiten gerade nicht verfügbar.",
-      "read": "Öffnungszeiten laut Google, Stand {{d}}",
-      "pictured": "Im Bild: {{name}}",
-      "priceAt": "Preise und freie Zimmer: {{partner}}",
-      "disclosure": "Partnerlink: Wir erhalten eine kleine Provision, wenn Sie buchen. Ihr Preis bleibt gleich."
+      "read": "Öffnungszeiten laut Google, Stand {{d}}"
     },
     "heroAlt": "Innenraum eines Restaurants in Lappland",
-    "heroCtaExplore": "Alle Restaurants ansehen",
-    "heroCtaStay": "Übernachten in Restaurantnähe",
     "heroCtaFine": "Fine Dining in Lappland",
-    "picksKicker": "Empfehlungen der Redaktion",
     "picksHeadline": "Beginnen Sie mit diesen sechs",
-    "picksLead": "Samisches Fine Dining, Kota-Feuer und Küchen auf dem Fjäll. Sechs Adressen, die wir selbst zuerst buchen würden.",
+    "picksLead": "Sechs Restaurants in verschiedenen Teilen Lapplands. Reservieren Sie rechtzeitig, denn viele Lokale sind klein.",
     "picksCtaAll": "Alle {{count}} Restaurants ansehen",
-    "midnightKicker": "Sommer in Lappland",
     "midnightHeadline1": "Abendessen draußen,",
     "midnightHeadline2": "wenn die Sonne nicht untergeht.",
-    "midnightBadge": "Rovaniemi, 6. Juni bis 7. Juli",
     "midnightBody": "In Rovaniemi geht die Sonne vom 6. Juni bis 7. Juli nicht unter. Weiter nördlich dauert es länger. Dann können Sie abends auf der Terrasse essen und die Speisekarte ohne Lampe lesen. Prüfen Sie die Öffnungszeiten, denn einige Restaurants haben im Sommer geschlossen.",
     "midnightCtaGuide": "Zum Essensführer für den Sommer",
     "midnightCtaStays": "Sommerunterkünfte finden",
-    "cuisineHeadline": "Highlights der Küche",
-    "cuisineLead": "Drei Säulen der einzigartigen Esskultur Lapplands.",
+    "cuisineHeadline": "Was man in Lappland isst",
+    "cuisineLead": "Drei Arten, in Lappland zu essen.",
     "cuisineCards": [
       {
         "title": "Fine Dining",
-        "desc": "Preisgekrönte Degustationsmenüs, die arktische Zutaten in kulinarische Kunst verwandeln. Von samischer Tradition bis zur nordischen Innovation."
+        "desc": "Abendessen mit mehreren Gängen, mit Rentier, Fisch und Beeren. Speisekarte und Preis finden Sie auf der Website des Restaurants."
       },
       {
-        "title": "Kota-Erlebnis",
-        "desc": "Speisen in einem traditionellen samischen Zelt rund um die offene Feuerstelle. Über der Flamme gegrillter Lachs, Rentier und Wild, Rauch, Holz und Stille."
+        "title": "Abendessen in der Kota",
+        "desc": "In der Kota sitzt man rund ums Feuer, und das Essen gart daneben. Oft gibt es Lachs oder Rentier."
       },
       {
-        "title": "Arktische Zutaten",
-        "desc": "Wildkräuter, Rentier, Süßwasserfisch, Moltebeeren und Pilze aus unberührter arktischer Wildnis. Streng regional, saisonal und rein."
+        "title": "Zutaten aus Lappland",
+        "desc": "Rentier, Fisch aus dem See, Moltebeeren, Preiselbeeren und Pilze. Im Sommer und Herbst sind viele davon frisch."
       }
     ],
-    "destinationsHeadline": "Nach Reisezielen stöbern",
-    "destinationsLead": "Wählen Sie eine Stadt und sehen Sie, was auf den Tisch kommt.",
-    "statsVerified": "Ausgewählte Restaurants",
-    "statsDestinations": "Reiseziele",
-    "statsYear": "Dieses Jahr aktualisiert",
-    "stayKicker": "Übernachten, wo Sie essen",
+    "destinationsHeadline": "Restaurants in Lappland nach Orten",
+    "destinationsLead": "Wählen Sie einen Ort, dann sehen Sie die Restaurants dort.",
     "stayHeadline": "Buchen Sie für heute Abend ein Hotel in der Nähe Ihres Tisches",
-    "stayLead": "Das Abendessen zieht sich in Lappland oft in die Länge und endet weit außerhalb der Stadt. Am klügsten ist eine Unterkunft in Gehweite des Restaurants, und Sembo zeigt am übersichtlichsten, was tatsächlich neben jeder Kota, jedem Fjällhotel und jedem Eisrestaurant verfügbar ist.",
-    "stayAffiliateNote": "Affiliate-Links, wir erhalten ggf. eine Provision, ohne Mehrkosten für Sie.",
+    "stayLead": "Wenn Sie in der Nähe des Restaurants übernachten, brauchen Sie abends kein Auto. Sehen Sie sich die Hotels nach Ort an.",
+    "stayAffiliateNote": "Die Links sind Partnerlinks. Wir erhalten für die Buchung eine kleine Provision, und Sie zahlen denselben Preis.",
     "stayAffiliateLink": "Warum wir so verlinken",
-    "toursKicker": "Mit Guide schlemmen",
-    "toursHeadline": "Kulinarische Touren, Kochkurse & Brauereibesuche",
-    "toursLead": "Für Reisende, die zur Mahlzeit auch den Kontext suchen: samische Verkostungstouren, lappländische Kochkurse, Brauerei-Dinner und Lachs-Koch-Erlebnisse. Gebucht über GetYourGuide, kostenlos stornierbar bis 24 Stunden vor Beginn.",
-    "tourLinks": [
-      "Kulinarische Touren in Lappland",
-      "Kochkurse",
-      "Essen & Trinken in Rovaniemi",
-      "Essen & Trinken in Levi"
-    ],
     "faq": {
-      "eyebrow": "Häufige Fragen",
-      "headline": "Lappland-Dining-FAQ",
-      "lead": "Die Fragen, die Reisende vor einer Tischreservierung in Lappland am häufigsten stellen, die berühmten Adressen, das Signature-Gericht, Kota-Feuer und Essen unter der Mitternachtssonne.",
+      "headline": "Hungrig angekommen? Lokale in der Nähe.",
+      "lead": "Antworten, bevor Sie einen Tisch reservieren.",
       "stillWonderingKicker": "Noch Fragen?",
       "stillWonderingBodyPrefix": "Schreiben Sie an ",
       "stillWonderingBodySuffix": ", wir antworten meist noch am selben Tag.",
       "items": [
         {
-          "question": "Was ist das berühmteste Restaurant in Lappland?",
-          "answer": "Das Restaurant Aanaar in Inari gehört zu den bekanntesten Fine-Dining-Adressen Lapplands. Es ehrt das kulinarische Erbe der Samen mit Degustationsmenüs rund um Fisch, der am selben Morgen aus dem Inarisee gezogen wurde, handgepflückte Wildkräuter und Rentier von örtlichen Rentierzüchtern."
+          "question": "Wo in Lappland gibt es Fine Dining?",
+          "answer": "In Inari gibt es das Restaurant Aanaar, in Rovaniemi mehrere. Dort isst man viele Gänge mit Rentier, Fisch und Beeren. Reservieren Sie im Voraus einen Tisch und geben Sie Allergien an."
         },
         {
           "question": "Was ist Poronkäristys?",
-          "answer": "Poronkäristys ist das bekannteste Gericht Lapplands, hauchdünn gehobeltes Rentier, in Butter sautiert und mit Kartoffelpüree und Preiselbeermarmelade serviert. Schlicht, ehrlich und zutiefst befriedigend, Sie finden es überall, vom Imbiss am Straßenrand bis zum Spitzenrestaurant."
+          "answer": "Rentiergeschnetzeltes (poronkäristys) besteht aus dünnen Scheiben Rentierfleisch, die in der Pfanne garen. Dazu isst man Kartoffelpüree und Preiselbeeren. Es steht in den meisten Restaurants in Lappland auf der Karte."
         },
         {
-          "question": "Was ist ein Kota-Dinner?",
-          "answer": "Eine Kota ist ein traditionelles samisches Zelt mit offener Feuerstelle in der Mitte. In Kota-Restaurants wie dem Kammi im Hullu Poro in Levi sitzen Sie auf Rentierfellen rund ums Feuer, während geräucherter Lachs, Rentierwürste und gegrilltes Wild vor Ihren Augen zubereitet werden, das Menü kostet etwa 64 € pro Person."
+          "question": "Wie läuft ein Essen in der Kota ab?",
+          "answer": "Eine Kota ist eine traditionelle Behausung der Sámi, in deren Mitte ein Feuer brennt. Sie sitzen rund ums Feuer, und das Essen gart dort. In Levi können Sie im Saamen Kammi in einer Kota essen. Fragen Sie das Restaurant nach Preis und freien Zeiten."
         },
         {
           "question": "Wann isst man in Lappland am besten draußen?",
           "answer": "Von Juni bis August, wenn die Abende hell sind. In Rovaniemi geht die Sonne vom 6. Juni bis 7. Juli nicht unter, weiter nördlich dauert es länger. Fragen Sie im Restaurant, wann die Terrasse geöffnet ist. Nehmen Sie eine Jacke mit, denn die Nächte sind kühl."
         },
         {
-          "question": "Auf welchen Zutaten baut Lapplands Küche auf?",
+          "question": "Was isst man in Lappland?",
           "answer": "Rentier, Felchen, Saibling und Lachs. Dazu Preiselbeeren, Heidelbeeren und Moltebeeren sowie Pilze aus dem Wald. Moltebeeren reifen im Juli in den Mooren, im Winter gibt es sie als Konfitüre."
         }
       ]
     }
   },
   "restaurants": {
-    "title": "Restaurants in und um Finnisch-Lappland",
-    "description": "Handverlesene Restaurants nach Orten geordnet: Rovaniemi, Levi, Saariselkä, Inari, Ylläs und mehr. Google-Bewertungen, echte Gästezitate und Menülinks.",
-    "heroKicker": "Arktischer Restaurantführer",
-    "heroH1": "Alle Restaurants",
-    "heroLeadTemplate": "{{restaurantCount}} handverlesene Restaurants in {{cityCount}} Reisezielen in und um Lappland. Google-Bewertungen, echte Gästezitate und ein Menülink, sofern die Küche ihre Karte veröffentlicht, kombiniert mit einem Hotel in Gehweite.",
-    "heroChipKota": "Kota-Dining",
-    "heroChipWilderness": "Wildnis",
-    "heroChipArctic": "Arktisch",
+    "title": "Alle Restaurants in Lappland, Bewertungen und Speisekarten",
+    "description": "Restaurants in Lappland nach Orten. Rovaniemi, Levi, Saariselkä, Inari, Ylläs und mehr. Google-Bewertungen, Menülinks und ein Hotel in der Nähe.",
+    "heroH1": "Alle Restaurants in Lappland",
+    "heroLeadTemplate": "Auf der Liste stehen {{restaurantCount}} Restaurants und {{cityCount}} Orte. Bei den meisten sehen Sie Öffnungszeiten, Google-Bewertung und einen Link zur Speisekarte.",
     "filterAll": "Alle Städte",
     "showAllInCity": "Alle {{count}} Restaurants in {{city}} anzeigen",
-    "cityTopPickLabel": "Top-Tipp der Stadt",
     "cityRestaurantsSingular": "Restaurant",
     "cityRestaurantsPlural": "Restaurants",
     "websiteLabel": "Webseite besuchen",
     "mapsLabel": "In Maps öffnen",
-    "readReviews": "Alle {{count}} Bewertungen auf Google lesen →",
-    "googleReview": "Google-Bewertung →",
-    "stayKicker": "Übernachten in Restaurantnähe",
-    "stayHeadlineTemplate": "Hotels in {{city}} buchen, zu Fuß zum Abendessen",
-    "stayBtnTemplate": "Unterkünfte in {{city}} ansehen",
-    "foodToursBtnTemplate": "Kulinarische Touren in {{city}}",
-    "stayNearby": "In der Nähe übernachten",
-    "stayInTemplate": "In {{city}} übernachten",
-    "bottomHeadlineTemplate": "Kuratiert aus {{count}} echten Restaurants",
-    "bottomLead": "Katalog aus Google Places (Bewertung × Anzahl der Rezensionen, Schnellrestaurantketten ausgeschlossen), danach redaktionell auf Top-1 pro Stadt eingegrenzt. Jedes Zitat auf dieser Seite stammt aus einer echten Google-Bewertung. Aktualisiert am {{date}}.",
-    "bottomPartner": "Sind Sie Inhaber eines Restaurants? Partner-Einträge erhalten redaktionell verfasste Texte, Menü-Highlights und eine aufgewertete Karte.",
+    "foodToursBtnTemplate": "Food-Touren ({{city}})",
+    "bottomHeadlineTemplate": "So haben wir {{count}} Restaurants ausgewählt",
+    "bottomLead": "Die Liste beruht auf den Google-Bewertungen und der Zahl der Rezensionen. Fast-Food-Ketten haben wir weggelassen. An jedem Ort haben wir einen Favoriten hervorgehoben. Stand {{date}}.",
+    "bottomPartner": "Gehört Ihnen ein Restaurant? Als Partner erhalten Sie einen größeren Eintrag, eine eigene Vorstellung und Highlights aus der Speisekarte.",
     "cityVibes": {
       "Rovaniemi": "Lapplands größte Stadt mit den meisten Restaurants",
       "Levi": "Restaurants direkt an den Pisten",
@@ -152,26 +115,24 @@
       "Salla": "Ein Fjälldorf nahe der Ostgrenze",
       "Posio": "Seen und Handwerk, nahe am Riisitunturi"
     },
-    "editorsPick": "Redaktionstipp",
+    "editorsPick": "Wir empfehlen",
     "menuLabel": "Speisekarte",
     "menuLabelPdf": "Speisekarte (PDF)",
-    "introP1": "Die Bewertungen stammen von Google und führen direkt zu den Rezensionen, aus denen sie kommen.",
-    "introP2": "Die Öffnungszeiten wechseln mit der Saison, und in Lappland kann \"außerhalb der Saison geschlossen\" Monate bedeuten. Prüfen Sie die Seite des Restaurants, bevor Sie losfahren."
+    "introP1": "Die Bewertungen kommen von Google. Über den Link können Sie die Rezensionen selbst lesen.",
+    "introP2": "Viele Restaurants haben einen Teil des Jahres geschlossen. Prüfen Sie die Öffnungszeiten auf der Website des Restaurants, bevor Sie losfahren."
   },
   "cities": {
     "title": "Wo man in Lappland isst, Ort für Ort",
     "description": "Restaurants in Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Kemi und acht weiteren Orten Finnisch-Lapplands, je Ort eine Seite mit Bewertungen und Speisekarten.",
-    "h1": "Lappland, Ort für Ort",
-    "lead": "{{count}} Restaurants in {{cities}} Zielen, jeder Ort auf einer eigenen Seite.",
-    "moreLead": "Muonio, Hetta, Salla und Posio haben zusammen zu wenige Tische für eine eigene Seite. Auf der Gesamtliste stehen sie trotzdem.",
+    "h1": "Wo man in Lappland isst",
+    "lead": "{{count}} Restaurants, {{cities}} Orte. Jeder Ort hat eine eigene Seite.",
+    "moreLead": "Die Restaurants in Muonio, Hetta, Salla und Posio finden Sie in der vollständigen Liste.",
     "shared": {
-      "kicker": "Wo man isst",
       "countLabel": "{{count}} Restaurants in {{at}}",
       "countLabel_one": "Ein Restaurant in {{at}}",
-      "bestRated": "Bestbewertet {{rating}}",
-      "hoursNote": "Die Öffnungszeiten wechseln mit der Saison. Prüfen Sie die Seite des Restaurants, bevor Sie losfahren.",
+      "hoursNote": "Die Öffnungszeiten ändern sich mit der Jahreszeit. Prüfen Sie sie auf der Website des Restaurants.",
       "stayHeadline": "Übernachten in {{at}}?",
-      "stayLead": "Buchen Sie ein Zimmer in der Nähe der Tische oben.",
+      "stayLead": "Sehen Sie sich Zimmer in der Nähe der Restaurants an.",
       "stayCta": "Unterkünfte in {{at}}",
       "otherCities": "Anderswo in Lappland essen",
       "allRestaurants": "Alle Restaurants →",
@@ -179,275 +140,268 @@
     },
     "rovaniemi": {
       "name": "Rovaniemi",
-      "title": "Restaurants in Rovaniemi: wo man isst",
-      "description": "Acht Restaurants in Rovaniemi, vom Rentierfilet an der Valtakatu bis zur koreanischen Küche an der Korkalonkatu. Bewertungen, Zitate und Speisekarten.",
+      "title": "Restaurants in Rovaniemi, Finnland. Wo man gut isst",
+      "description": "Acht Restaurants in Rovaniemi, vom Rentierfilet an der Valtakatu bis zur koreanischen Küche an der Korkalonkatu. Google-Bewertungen und Speisekarten.",
       "h1": "Restaurants in Rovaniemi",
-      "tagline": "Die dichteste Ansammlung von Tischen in Lappland: fünf davon in vier Straßen.",
-      "intro": "Rovaniemi ist die einzige Stadt Lapplands, in der man das Restaurant zu Fuß aussucht. Nili und Arctic Restaurant liegen sich an der Valtakatu fast gegenüber und decken Rentier und Moltebeere ab. Ein paar hundert Meter weiter sind das Roka Street Bistro an der Ainonkatu und das Cafe & Bar 21 an der Rovakatu die Räume, in die Einheimische an einem gewöhnlichen Dienstag gehen. Und wer eine Pause vom Rentier braucht: Hanki an der Korkalonkatu kocht koreanisch.",
+      "tagline": "Im Zentrum können Sie Ihr Restaurant zu Fuß auswählen.",
+      "intro": "Nili und Arctic Restaurant liegen nah beieinander an der Valtakatu und bieten Rentier und andere Gerichte aus Lappland. Roka Street Bistro ist an der Ainonkatu und Cafe & Bar 21 an der Rovakatu. Koreanisches Essen bekommen Sie im Hanki an der Korkalonkatu.",
       "know": [
-        "Die fünf Restaurants im Zentrum liegen keine 500 m auseinander: Die ganze Auswahl ist ein Spaziergang.",
-        "Drei liegen außerhalb: Sky Kitchen & View 2,4 km, Kotahovi 6,8 km an der Straße zum Weihnachtsmanndorf und All About Salmon im Dorf selbst.",
-        "Hanki an der Korkalonkatu ist koreanisch, nicht lappländisch, und liegt im selben kompakten Zentrum wie die anderen."
+        "Die fünf Restaurants im Zentrum liegen in einem Umkreis von 500 Metern.",
+        "Drei liegen weiter weg. Sky Kitchen & View ist auf dem Ounasvaara, Kotahovi auf dem Weg zum Weihnachtsmanndorf und All About Salmon im Weihnachtsmanndorf selbst.",
+        "Reservieren Sie im Dezember frühzeitig einen Tisch."
       ],
       "at": "Rovaniemi"
     },
     "levi": {
       "name": "Levi",
-      "title": "Restaurants in Levi: wo man isst",
-      "description": "Acht Restaurants in Levi. Die meisten liegen im Ortszentrum, eines oben am Fjäll. Mit Bewertungen und Links zu den Speisekarten.",
+      "title": "Restaurants in Levi, Finnland. Wo man gut isst",
+      "description": "Acht Restaurants in Levi. Der Panoramasaal auf dem Fjell, Italienisch an den Pisten und die Gasthäuser im Dorf Sirkka.",
       "h1": "Restaurants in Levi",
       "tagline": "Restaurants im Ort und eines oben am Fjäll.",
-      "intro": "Das Dorf am Fuß des Fjälls heißt offiziell Sirkka, und fast jede Adresse sagt das auch. Panoramic Restaurant TUIKKU liegt oben am Fjäll, 2,4 km vom Zentrum. Ämmilä und Wanha Hullu Poro sind Nachbarn an der Rakkavaarantie, Ristorante Renna macht eine Straße weiter Italienisch, und Saamen Kammi, Boneless und Kekäle füllen das Zentrum.",
+      "intro": "Die meisten Restaurants liegen im Ortszentrum. Ämmilä und Wanha Hullu Poro sind nebeneinander an der Rakkavaarantie, und Ristorante Renna bietet italienisches Essen. Auch Saamen Kammi, Boneless und Kekäle sind in der Nähe. Panoramic Restaurant TUIKKU liegt oben am Fjäll.",
       "know": [
-        "In den Postadressen von Levi steht Sirkka oder Kittilä. Es ist derselbe Ort: das Dorf heißt Sirkka, die Gemeinde Kittilä.",
-        "Das Kirchdorf Kittilä liegt 17 km entfernt und hat auf dieser Seite kein einziges Restaurant.",
-        "Panoramic Restaurant TUIKKU liegt 2,4 km vom Dorfzentrum, oben am Fjäll: Hin- und Rückweg vorher planen."
+        "In den Adressen steht Sirkka oder Kittilä. Beides bedeutet Levi.",
+        "Das Kirchdorf Kittilä ist ein anderer Ort, 17 km von Levi entfernt.",
+        "Zum Tuikku müssen Sie auf das Fjäll hinauf. Überlegen Sie vorher, wie Sie abends hinunterkommen."
       ],
       "at": "Levi"
     },
     "yllas": {
       "name": "Ylläs",
-      "title": "Restaurants in Ylläs: wo man isst",
+      "title": "Restaurants in Ylläs, Finnland. Wo man gut isst",
       "description": "Sieben Restaurants in Ylläs, verteilt auf Äkäslompolo und Ylläsjärvi zu beiden Seiten des Fjälls, dazu eines auf dem Gipfel. Bewertungen und Speisekarten.",
       "h1": "Restaurants in Ylläs",
-      "tagline": "Zwei Dörfer, ein Fjäll und rund 11 km zwischen Ihrem Tisch und dem anderen.",
-      "intro": "Ylläs ist nicht ein Dorf, sondern zwei, auf gegenüberliegenden Seiten des Fjälls. Im nördlichen Äkäslompolo liegen Ravintola Rouhe, Ylläksen Eväskori & Joiku Pub und Los Lompolo's; im südlichen Ylläsjärvi Ravintola Otso und Restaurant Ylläskota. Dazwischen ist die Adresse von Ylläskammi der Gipfel selbst.",
+      "tagline": "Restaurants in zwei Dörfern und eines auf dem Gipfel des Fjälls.",
+      "intro": "Ylläs hat zwei Dörfer auf verschiedenen Seiten des Fjälls. In Äkäslompolo sind Ravintola Rouhe, Ylläksen Eväskori & Joiku Pub und Los Lompolo's. In Ylläsjärvi sind Ravintola Otso und Restaurant Ylläskota. Ylläskammi liegt auf dem Gipfel des Fjälls.",
       "know": [
-        "Äkäslompolo und Ylläsjärvi liegen rund 11 km auseinander, um das Fjäll herum. Prüfen Sie vorher, in welchem Dorf Ihr Restaurant liegt.",
-        "Ylläskammi steht oben auf dem Fjäll, in keinem der beiden Dörfer.",
-        "Ylläs bedeutet auf dieser Seite Äkäslompolo, wenn kein Dorf genannt wird. Ylläsjärvi wird immer genannt."
+        "Prüfen Sie, in welchem Dorf das Restaurant liegt. Zwischen den Dörfern brauchen Sie ein Auto oder den Bus.",
+        "Ylläskammi liegt oben auf dem Fjäll, prüfen Sie also Öffnungszeiten und Wetter.",
+        "Wenn kein Dorf genannt ist, liegt das Restaurant in Äkäslompolo."
       ],
       "at": "Ylläs"
     },
     "saariselka": {
       "name": "Saariselkä",
-      "title": "Restaurants in Saariselkä: wo man isst",
-      "description": "Acht Restaurants in Saariselkä, alle zu Fuß erreichbar: eine Hotelküche, ein Gastropub, ein Lávvu und der Burgerladen des Dorfes.",
+      "title": "Restaurants in Saariselkä, Finnland. Wo man gut isst",
+      "description": "Acht Restaurants in Saariselkä, alle zu Fuß erreichbar. Eine Hotelküche, ein Gastropub, ein Lávvu und der Burgerladen des Dorfes.",
       "h1": "Restaurants in Saariselkä",
-      "tagline": "Ein kleines Fjälldorf, in dem jeder Tisch zu Fuß erreichbar ist.",
-      "intro": "Saariselkä ist kompakt genug, dass die Wahl ein Spaziergang ist und keine Fahrt, und zwei der Lokale liegen an derselben Straße. Die Spanne ist groß: Fieno und Gáldu servieren am Tisch, Kieppi Kitchen & Bar ist das Restaurant des Wilderness Hotel Kieppi, und ScanBurger, Lieggâ Láávu und Bistro & Cafe Kuukkeli decken das schnelle Ende ab. Gastropub Giitu führt Google unter Inari, es liegt aber in Saariselkä.",
+      "tagline": "Ein kleines Dorf, in dem Sie alle Restaurants zu Fuß erreichen.",
+      "intro": "Im Fieno und im Gáldu wird am Tisch serviert. Kieppi Kitchen & Bar ist im Wilderness Hotel Kieppi. Schnell essen können Sie bei ScanBurger, Lieggâ Láávu oder Bistro & Cafe Kuukkeli. Auch Gastropub Giitu ist in Saariselkä.",
       "know": [
-        "Kieppi Kitchen & Bar ist das Restaurant im Wilderness Hotel Kieppi am Raitopolku.",
-        "Alles auf dieser Seite liegt im Dorf. Der nächste Flughafen ist Ivalo, rund 25 Minuten entfernt.",
-        "Saariselkä gehört zur Gemeinde Inari, deshalb wird es anderswo oft unter Inari geführt."
+        "Kieppi Kitchen & Bar ist das Restaurant des Hotels am Raitopolku.",
+        "Vom Flughafen Ivalo sind es etwa 25 km nach Saariselkä.",
+        "Saariselkä gehört zur Gemeinde Inari. Deshalb kann in den Adressen Inari stehen."
       ],
       "at": "Saariselkä"
     },
     "inari": {
       "name": "Inari",
-      "title": "Restaurants in Inari: wo man isst",
-      "description": "Restaurants in der Gemeinde Inari: Aanaar und Restaurant Aurora im Dorf Inari, zwei Küchen am Fluss in Ivalo und Muotkan Ruoktu an der Straße nach Karigasniemi.",
+      "title": "Restaurants in Inari, Finnland. Wo man gut isst",
+      "description": "Restaurants in der Gemeinde Inari. Aanaar und Restaurant Aurora im Dorf Inari, zwei Küchen am Fluss in Ivalo und Muotkan Ruoktu an der Straße nach Karigasniemi.",
       "h1": "Restaurants in Inari",
-      "tagline": "Finnlands größte Gemeinde. Vier Küchen und viel Straße dazwischen.",
-      "intro": "Inari ist die größte Gemeinde Finnlands, und die Restaurants verteilen sich auf mehrere Orte. Im Dorf Inari selbst liegen das Fine-Dining-Restaurant Aanaar an der Saarikoskentie und das Restaurant Aurora im Hotel Inari an der Inarintie 40 in Gehweite voneinander. Rund 40 km südlich in Ivalo liegen sowohl Kultahippu als auch Arctic River Resort am Fluss Ivalojoki, während Muotkan Ruoktu 55 km nördlich des Dorfes Inari an der Straße nach Karigasniemi liegt.",
+      "tagline": "Restaurants gibt es an drei Orten, und die Wege dazwischen sind lang.",
+      "intro": "Im Dorf Inari sind Aanaar und Ravintola Aurora im Hotelli Inari. Sie sind zu Fuß voneinander erreichbar. Kultahippu und Arctic River Resort sind in Ivalo, etwa 40 km weiter südlich. Muotkan Ruoktu liegt an der Straße nach Karigasniemi, 55 km von Inari.",
       "know": [
-        "Im Dorf Inari sind das Restaurant Aanaar und das Restaurant Aurora im Hotel Inari zu Fuß voneinander erreichbar. Für Ivalo und Muotkan Ruoktu brauchen Sie ein Auto oder den Bus.",
-        "Kultahippu und Arctic River Resort liegen in Ivalo am Fluss Ivalojoki, rund 40 km südlich des Dorfes Inari.",
-        "Muotkan Ruoktu liegt 55 km nördlich des Dorfes Inari an der Straße nach Karigasniemi, etwa 40 Minuten mit dem Auto."
+        "Nach Ivalo und zum Muotkan Ruoktu brauchen Sie ein Auto oder den Bus.",
+        "Kultahippu und Arctic River Resort liegen am Fluss Ivalojoki.",
+        "Rufen Sie im Muotkan Ruoktu an, bevor Sie hinfahren, denn der Weg ist lang."
       ],
       "at": "Inari"
     },
     "kemi": {
       "name": "Kemi",
-      "title": "Restaurants in Kemi: wo man isst",
-      "description": "Fünf Restaurants in Kemi am Bottnischen Meerbusen: der Pavillon am Meer, zwei an der Valtakatu und eine Küche am Hafen. Bewertungen und Speisekarten.",
+      "title": "Restaurants in Kemi, Finnland. Wo man gut isst",
+      "description": "Fünf Restaurants in Kemi am Bottnischen Meerbusen. Der Pavillon am Meer, zwei an der Valtakatu und eine Küche am Hafen. Bewertungen und Speisekarten.",
       "h1": "Restaurants in Kemi",
-      "tagline": "Eine Stadt am Meer, und die Tische folgen dem Wasser.",
-      "intro": "Kemi isst entlang zweier Linien: dem Ufer und der Hauptstraße. Kemin Puistopaviljonki und Pizzeria San Milano teilen sich dieselbe Adresse am Meer an der Meripuistonpolku, und Sataman Krouwi ja Perämeren Jähti liegt unten am Hafen. Im Zentrum stehen sich Pieni Lohikäärme und Ravintola Mori über die Valtakatu hinweg gegenüber.",
+      "tagline": "Restaurants am Meer und im Zentrum.",
+      "intro": "Puistopaviljonki und Pizzeria San Milano liegen am Meer, an der Straße Meripuistonpolku. Sataman Krouwi ja Perämeren Jähti ist im Hafen. Pieni Lohikäärme und Ravintola Mori sind im Zentrum an der Valtakatu.",
       "know": [
-        "Zwei davon teilen sich eine Adresse am Meer: Puistopaviljonki und San Milano.",
-        "Kemi liegt an der Hauptbahnstrecke aus Helsinki und ist damit eine der wenigen Städte Lapplands, die man ohne Auto erreicht.",
-        "Das Hafenrestaurant lebt von einer anderen Saison als die im Zentrum: Im Winter zieht das SnowCastle."
+        "Puistopaviljonki und San Milano haben dieselbe Adresse.",
+        "Nach Kemi können Sie mit dem Zug fahren, und der Bahnhof liegt im Zentrum.",
+        "Das Restaurant im Hafen liegt in der Nähe des Schneeschlosses LumiLinna. Im Winter ist dort am meisten los."
       ],
       "at": "Kemi"
     },
     "tornio": {
       "name": "Tornio",
-      "title": "Restaurants in Tornio: wo man isst",
-      "description": "Fünf Restaurants in Tornio an der schwedischen Grenze, drei davon in derselben Straße. Bewertungen, Zitate und Links zu den eigenen Speisekarten.",
+      "title": "Restaurants in Tornio, Finnland. Wo man gut isst",
+      "description": "Fünf Restaurants in Tornio an der schwedischen Grenze, drei davon in derselben Straße. Google-Bewertungen und Links zu den eigenen Speisekarten.",
       "h1": "Restaurants in Tornio",
-      "tagline": "Eine Grenzstadt, in der sich drei von fünf eine Straße teilen.",
-      "intro": "Die Auswahl in Tornio ist ungewöhnlich dicht: Ravintola Umpitunneli, Mustaparran Päämaja und Tmi Hevi Pizza liegen alle an der Hallituskatu, wenige Minuten voneinander entfernt. Ravintola Golden Flower liegt an der Eliaksenkatu, und Amico ergänzt die Liste an der Torikatu. Auf der anderen Flussseite liegt Haparanda, das zu Schweden gehört und eine eigene Seite hat.",
+      "tagline": "Drei der fünf Restaurants liegen an derselben Straße.",
+      "intro": "Ravintola Umpitunneli, Mustaparran Päämaja und Tmi Hevi Pizza sind an der Hallituskatu. Golden Flower ist an der Eliaksenkatu und Amico an der Torikatu. Auf der anderen Seite des Flusses liegt Haparanda in Schweden, das eine eigene Seite hat.",
       "know": [
-        "Drei davon liegen an der Hallituskatu: Alle drei Speisekarten schafft man in einem Spaziergang.",
-        "Haparanda liegt über die Brücke und in Schweden: andere Währung, und die Uhr geht eine Stunde zurück.",
-        "Tornio und Haparanda funktionieren praktisch als eine Stadt; ein Tisch drüben ist ein Spaziergang, keine Reise."
+        "Die drei Restaurants an der Hallituskatu liegen nah beieinander.",
+        "In Haparanda zahlt man in Kronen, und es ist eine Stunde früher.",
+        "Sie können zum Essen zu Fuß nach Haparanda gehen. Haben Sie Reisepass oder Personalausweis dabei."
       ],
       "at": "Tornio"
     },
     "haparanda": {
       "name": "Haparanda",
-      "title": "Restaurants in Haparanda, Schweden",
-      "description": "Fünf Restaurants in Haparanda gegenüber von Tornio: das Hotel am Marktplatz, ein Klassiker 15 km flussaufwärts, Sushi und Thai. Bewertungen und Speisekarten.",
+      "title": "Restaurants in Haparanda, Schweden. Wo man gut isst",
+      "description": "Fünf Restaurants in Haparanda gegenüber von Tornio. Das Hotel am Marktplatz, ein Klassiker 15 km flussaufwärts, Sushi und Thai. Bewertungen und Speisekarten.",
       "h1": "Restaurants in Haparanda",
-      "tagline": "Über die Brücke von Tornio: praktisch dieselbe Stadt, auf dem Papier ein anderes Land.",
-      "intro": "Haparanda liegt in Schweden, was drei praktische Dinge ändert: die Preise sind in Kronen, die Uhr geht eine Stunde hinter Finnland, und das Zentrum teilt sich die Stadt trotzdem mit Tornio. Haparanda Stadshotell steht am Marktplatz, Leilani und Haparanda Sushi & Indiskt ein paar Straßen weiter, Cape East draußen auf Sundholmen. Kukkolaforsen liegt 15 km flussaufwärts und ist ein bewusster Ausflug, kein Spaziergang.",
+      "tagline": "Auf der schwedischen Seite, zu Fuß von Tornio erreichbar.",
+      "intro": "Haparanda Stadshotell liegt am Marktplatz. Leilani und Haparanda Sushi & Indiskt sind ein paar Straßen weiter, und Cape East ist auf Sundholmen. Kukkolaforsen liegt 15 km nördlich am Fluss.",
       "know": [
-        "Schweden, nicht Finnland: Preise in SEK, und die Ortszeit liegt eine Stunde hinter Tornio.",
-        "Kukkolaforsen liegt 15 km nördlich am Fluss: Planen Sie ein Auto ein.",
-        "Finnland und Schweden gehören beide zum Schengen-Raum; von Tornio hinüberzugehen dauert Minuten."
+        "Die Preise sind in schwedischen Kronen. Es ist eine Stunde früher als in Finnland.",
+        "Nach Kukkolaforsen brauchen Sie ein Auto.",
+        "An der Grenze werden Papiere normalerweise nicht kontrolliert. Haben Sie trotzdem Reisepass oder Personalausweis dabei."
       ],
       "at": "Haparanda"
     },
     "sodankyla": {
       "name": "Sodankylä",
-      "title": "Restaurants in Sodankylä: wo man isst",
-      "description": "Fünf Restaurants in Sodankylä, drei davon an der Straße zum Nordmeer. Bewertungen, Zitate und Links zu den eigenen Speisekarten.",
+      "title": "Restaurants in Sodankylä, Finnland. Wo man gut isst",
+      "description": "Fünf Restaurants in Sodankylä, drei davon an der Straße zum Nordmeer. Google-Bewertungen und Links zu den eigenen Speisekarten.",
       "h1": "Restaurants in Sodankylä",
-      "tagline": "Ein Halt an der Nordmeerstraße, und das meiste steht direkt daran.",
-      "intro": "Sodankylä ist die Hälfte der langen Fahrt nach Norden, und die Restaurants ordnen sich entsprechend: Sodankylän turkinpippuri, Ravintola RuusuSuola und Sodankylän Olohuone Tähti liegen alle an der Jäämerentie, jener Straße, die irgendwann das Nordmeer erreicht. Tori-Kioski Mikkola und Piitsi Pubi ergänzen abseits der Hauptstraße.",
+      "tagline": "Ein guter Ort zum Essen, wenn Sie nach Norden fahren.",
+      "intro": "Sodankylän turkinpippuri, Ravintola RuusuSuola und Sodankylän Olohuone Tähti liegen an der Jäämerentie, die durch den Ort führt. Tori-Kioski Mikkola und Piitsi Pubi liegen etwas abseits.",
       "know": [
-        "Drei davon liegen an der Jäämerentie, der Hauptstraße durch den Ort, und lassen sich gut mit einer Fahrpause verbinden.",
-        "Mitte Juni füllt sich der Ort zum Filmfestival der Mittsommernacht; Tische werden in dieser Woche knapp.",
-        "Luosto liegt rund 32 km entfernt und hat eine eigene Seite."
+        "An den Restaurants an der Jäämerentie können Sie unterwegs leicht anhalten.",
+        "Im Juni ist Filmfestival. Reservieren Sie dann rechtzeitig einen Tisch.",
+        "Luosto hat eine eigene Seite."
       ],
       "at": "Sodankylä"
     },
     "pyhatunturi": {
       "name": "Pyhätunturi",
-      "title": "Restaurants am Pyhätunturi",
-      "description": "Sechs Adressen am Pyhätunturi und rund um Pelkosenniemi: ein Café am Nationalparktor, eine Hotelküche und ein Bistro im alten Pfarrhaus.",
-      "h1": "Restaurants am Pyhätunturi",
-      "tagline": "Ein Nationalparkdorf, in dem einer der Tische im alten Pfarrhaus steht.",
-      "intro": "Pyhä ist ein kleiner Ort am Rand des Nationalparks Pyhä-Luosto, in der Gemeinde Pelkosenniemi. Café Loimu liegt an der Luontotie am Parktor; Ravintola Popolo und Restaurant CAMP Kitchen & Bar teilen sich die Hoteladresse an der Kultakeronkatu im Zentrum. Zwei weitere liegen außerhalb des Ortskerns: Bistro Vanha Pappila an der Kirkkotie und Sunday Morning Resort.",
+      "title": "Restaurants in Pyhä (Pyhätunturi), Finnland. Wo man gut isst",
+      "description": "Sechs Adressen am Pyhätunturi und rund um Pelkosenniemi. Ein Café am Nationalparktor, eine Hotelküche und ein Bistro im alten Pfarrhaus.",
+      "h1": "Restaurants in Pyhätunturi",
+      "tagline": "Ein Dorf neben dem Nationalpark.",
+      "intro": "Café Loimu ist an der Straße Luontotie, nahe am Tor zum Nationalpark. Ravintola Popolo und CAMP Kitchen & Bar sind im Hotel an der Kultakeronkatu. Bistro Vanha Pappila und Sunday Morning Resort liegen weiter weg in den Dörfern.",
       "know": [
-        "Pyhä gehört zur Gemeinde Pelkosenniemi, deshalb steht in manchen Adressen Pelkosenniemi statt Pyhätunturi.",
-        "Vanha Pappila und Sunday Morning Resort liegen unten in den Dörfern, nicht oben im Ort.",
-        "Luosto ist die andere Hälfte desselben Nationalparks, 21 km entfernt, und hat eine eigene Seite."
+        "Pyhä liegt in der Gemeinde Pelkosenniemi, deshalb kann in den Adressen Pelkosenniemi stehen.",
+        "Zum Bistro Vanha Pappila und zum Sunday Morning Resort brauchen Sie ein Auto.",
+        "Luosto liegt auf der anderen Seite desselben Nationalparks und hat eine eigene Seite."
       ],
       "at": "Pyhätunturi"
     },
     "luosto": {
       "name": "Luosto",
-      "title": "Restaurants in Luosto: wo man isst",
-      "description": "Vier Adressen in Luosto, der ruhigeren Hälfte von Pyhä-Luosto: das Kelo-Restaurant des Hotels, die Küche des Hofs und der Halt an der Piste.",
+      "title": "Restaurants in Luosto, Finnland. Wo man gut isst",
+      "description": "Vier Adressen in Luosto, der ruhigeren Hälfte von Pyhä-Luosto. Das Kelo-Restaurant des Hotels, die Küche des Hofs und der Halt an der Piste.",
       "h1": "Restaurants in Luosto",
-      "tagline": "Die ruhigere Hälfte des Nationalparks: vier Küchen, keine Schlange.",
-      "intro": "Luosto ist der kleinere und ruhigere der beiden Orte von Pyhä-Luosto, und die Liste ist kurz genug, um sie in einer Minute zu lesen. Restaurant Punakettu liegt an der Luostontie, Keloravintola Lapland Hotels Luostotunturi am Luppokeino und Luoston Hovi an der Ellitsantie, und Skiknööli ist der Halt an der Piste. Luosto gehört zur Gemeinde Sodankylä, weshalb in mehreren Adressen Sodankylä steht.",
+      "tagline": "Ein kleines Dorf mit vier Lokalen zum Essen.",
+      "intro": "Restaurant Punakettu ist an der Luostontie und Luoston Hovi an der Ellitsantie. Skiknööli liegt neben den Pisten. Das Restaurant aus Kelo-Holz des Lapland Hotels Luostotunturi öffnet auf Bestellung, im Bistro des Hotels können Sie aber auch sonst essen.",
       "know": [
-        "Mit nur vier Adressen auf der Liste lohnt es sich, in den vollen Skiwochen vorab zu reservieren.",
-        "In den Postadressen steht hier oft Sodankylä. Der Ort selbst liegt rund 32 km entfernt.",
-        "Pyhä liegt 21 km durch den Park entfernt und hat eine eigene Seite."
+        "Reservieren Sie in den Winterferienwochen rechtzeitig einen Tisch, denn es gibt wenige Plätze.",
+        "In den Adressen kann Sodankylä stehen, weil Luosto in der Gemeinde Sodankylä liegt.",
+        "Pyhä hat eine eigene Seite."
       ],
       "at": "Luosto"
     },
     "ruka": {
       "name": "Ruka",
-      "title": "Restaurants in Ruka: wo man isst",
-      "description": "Zwölf Restaurants im Dorf Ruka und rund um das Fjäll: ein Wildrestaurant, frische Pasta, ein Pistenrestaurant, Hotelküchen und ein Haus am See.",
+      "title": "Restaurants in Ruka, Finnland. Wo man gut isst",
+      "description": "Zwölf Restaurants im Dorf Ruka und rund um das Fjell. Ein Wildrestaurant, frische Pasta, ein Pistenrestaurant, Hotelküchen und ein Haus am See.",
       "h1": "Restaurants in Ruka",
-      "tagline": "Das Dorf am Fuß des Fjälls und die Tische gleich dahinter.",
-      "intro": "Die meisten Tische in Ruka liegen nur einen kurzen Spaziergang voneinander entfernt im Dorf am Fuß der Vorderhänge. An der Rukatunturintie liegen Restaurant Burger Cafe & Bar Ruka, Pizzeria Ruka, Riipisen Riistaravintola, Ravintola Vespino und das Café von Talonpöytä im Einkaufszentrum Kumpare, an der Rukankyläntie Colorado Bar & Grill Ruka, Ravintola Kaltiokivi im Scandic Rukahovi und Rinneravintola Piste. Weiter draußen liegen Royal Ruka auf der Südseite des Fjälls, das Café von Ruka Trek an der Vuosselintie, CAMP Kitchen & Bar im Ruka Valley und Iisakin Talo am Rukajärvi.",
+      "tagline": "Die meisten Restaurants liegen im Dorf neben den Pisten.",
+      "intro": "An der Rukatunturintie sind Burger Cafe & Bar Ruka, Pizzeria Ruka, Riipisen Riistaravintola, Ravintola Vespino und das Café von Talonpöytä. An der Rukankyläntie sind Colorado Bar & Grill, Kaltiokivi im Scandic und Rinneravintola Piste. Weiter weg sind Royal Ruka, das Café von Ruka Trek, CAMP Kitchen & Bar in Ruka Valley und Iisakin Talo am See Rukajärvi.",
       "know": [
-        "Ruka gehört zu Kuusamo. Deshalb steht in den Adressen Kuusamo oder Rukatunturi, obwohl die Stadt Kuusamo 22 km weiter südlich liegt.",
-        "Manche Küchen schließen im Herbst für eine Weile und öffnen im November zur Skisaison wieder. Prüfen Sie deshalb vor dem Besuch die Website des Restaurants.",
-        "Die Stadt Kuusamo hat eine eigene Seite, mit den Restaurants 22 km südlich der Pisten."
+        "In den Adressen kann Kuusamo stehen. Das Zentrum von Kuusamo liegt 22 km südlich von Ruka.",
+        "Einige Restaurants haben im Herbst geschlossen und öffnen zu Beginn der Skisaison.",
+        "Die Restaurants im Zentrum von Kuusamo haben eine eigene Seite."
       ],
       "at": "Ruka"
     },
     "kuusamo": {
       "name": "Kuusamo",
-      "title": "Restaurants in Kuusamo: wo man in der Stadt isst",
-      "description": "Fünf Lokale in der Stadt Kuusamo, 22 km südlich von Ruka: zwei Mittagsbuffets, ein französisches Café, ein Pub-Restaurant und eine Sportsbar im Spa-Hotel.",
+      "title": "Restaurants in Kuusamo, Finnland. Wo man gut isst",
+      "description": "Fünf Lokale in der Stadt Kuusamo, 22 km südlich von Ruka. Zwei Mittagsbuffets, ein französisches Café, ein Pub-Restaurant und eine Sportsbar im Spa-Hotel.",
       "h1": "Restaurants in Kuusamo",
-      "tagline": "Das Stadtzentrum, 22 km südlich der Pisten von Ruka.",
-      "intro": "Die Stadt Kuusamo liegt 22 km südlich der Pisten von Ruka, und ihre Tische haben andere Öffnungszeiten als die im Skiort. Talonpöytä an der Kirkkotie und Torin Vintti im Obergeschoss des Torikeskus bieten werktags ein Mittagsbuffet, The French Café an der Kitkantie backt Gebäck und veranstaltet einmal im Monat einen Sonntagsbrunch, und Wanha Mestari an der Ouluntaival ist das Pub-Restaurant. O'Learys liegt im Spa-Hotel Holiday Club Kuusamon Tropiikki, etwa 4 km nördlich des Zentrums.",
+      "tagline": "Eine Stadt 22 km südlich von Ruka.",
+      "intro": "Talonpöytä und Torin Vintti bieten unter der Woche ein Mittagsbuffet. The French Café backt sein Gebäck selbst. Wanha Mestari ist ein Pub mit Restaurant. O'Learys ist im Spa-Hotel Kuusamon Tropiikki, etwa 4 km vom Zentrum.",
       "know": [
-        "Ruka liegt 22 km nördlich der Stadt und hat eine eigene Seite.",
-        "Die meisten Lokale im Zentrum sind Tagesadressen: Die Mittagsbuffets gibt es nur werktags, planen Sie das Abendessen also im Voraus.",
-        "Kuusamo gehört zu Nordösterbotten und nicht zum eigentlichen Lappland."
+        "Ruka hat eine eigene Seite.",
+        "Die Mittagsbuffets haben nur unter der Woche geöffnet. Klären Sie vorher, wo Sie zu Abend essen.",
+        "Kuusamo liegt in Nordösterbotten, südlich der Grenze zu Lappland."
       ],
       "at": "Kuusamo"
     },
     "kemijarvi": {
       "name": "Kemijärvi",
-      "title": "Restaurants in Kemijärvi: wo man isst",
-      "description": "Fünf Restaurants in Kemijärvi, alle keine 800 m voneinander entfernt im Zentrum. Bewertungen, Zitate und Links zu den eigenen Speisekarten.",
+      "title": "Restaurants in Kemijärvi, Finnland. Wo man gut isst",
+      "description": "Fünf Restaurants in Kemijärvi, alle keine 800 m voneinander entfernt im Zentrum. Google-Bewertungen und Links zu den eigenen Speisekarten.",
       "h1": "Restaurants in Kemijärvi",
-      "tagline": "Die ganze Auswahl passt in 800 Meter.",
-      "intro": "Kemijärvi ist die fußgängerfreundlichste Stadt dieser Seite: jedes Restaurant hier liegt keine 800 Meter vom nächsten entfernt im Zentrum, zwei davon als Nachbarn an der Vapaudenkatu. Mestarin Kievari liegt an der Kirkkokatu, Jauri Resort und Restaurant Susa's Bistro wenige Minuten entfernt, und Rosa Pizza Kebab und Pizza Mestarit decken den Alltag ab.",
+      "tagline": "Alle Restaurants liegen nah beieinander im Zentrum.",
+      "intro": "Mestarin Kievari ist an der Kirkkokatu. Susa's Bistro und Rosa Pizza Kebab liegen nebeneinander an der Vapaudenkatu. Jauri Resort und Pizza Mestarit sind zu Fuß ein paar Minuten entfernt.",
       "know": [
-        "Alle liegen innerhalb von 800 m: Jede Speisekarte lässt sich in einem Spaziergang ansehen.",
-        "Susa's Bistro und Rosa Pizza Kebab sind Nachbarn an der Vapaudenkatu.",
-        "Kemijärvi liegt an der Bahnstrecke und ist ohne Auto erreichbar."
+        "Die Restaurants liegen höchstens 800 Meter voneinander entfernt.",
+        "In einer kleinen Stadt kann die Küche früh schließen, prüfen Sie also die Zeiten.",
+        "Nach Kemijärvi können Sie auch mit dem Zug fahren."
       ],
       "at": "Kemijärvi"
     }
   },
   "fineDining": {
     "title": "Fine Dining in und um Lappland",
-    "description": "Die bestbewerteten unserer Lappland-Auswahl, sortiert nach Google-Bewertung: Speisesäle, Wildnisküchen und Kota-Tische, mit Gästezitaten und Menülinks.",
+    "description": "Restaurants in Lappland mit den besten Google-Bewertungen. Speisesäle, Wildnisküchen und Kota-Tische, mit Links zu Rezensionen und Speisekarten.",
     "heroH1": "Fine Dining in und um Lappland",
-    "heroLeadTemplate": "Die bestbewerteten Tische Lapplands, ausgewählt aus {{count}} Restaurants: Speisesäle, Wildnisküchen und Kota-Feuer.",
-    "websiteLabel": "Webseite",
-    "mapsLabel": "Maps",
-    "stayInTemplate": "In {{city}} übernachten",
-    "readAllReviews": "Alle {{count}} Bewertungen auf Google lesen →",
-    "statsAvgRating": "Durchschnittliche Google-Bewertung",
+    "heroLeadTemplate": "Die besten Google-Bewertungen unter {{count}} Restaurants. Dabei sind Hotelrestaurants, kleine Küchen und Kotas.",
+    "stayInTemplate": "In der Nähe übernachten ({{city}})",
     "introTitle": "Bevor Sie einen Tisch reservieren",
-    "introP1": "Das Sternsymbol auf jeder Karte öffnet die Google-Rezensionen dahinter, so sehen Sie, woher die Punktzahl kommt und wie aktuell sie ist. Dieselbe Zahl kann trotzdem zwei sehr verschiedene Abende bedeuten: ein Degustationsmenü und ein gediegener Hotelsaal sind nicht dasselbe.",
-    "introP2": "Die Karten folgen der Saison, im Februar liest sich dieselbe Küche anders als im August. Die Säle sind klein und der Winter füllt sich früh, reservieren Sie also rechtzeitig."
+    "introP1": "Über den Stern kommen Sie zu den Google-Rezensionen. Sehen Sie sich auch die Speisekarte an, denn dieselbe Bewertung kann für ganz unterschiedliche Abende stehen.",
+    "introP2": "Die Speisekarte wechselt mit der Jahreszeit. Viele Restaurants sind klein, reservieren Sie also rechtzeitig und geben Sie Allergien an."
   },
   "midnightSunDining": {
     "title": "Essen unter der Mitternachtssonne in Lappland",
     "description": "Essen unter der Mitternachtssonne. Terrassen, Kota-Feuer und späte Abendessen in Rovaniemi, Levi, Inari und Saariselkä, wenn die Sonne nicht untergeht.",
-    "heroBadge": "Rovaniemi, 6. Juni bis 7. Juli",
-    "heroH1Line1": "Abendessen in der",
-    "heroH1Line2": "Mitternachtssonne Lapplands",
     "heroLead": "Im Sommer können Sie bis spät am Abend draußen essen, weil es hell ist. In Rovaniemi geht die Sonne vom 6. Juni bis 7. Juli nicht unter. Weiter nördlich dauert es länger. Prüfen Sie die Sommerzeiten des Restaurants, bevor Sie losfahren.",
     "heroCtaWhere": "Restaurants ansehen",
     "heroCtaStays": "Unterkunft für den Sommer finden",
-    "whyKicker": "Was sich ändert",
     "whyHeadline": "Wenn die Sonne nicht untergeht",
     "whyParagraphs": [
-      "Nordlicht, Schnee und Rentiere in der Dunkelheit: So ist Lappland neun Monate im Jahr. Die anderen drei Monate sind etwas völlig anderes und die Esskultur wächst daran.",
+      "Im Sommer ist es in Lappland ruhiger als im Winter. Einige Restaurants haben geschlossen, andere öffnen ihre Terrasse.",
       "In Rovaniemi geht die Sonne vom 6. Juni bis 7. Juli nicht unter, in Inari dauert diese Zeit von Ende Mai bis in die zweite Julihälfte. Um 1 Uhr nachts können Sie draußen eine Speisekarte ohne Taschenlampe lesen. Terrassen, die im Winter um 21 Uhr schließen, bleiben bis Mitternacht offen. Kotas servieren Sommermenüs zu Zeiten, die unmöglich scheinen.",
       "Im Sommer stehen oft Fisch aus dem See und neue Kartoffeln auf der Karte. Moltebeeren reifen Ende Juli, danach Heidelbeeren, und im August kommen die Pilze."
     ],
     "citiesHeadline": "Vier Städte, vier Arten, die Sonne zu essen",
-    "citiesLead": "Jede bietet einen anderen Blickwinkel auf das Essen unter der Mitternachtssonne. Verbinden Sie das Essen mit einer Unterkunft in Gehweite, in diesen Wochen zählt das richtige Hotel ebenso viel wie der richtige Tisch.",
+    "citiesLead": "Übernachten Sie in Gehweite des Restaurants, dann müssen Sie abends nicht fahren.",
     "summerCities": [
       {
         "name": "Rovaniemi",
-        "angle": "Terrassen am Fluss",
-        "body": "Kemijoki und Ounasjoki treffen sich im Zentrum, Terrassentische bei Nili und Roka bleiben offen, während die Sonne um 1 Uhr nachts über dem Fluss kreist. Bestellen Sie Lachs, der am gleichen Morgen gefangen wurde."
+        "angle": "Am Fluss",
+        "body": "Die Flüsse Kemijoki und Ounasjoki fließen neben dem Zentrum zusammen. Essen Sie im Zentrum und spazieren Sie danach in der Sonne am Ufer entlang."
       },
       {
         "name": "Levi",
-        "angle": "Dinner auf dem Fjällgipfel",
-        "body": "Die Terrasse von Hullu Poro und Levis sommerlicher Gondelbetrieb servieren lappländische Kleingerichte mit 360°-Fjällblick. Nehmen Sie eine Jacke mit, auch um 2 Uhr nachts kann es auf 8 °C abkühlen."
+        "angle": "Am Fuß des Fjälls",
+        "body": "Im Dorf Levi gibt es viele Restaurants, und einige haben auch im Sommer geöffnet. Vor dem Abendessen können Sie auf das Fjäll gehen."
       },
       {
         "name": "Inari",
-        "angle": "Mitternachtsgrills am Inarisee",
-        "body": "Aanaar serviert ein sommerliches Degustationsmenü rund um Seefisch, der am Morgen gefangen wurde. Speisen Sie draußen mit Blick auf den See, während die Sonne den Horizont streift, ohne darunter zu sinken."
+        "angle": "Nahe am Inarisee",
+        "body": "Im Restaurant Aanaar gibt es Fisch und anderes Essen aus dem Norden. Reservieren Sie im Voraus einen Tisch und prüfen Sie die Sommerzeiten."
       },
       {
         "name": "Saariselkä",
-        "angle": "Wildnis-Kotas mit Sonne am Himmel",
-        "body": "Pirkon Pirtti und Star Arctic servieren Rentier vom offenen Feuer zu Zeiten, die unmöglich scheinen: Tischzeiten ab 23 Uhr, die bei vollem Tageslicht enden. Der Kota-Rauch vor dem goldenen Himmel ist das Motiv."
+        "angle": "Neben dem Nationalpark",
+        "body": "In Saariselkä erreichen Sie die Restaurants zu Fuß. Essen Sie nach der Tour und gehen Sie abends noch auf den Kaunispää, um die Aussicht zu sehen."
       }
     ],
-    "stayInTemplate": "In {{city}} übernachten",
+    "stayInTemplate": "In der Nähe übernachten ({{city}})",
     "summerFoodTours": "Sommerliche kulinarische Touren",
     "bottomHeadline": "Stellen Sie Ihre Mitternachtssonne-Reise zusammen",
-    "bottomLead": "Verbinden Sie diese Tische mit dem breiteren lappländischen Sommer, Fjällwanderungen, Seenbaden um 23 Uhr und der seltenen Stille eines arktischen Hochsommers. Beginnen Sie mit den gewünschten Restaurants und buchen Sie den Rest darum herum.",
+    "bottomLead": "Wählen Sie zuerst das Restaurant und buchen Sie dann eine Unterkunft in der Nähe.",
     "bottomCtaBrowse": "Alle Restaurants ansehen",
-    "bottomCtaArctic": "Über arktische Zutaten lesen"
+    "bottomCtaArctic": "Über arktische Zutaten lesen",
+    "heroH1": "Essen unter der Mitternachtssonne in Lappland"
   },
   "foodHistory": {
     "title": "Lapplands Esskultur und samische Küche",
-    "description": "Wie das Überleben in der Arktis Lapplands Küche prägte: samische Esstraditionen, Rentierhaltung, Räucherfisch, wilde Beeren, Kota-Feuer und New Nordic.",
-    "heroH1": "Eine Geschichte, erzählt durch das Essen",
-    "heroLead": "Wie Jahrtausende des arktischen Überlebens eine der eigenständigsten Esskulturen der Welt geformt haben.",
-    "intro": "Rauch steigt vor Sonnenaufgang über einer Kota-Feuerstelle. Streifen Rentierfleisch trocknen unter den Dachvorsprüngen einer Holzhütte. Ein Lachs gleitet durch den Flussnebel. In Lappland begann das Essen nie in der Küche, es begann in der Natur. Dies ist die Geschichte, warum.",
+    "description": "Wie das Überleben in der Arktis Lapplands Küche prägte. Samische Esstraditionen, Rentierhaltung, Räucherfisch, wilde Beeren, Kota-Feuer und New Nordic.",
+    "heroH1": "Lapplands Esskultur und samische Küche",
+    "heroLead": "Was man in Lappland früher gegessen hat und wie sich das heute in den Restaurants zeigt.",
+    "intro": "In Lappland reichten die Felder nicht aus, um die Menschen zu ernähren. Das Essen kam aus Flüssen, Seen, dem Wald und vom Rentier.",
     "sections": [
       {
         "title": "Ackerbau funktionierte hier nie. Jagen, Fischen und Sammeln schon.",
         "paragraphs": [
-          "Das nächste Feld, das überhaupt etwas hergibt, liegt Hunderte Kilometer südlich und selbst dann nur manchmal. Das war Alltag, Jahrtausende lang.",
-          "Das Essen kam aus dem, was nahe lag: aus Flüssen voller Lachs und arktischem Saibling, aus Wäldern voller Wild und Wildbeeren, aus der Tundra, durch die Rentiere mit den Jahreszeiten ziehen. Für die Sámi, die indigene Bevölkerung des europäischen Nordens, war Essen nie vom Land getrennt. Es <em>war</em> das Land.",
-          "Die finnische Küche erwuchs anderswo aus jahrtausendealter Landwirtschaft. Doch im Norden war Ackerbau nie verlässlich. Jagen, Fischen und Sammeln waren keine Nebensache. Sie waren der ganze Plan."
+          "Der Sommer ist im Norden kurz, und Frost kann die Ernte vernichten. Deshalb wurde wenig Getreide angebaut.",
+          "Aus den Flüssen kamen Lachs und Felchen, aus den Wäldern Wild und Beeren. Die Sámi sind das indigene Volk Nordeuropas, und ihr Essen kommt seit Tausenden von Jahren von denselben Orten.",
+          "Das Essen musste für den Winter haltbar gemacht werden. Fleisch und Fisch wurden getrocknet, gesalzen und geräuchert. Dieselben Methoden nutzt man noch heute."
         ],
         "figures": [
           {
@@ -464,9 +418,9 @@
       {
         "title": "Das Rentier war nie nur Fleisch",
         "paragraphs": [
-          "Die Rentierhaltung wurde im 19. Jahrhundert zentral für das samische Leben, als sie Jagd und Fischerei als Haupterwerb im östlichen Sápmi ablöste. Doch die Beziehung zwischen Mensch und Rentier reicht viel weiter zurück und es geht um weit mehr als nur Fleisch.",
-          "Anders als in Norwegen und Schweden ist die Rentierhaltung in Finnland nicht ausschließlich ein samisches Recht, jede EU-Bürgerin und jeder EU-Bürger kann mit der entsprechenden Zulassung teilnehmen. Doch das Wissen, die Verbundenheit mit dem Land und die Traditionen, die Rentierfleisch so schmecken lassen, wie es schmeckt, stammen aus jahrhundertelanger samischer Hege.",
-          "Das prägendste Gericht ist <strong>Rentiergeschnetzeltes</strong> (poronkäristys), dünn gehobeltes Rentier, in Butter gegart und mit Kartoffelpüree und Preiselbeermarmelade serviert. Schlicht, ehrlich und tief befriedigend. Sie finden es in jedem Restaurant in Lappland, vom Straßencafé bis zum Fine-Dining-Haus."
+          "Vom Rentier wurde alles verwendet. Aus dem Fleisch wurde Essen, aus den Fellen Kleidung und aus dem Geweih Werkzeug. Früher wurden Rentiere gejagt, später begann man, sie in Herden zu halten.",
+          "In Finnland dürfen nicht nur Sámi Rentiere besitzen. Im Rentierzuchtjahr 2024–2025 gab es 4.197 Rentierbesitzer. Die Rentiere werden in Rentierzuchtbezirken gehalten, und für ihre Zahl gibt es eine Obergrenze.",
+          "Das bekannteste Rentiergericht ist <strong>Rentiergeschnetzeltes</strong> (poronkäristys). Das sind dünne Scheiben Rentier mit Kartoffelpüree und Preiselbeeren. Es steht in den meisten Restaurants in Lappland auf der Karte."
         ],
         "figures": [
           {
@@ -499,9 +453,9 @@
       {
         "title": "Das sind lebendige Traditionen, keine Nachstellungen",
         "paragraphs": [
-          "Lachs, Felchen, Barsch, arktischer Saibling und Hecht, diese Fische trugen Familien durch die dunkelsten Winter und die hellsten Mitternachtssonne-Sommer.",
-          "Die traditionellen Garmethoden leben in den heutigen Restaurants weiter. Über der Flamme gegrillter Lachs auf einem Holzbrett neben offenem Feuer. Geräucherter Felchen, in Birkenrinde gewickelt. Fischsuppe, dick mit Sahne und frischem Dill. Das sind keine „Nachstellungen“ alter Rezepte, es sind lebendige Traditionen, von Generation zu Generation weitergegeben und heute Gästen aus aller Welt serviert.",
-          "Der Inarisee, der drittgrößte See Finnlands, liefert einige der feinsten Süßwasserfische Europas. Das Restaurant Aanaar in Inari baut ganze Degustationsmenüs um das auf, was die örtlichen Fischer am Morgen aus seinen Gewässern ziehen."
+          "Lachs, Felchen, Saibling, Barsch und Hecht waren das ganze Jahr über wichtige Nahrung. Gefischt wurde mit Netzen, Keschern und Fischwehren.",
+          "Loimulohi ist Lachs, der auf einem Holzbrett neben dem Feuer gart. Felchen wird geräuchert, und in die Lachssuppe kommen Sahne und Dill. All das bekommen Sie in vielen Restaurants.",
+          "Im Inarisee werden Felchen, Saibling und Forelle gefangen. Fragen Sie im Restaurant, woher der Fisch des Tages kommt."
         ],
         "quote": "Lapplands Flüsse und Seen waren stets seine zweite Speisekammer."
       },
@@ -509,7 +463,7 @@
         "title": "Das Gold der Arktis reift nur wenige Wochen im Jahr",
         "paragraphs": [
           "In den Wäldern wachsen Heidelbeeren und Preiselbeeren, in den Mooren Moltebeeren. Im Spätsommer sammelt man Steinpilze und Pfifferlinge.",
-          "Die Moltebeere nimmt einen besonderen Platz in der lappländischen Esskultur ein. Auf Finnisch <strong>lakka</strong> genannt, wächst sie nur in arktischen und subarktischen Mooren, reift nur wenige Wochen im Juli und lässt sich nicht großflächig kultivieren. Ihre Bernsteinfarbe, ihre honigartige Süße und ihre Seltenheit machen sie zum „Gold der Arktis“. Sie finden sie in Desserts, Likören und als Garnitur in nahezu jedem Fine-Dining-Restaurant Lapplands.",
+          "Die Moltebeere heißt auf Finnisch hilla oder <strong>lakka</strong>. Sie reift im Juli innerhalb weniger Wochen und wird von Hand gepflückt. Deshalb ist sie teuer. Man isst sie oft mit finnischem Brotkäse (leipäjuusto).",
           "Beeren werden für den Winter eingefroren oder zu Konfitüre gekocht. Deshalb stehen sie das ganze Jahr auf den Speisekarten."
         ],
         "quote": "Wer im Spätsommer durch einen lappländischen Wald spaziert, geht durch einen Supermarkt."
@@ -517,18 +471,18 @@
       {
         "title": "Noma veränderte den Blick Lapplands auf den eigenen Hinterhof",
         "paragraphs": [
-          "Räuchern, Trocknen, Salzen, diese Techniken entstanden aus Notwendigkeit, nicht aus Kreativität. Gewürze jenseits von Salz waren praktisch unbekannt. Das Essen war ehrlich und nahrhaft, aber niemand richtete es auf handgemachter Keramik an.",
-          "Das änderte sich mit der New-Nordic-Bewegung. Als Restaurants wie das Noma in Kopenhagen in den 2000ern strikt regionale, gesammelte Zutaten feierten, begannen Köche in ganz Nordeuropa, ihren eigenen Hinterhof mit frischem Blick zu betrachten. In Lappland fanden sie Zutaten, die der Rest der Welt nie geschmeckt hatte, und Traditionen, die bereits Jahrhunderte alt waren.",
-          "Heute leisten Restaurants wie das Aanaar in Inari, das Nili in Rovaniemi und das Gustav in Rovaniemi etwas Bemerkenswertes: Sie ehren samische Traditionen und verschieben zugleich die Grenzen dessen, was arktische Küche sein kann. Ein Rentiergericht im Aanaar ist nicht nur Essen, es ist eine Geschichte indigenen Erbes, ökologischer Verantwortung und kulinarischer Innovation, serviert auf einem einzigen Teller."
+          "Früher war das Essen einfach. Am wichtigsten war, dass es haltbar war und den Hunger vertrieb.",
+          "In den 2000er-Jahren machte das Restaurant Noma in Kopenhagen nordische Zutaten bekannt. Auch die Köche in Lappland begannen, mehr Fisch, Beeren und Kräuter aus der eigenen Region zu verwenden.",
+          "Heute können Sie in vielen Restaurants ein Abendessen bekommen, bei dem alte Zutaten auf neue Art zubereitet sind. Aanaar ist in Inari und Nili in Rovaniemi."
         ],
         "quote": "Die meiste Zeit ihrer Geschichte ging es in der lappländischen Küche um Konservierung und Sättigung."
       },
       {
         "title": "Jahrhundertelang war die Kota Heim, Küche und Versammlungsort",
         "paragraphs": [
-          "Es ist die <strong>Kota</strong>, ein traditionelles samisches Zelt in Tipi-Form mit einer Feuerstelle in der Mitte. Jahrhundertelang war die Kota Heim, Küche und Versammlungsort. Essen wurde über offener Flamme gegart, Geschichten wurden erzählt, und der Rauch trug Gebete in den Himmel.",
-          "Heute halten Kota-Restaurants wie das Kammi im Hullu Poro in Levi diese Tradition lebendig. Sie sitzen auf Rentierfellen rund um ein knisterndes Feuer, während geräucherter Lachs, Rentierwürste und gegrilltes Wild vor Ihren Augen zubereitet werden. Die Mahlzeit kostet etwa 64 € pro Person, doch das Erlebnis ist unbezahlbar.",
-          "Das ist es, was das Essen in Lappland von allem anderen auf Erden unterscheidet. Es geht nicht nur um das, was auf dem Teller liegt, es geht um das Feuer, den Rauch, den Schnee draußen, das Nordlicht darüber und die Jahrtausende menschlichen Erfindungsreichtums, die diese Mahlzeit möglich gemacht haben."
+          "Die <strong>Kota</strong> ist eine traditionelle Behausung der Sámi. Sie ist kegelförmig, und in der Mitte brennt ein Feuer. In der Kota wohnte man, kochte und empfing Gäste.",
+          "Einige Restaurants bieten ein Abendessen in der Kota an. In Levi geht das im Saamen Kammi. Sie sitzen rund ums Feuer, und das Essen gart vor Ihnen.",
+          "Ziehen Sie mehrere Schichten an, denn am Feuer ist es heiß und an der Tür kühl. Der Rauchgeruch bleibt in der Kleidung hängen."
         ],
         "quote": "Das vielleicht prägendste Esserlebnis Lapplands ist überhaupt kein Restaurant."
       }
@@ -537,117 +491,116 @@
     "chaptersLabel": "In dieser Geschichte"
   },
   "localFood": {
-    "title": "Lapplands Zutaten: Rentier, Beeren, Fisch",
-    "description": "Was „lokal“ auf Lapplands Speisekarten bedeutet: frei lebende Rentiere, Saibling, Moltebeeren, Preiselbeeren, Wildpilze und gesammelte Kräuter der Saison.",
-    "heroH1": "Regionale Küche & Zutaten",
-    "heroLead": "Warum Lappland einige der saubersten und nährstoffreichsten Lebensmittel der Erde hervorbringt und wie die finnische Lebensmittelproduktion den Maßstab für Reinheit setzt.",
-    "intro": "Ein Fischer holt vor Sonnenaufgang einen arktischen Saibling aus dem Inarisee. Der Küchenchef im Nachbardorf weiß binnen zwanzig Minuten davon. So kurz ist die Versorgungskette in Lappland und genau deshalb schmeckt das Essen so, wie es schmeckt.",
+    "title": "Regionale Küche in Lappland. Rentier, Beeren und Fisch",
+    "description": "Was „lokal“ auf Lapplands Speisekarten bedeutet. Frei weidende Rentiere, Saibling, Moltebeeren, Preiselbeeren, Wildpilze und gesammelte Kräuter der Saison.",
+    "heroH1": "Regionale Küche in Lappland",
+    "heroLead": "Was aus Lapplands Wäldern, Seen und von den Rentierweiden auf den Teller kommt, und wann.",
+    "intro": "Fisch, Rentier, Beeren und Pilze kommen oft aus der Nähe. Hier sehen Sie, wann was frisch ist.",
     "sections": [
       {
-        "title": "Jede Person darf überall sammeln, egal wem das Land gehört",
+        "title": "Beeren und Pilze darf jeder sammeln",
         "paragraphs": [
-          "Spätsommer in einem lappländischen Wald ist praktisch Lebensmitteleinkauf. Das <strong>Jedermannsrecht</strong> (jokamiehenoikeus) macht das möglich: Jede Person, ob Einheimische oder Gast, darf sich in der Natur bewegen, sammeln und pflücken, unabhängig davon, wem das Land gehört.",
+          "In Finnland darf jeder im Wald gehen und Beeren und Pilze sammeln. Eine Erlaubnis ist nicht nötig. Das nennt man Jedermannsrecht. Auf Hausgrundstücken und Feldern gilt es nicht.",
           "In Finnlands Wäldern reifen jedes Jahr schätzungsweise 500 Millionen Kilo wilde Beeren. Davon werden 3–10 Prozent gepflückt.",
-          "Viele der besten Restaurants Lapplands beschäftigen professionelle Sammler, die den Sommer auf den Fjällwiesen und an den Rändern der Urwälder verbringen. „Farm-to-Table“ trifft das nicht. Hier ist es Wald-zu-Tisch und der Wald beginnt hinter der Küchentür."
+          "Auch Restaurants kaufen Beeren und Pilze von Sammlern. Wenn Sie selbst sammeln, essen Sie nur Arten, die Sie sicher kennen."
         ],
         "quote": "Sammeln Sie nur Beeren und Pilze, die Sie kennen."
       },
       {
         "title": "Netze am Morgen, Suppe am Abend",
         "paragraphs": [
-          "Der Inarisee liefert arktischen Saibling, Felchen und Bachforelle. Der äußerste Norden Finnlands ist voller Seen, deren Wasser sauberer ist, als sich viele Länder vorstellen können.",
-          "Die finnische Fischtradition ist hier oben fast eine Sache des einzelnen Haushalts: Netze am Morgen gesetzt, Lachssuppe am Abend. Lachs in Birkenrinde geräuchert. Felchen auf einem Holzbrett neben offenem Feuer (loimu) gegart. Sahne und Dill schwimmen in der Suppe.",
-          "Im Tornio-Tal an der finnisch-schwedischen Grenze lebt die alte Lippokalastus-Tradition weiter: ein langstieliges Netz, gegen die Strömung in den Strom getaucht. In Kukkolaforsen auf der schwedischen Seite kann man auf dem Heimweg vom Abendessen den hauseigenen geräucherten Fisch mitnehmen."
+          "Aus dem Inarisee kommen Felchen, Saibling und Forelle. Aus anderen Seen kommen Kleine Maräne, Barsch und Hecht.",
+          "Fisch wird am Feuer gegart, geräuchert und zu Suppe gekocht. Kleine Maränen werden in Butter gebraten und im Ganzen gegessen.",
+          "Am Fluss Tornionjoki fängt man Felchen mit dem Lippo, einem Kescher mit langem Stiel. Im Sommer können Sie an den Stromschnellen Kukkolankoski beim Fischen zusehen."
         ],
         "quote": "Der Tornionjoki gehört zu den wenigen Lachsflüssen Europas, in denen Lachs noch aus genuin wilden Beständen gefangen wird."
       },
       {
-        "title": "Kein getreidegefüttertes Tier kommt da heran",
+        "title": "Rentiere weiden frei",
         "paragraphs": [
           "Rentiere ziehen frei durch Wälder und über Fjälls. Sie fressen Flechten, Gras, Blätter und Pilze. Die Rentierhalter treiben sie zu den Rentierscheidungen zusammen.",
           "Rentierfleisch ist mager und schmeckt ein wenig nach Wild. Daraus macht man Geschnetzeltes, geräuchertes Fleisch, Suppe und Wurst.",
-          "Finnlands Rentierwirtschaft wird über 54 Hege-Genossenschaften geführt, mit gesetzlich gedeckelten Herdengrößen. Herbst-Zusammentriebe entscheiden, wie viele geschlachtet werden, um Herden gesund und die Landschaft im Gleichgewicht zu halten. Die Jahresproduktion liegt bei rund 2 Millionen Kilogramm Fleisch."
+          "Für die Zahl der Rentiere gibt es eine Obergrenze, sie liegt für das ganze Gebiet bei 203.700 lebenden Rentieren. Pro Jahr werden 1,6–2 Millionen Kilo Rentierfleisch erzeugt."
         ],
         "quote": "Jedes Rentier in Finnisch-Lappland lebt in Freiheit."
       },
       {
-        "title": "Eine Wildheidelbeere hat drei- bis viermal mehr Anthocyane als eine kultivierte",
+        "title": "Wilde Heidelbeeren sind auch innen blau",
         "paragraphs": [
-          "Der Antibiotika-Einsatz in der Tierhaltung gehört zu den niedrigsten Europas. Kalte Winter wirken als natürliche Schädlingsbekämpfung, Insekten, die wärmere Klimazonen plagen, überstehen den arktischen Frost schlicht nicht. Das heißt: weniger chemische Eingriffe, sauberere Erzeugnisse.",
-          "Leitungswasser ist im ganzen Land trinkbar. In Lappland kommt es direkt aus einigen der reinsten Grundwasserquellen des Kontinents, oft aus demselben Wasser, das zwei Tage zuvor als Schnee auf einer Hirtenweide gefallen ist.",
+          "Die wilde Heidelbeere ist innen dunkelblau und färbt die Finger. Die Kulturheidelbeere ist innen hell. In Lappland bekommen Sie meist wilde Heidelbeeren auf den Teller.",
+          "Leitungswasser ist trinkbar, im Restaurant können Sie also um einen Krug Wasser bitten.",
           "Beeren isst man im Brei, im Kuchen und zu Fleisch. Möchten Sie welche mit nach Hause nehmen? Tiefgekühlt und getrocknet gibt es sie im Supermarkt."
         ],
         "quote": "Die finnische Landwirtschaft verwendet weniger Pestizide pro Hektar als fast jedes andere EU-Land."
       }
     ],
     "ingredientsHeadline": "Die Zutaten Lapplands",
-    "ingredientsLead": "Was auf Ihrem Teller landet und woher es kommt.",
+    "ingredientsLead": "Acht Zutaten und ihre Zeit.",
     "seasonLabel": "Saison",
     "ingredients": [
       {
         "name": "Rentier",
         "fact": "Rentierfleisch gibt es das ganze Jahr. Das bekannteste Gericht ist Rentiergeschnetzeltes (poronkäristys) mit Kartoffelpüree und Preiselbeeren. Probieren Sie auch getrocknetes und geräuchertes Rentier.",
-        "season": "Ganzjährig (Herbstschlachtung)"
+        "season": "Das ganze Jahr"
       },
       {
         "name": "Saibling und Lachs",
         "fact": "Saibling und Felchen werden in Lapplands Seen gefangen. Lachs im Restaurant stammt oft aus Zucht, fragen Sie also nach, wenn Sie Wildfisch möchten. Loimulohi ist Lachs, der auf einem Brett neben dem Feuer gart.",
-        "season": "Sommer & Herbst"
+        "season": "Sommer und Herbst"
       },
       {
-        "name": "Moltebeere (Lakka)",
-        "fact": "Das bernsteinfarbene Gold der Arktis wächst nur in subarktischen Mooren, reift im Juli zwei bis drei Wochen lang und lässt sich nicht kommerziell anbauen, sodass fast jede Beere von Hand gepflückt wird. Klassisch serviert man warme Moltebeeren über leipäjuusto, dem finnischen Brotkäse.",
-        "season": "Juli–August"
+        "name": "Moltebeere",
+        "fact": "Die Moltebeere wächst in Mooren und reift im Juli. Sie wird von Hand gepflückt. Essen Sie sie mit warmem finnischem Brotkäse (leipäjuusto).",
+        "season": "Juli und August"
       },
       {
         "name": "Heidelbeere",
         "fact": "Heidelbeeren wachsen in fast jedem Wald. Sie sind auch innen dunkel. Der klassische Nachtisch ist Heidelbeerkuchen.",
-        "season": "Juli–September"
+        "season": "Juli bis September"
       },
       {
         "name": "Preiselbeere",
         "fact": "Preiselbeeren sind herb. Zerdrückt halten sie sich lange. Deshalb gibt es sie seit jeher zu Fleisch.",
-        "season": "August–Oktober"
+        "season": "September"
       },
       {
         "name": "Pilze",
         "fact": "In den Wäldern sammelt man Steinpilze, Pfifferlinge und Trompetenpfifferlinge. Pilze darf jeder sammeln, aber essen Sie nur solche, die Sie sicher kennen.",
-        "season": "August–Oktober"
+        "season": "August bis Oktober"
       },
       {
         "name": "Moorschneehuhn",
         "fact": "Das Moorschneehuhn lebt auf Fjälls und in Mooren. Es wird nur in der Jagdzeit gejagt und steht deshalb selten auf der Karte.",
-        "season": "September–März"
+        "season": "Herbst und Winter"
       },
       {
         "name": "Wildkräuter",
         "fact": "Engelwurz, Mädesüß und Weidenröschen verwendet man als Gewürz, im Tee und in Getränken.",
-        "season": "Juni–August"
+        "season": "Juni bis August"
       }
     ],
     "ctaHeadline": "Dort kosten, wo es wächst",
-    "ctaLead": "Lapplands Esskultur versteht man erst, wenn man sie isst. Finden Sie die Restaurants, die direkt bei Hirten, Fischern und Sammlern einkaufen, und buchen Sie eine Unterkunft in Gehweite.",
+    "ctaLead": "Sehen Sie sich die Restaurants nach Ort an und buchen Sie eine Unterkunft in der Nähe.",
     "ctaBrowse": "Restaurants entdecken",
     "ctaStay": "Unterkunft buchen",
-    "ctaTours": "Kochkurse & Foodtouren",
+    "ctaTours": "Food-Touren",
     "whereToTaste": "Wo man es probiert",
-    "imageAlt": "{{name}} in Finnisch-Lappland",
     "chaptersLabel": "In dieser Geschichte"
   },
   "about": {
     "title": "Über LaplandDining",
-    "description": "Über LaplandDining: unabhängiger redaktioneller Restaurantführer für Finnisch-Lappland, Teil des LaplandVibes-Netzwerks.",
+    "description": "Über LaplandDining. Unabhängiger redaktioneller Restaurantführer für Finnisch-Lappland, Teil des LaplandVibes-Netzwerks.",
     "heroH1": "Über LaplandDining",
-    "heroLead": "Ihr Wegweiser zu echten, handverlesenen Restaurants in ganz Finnisch-Lappland.",
+    "heroLead": "Ein Restaurantführer für Finnisch-Lappland.",
     "networkTitle": "LaplandVibes-Netzwerk",
-    "networkBodyA": "LaplandDining ist Teil des <strong>LaplandVibes</strong>-Ökosystems, einer Familie spezialisierter Webseiten, die Reisende dabei unterstützen, das Beste Finnisch-Lapplands zu entdecken. Jede Seite konzentriert sich auf einen bestimmten Aspekt des Lappland-Erlebnisses: Unterkunft, Essen, Aktivitäten, Natur, Shopping, Nachtleben und mehr.",
-    "networkBodyB": "Jedes auf LaplandDining gelistete Restaurant ist ein echtes Lokal. Wir führen keine fiktiven oder Platzhalter-Restaurants. Die Einträge stammen aus öffentlichen Registern, Google-Places-Daten und den eigenen Websites der Restaurants.",
+    "networkBodyA": "LaplandDining gehört zum Netzwerk <strong>LaplandVibes</strong>. Jede Website konzentriert sich auf ein Thema, etwa Unterkünfte, Restaurants oder Ausflüge.",
+    "networkBodyB": "Wir tragen die Angaben aus Google Maps, öffentlichen Quellen und den Websites der Restaurants zusammen. Wenn ein Restaurant dauerhaft geschlossen ist oder eine Angabe falsch ist, sagen Sie es uns.",
     "affiliateTitle": "Affiliate-Hinweis",
     "affiliateBodyA": "Einige Links auf LaplandDining sind Affiliate-Links, vor allem Hotelbuchungen über unsere Partner Sembo und Trip.com sowie kulinarische Erlebnisse über GetYourGuide. Buchen Sie darüber, erhalten wir ggf. eine kleine Provision, ohne Mehrkosten für Sie. Diese Provisionen helfen uns, dieses kostenlose Angebot zu erhalten und auszubauen.",
     "affiliateBodyB": "Redaktionelle Auswahl bleibt unabhängig. Affiliate-Partnerschaften beeinflussen weder, welche Restaurants vorgestellt werden, noch wie sie beschrieben werden. Nur Restaurants, die nach einem wirklich guten Ort zum Essen aussehen, schaffen es auf die Seite.",
     "operatorTitle": "Betreiber",
-    "operatorBodyA": "LaplandDining.com wird betrieben von <strong>LaPeso Oy</strong>, einem finnischen Unternehmen mit Sitz in Lappland.",
-    "operatorBodyB": "Redaktionelle Fragen, Korrekturen, Kooperationsanfragen, Presseanfragen:",
+    "operatorBodyA": "Die Website wird von <strong>LaPeso Oy</strong> betrieben, einem finnischen Unternehmen.",
+    "operatorBodyB": "Fragen und Korrekturen bitte an",
     "exploreTitle": "Das Ökosystem entdecken"
   },
   "privacy": {
@@ -662,21 +615,25 @@
     "title": "Cookie-Richtlinie",
     "description": "Wie LaplandDining Cookies verwendet. Cookies sind kleine Textdateien, die beim Besuch einer Website auf Ihrem Gerät gespeichert werden."
   },
-  "common": {
-    "cityTopPicksKicker": "Eine Empfehlung pro Stadt · {{count}} Reiseziele",
-    "cityTopPicksHeadline": "Lapplands bester Tisch, nach Stadt",
-    "cityTopPicksLead": "Für jedes Reiseziel in diesem Restaurantführer wird ein Restaurant als erste Anlaufstelle ausgewählt. Echte Gästezitate aus Google, kombiniert mit einem Hotel in Gehweite.",
-    "dataRefreshed": "Daten aktualisiert am {{date}} aus Google Places.",
-    "howWeChoose": "Wie wir auswählen",
-    "seeMoreInCity": "Mehr Restaurants in {{city}}",
-    "partnershipGold": "★ Empfohlener Partner",
-    "partnershipPremium": "Empfohlener Partner",
-    "partnershipVerified": "Empfohlen",
-    "stayNearby": "In der Nähe übernachten"
-  },
   "relatedLinks": {
-    "kicker": "Weiter entdecken",
     "headline": "Wohin als Nächstes",
-    "lead": "Runden Sie die Reise ab: Nehmen Sie Platz in <bars>Lapplands Cocktail- und Eisbars</bars>, finden Sie heraus, <nightlife>wohin es nach dem Essen geht</nightlife>, und klären Sie, <stays>wo Sie in der Nähe dieser Restaurants übernachten</stays>."
+    "lead": "Siehe auch <bars>Bars in Lappland</bars>, <nightlife>Ausgehen nach dem Abendessen</nightlife> und <stays>Unterkünfte</stays>."
+  },
+  "kortti": {
+    "tanaan": "Heute",
+    "osoite": "Adresse",
+    "arvosteluja": "{{count}} Rezensionen",
+    "kiinni": "Jetzt geschlossen",
+    "kiinniTanaan": "Heute geschlossen",
+    "ympariVuorokauden": "Rund um die Uhr",
+    "luettu": "Öffnungszeiten und Bewertungen von Google, Stand {{d}}. An Feiertagen können die Zeiten abweichen.",
+    "lisaaListalla": "Mehr Restaurants in {{at}}",
+    "kumppanilinkki": "Partnerlink"
+  },
+  "valitsin": {
+    "paikkakunta": "Ort",
+    "aukiNyt": "Nur jetzt geöffnete zeigen",
+    "eiAuki": "Von den Restaurants, deren Öffnungszeiten wir kennen, hat gerade keines geöffnet.",
+    "naytaKaikki": "Alle zeigen"
   }
 }

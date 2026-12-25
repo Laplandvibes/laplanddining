@@ -1,9 +1,8 @@
 {
   "home": {
-    "title": "Lapin ravintolat: Rovaniemi, Levi, Saariselkä ja Ylläs",
-    "description": "Käsin valitut ravintolat Lapissa: kotaruokailua, saamelaista keittiötä ja fine diningia Rovaniemellä, Levillä ja Inarissa. Arviositaatit ja menulinkit.",
-    "heroH1": "Lapin parhaat ravintolat",
-    "heroLead": "Aitoja ravintoloita ympäri Suomen Lappia, saamelaista fine diningia, kodassa avotulella paistettua lohta ja arktisia raaka-aineita, joita ei muualta saa.",
+    "title": "Lapin ravintolat, Levi, Rovaniemi, Saariselkä ja Ylläs",
+    "description": "Ravintolat Lapissa. Kotaruokailua, saamelaista keittiötä ja fine diningia Rovaniemellä, Levillä ja Inarissa. Google-arviot, aukioloajat ja ruokalistalinkit.",
+    "heroH1": "Lapin ravintolat",
     "heroCities": {
       "title": "Minne syömään?",
       "lead": "Valitse paikkakunta ja katso, mitkä oppaamme ravintoloista ovat auki juuri nyt.",
@@ -11,126 +10,90 @@
       "openCount": "{{count}} auki",
       "openNow": "Auki nyt",
       "until": "klo {{time}} asti",
-      "andMore_one": "ja yksi muu",
-      "andMore_other": "ja {{count}} muuta",
       "nextOpen": "Seuraavaksi aukeaa",
       "at": "klo {{time}}",
       "tomorrowAt": "huomenna klo {{time}}",
       "dayAt": "{{day}}na klo {{time}}",
       "noHours": "Aukioloaikoja ei ole nyt saatavilla.",
-      "read": "Aukioloajat Googlesta, päivitetty {{d}}",
-      "pictured": "Kuvassa {{name}}",
-      "priceAt": "Hinnat ja vapaat huoneet: {{partner}}",
-      "disclosure": "Kumppanilinkki: saamme pienen palkkion, jos varaat. Hinta ei nouse sinulle."
+      "read": "Aukioloajat Googlesta, päivitetty {{d}}"
     },
     "heroAlt": "Lappilaisen ravintolan sisätila",
-    "heroCtaExplore": "Selaa ravintoloita",
-    "heroCtaStay": "Yöpaikka illan ravintolan viereen",
     "heroCtaFine": "Fine dining Lapissa",
-    "picksKicker": "Toimituksen valinnat",
     "picksHeadline": "Aloita näistä kuudesta",
-    "picksLead": "Saamelaista fine diningia, kota-illallisia ja tunturikeittiöitä. Kuusi paikkaa, joista aloittaisimme itse.",
+    "picksLead": "Kuusi ravintolaa eri puolilta Lappia. Varaa pöytä ajoissa, sillä moni paikka on pieni.",
     "picksCtaAll": "Selaa kaikkia {{count}} ravintolaa",
-    "midnightKicker": "Kesä Lapissa",
     "midnightHeadline1": "Illallinen ulkona,",
     "midnightHeadline2": "kun aurinko ei laske.",
-    "midnightBadge": "Rovaniemellä 6.6.–7.7.",
     "midnightBody": "Rovaniemellä aurinko ei laske 6.6.–7.7. Pohjoisempana aika on pidempi. Silloin voit syödä terassilla illalla ja lukea ruokalistan ilman lamppua. Tarkista aukioloajat, sillä osa ravintoloista on kesällä kiinni.",
     "midnightCtaGuide": "Lue kesän ruokaopas",
     "midnightCtaStays": "Etsi kesän yöpaikat",
-    "cuisineHeadline": "Keittiön kohokohdat",
-    "cuisineLead": "Kolme asiaa, joiden ympärille Lapin ruokakulttuuri rakentuu.",
+    "cuisineHeadline": "Mitä Lapissa syödään",
+    "cuisineLead": "Kolme tapaa syödä Lapissa.",
     "cuisineCards": [
       {
         "title": "Fine dining",
-        "desc": "Palkittuja tasting-menuja, joissa arktiset raaka-aineet kohtaavat hiotun tekniikan. Saamelainen perinne ja pohjoismainen uusi keittiö samalla lautasella."
+        "desc": "Monen ruokalajin illallisia, joissa on poroa, kalaa ja marjoja. Ravintola kertoo listan ja hinnan omilla sivuillaan."
       },
       {
-        "title": "Kota-illallinen",
-        "desc": "Syöt saamelaisessa kodassa avotulen ympärillä. Avotulella paistettu lohi, poro ja riista valmistuvat silmiesi edessä ja maku jää mieleen."
+        "title": "Illallinen kodassa",
+        "desc": "Kodassa istutaan tulen ympärillä, ja ruoka kypsyy sen ääressä. Tarjolla on usein lohta tai poroa."
       },
       {
-        "title": "Arktiset raaka-aineet",
-        "desc": "Villiyrtit, järvikalat, lakat ja sienet tulevat suoraan tuntureilta ja vanhoista metsistä, poro paikallisilta poromiehiltä. Lähellä tuotettua, sesongin mukaista ja puhdasta."
+        "title": "Lapin raaka-aineet",
+        "desc": "Poroa, järvikalaa, hillaa, puolukkaa ja sieniä. Kesällä ja syksyllä monet niistä ovat tuoreita."
       }
     ],
-    "destinationsHeadline": "Valitse kaupunki",
-    "destinationsLead": "Klikkaa kaupunkia ja katso, mitä lautasella odottaa.",
-    "statsVerified": "Valittua ravintolaa",
-    "statsDestinations": "Kohdetta",
-    "statsYear": "Päivitetty tänä vuonna",
-    "stayKicker": "Yövy siellä missä syöt",
+    "destinationsHeadline": "Lapin ravintolat paikkakunnittain",
+    "destinationsLead": "Valitse paikkakunta, niin näet sen ravintolat.",
     "stayHeadline": "Hotelli illan pöydän viereen",
-    "stayLead": "Lapin illalliset venyvät usein ja päättyvät kaukana keskustasta. Fiksuinta on yöpyä kävelymatkan päässä ravintolasta, ja Sembo näyttää selkeimmin, mitä kunkin kodan, tunturihotellin ja jääravintolan kupeessa on oikeasti tarjolla.",
-    "stayAffiliateNote": "Linkit ovat kumppanuuslinkkejä: saamme niistä pienen provision, eikä hinta muutu sinulle.",
+    "stayLead": "Kun yövyt ravintolan lähellä, et tarvitse autoa illalla. Katso hotellit paikkakunnan mukaan.",
+    "stayAffiliateNote": "Linkit ovat kumppanilinkkejä. Saamme varauksesta pienen provision, ja sinä maksat saman hinnan.",
     "stayAffiliateLink": "Miksi linkitämme näin",
-    "toursKicker": "Syö oppaan kanssa",
-    "toursHeadline": "Ruokakierrokset, kokkauskurssit ja panimokäynnit",
-    "toursLead": "Kun haluat aterian lisäksi tarinan: saamelaisia makukävelyjä, lappilaisia kokkauskursseja, panimoillallisia ja lohenpaistoelämyksiä. Varaukset GetYourGuiden kautta, maksuton peruutus viimeistään 24 tuntia ennen alkua.",
-    "tourLinks": [
-      "Lapin ruokakierrokset",
-      "Kokkauskurssit",
-      "Rovaniemen ruoka & juoma",
-      "Levin ruoka & juoma"
-    ],
     "faq": {
-      "eyebrow": "Usein kysytyt",
       "headline": "Lapin ravintola-FAQ",
-      "lead": "Yleisimmät kysymykset ennen pöytävarausta Lapissa: kuuluisat ravintolat, ikoninen annos, kotanuotiot ja syöminen keskiyön auringon alla.",
+      "lead": "Vastauksia ennen pöydän varaamista.",
       "stillWonderingKicker": "Jäikö jokin mietityttämään?",
       "stillWonderingBodyPrefix": "Laita viestiä ",
       "stillWonderingBodySuffix": ", vastaamme yleensä samana päivänä.",
       "items": [
         {
-          "question": "Mikä on Lapin kuuluisin ravintola?",
-          "answer": "Restaurant Aanaar Inarissa on yksi Lapin tunnetuimmista fine dining -ravintoloista. Se kunnioittaa saamelaista ruokaperinnettä tasting-menuilla, jotka rakentuvat samana aamuna Inarijärvestä nostetun kalan, käsin poimittujen villiyrttien ja paikallisten poronhoitajien poron ympärille."
+          "question": "Missä Lapissa on fine diningia?",
+          "answer": "Inarissa on ravintola Aanaar ja Rovaniemellä useita. Niissä syödään monta ruokalajia, ja mukana on poroa, kalaa ja marjoja. Varaa pöytä etukäteen ja kerro allergiat."
         },
         {
           "question": "Mitä on poronkäristys?",
-          "answer": "Poronkäristys on Lapin ikonisin annos, ohuiksi viipaloitua poroa voissa käristettynä, perunamuusin ja puolukkahillon kanssa. Yksinkertaista, rehellistä ja syvästi tyydyttävää. Sen löytää kaikkialta, tienvarsikahviloista fine dining -saleihin."
+          "answer": "Poronkäristys on ohuita viipaleita poronlihaa, jotka kypsyvät pannulla. Sen kanssa syödään perunamuusia ja puolukkaa. Sitä saa useimmista Lapin ravintoloista."
         },
         {
-          "question": "Mitä on kotaruokailu?",
-          "answer": "Kota on perinteinen saamelainen asumus, jonka keskellä palaa avotuli. Kotaravintolat kuten Levin Hullu Poron Kammi istuttavat sinut porontaljoille liekkien ääreen, kun savulohi, poromakkarat ja riista valmistuvat silmiesi edessä. Menu maksaa noin 64 € hengeltä."
+          "question": "Mitä kodassa syöminen on?",
+          "answer": "Kota on saamelaisten perinteinen asumus, jonka keskellä palaa tuli. Istut tulen ympärillä, ja ruoka kypsyy siinä. Levillä kodassa voi syödä Saamen Kammissa. Kysy hinta ja vapaat ajat ravintolasta."
         },
         {
           "question": "Milloin Lapissa kannattaa syödä ulkona?",
           "answer": "Kesäkuusta elokuuhun, kun illat ovat valoisia. Rovaniemellä aurinko ei laske 6.6.–7.7., ja pohjoisempana aika on pidempi. Tarkista ravintolasta, milloin terassi on auki. Ota takki, sillä yöt ovat viileitä."
         },
         {
-          "question": "Mistä raaka-aineista Lapin ruoka rakentuu?",
+          "question": "Mitä Lapissa syödään?",
           "answer": "Poroa, siikaa, nieriää ja lohta. Lisäksi puolukkaa, mustikkaa ja hillaa sekä metsän sieniä. Hilla kypsyy soilla heinäkuussa, ja sitä saa talvella hillona."
         }
       ]
     }
   },
   "restaurants": {
-    "title": "Ravintolat Lapissa ja lähialueilla",
-    "description": "Käsin valitut ravintolat kohteittain: Rovaniemi, Levi, Saariselkä, Inari, Ylläs ja muut. Google-arviot, aidot asiakassitaatit ja varmistetut menulinkit.",
-    "heroKicker": "Arktinen ruokaopas",
-    "heroH1": "Kaikki ravintolat",
-    "heroLeadTemplate": "{{restaurantCount}} huolella valittua ravintolaa {{cityCount}} kohteessa Lapissa ja lähialueilla. Google-arviot, aidot asiakassitaatit ja menulinkki aina, kun keittiö julkaisee listansa, ja parina kävelymatkan päässä oleva hotelli.",
-    "heroChipKota": "Kotaruokailu",
-    "heroChipWilderness": "Erämaa",
-    "heroChipArctic": "Arktinen",
+    "title": "Kaikki ravintolat Lapissa, arviot ja ruokalistat",
+    "description": "Lapin ravintolat kohteittain. Rovaniemi, Levi, Saariselkä, Inari, Ylläs ja muut. Google-arviot, ruokalistalinkit ja lähellä oleva hotelli.",
+    "heroH1": "Kaikki ravintolat Lapissa",
+    "heroLeadTemplate": "Listalla on {{restaurantCount}} ravintolaa ja {{cityCount}} paikkakuntaa. Useimmista näet aukioloajat, Google-arvion ja linkin ruokalistaan.",
     "filterAll": "Kaikki kaupungit",
     "showAllInCity": "Näytä kaikki {{city}}-alueen {{count}} ravintolaa",
-    "cityTopPickLabel": "Kaupungin ykkönen",
     "cityRestaurantsSingular": "ravintola",
     "cityRestaurantsPlural": "ravintolaa",
     "websiteLabel": "Nettisivut",
     "mapsLabel": "Avaa kartalla",
-    "readReviews": "Lue kaikki {{count}} arvostelua Googlessa →",
-    "googleReview": "Google-arvostelu →",
-    "stayKicker": "Yövy pöytien lähellä",
-    "stayHeadlineTemplate": "Hotelli {{city}}ssä, kävellen illalliselle",
-    "stayBtnTemplate": "Selaa {{city}}n yöpaikkoja",
-    "foodToursBtnTemplate": "{{city}}n ruokakierrokset",
-    "stayNearby": "Yövy lähellä",
-    "stayInTemplate": "Yövy {{city}}ssä",
-    "bottomHeadlineTemplate": "Käsin valittu {{count}} ravintolan joukosta",
-    "bottomLead": "Lista pohjautuu Google Places -dataan (arvio × arvostelujen määrä, pikaruokaketjut suodatettu pois) ja toimitukselliseen valintaan: yksi ykkönen per kaupunki. Jokainen sitaatti on aito Google-arvostelu. Päivitetty {{date}}.",
-    "bottomPartner": "Oletko ravintolan omistaja? Kumppanilistaukseen kuuluu käsin kirjoitettu esittely, ruokalistan kohokohdat ja laajennettu kortti.",
+    "foodToursBtnTemplate": "Ruokakierroksia ({{city}})",
+    "bottomHeadlineTemplate": "Näin valitsimme {{count}} ravintolaa",
+    "bottomLead": "Lista perustuu Googlen arvioihin ja arvostelujen määrään. Jätimme pikaruokaketjut pois. Jokaiselta paikkakunnalta nostimme yhden suosikin. Päivitetty {{date}}.",
+    "bottomPartner": "Omistatko ravintolan? Kumppanina saat laajemman kortin, oman esittelyn ja nostoja ruokalistasta.",
     "cityVibes": {
       "Rovaniemi": "Lapin suurin kaupunki, eniten ravintoloita",
       "Levi": "Ravintoloita rinteiden vieressä",
@@ -152,26 +115,24 @@
       "Salla": "Tunturikylä itärajan lähellä",
       "Posio": "Järviä ja käsityötä, lähellä Riisitunturi"
     },
-    "editorsPick": "Toimituksen valinta",
+    "editorsPick": "Suosittelemme",
     "menuLabel": "Ruokalista",
     "menuLabelPdf": "Ruokalista (PDF)",
-    "introP1": "Arviot ovat Googlen omia ja vievät suoraan niihin arvosteluihin, joista luku on peräisin.",
-    "introP2": "Aukioloajat elävät kaudessa, ja Lapissa \"suljettu kaudeksi\" voi tarkoittaa kuukausia. Tarkista ravintolan oma sivu ennen kuin lähdet ajamaan."
+    "introP1": "Arviot tulevat Googlesta. Linkistä näet arvostelut itse.",
+    "introP2": "Moni ravintola on osan vuodesta kiinni. Tarkista aukioloajat ravintolan omalta sivulta ennen kuin lähdet."
   },
   "cities": {
-    "title": "Missä syödä Lapissa: ravintolat paikkakunnittain",
+    "title": "Missä syödä Lapissa. Ravintolat paikkakunnittain",
     "description": "Ravintolat Rovaniemellä, Levillä, Ylläksellä, Saariselällä, Inarissa, Kemissä ja kahdeksalla muulla paikkakunnalla, arvioineen ja ruokalistalinkkeineen.",
-    "h1": "Lappi paikkakunnittain",
-    "lead": "{{count}} ravintolaa {{cities}} kohteessa, jokainen paikkakunta omalla sivullaan.",
-    "moreLead": "Muoniossa, Hetassa, Sallassa ja Posiolla on liian vähän pöytiä omaan sivuun. Ne löytyvät silti koko listalta.",
+    "h1": "Missä syödä Lapissa",
+    "lead": "{{count}} ravintolaa, {{cities}} paikkakuntaa. Jokaisella on oma sivu.",
+    "moreLead": "Muonion, Hetan, Sallan ja Posion ravintolat löydät koko listalta.",
     "shared": {
-      "kicker": "Missä syödä",
       "countLabel": "{{count}} ravintolaa {{at}}",
       "countLabel_one": "Yksi ravintola {{at}}",
-      "bestRated": "Paras arvio {{rating}}",
-      "hoursNote": "Aukioloajat elävät kaudessa. Tarkista ravintolan oma sivu ennen kuin lähdet ajamaan.",
+      "hoursNote": "Aukioloajat vaihtelevat vuodenajan mukaan. Tarkista ne ravintolan omalta sivulta.",
       "stayHeadline": "Yövytkö {{at}}?",
-      "stayLead": "Varaa huone lähietäisyydeltä yllä olevista pöydistä.",
+      "stayLead": "Katso huoneet ravintoloiden lähellä.",
       "stayCta": "Katso majoitus {{at}}",
       "otherCities": "Syö muualla Lapissa",
       "allRestaurants": "Kaikki ravintolat →",
@@ -179,275 +140,268 @@
     },
     "rovaniemi": {
       "name": "Rovaniemi",
-      "title": "Ravintolat Rovaniemellä: missä syödä",
-      "description": "Kahdeksan ravintolaa Rovaniemellä, Valtakadun poronfileestä Korkalonkadun korealaiseen keittiöön. Arviot, arvositaatit ja ruokalistalinkit.",
-      "h1": "Ravintolat Rovaniemellä",
-      "tagline": "Lapin tihein pöytien rypäs: viisi niistä mahtuu neljälle kadulle.",
-      "intro": "Rovaniemi on ainoa Lapin kaupunki, jossa ravintolan voi valita kävellen. Nili ja Arctic Restaurant ovat lähes vastakkain Valtakadulla ja hoitavat poron ja lakan. Parinsadan metrin päässä Roka Street Bistro Ainonkadulla ja Cafe & Bar 21 Rovakadulla ovat niitä paikkoja, joihin paikalliset menevät tavallisena tiistaina. Ja kun poro alkaa riittää, Korkalonkadun Hanki tekee korealaista.",
+      "title": "Rovaniemen ravintolat ja ruokapaikat. Missä syödä Rovaniemellä",
+      "description": "Kahdeksan ravintolaa Rovaniemellä, Valtakadun poronfileestä Korkalonkadun korealaiseen keittiöön. Google-arviot ja ruokalistalinkit.",
+      "h1": "Rovaniemen ravintolat",
+      "tagline": "Keskustassa voit valita ravintolan kävellen.",
+      "intro": "Nili ja Arctic Restaurant ovat lähekkäin Valtakadulla, ja niissä on poroa ja muuta lappilaista ruokaa. Roka Street Bistro on Ainonkadulla ja Cafe & Bar 21 Rovakadulla. Korealaista ruokaa saat Hankista Korkalonkadulta.",
       "know": [
-        "Keskustan viisi ravintolaa ovat 500 metrin säteellä toisistaan: koko valinta on yksi kävelymatka.",
-        "Kolme on keskustan ulkopuolella: Sky Kitchen & View 2,4 km, Kotahovi 6,8 km Joulupukin pajakylän tiellä ja All About Salmon itse kylässä.",
-        "Korkalonkadun Hanki on korealainen, ei lappilainen, ja on samassa tiiviissä keskustassa kuin muutkin."
+        "Keskustan viisi ravintolaa ovat 500 metrin säteellä.",
+        "Kolme on kauempana. Sky Kitchen & View on Ounasvaaralla, Kotahovi matkalla Pajakylään ja All About Salmon Pajakylässä.",
+        "Varaa pöytä joulukuussa hyvissä ajoin."
       ],
       "at": "Rovaniemellä"
     },
     "levi": {
       "name": "Levi",
-      "title": "Ravintolat Levillä: missä syödä",
-      "description": "Kahdeksan ravintolaa Levillä. Useimmat ovat kylän keskustassa ja yksi ylhäällä tunturissa. Arviot ja linkit ruokalistoihin.",
-      "h1": "Ravintolat Levillä",
+      "title": "Levin ravintolat ja ruokapaikat. Missä syödä Levillä",
+      "description": "Kahdeksan ravintolaa Levillä. Panoraamasali tunturissa, italialainen rinteiden kupeessa ja Sirkan kylän omat paikat.",
+      "h1": "Levin ravintolat",
       "tagline": "Ravintoloita kylässä ja yksi ylhäällä tunturissa.",
-      "intro": "Tunturin juurella oleva kylä on virallisesti Sirkka, ja lähes jokainen osoite kertoo sen. Panoramic Restaurant TUIKKU on ylhäällä tunturissa, 2,4 km keskustasta. Ämmilä ja Wanha Hullu Poro ovat naapureita Rakkavaarantiellä, Ristorante Renna tekee italialaista kadun päässä, ja Saamen Kammi, Boneless ja Kekäle täyttävät keskustan.",
+      "intro": "Useimmat ravintolat ovat kylän keskustassa. Ämmilä ja Wanha Hullu Poro ovat vierekkäin Rakkavaarantiellä, ja Ristorante Renna tarjoaa italialaista ruokaa. Saamen Kammi, Boneless ja Kekäle ovat myös lähellä. Panoramic Restaurant TUIKKU on tunturissa.",
       "know": [
-        "Levin postiosoitteissa lukee Sirkka tai Kittilä. Kyse on samasta keskuksesta: kylä on Sirkka, kunta Kittilä.",
-        "Kittilän kirkonkylä on 17 km päässä, eikä sillä ole yhtään ravintolaa tällä sivustolla.",
-        "Panoramic Restaurant TUIKKU on 2,4 km kylän keskustasta ylhäällä tunturissa: mieti etukäteen, miten pääset sinne ja takaisin."
+        "Osoitteissa lukee Sirkka tai Kittilä. Molemmat tarkoittavat Leviä.",
+        "Kittilän kirkonkylä on eri paikka, 17 km Leviltä.",
+        "Tuikkuun pitää päästä tunturiin. Mieti etukäteen, miten tulet illalla alas."
       ],
       "at": "Levillä"
     },
     "yllas": {
       "name": "Ylläs",
-      "title": "Ravintolat Ylläksellä: missä syödä",
-      "description": "Seitsemän ravintolaa Ylläksellä: Äkäslompolossa ja Ylläsjärvellä tunturin eri puolilla sekä yksi huipulla. Arviot ja ruokalistalinkit.",
-      "h1": "Ravintolat Ylläksellä",
-      "tagline": "Kaksi kylää, yksi tunturi ja noin 11 kilometriä pöytäsi ja sen toisen välillä.",
-      "intro": "Ylläs ei ole yksi kylä vaan kaksi, tunturin vastakkaisilla puolilla. Pohjoisessa Äkäslompolossa ovat Ravintola Rouhe, Ylläksen Eväskori & Joiku Pub ja Los Lompolo's; etelässä Ylläsjärvellä Ravintola Otso ja Restaurant Ylläskota. Niiden välissä Ylläskammin osoite on itse tunturin huippu.",
+      "title": "Ylläksen ravintolat ja ruokapaikat. Missä syödä Ylläksellä",
+      "description": "Seitsemän ravintolaa Ylläksellä. Osa on Äkäslompolossa, osa Ylläsjärvellä ja yksi tunturin huipulla. Arviot ja ruokalistalinkit.",
+      "h1": "Ylläksen ravintolat",
+      "tagline": "Ravintoloita kahdessa kylässä ja yksi tunturin huipulla.",
+      "intro": "Ylläksellä on kaksi kylää tunturin eri puolilla. Äkäslompolossa ovat Ravintola Rouhe, Ylläksen Eväskori & Joiku Pub ja Los Lompolo's. Ylläsjärvellä ovat Ravintola Otso ja Restaurant Ylläskota. Ylläskammi on tunturin huipulla.",
       "know": [
-        "Äkäslompolon ja Ylläsjärven väli on noin 11 km tunturin ympäri. Tarkista kumpaan kylään olet menossa ennen kuin lähdet.",
-        "Ylläskammi on tunturin päällä, ei kummassakaan kylässä.",
-        "Ylläs tarkoittaa tällä sivustolla Äkäslompoloa silloin kun kylää ei erikseen mainita. Ylläsjärvi mainitaan aina."
+        "Tarkista, kummassa kylässä ravintola on. Kylien välillä tarvitset auton tai bussin.",
+        "Ylläskammi on tunturin päällä, joten tarkista aukiolo ja sää.",
+        "Jos kylää ei mainita, ravintola on Äkäslompolossa."
       ],
       "at": "Ylläksellä"
     },
     "saariselka": {
       "name": "Saariselkä",
-      "title": "Ravintolat Saariselällä: missä syödä",
-      "description": "Kahdeksan ravintolaa Saariselällä, kaikki kävelymatkan päässä: hotellin keittiö, gastropub, lávvu ja kylän burgeripaikka. Arviot ja ruokalistalinkit.",
-      "h1": "Ravintolat Saariselällä",
-      "tagline": "Pieni tunturikylä, jossa jokainen pöytä on kävelymatkan päässä.",
-      "intro": "Saariselkä on niin kompakti, että valinta on kävelymatka eikä ajomatka, ja kaksi paikoista on samalla kadulla. Kirjo on laaja: Fienossa ja Gáldussa tarjoillaan pöytiin, Kieppi Kitchen & Bar on Wilderness Hotel Kiepin ravintola, ja ScanBurger, Lieggâ Láávu ja Bistro & Cafe Kuukkeli hoitavat nopean pään. Gastropub Giitu on se, jonka Google kirjaa Inariin, mutta se on Saariselällä.",
+      "title": "Saariselän ravintolat ja ruokapaikat. Missä syödä Saariselällä",
+      "description": "Kahdeksan ravintolaa Saariselällä, kaikki kävelymatkan päässä. Hotellin keittiö, gastropub, lávvu ja kylän burgeripaikka. Arviot ja ruokalistalinkit.",
+      "h1": "Saariselän ravintolat",
+      "tagline": "Pieni kylä, jossa pääset kaikkiin ravintoloihin kävellen.",
+      "intro": "Fienossa ja Gáldussa tarjoillaan pöytiin. Kieppi Kitchen & Bar on Wilderness Hotel Kiepissä. Nopean aterian saat ScanBurgerista, Lieggâ Láávusta tai Bistro & Cafe Kuukkelista. Myös Gastropub Giitu on Saariselällä.",
       "know": [
-        "Kieppi Kitchen & Bar on Wilderness Hotel Kiepin ravintola Raitopolulla.",
-        "Kaikki tämän sivun paikat ovat kylän sisällä. Lähin lentoasema on Ivalo, noin 25 minuutin päässä.",
-        "Saariselkä kuuluu Inarin kuntaan, joten muualla se kirjataan usein Inariksi."
+        "Kieppi Kitchen & Bar on hotellin ravintola Raitopolulla.",
+        "Ivalon lentokentältä on noin 25 km Saariselälle.",
+        "Saariselkä kuuluu Inarin kuntaan. Siksi osoitteissa voi lukea Inari."
       ],
       "at": "Saariselällä"
     },
     "inari": {
       "name": "Inari",
-      "title": "Ravintolat Inarissa: missä syödä",
-      "description": "Ravintolat Inarin kunnassa: saamelaisvaikutteinen Aanaar ja Ravintola Aurora Inarin kylässä, kaksi ravintolaa Ivalossa ja Muotkan Ruoktu Karigasniementiellä.",
-      "h1": "Ravintolat Inarissa",
-      "tagline": "Suomen suurin kunta. Neljä keittiötä, ja paljon tietä niiden välissä.",
-      "intro": "Inari on Suomen suurin kunta, ja ravintolat jakautuvat eri kylien välille. Itse Inarin kylässä toimivat veden äärellä Saarikoskentiellä sijaitseva fine dining -ravintola Aanaar ja keskustan Inarintie 40:ssä oleva Hotelli Inarin Ravintola Aurora, jotka ovat kävelymatkan päässä toisistaan. Noin 40 kilometriä etelämpänä Ivalossa Ivalojoen varrella toimivat Kultahippu ja Arctic River Resort, ja Muotkan Ruoktu sijaitsee 55 kilometriä Inarin kylästä pohjoiseen Karigasniementiellä.",
+      "title": "Inarin ravintolat ja ruokapaikat. Missä syödä Inarissa",
+      "description": "Ravintolat Inarin kunnassa. Saamelaisvaikutteinen Aanaar ja Ravintola Aurora Inarin kylässä, kaksi ravintolaa Ivalossa ja Muotkan Ruoktu Karigasniementiellä.",
+      "h1": "Inarin ravintolat",
+      "tagline": "Ravintoloita on kolmessa paikassa, ja niiden välit ovat pitkiä.",
+      "intro": "Inarin kylässä ovat Aanaar ja Hotelli Inarin Ravintola Aurora. Ne ovat kävelymatkan päässä toisistaan. Kultahippu ja Arctic River Resort ovat Ivalossa, noin 40 km etelämpänä. Muotkan Ruoktu on Karigasniemen tien varrella, 55 km Inarista.",
       "know": [
-        "Inarin kylässä Aanaar ja Hotelli Inarin Ravintola Aurora ovat kävelymatkan päässä toisistaan. Ivalon ja Muotkan Ruoktun ravintoloihin tarvitset auton tai bussin.",
-        "Kultahippu ja Arctic River Resort sijaitsevat Ivalossa Ivalojoen varrella, noin 40 kilometriä Inarin kylästä etelään.",
-        "Muotkan Ruoktu on 55 kilometriä Inarin kylästä pohjoiseen Karigasniementiellä, noin 40 minuutin ajomatkan päässä."
+        "Ivaloon ja Muotkan Ruoktuun tarvitset auton tai bussin.",
+        "Kultahippu ja Arctic River Resort ovat Ivalojoen varrella.",
+        "Soita Muotkan Ruoktuun ennen kuin ajat sinne, sillä matka on pitkä."
       ],
       "at": "Inarissa"
     },
     "kemi": {
       "name": "Kemi",
-      "title": "Ravintolat Kemissä: missä syödä",
-      "description": "Viisi ravintolaa Kemissä Perämeren rannalla: merenrannan paviljonki, kaksi Valtakadulla ja sataman keittiö. Arviot, arvositaatit ja ruokalistalinkit.",
-      "h1": "Ravintolat Kemissä",
-      "tagline": "Merikaupunki, ja pöydät seuraavat vettä.",
-      "intro": "Kemi syö kahta linjaa pitkin: rantaa ja pääkatua. Kemin Puistopaviljonki ja Pizzeria San Milano jakavat saman merenranta-osoitteen Meripuistonpolulla, ja Sataman Krouwi ja Perämeren Jähti on satamassa. Keskustassa Pieni Lohikäärme ja Ravintola Mori ovat vastakkain Valtakadun yli.",
+      "title": "Kemin ravintolat ja ruokapaikat. Missä syödä Kemissä",
+      "description": "Viisi ravintolaa Kemissä Perämeren rannalla. Merenrannan paviljonki, kaksi Valtakadulla ja sataman keittiö. Google-arviot ja ruokalistalinkit.",
+      "h1": "Kemin ravintolat",
+      "tagline": "Ravintoloita meren rannalla ja keskustassa.",
+      "intro": "Puistopaviljonki ja Pizzeria San Milano ovat meren rannalla Meripuistonpolulla. Sataman Krouwi ja Perämeren Jähti on satamassa. Pieni Lohikäärme ja Ravintola Mori ovat keskustassa Valtakadulla.",
       "know": [
-        "Kaksi niistä jakaa yhden osoitteen merenrannalla: Puistopaviljonki ja San Milano.",
-        "Kemi on Helsingin päärataverkossa, joten se on yksi harvoista Lapin kaupungeista jonne pääsee ilman autoa.",
-        "Sataman ravintola elää eri kautta kuin keskustan paikat: LumiLinna vetää talvella väen."
+        "Puistopaviljonki ja San Milano ovat samassa osoitteessa.",
+        "Kemiin pääsee junalla, ja asema on keskustassa.",
+        "Sataman ravintola on lähellä LumiLinnaa. Talvella siellä on eniten väkeä."
       ],
       "at": "Kemissä"
     },
     "tornio": {
       "name": "Tornio",
-      "title": "Ravintolat Torniossa: missä syödä",
-      "description": "Viisi ravintolaa Torniossa Ruotsin rajalla, niistä kolme samalla kadulla. Arviot, arvositaatit ja linkit ravintoloiden omiin ruokalistoihin.",
-      "h1": "Ravintolat Torniossa",
-      "tagline": "Rajakaupunki, jossa kolme viidestä jakaa yhden kadun.",
-      "intro": "Tornion valikoima on poikkeuksellisen tiivis: Ravintola Umpitunneli, Mustaparran Päämaja ja Tmi Hevi Pizza ovat kaikki Hallituskadulla, parin minuutin päässä toisistaan. Ravintola Golden Flower on Eliaksenkadulla, ja Amico täydentää listan Torikadulla. Joen toisella puolella on Haparanda, joka on Ruotsia ja jolla on oma sivunsa.",
+      "title": "Tornion ravintolat ja ruokapaikat. Missä syödä Torniossa",
+      "description": "Viisi ravintolaa Torniossa Ruotsin rajalla, niistä kolme samalla kadulla. Google-arviot ja linkit ravintoloiden omiin ruokalistoihin.",
+      "h1": "Tornion ravintolat",
+      "tagline": "Kolme viidestä ravintolasta on samalla kadulla.",
+      "intro": "Ravintola Umpitunneli, Mustaparran Päämaja ja Tmi Hevi Pizza ovat Hallituskadulla. Golden Flower on Eliaksenkadulla ja Amico Torikadulla. Joen toisella puolella on Ruotsin Haaparanta, jolla on oma sivunsa.",
       "know": [
-        "Kolme niistä on Hallituskadulla, joten kaikkien kolmen ruokalistat ehtii lukea yhdellä kävelyllä.",
-        "Haparanda on sillan yli ja Ruotsissa: eri valuutta, ja kello siirtyy tunnin taaksepäin.",
-        "Tornio ja Haparanda toimivat käytännössä yhtenä kaupunkina, joten pöytä toisella puolella on kävelymatka, ei matka."
+        "Hallituskadun kolme ravintolaa ovat lähekkäin.",
+        "Haaparannalla maksetaan kruunuilla, ja kello on tunnin vähemmän.",
+        "Voit kävellä Haaparannalle syömään. Pidä passi tai henkilökortti mukana."
       ],
       "at": "Torniossa"
     },
     "haparanda": {
       "name": "Haaparanta",
-      "title": "Ravintolat Haaparannalla, Ruotsissa",
-      "description": "Viisi ravintolaa Haaparannalla Tornion rajan takana: torin hotelli, jokivarren klassikko 15 km ylävirtaan, sushia ja thaita. Arviot ja ruokalistalinkit.",
-      "h1": "Ravintolat Haaparannalla",
-      "tagline": "Sillan yli Torniosta: käytännössä sama kaupunki, paperilla eri maa.",
-      "intro": "Haaparanta on Ruotsissa, mikä muuttaa kolme käytännön asiaa: hinnat ovat kruunuissa, kello on tunnin Suomea jäljessä, ja keskusta on silti yhteinen Tornion kanssa. Haparanda Stadshotell on torilla, Leilani ja Haparanda Sushi & Indiskt parin kadun päässä, ja Cape East Sundholmenilla. Kukkolaforsen on 15 km ylävirtaan ja harkittu retki eikä kävelymatka.",
+      "title": "Haaparannan ravintolat ja ruokapaikat. Missä syödä",
+      "description": "Viisi ravintolaa Haaparannalla Tornion rajan takana. Torin hotelli, jokivarren klassikko 15 km ylävirtaan, sushia ja thaita. Arviot ja ruokalistalinkit.",
+      "h1": "Haaparannan ravintolat",
+      "tagline": "Ruotsin puolella, kävelymatkan päässä Torniosta.",
+      "intro": "Haparanda Stadshotell on torin laidalla. Leilani ja Haparanda Sushi & Indiskt ovat muutaman kadun päässä, ja Cape East on Sundholmenilla. Kukkolaforsen on 15 km pohjoiseen joen varrella.",
       "know": [
-        "Ruotsi, ei Suomi: hinnat kruunuissa, ja paikallinen aika on tunnin Torniota jäljessä.",
-        "Kukkolaforsen on 15 km pohjoiseen jokivartta. Varaa auto.",
-        "Suomi ja Ruotsi ovat molemmat Schengenissä; Torniosta kävelee yli minuuteissa."
+        "Hinnat ovat Ruotsin kruunuissa. Kello on tunnin vähemmän kuin Suomessa.",
+        "Kukkolaforseniin tarvitset auton.",
+        "Rajalla ei yleensä tarkasteta papereita. Pidä passi tai henkilökortti silti mukana."
       ],
       "at": "Haaparannalla"
     },
     "sodankyla": {
       "name": "Sodankylä",
-      "title": "Ravintolat Sodankylässä: missä syödä",
-      "description": "Viisi ravintolaa Sodankylässä, kolme niistä Jäämerentien varrella. Arviot, arvositaatit ja linkit ravintoloiden omiin ruokalistoihin.",
-      "h1": "Ravintolat Sodankylässä",
-      "tagline": "Pysähdys Jäämerentiellä, ja suurin osa valikoimasta on sen varrella.",
-      "intro": "Sodankylä on pitkän pohjoisen ajomatkan puoliväli, ja ravintolat asettuvat sen mukaan: Sodankylän turkinpippuri, Ravintola RuusuSuola ja Sodankylän Olohuone Tähti ovat kaikki Jäämerentiellä, sillä tiellä joka lopulta päätyy Jäämerelle. Tori-Kioski Mikkola ja Piitsi Pubi täydentävät listan päätien ulkopuolelta.",
+      "title": "Sodankylän ravintolat ja ruokapaikat. Missä syödä Sodankylässä",
+      "description": "Viisi ravintolaa Sodankylässä, kolme niistä Jäämerentien varrella. Google-arviot ja linkit ravintoloiden omiin ruokalistoihin.",
+      "h1": "Sodankylän ravintolat",
+      "tagline": "Hyvä paikka syödä, kun ajat pohjoiseen.",
+      "intro": "Sodankylän turkinpippuri, Ravintola RuusuSuola ja Sodankylän Olohuone Tähti ovat Jäämerentiellä, joka kulkee kylän läpi. Tori-Kioski Mikkola ja Piitsi Pubi ovat sivummalla.",
       "know": [
-        "Kolme niistä on Jäämerentiellä, kaupungin läpi kulkevalla päätiellä. Ne on helppo yhdistää ajotaukoon.",
-        "Kaupunki täyttyy kesäkuun puolivälissä Sodankylän elokuvajuhlien aikaan; pöydistä on silloin pulaa.",
-        "Luosto on noin 32 km päässä ja sillä on oma sivunsa."
+        "Jäämerentien ravintoloihin on helppo pysähtyä matkalla.",
+        "Kesäkuussa on elokuvajuhlat. Varaa pöytä silloin ajoissa.",
+        "Luostolla on oma sivunsa."
       ],
       "at": "Sodankylässä"
     },
     "pyhatunturi": {
       "name": "Pyhätunturi",
-      "title": "Ravintolat Pyhätunturilla",
-      "description": "Kuusi ruokapaikkaa Pyhätunturilla ja Pelkosenniemen seudulla: kahvila kansallispuiston portilla, hotellin keittiö ja bistro vanhassa pappilassa.",
-      "h1": "Ravintolat Pyhätunturilla",
-      "tagline": "Kansallispuiston kylä, jossa yksi pöydistä on vanhassa pappilassa.",
-      "intro": "Pyhä on pieni keskus Pyhä-Luoston kansallispuiston reunalla, Pelkosenniemen kunnassa. Café Loimu on Luontotiellä puiston portilla; Ravintola Popolo ja Restaurant CAMP Kitchen & Bar jakavat Kultakeronkadun hotelliosoitteen keskuksessa. Kaksi muuta on keskuksen ulkopuolella: Bistro Vanha Pappila Kirkkotiellä ja Sunday Morning Resort.",
+      "title": "Pyhän ja Pyhätunturin ravintolat ja ruokapaikat",
+      "description": "Kuusi ruokapaikkaa Pyhätunturilla ja Pelkosenniemen seudulla. Kahvila kansallispuiston portilla, hotellin keittiö ja bistro vanhassa pappilassa.",
+      "h1": "Pyhätunturin ravintolat",
+      "tagline": "Kylä kansallispuiston vieressä.",
+      "intro": "Café Loimu on Luontotiellä kansallispuiston portin lähellä. Ravintola Popolo ja CAMP Kitchen & Bar ovat hotellissa Kultakeronkadulla. Bistro Vanha Pappila ja Sunday Morning Resort ovat kauempana kylissä.",
       "know": [
-        "Pyhä kuuluu Pelkosenniemen kuntaan, joten osassa osoitteista lukee Pelkosenniemi eikä Pyhätunturi.",
-        "Vanha Pappila ja Sunday Morning Resort ovat alhaalla kylissä, eivät ylhäällä keskuksessa.",
-        "Luosto on saman kansallispuiston toinen puolisko 21 km päässä, ja sillä on oma sivunsa."
+        "Pyhä on Pelkosenniemen kunnassa, joten osoitteissa voi lukea Pelkosenniemi.",
+        "Vanhaan Pappilaan ja Sunday Morning Resortiin tarvitset auton.",
+        "Luosto on saman kansallispuiston toisella puolella, ja sillä on oma sivunsa."
       ],
       "at": "Pyhätunturilla"
     },
     "luosto": {
       "name": "Luosto",
-      "title": "Ravintolat Luostolla: missä syödä",
-      "description": "Neljä ruokapaikkaa Luostolla, Pyhä-Luoston hiljaisemmalla puoliskolla: hotellin keloravintola, hovin keittiö ja rinteen pysähdys. Arviot ja ruokalistalinkit.",
-      "h1": "Ravintolat Luostolla",
-      "tagline": "Kansallispuiston hiljaisempi puolisko: neljä keittiötä, ei jonoa.",
-      "intro": "Luosto on Pyhä-Luoston kahdesta keskuksesta pienempi ja hiljaisempi, ja lista on niin lyhyt että sen lukee minuutissa. Restaurant Punakettu on Luostontiellä, Keloravintola Lapland Hotels Luostotunturi Luppokeinolla ja Luoston Hovi Ellitsantiellä, ja Skiknööli on rinteen pysähdys. Luosto kuuluu Sodankylän kuntaan, joten useassa osoitteessa lukee Sodankylä.",
+      "title": "Luoston ravintolat ja ruokapaikat. Missä syödä Luostolla",
+      "description": "Neljä ruokapaikkaa Luostolla, Pyhä-Luoston hiljaisemmalla puoliskolla. Hotellin keloravintola, hovin keittiö ja rinteen pysähdys. Arviot ja ruokalistalinkit.",
+      "h1": "Luoston ravintolat",
+      "tagline": "Pieni kylä, neljä paikkaa syödä.",
+      "intro": "Restaurant Punakettu on Luostontiellä ja Luoston Hovi Ellitsantiellä. Skiknööli on rinteiden vieressä. Lapland Hotels Luostotunturin keloravintola avataan tilauksesta, mutta hotellin Bistrossa voi syödä muulloinkin.",
       "know": [
-        "Listalla on vain neljä paikkaa, joten vilkkaina hiihtoviikkoina kannattaa varata ajoissa.",
-        "Postiosoitteissa lukee usein Sodankylä. Itse kirkonkylä on noin 32 km päässä.",
-        "Pyhä on 21 km puiston toisella puolella ja sillä on oma sivunsa."
+        "Varaa pöytä ajoissa talvilomaviikoilla, sillä paikkoja on vähän.",
+        "Osoitteissa voi lukea Sodankylä, koska Luosto on Sodankylän kunnassa.",
+        "Pyhällä on oma sivunsa."
       ],
       "at": "Luostolla"
     },
     "ruka": {
       "name": "Ruka",
-      "title": "Ravintolat Rukalla: missä syödä Rukan kylässä",
-      "description": "Kaksitoista ravintolaa Rukan kylässä ja tunturin ympärillä: riistaravintola, tuorepastaa, rinneravintola, hotellien keittiöt ja talo järven rannalla.",
-      "h1": "Ravintolat Rukalla",
-      "tagline": "Kylä tunturin juurella ja pöydät aivan sen takana.",
-      "intro": "Suurin osa Rukan pöydistä on lyhyen kävelymatkan päässä toisistaan eturinteiden juurella olevassa kylässä. Rukatunturintiellä ovat Restaurant Burger Cafe & Bar Ruka, Pizzeria Ruka, Riipisen Riistaravintola, Ravintola Vespino ja Talonpöydän kahvila Kauppakeskus Kumpareessa; Rukankyläntiellä Colorado Bar & Grill Ruka, Scandic Rukahovin Ravintola Kaltiokivi ja Rinneravintola Piste. Kauempana ovat Royal Ruka tunturin eteläpuolella, Ruka Trekin kahvila Vuosselintiellä, CAMP Kitchen & Bar Ruka Valleyssa ja Iisakin Talo Rukajärven rannalla.",
+      "title": "Rukan ravintolat ja ruokapaikat. Missä syödä Rukalla",
+      "description": "Kaksitoista ravintolaa Rukan kylässä ja tunturin ympärillä. Riistaravintola, tuorepastaa, rinneravintola, hotellien keittiöt ja talo järven rannalla.",
+      "h1": "Rukan ravintolat",
+      "tagline": "Useimmat ravintolat ovat kylässä rinteiden vieressä.",
+      "intro": "Rukatunturintiellä ovat Burger Cafe & Bar Ruka, Pizzeria Ruka, Riipisen Riistaravintola, Ravintola Vespino ja Talonpöydän kahvila. Rukankyläntiellä ovat Colorado Bar & Grill, Scandicin Kaltiokivi ja Rinneravintola Piste. Kauempana ovat Royal Ruka, Ruka Trekin kahvila, CAMP Kitchen & Bar Ruka Valleyssa ja Iisakin Talo Rukajärvellä.",
       "know": [
-        "Ruka kuuluu Kuusamoon, joten osoitteissa lukee Kuusamo tai Rukatunturi, vaikka Kuusamon keskusta on 22 km etelässä.",
-        "Osa keittiöistä on syksyllä hetken kiinni ja avaa marraskuussa hiihtokaudeksi, joten tarkista tilanne ravintolan omalta sivulta ennen lähtöä.",
-        "Kuusamon keskustalla on oma sivunsa: sen ravintolat ovat 22 km rinteistä etelään."
+        "Osoitteissa voi lukea Kuusamo. Kuusamon keskusta on 22 km Rukalta etelään.",
+        "Osa ravintoloista on syksyllä kiinni ja avaa hiihtokauden alussa.",
+        "Kuusamon keskustan ravintolat ovat omalla sivullaan."
       ],
       "at": "Rukalla"
     },
     "kuusamo": {
       "name": "Kuusamo",
-      "title": "Ravintolat Kuusamossa: missä syödä keskustassa",
-      "description": "Viisi ruokapaikkaa Kuusamon keskustassa, 22 km Rukalta etelään: kaksi lounasbuffetia, ranskalainen kahvila, pubiravintola ja kylpylähotellin urheilubaari.",
-      "h1": "Ravintolat Kuusamossa",
-      "tagline": "Kuusamon keskusta, 22 km Rukan rinteistä etelään.",
-      "intro": "Kuusamon keskusta on 22 km Rukan rinteistä etelään, ja sen pöydät elävät eri rytmissä kuin tunturikeskuksen. Talonpöytä Kirkkotiellä ja Torin Vintti Torikeskuksen yläkerrassa tarjoavat arkisin lounasbuffetin, The French Café Kitkantiellä leipoo leivonnaiset ja järjestää kerran kuussa sunnuntaibrunssin, ja Wanha Mestari Ouluntaipaleella on pubiravintola. O'Learys on Holiday Club Kuusamon Tropiikin kylpylähotellissa noin 4 km keskustasta pohjoiseen.",
+      "title": "Kuusamon ravintolat. Missä syödä Kuusamon keskustassa",
+      "description": "Viisi ruokapaikkaa Kuusamon keskustassa, 22 km Rukalta etelään. Kaksi lounasbuffetia, ranskalainen kahvila, pubiravintola ja kylpylähotellin urheilubaari.",
+      "h1": "Kuusamon ravintolat",
+      "tagline": "Kaupunki 22 km Rukalta etelään.",
+      "intro": "Talonpöytä ja Torin Vintti tarjoavat arkisin lounasta buffetista. The French Café leipoo leivonnaiset itse. Wanha Mestari on pubiravintola. O'Learys on Kuusamon Tropiikin kylpylähotellissa, noin 4 km keskustasta.",
       "know": [
-        "Ruka on 22 km pohjoisessa, ja sillä on oma sivunsa.",
-        "Suurin osa keskustan paikoista on päiväpaikkoja: lounasbuffetit ovat auki vain arkisin, joten illallinen kannattaa suunnitella etukäteen.",
-        "Kuusamo kuuluu Pohjois-Pohjanmaahan eikä varsinaiseen Lappiin."
+        "Rukalla on oma sivunsa.",
+        "Lounasbuffetit ovat auki vain arkisin. Tarkista illallispaikka etukäteen.",
+        "Kuusamo on Pohjois-Pohjanmaalla, Lapin rajan eteläpuolella."
       ],
       "at": "Kuusamossa"
     },
     "kemijarvi": {
       "name": "Kemijärvi",
-      "title": "Ravintolat Kemijärvellä: missä syödä",
-      "description": "Viisi ravintolaa Kemijärvellä, kaikki 800 metrin säteellä toisistaan keskustassa. Arviot, arvositaatit ja linkit ravintoloiden omiin ruokalistoihin.",
-      "h1": "Ravintolat Kemijärvellä",
-      "tagline": "Koko valikoima mahtuu 800 metriin.",
-      "intro": "Kemijärvi on sivuston kävelyystävällisin kaupunki: jokainen täkäläinen ravintola on 800 metrin säteellä toisistaan keskustassa, kaksi niistä naapureina Vapaudenkadulla. Mestarin Kievari on Kirkkokadulla, Jauri Resort ja Restaurant Susa's Bistro muutaman minuutin päässä, ja Rosa Pizza Kebab ja Pizza Mestarit hoitavat arjen.",
+      "title": "Kemijärven ravintolat ja ruokapaikat. Missä syödä",
+      "description": "Viisi ravintolaa Kemijärvellä, kaikki 800 metrin säteellä toisistaan keskustassa. Google-arviot ja linkit ravintoloiden omiin ruokalistoihin.",
+      "h1": "Kemijärven ravintolat",
+      "tagline": "Kaikki ravintolat ovat lähekkäin keskustassa.",
+      "intro": "Mestarin Kievari on Kirkkokadulla. Susa's Bistro ja Rosa Pizza Kebab ovat vierekkäin Vapaudenkadulla. Jauri Resort ja Pizza Mestarit ovat muutaman minuutin kävelymatkan päässä.",
       "know": [
-        "Kaikki ovat 800 metrin säteellä: jokaisen ruokalistan ehtii katsoa yhdellä kävelyllä.",
-        "Susa's Bistro ja Rosa Pizza Kebab ovat naapureita Vapaudenkadulla.",
-        "Kemijärvi on radan varrella, joten sinne pääsee ilman autoa."
+        "Ravintolat ovat 800 metrin säteellä toisistaan.",
+        "Pienessä kaupungissa keittiö voi sulkeutua aikaisin, joten tarkista ajat.",
+        "Kemijärvelle pääsee myös junalla."
       ],
       "at": "Kemijärvellä"
     }
   },
   "fineDining": {
     "title": "Fine dining Lapissa ja lähialueilla",
-    "description": "Valintojemme korkeimmin arvioidut paikat Google-arvion mukaan: ruokasaleja, erämaakeittiöitä ja kotaravintoloita. Arviositaatit ja menulinkit.",
+    "description": "Lapin ravintolat, joilla on korkein Google-arvosana. Ruokasaleja, erämaakeittiöitä ja kotaravintoloita sekä linkit arvosteluihin ja ruokalistoihin.",
     "heroH1": "Fine dining Lapissa ja lähialueilla",
-    "heroLeadTemplate": "Lapin korkeimmin arvioidut pöydät {{count}} ravintolan joukosta: ruokasaleja, erämaakeittiöitä ja kotanuotioita.",
-    "websiteLabel": "Nettisivut",
-    "mapsLabel": "Kartta",
-    "stayInTemplate": "Yövy {{city}}ssä",
-    "readAllReviews": "Lue kaikki {{count}} arvostelua Googlessa →",
-    "statsAvgRating": "Google-arvioiden keskiarvo",
+    "heroLeadTemplate": "Parhaat Google-arviot {{count}} ravintolan joukosta. Mukana on hotellien ravintoloita, pieniä keittiöitä ja kotia.",
+    "stayInTemplate": "Yövy lähellä ({{city}})",
     "introTitle": "Ennen kuin varaat pöydän",
-    "introP1": "Kortin tähtimerkki avaa Googlen arvostelut, joten näet itse, mistä pisteet tulevat ja kuinka tuoreita ne ovat. Sama pistemäärä voi silti tarkoittaa kahta hyvin eri iltaa: maistelumenu ja hiottu hotellin sali eivät ole sama juttu.",
-    "introP2": "Menut elävät kauden mukaan, joten sama keittiö on helmikuussa toinen kuin elokuussa. Salit ovat pieniä ja talvi täyttyy aikaisin, joten varaa ajoissa."
+    "introP1": "Tähdestä pääset lukemaan Google-arvostelut. Katso myös ruokalista, sillä sama arvio voi tarkoittaa hyvin erilaista iltaa.",
+    "introP2": "Ruokalista vaihtuu vuodenajan mukaan. Moni ravintola on pieni, joten varaa pöytä ajoissa ja kerro allergiat."
   },
   "midnightSunDining": {
     "title": "Illallinen yöttömän yön aikaan Lapissa",
     "description": "Missä syöt yöttömän yön aikaan. Terassit, kotatulet ja myöhäiset illalliset Rovaniemellä, Levillä, Inarissa ja Saariselällä, kun aurinko ei laske.",
-    "heroBadge": "Rovaniemellä 6.6.–7.7.",
-    "heroH1Line1": "Illallinen yöttömän",
-    "heroH1Line2": "yön aikaan Lapissa",
     "heroLead": "Kesällä voit syödä ulkona vielä myöhään illalla, koska on valoisaa. Rovaniemellä aurinko ei laske 6.6.–7.7. Pohjoisempana aika on pidempi. Tarkista ravintolan kesäajat ennen kuin lähdet.",
     "heroCtaWhere": "Katso paikat",
     "heroCtaStays": "Etsi majoitus kesäksi",
-    "whyKicker": "Mikä muuttuu",
     "whyHeadline": "Kun aurinko ei laske",
     "whyParagraphs": [
-      "Revontulet, lumi ja pimeässä liikkuvat porot: sellainen Lappi on yhdeksän kuukautta vuodesta. Jäljelle jää kolme kuukautta, jolloin maa muuttuu täysin ja ruokakulttuuri muuttuu sen mukana.",
+      "Kesällä Lapissa on hiljaisempaa kuin talvella. Osa ravintoloista on kiinni, ja osa avaa terassin.",
       "Rovaniemellä aurinko ei laske 6.6.–7.7., ja Inarissa yötön yö kestää toukokuun lopulta heinäkuun loppupuolelle. Kello yhdeltä yöllä menun voi lukea ulkona ilman taskulamppua. Terassit, jotka talvella sulkeutuvat yhdeksältä, ovat nyt auki keskiyöhön. Kodassa syödään kesäillallisia aikoina, jotka tuntuvat järjettömiltä.",
       "Kesällä listalla on usein järvikalaa ja uusia perunoita. Hilla kypsyy heinäkuun lopulla, mustikka sen jälkeen ja sienet elokuussa."
     ],
     "citiesHeadline": "Neljä kaupunkia, neljä tapaa syödä auringon alla",
-    "citiesLead": "Jokainen niistä tarjoaa keskiyön auringon ruokailuun oman näkökulmansa. Yhdistä ateria kävelymatkan päässä olevaan yöpaikkaan: näinä viikkoina oikea hotelli on yhtä tärkeä kuin oikea pöytä.",
+    "citiesLead": "Yövy kävelymatkan päässä ravintolasta, niin illalla ei tarvitse ajaa.",
     "summerCities": [
       {
         "name": "Rovaniemi",
-        "angle": "Jokirannan terassit",
-        "body": "Kemijoki ja Ounasjoki yhtyvät keskustassa. Nilin ja Rokan terassipöydät ovat auki, kun aurinko kiertää joen yllä kello yhdeltä yöllä. Tilaa lohi, joka on nostettu samana aamuna."
+        "angle": "Joen rannalla",
+        "body": "Kemijoki ja Ounasjoki yhtyvät keskustan vieressä. Syö keskustassa ja kävele sitten rannalla auringossa."
       },
       {
         "name": "Levi",
-        "angle": "Tunturihuipun illalliset",
-        "body": "Hullun Poron terassi ja Levin gondolihissin kesäliikenne antavat 360 asteen tunturinäkymät lappilaisten pikku­annosten kera. Ota mukaan ylimääräinen vaatekerros: kello kahdelta yöllä lämpötila saattaa pudota kahdeksaan asteeseen."
+        "angle": "Tunturin juurella",
+        "body": "Levin kylässä on paljon ravintoloita, ja osa on auki myös kesällä. Ennen illallista voit kävellä tunturiin."
       },
       {
         "name": "Inari",
-        "angle": "Inarijärven keskiyön grillit",
-        "body": "Aanaar tarjoaa kesän tasting-menun, jonka pohjana on aamulla järvestä nostettu kala. Syöt ulkona järvelle päin, aurinko hipoo horisonttia mutta ei käy sen alla."
+        "angle": "Inarijärven lähellä",
+        "body": "Ravintola Aanaarissa on kalaa ja muuta pohjoisen ruokaa. Varaa pöytä etukäteen ja tarkista kesäajat."
       },
       {
         "name": "Saariselkä",
-        "angle": "Erämaakotia auringon ollessa vielä korkealla",
-        "body": "Pirkon Pirtti ja Star Arctic tekevät avotulen poroillallisia aikoina, jotka tuntuvat järjettömiltä: illallinen alkaa yhdeltätoista ja päättyy täydessä päivänvalossa. Kotasavu kultaista taivasta vasten on illan kuva."
+        "angle": "Kansallispuiston vieressä",
+        "body": "Saariselällä pääset ravintoloihin kävellen. Syö retken jälkeen ja lähde vielä illalla Kaunispäälle katsomaan maisemaa."
       }
     ],
-    "stayInTemplate": "Yövy {{city}}ssä",
+    "stayInTemplate": "Yövy lähellä ({{city}})",
     "summerFoodTours": "Kesän ruokakierrokset",
     "bottomHeadline": "Rakenna keskiyön auringon matkasi",
-    "bottomLead": "Yhdistä nämä pöydät laajempaan lappilaiseen kesään: tunturivaelluksiin, järviuintiin kello yhdeltätoista illalla ja arktisen keskikesän harvinaiseen hiljaisuuteen. Aloita siitä ravintolasta, jonne haluat, ja rakenna muu sen ympärille.",
+    "bottomLead": "Valitse ensin ravintola ja varaa sitten majoitus sen läheltä.",
     "bottomCtaBrowse": "Selaa kaikkia ravintoloita",
-    "bottomCtaArctic": "Lue arktisista raaka-aineista"
+    "bottomCtaArctic": "Lue arktisista raaka-aineista",
+    "heroH1": "Illallinen yöttömän yön aikaan Lapissa"
   },
   "foodHistory": {
     "title": "Lapin ruokahistoria ja saamelainen keittiö",
-    "description": "Miten arktinen selviytyminen muovasi Lapin keittiön: saamelaiset ruokatavat, poronhoito, savukala, villimarjat, kotatuli ja uusi pohjoismainen keittiö.",
-    "heroH1": "Tarina, joka kerrotaan ruoan kautta",
-    "heroLead": "Miten tuhansien vuosien arktinen elämä muovasi yhden maailman tunnistettavimmista ruokakulttuureista.",
-    "intro": "Savu nousee kotatulesta varhain aamulla. Poronlihaa kuivuu räystään alla. Joessa lipuu sumun seasta lohi. Lapissa ruoka ei alkanut keittiöstä: se alkoi maasta. Tämä on tarina siitä, miksi.",
+    "description": "Miten arktinen selviytyminen muovasi Lapin keittiön. Saamelaiset ruokatavat, poronhoito, savukala, villimarjat, kotatuli ja uusi pohjoismainen keittiö.",
+    "heroH1": "Lapin ruokahistoria ja saamelainen keittiö",
+    "heroLead": "Mitä Lapissa on syöty ennen ja miten se näkyy ravintoloissa nyt.",
+    "intro": "Lapissa pelto ei riittänyt ruokkimaan ihmisiä. Ruoka tuli joista, järvistä, metsästä ja porosta.",
     "sections": [
       {
         "title": "Maanviljely ei toiminut täällä. Metsästys, kalastus ja keräily toimivat.",
         "paragraphs": [
-          "Lähin pelto on satojen kilometrien päässä etelässä, eikä silloinkaan tuota mitään. Tämä oli arki tuhansia vuosia.",
-          "Ruoka tuli siitä, mikä oli lähellä: lohta ja nieriää vilisevistä joista, riistaa ja marjoja kasvattavista metsistä, tundralta, jolla porot vaelsivat vuodenaikojen mukaan. Saamelaisille, Pohjois-Euroopan alkuperäiskansalle, ruoka ei ollut maasta erillinen asia. Se <em>oli</em> maa.",
-          "Suomalainen keittiö kasvoi muualla maatalousperinteistä, mutta pohjoisessa pelto ei koskaan ollut luotettava. Metsästys, kalastus ja keräily eivät olleet sivuosassa. Ne olivat selviytymistä."
+          "Kesä on pohjoisessa lyhyt, ja halla voi viedä sadon. Siksi viljaa viljeltiin vähän.",
+          "Joista saatiin lohta ja siikaa, metsistä riistaa ja marjoja. Saamelaiset ovat Pohjois-Euroopan alkuperäiskansa, ja heidän ruokansa on tullut samoista paikoista tuhansia vuosia.",
+          "Ruokaa piti säilöä talveksi. Lihaa ja kalaa kuivattiin, suolattiin ja savustettiin. Samoja tapoja käytetään yhä."
         ],
         "figures": [
           {
@@ -464,9 +418,9 @@
       {
         "title": "Poro ei ollut koskaan pelkkää lihaa",
         "paragraphs": [
-          "Saamelaisten ja poron suhde ulottuu hyvin kauas, mutta poronhoito nykyisessä muodossaan nousi pääelinkeinoksi 1800-luvulla, kun se syrjäytti metsästyksen ja kalastuksen itäisellä Sápmilla. Suhteessa ei ole koskaan ollut kysymys vain lihasta: turkis, sarvet, jänteet ja jopa luut päätyivät kaikki johonkin käyttöön.",
-          "Toisin kuin Norjassa ja Ruotsissa, poronhoito Suomessa ei ole pelkästään saamelaisten oikeus: kuka tahansa EU-kansalainen voi olla mukana, kun luvat ovat kunnossa. Mutta tieto, side maahan ja perinteet, jotka tekevät poronlihasta sen makuista kuin se on, tulevat saamelaisten vuosisataisesta hoidosta.",
-          "Tunnetuin annos on <strong>poronkäristys</strong>: ohuiksi viipaloitua poroa, käristettyä voissa, perunamuusilla ja puolukkahillolla. Yksinkertainen, rehellinen ja syvästi tyydyttävä. Sen löytää joka ravintolasta Lapissa, tienvarren kahvilasta fine dining -taloon."
+          "Porosta käytettiin kaikki. Lihasta tehtiin ruokaa, taljoista vaatteita ja sarvista työkaluja. Ennen poroja metsästettiin, ja myöhemmin niitä alettiin hoitaa laumoina.",
+          "Suomessa poroja voivat omistaa muutkin kuin saamelaiset. Poronomistajia oli 4 197 poronhoitovuonna 2024–2025. Poroja hoidetaan paliskunnissa, ja porojen määrällä on yläraja.",
+          "Tunnetuin poroannos on <strong>poronkäristys</strong>. Se on ohuita viipaleita poroa, perunamuusia ja puolukkaa. Sitä saa useimmista Lapin ravintoloista."
         ],
         "figures": [
           {
@@ -499,95 +453,95 @@
       {
         "title": "Nämä ovat eläviä perinteitä, eivät rekonstruktioita",
         "paragraphs": [
-          "Lohi, siika, ahven, nieriä ja hauki pitivät perheet pystyssä pimeimpinä talvina ja kirkkaimpina keskiyön auringon kesinä. Kalastusoikeudet kuuluivat vuosisatojen ajan jokivarsien suvuille, ja ne määräytyivät syntyperän ja paikallisen tavan mukaan, eivät rahalla.",
-          "Perinteiset valmistustavat elävät yhä ravintoloissa. Liekitettyä lohta puulaudalla avotulen vieressä. Savustettua siikaa tuohessa. Lohikeittoa, jossa on kermaa ja tuoretta tilliä. Nämä eivät ole vanhojen reseptien \"rekonstruktioita\", ne ovat eläviä perinteitä, jotka siirtyvät sukupolvelta toiselle.",
-          "Inarijärvi, Suomen kolmanneksi suurin järvi, tarjoaa joitain Euroopan hienoimmista makean veden kaloista. Restaurant Aanaar Inarissa rakentaa kokonaisia tasting-menuja sen ympärille, mitä paikalliset kalastajat nostavat vesistä aamulla."
+          "Lohi, siika, nieriä, ahven ja hauki ovat olleet tärkeää ruokaa ympäri vuoden. Kalaa pyydettiin verkolla, lipolla ja padolla.",
+          "Loimulohi kypsyy puulaudalla tulen vieressä. Siikaa savustetaan, ja lohikeitossa on kermaa ja tilliä. Näitä saa monesta ravintolasta.",
+          "Inarijärvestä pyydetään siikaa, nieriää ja taimenta. Kysy ravintolasta, mistä päivän kala tulee."
         ],
-        "quote": "Lapin vedet ovat olleet aina toinen ruokavarasto."
+        "quote": "Kala oli Lapissa arjen ruokaa."
       },
       {
         "title": "Arktinen kulta kypsyy kaksi viikkoa vuodessa",
         "paragraphs": [
           "Metsissä kasvaa mustikkaa ja puolukkaa, soilla hillaa. Loppukesällä kerätään tatteja ja kantarelleja.",
-          "Hillalla on oma erityinen paikkansa lappilaisessa ruokakulttuurissa. <strong>Lakka</strong> kasvaa vain arktisilla ja subarktisilla soilla, kypsyy parin viikon ajan heinäkuussa, eikä sitä voi viljellä kaupallisesti. Sen meripihkanvärinen sävy, hunajainen makeus ja harvinaisuus tekevät siitä \"arktisen kullan\". Sitä löytyy jälkiruoista, likööreistä ja koristeena lähes joka fine dining -ravintolasta.",
+          "Hilla on toiselta nimeltään <strong>lakka</strong>. Se kypsyy heinäkuussa muutaman viikon aikana ja poimitaan käsin. Siksi se on kallista. Hillaa syödään usein leipäjuuston kanssa.",
           "Marjat pakastetaan tai keitetään hilloksi talvea varten. Siksi niitä on ruokalistoilla ympäri vuoden."
         ],
-        "quote": "Käy lappilaisessa metsässä loppukesästä, niin kävelet ruokakaupassa."
+        "quote": "Hilla poimitaan käsin, marja kerrallaan."
       },
       {
         "title": "Noma muutti sen, miten Lappi katsoi omaa takapihaansa",
         "paragraphs": [
-          "Savustus, kuivaus, suolaus: tekniikat syntyivät pakosta, eivät luovuudesta. Mausteita suolan lisäksi tuskin tunnettiin. Ruoka oli rehellistä ja täyttävää, mutta kukaan ei asetellut sitä käsintehdylle keramiikalle.",
-          "Tämä muuttui New Nordic -liikkeen myötä. Kun Noma Kööpenhaminassa alkoi 2000-luvulla nostaa hyperpaikallisia, kerättyjä raaka-aineita arvoonsa, kokit kautta Pohjoismaiden alkoivat katsoa omaa takapihaansa toisin silmin. Lapista löytyi raaka-aineita, joita suurin osa maailmaa ei ollut maistanut, ja perinteitä, jotka olivat jo vuosisatojen ikäisiä.",
-          "Tänään ravintolat kuten Aanaar Inarissa, Nili Rovaniemellä ja Gustav Rovaniemellä tekevät jotain merkittävää: ne kunnioittavat saamelaista perinnettä ja samalla työntävät arktisen keittiön rajoja eteenpäin. Aanaarissa poro ei ole vain ruokaa, se on tarina alkuperäiskansa­perinnöstä, ympäristöstä huolehtimisesta ja kulinaarisesta uudistumisesta yhdellä lautasella."
+          "Ennen ruoka oli yksinkertaista. Tärkeintä oli, että se säilyi ja piti nälän poissa.",
+          "2000-luvulla ravintola Noma Kööpenhaminassa teki pohjoismaisista raaka-aineista tunnettuja. Myös Lapin kokit alkoivat käyttää enemmän oman alueen kalaa, marjoja ja yrttejä.",
+          "Nyt monessa ravintolassa voi syödä illallisen, jossa vanhat raaka-aineet on laitettu uudella tavalla. Aanaar on Inarissa ja Nili Rovaniemellä."
         ],
-        "quote": "Suurimman osan historiastaan lappilainen ruoanlaitto oli säilömistä ja ravitsemista."
+        "quote": "Ennen tärkeintä oli, että ruoka säilyi."
       },
       {
         "title": "Kota oli vuosisatoja koti, keittiö ja kokoontumispaikka",
         "paragraphs": [
-          "Se on <strong>kota</strong>: perinteinen saamelainen teltta, kartionmuotoinen, keskellään tulisija. Vuosisatojen ajan kota oli koti, keittiö ja kokoontumispaikka. Ruoka kypsyi avotulella, tarinoita kerrottiin, ja savu kantoi rukoukset taivaalle.",
-          "Tänään kotaravintolat kuten Kammi Hullussa Porossa Levillä pitävät perinnettä elossa. Istut porontaljoilla rätisevän tulen ympärillä, kun savustettu lohi, poromakkarat ja grillattu riista valmistuvat silmiesi edessä. Hintaa kertyy noin 64 euroa hengeltä, mutta hetki on hinnaton.",
-          "Tässä on se, mikä tekee Lapin ruokailusta toisenlaista kuin missään muualla. Kyse ei ole pelkästään lautasen sisällöstä, kyse on tulesta, savusta, ulkona kimmeltävästä lumesta, taivaalla välkkyvistä revontulista ja niistä tuhansista vuosista, jotka tekivät tästä ateriasta mahdollisen."
+          "<strong>Kota</strong> on saamelaisten perinteinen asumus. Se on kartion muotoinen, ja tuli palaa keskellä. Kodassa asuttiin, laitettiin ruokaa ja otettiin vastaan vieraita.",
+          "Osa ravintoloista tarjoaa illallisen kodassa. Levillä se onnistuu Saamen Kammissa. Istut tulen ympärillä, ja ruoka kypsyy edessäsi.",
+          "Pue kerroksittain, sillä tulen lähellä on kuuma ja ovella viileää. Vaatteisiin tarttuu savun haju."
         ],
-        "quote": "Ehkä erottuvin ruokailupaikka Lapissa ei ole ravintola lainkaan."
+        "quote": "Kodassa istutaan tulen ympärillä."
       }
     ],
     "ctaExplore": "Tutustu ravintoloihin",
     "chaptersLabel": "Tässä tarinassa"
   },
   "localFood": {
-    "title": "Lapin lähiruoka: poro, marjat, kala",
-    "description": "Mitä ”paikallinen” tarkoittaa Lapin ruokalistalla: vapaana laiduntava poro, nieriä, hilla, puolukka, villisienet ja kerätyt villiyrtit vuodenajan mukaan.",
-    "heroH1": "Paikallinen ruoka ja raaka-aineet",
-    "heroLead": "Miksi Lapista nousee maailman puhtainta ja ravintorikkainta ruokaa ja miten suomalainen ruoantuotanto asettaa puhtauden mittapuun.",
-    "intro": "Kalastaja nostaa nieriän Inarijärvestä aamulla. Naapurikylän ravintolan kokki tietää siitä parinkymmenen minuutin sisällä. Lapissa ruokaketju on lyhyt ja siksi ruoka maistuu siltä kuin maistuu.",
+    "title": "Lapin lähiruoka. Poro, marjat ja kala",
+    "description": "Mitä ”paikallinen” tarkoittaa Lapin ruokalistalla. Vapaana laiduntava poro, nieriä, hilla, puolukka, villisienet ja kerätyt villiyrtit vuodenajan mukaan.",
+    "heroH1": "Lapin lähiruoka",
+    "heroLead": "Mitä Lapin metsistä, järvistä ja porolaitumilta tulee lautaselle, ja milloin.",
+    "intro": "Kala, poro, marjat ja sienet tulevat usein läheltä. Tästä näet, milloin mikäkin on tuoretta.",
     "sections": [
       {
-        "title": "Kuka tahansa saa poimia missä tahansa, omisti maan kuka hyvänsä",
+        "title": "Marjoja ja sieniä saa poimia vapaasti",
         "paragraphs": [
-          "Loppukesästä lappilainen metsä on käytännössä ruokakauppa. Jokamiehenoikeus tekee tämän mahdolliseksi: kuka tahansa, paikallinen tai vieras, saa kävellä, sienestää ja marjastaa metsässä riippumatta siitä, kuka maan omistaa.",
+          "Suomessa jokainen saa kävellä metsässä ja poimia marjoja ja sieniä. Lupaa ei tarvita. Tätä sanotaan jokaisenoikeudeksi. Pihoilla ja pelloilla se ei päde.",
           "Suomen metsissä kypsyy joka vuosi arviolta noin 500 miljoonaa kiloa luonnonmarjoja. Niistä poimitaan 3–10 prosenttia.",
-          "Monet Lapin parhaista ravintoloista pitävät palkkalistallaan ammatti­keräilijöitä, jotka viettävät kesän tunturiniityillä ja vanhojen metsien laidoilla. \"Pellolta pöytään\" ei kuvaa tätä. Täällä ruoka kulkee metsästä pöytään, ja metsä alkaa heti keittiön oven takaa."
+          "Myös ravintolat ostavat marjoja ja sieniä poimijoilta. Jos poimit itse, syö vain lajeja, jotka tunnet varmasti."
         ],
         "quote": "Poimi vain ne marjat ja sienet, jotka tunnet."
       },
       {
         "title": "Verkot aamulla, keitto pöydässä illalla",
         "paragraphs": [
-          "Inarijärvi tuottaa nieriää, siikaa ja taimenta. Pohjoisin Suomi on täynnä järviä, joiden vesi on puhtaampaa kuin useimmissa maissa osataan kuvitellakaan.",
-          "Suomalainen kalastusperinne on pohjoisessa lähes kotitarvekalastusta: verkot lasketaan aamulla, keitto on pöydässä illalla. Lohi savustetaan tuohessa. Siika paistetaan loimulla puulaudalla avotulen vieressä. Kalakeitossa kelluu kermaa ja tilliä.",
-          "Tornionjokilaaksossa, Suomen ja Ruotsin rajalla, vanha lippokalastusperinne elää yhä: pitkävartinen lippohaavi upotetaan puulavalta koskeen virtaa vasten. Kukkolaforsenissa Ruotsin puolella saa ostaa paikan päällä savustettua kalaa mukaan illalliselta lähtiessä."
+          "Inarijärvestä saadaan siikaa, nieriää ja taimenta. Muista järvistä tulee muikkua, ahventa ja haukea.",
+          "Kalaa paistetaan tulen ääressä, savustetaan ja keitetään keitoksi. Muikut paistetaan voissa ja syödään kokonaisina.",
+          "Tornionjoella siikaa pyydetään lipolla, joka on pitkävartinen haavi. Voit katsoa kalastusta kesällä Kukkolankoskella."
         ],
-        "quote": "Tornionjoki on yksi Euroopan harvoista lohijoista, joissa lohi on yhä aidosti luonnonvaraista kantaa."
+        "quote": "Lippo on pitkävartinen haavi, jolla nostetaan siikaa koskesta."
       },
       {
-        "title": "Mikään viljalla ruokittu eläin ei pääse lähellekään",
+        "title": "Porot laiduntavat vapaana",
         "paragraphs": [
           "Porot kulkevat vapaana metsissä ja tuntureilla. Ne syövät jäkälää, heinää, lehtiä ja sieniä. Poronhoitajat kokoavat ne yhteen erotuksissa.",
           "Poronliha on vähärasvaista ja maistuu vähän riistalta. Siitä tehdään käristystä, savulihaa, keittoa ja makkaraa.",
-          "Suomen porotalous on järjestetty 54 paliskuntaan, joiden suurimmat sallitut poromäärät on rajattu laissa. Syksyiset erotukset määrittävät, kuinka monta poroa teurastetaan, jotta tokat pysyvät terveinä ja maisema tasapainossa. Vuosituotto on noin 2 miljoonaa kiloa lihaa."
+          "Porojen määrällä on yläraja, joka on koko alueella 203 700 eloporoa. Poronlihaa tuotetaan 1,6–2 miljoonaa kiloa vuodessa."
         ],
-        "quote": "Jokainen poro Suomen Lapissa elää vapaana."
+        "quote": "Porot kulkevat kesällä vapaana metsissä ja tuntureilla."
       },
       {
-        "title": "Villimustikassa on 3–4 kertaa enemmän antosyaaneja kuin viljellyssä",
+        "title": "Metsämustikka on sininen myös sisältä",
         "paragraphs": [
-          "Antibioottien käyttö kotieläintaloudessa on Euroopan alhaisimpia. Kylmät talvet toimivat luonnollisena tuholaistorjuntana: lämpimämmän ilmaston tuhohyönteiset eivät selviä arktisesta pakkasesta. Tuloksena on vähemmän kemiallista torjuntaa ja puhtaampaa satoa.",
-          "Hanavesi on juotavaa kaikkialla maassa. Lapissa se tulee suoraan Euroopan puhtaimpiin kuuluvista pohjavesilähteistä, usein samasta vedestä, joka pari vuorokautta aiemmin satoi lumena porolaitumelle.",
+          "Mustikka on sisältä tummansininen, ja se värjää sormet. Pensasmustikka on sisältä vaalea. Lapissa saat lautaselle yleensä metsämustikkaa.",
+          "Hanavesi on juotavaa, joten ravintolassa voit pyytää vettä kannussa.",
           "Marjoja syödään puurossa, piirakassa ja lihan kanssa. Ostatko marjoja kotiin? Pakastettuja ja kuivattuja saa ruokakaupasta."
         ],
-        "quote": "Suomalainen maatalous käyttää torjunta-aineita hehtaaria kohden vähemmän kuin lähes mikään muu EU-maa."
+        "quote": "Metsämustikka värjää sormet, pensasmustikka ei."
       }
     ],
     "ingredientsHeadline": "Lapin raaka-aineet",
-    "ingredientsLead": "Mitä päätyy lautasellesi ja mistä se tulee.",
+    "ingredientsLead": "Kahdeksan raaka-ainetta ja niiden aika.",
     "seasonLabel": "Sesonki",
     "ingredients": [
       {
         "name": "Poro",
         "fact": "Poronlihaa saa ympäri vuoden. Tutuin annos on poronkäristys perunamuusin ja puolukan kanssa. Kokeile myös kuivalihaa ja savuporoa.",
-        "season": "Ympäri vuoden (syksyn teurastus)"
+        "season": "Ympäri vuoden"
       },
       {
         "name": "Nieriä ja lohi",
@@ -595,59 +549,58 @@
         "season": "Kesä ja syksy"
       },
       {
-        "name": "Hilla (lakka)",
-        "fact": "Arktinen kulta kasvaa vain subarktisilla soilla, kypsyy heinäkuussa parin kolmen viikon ajan eikä taivu viljelyyn, joten lähes jokainen marja poimitaan käsin. Klassinen tarjoilu on lämmin lakka leipäjuuston päällä.",
-        "season": "Heinä–elokuu"
+        "name": "Hilla eli lakka",
+        "fact": "Hilla kasvaa soilla ja kypsyy heinäkuussa. Se poimitaan käsin. Syö sitä lämpimän leipäjuuston kanssa.",
+        "season": "Heinä- ja elokuu"
       },
       {
         "name": "Mustikka",
         "fact": "Mustikkaa kasvaa melkein joka metsässä. Se on tumma myös sisältä. Klassinen jälkiruoka on mustikkapiirakka.",
-        "season": "Heinä–syyskuu"
+        "season": "Heinäkuusta syyskuuhun"
       },
       {
         "name": "Puolukka",
         "fact": "Puolukka on kirpeä. Se säilyy survottuna pitkään. Siksi sitä on ollut aina lihan vieressä.",
-        "season": "Elo–lokakuu"
+        "season": "Syyskuu"
       },
       {
         "name": "Sienet",
         "fact": "Metsistä kerätään tatteja, kantarelleja ja suppilovahveroita. Sieniä saa poimia vapaasti, mutta syö vain niitä, jotka tunnet varmasti.",
-        "season": "Elo–lokakuu"
+        "season": "Elokuusta lokakuuhun"
       },
       {
         "name": "Riekko",
         "fact": "Riekko on tunturien ja soiden lintu. Sitä metsästetään vain metsästysaikana, joten sitä on harvoin ruokalistalla.",
-        "season": "Syys–maaliskuu"
+        "season": "Syksy ja talvi"
       },
       {
         "name": "Villiyrtit",
         "fact": "Väinönputkea, mesiangervoa ja maitohorsmaa käytetään mausteena, teessä ja juomissa.",
-        "season": "Kesä–elokuu"
+        "season": "Kesäkuusta elokuuhun"
       }
     ],
     "ctaHeadline": "Koe Lapin ruoka itse",
-    "ctaLead": "Lapin ruokakulttuurin ymmärtää vasta, kun sen syö. Etsi ravintolat, jotka hankkivat raaka-aineensa suoraan poronhoitajilta, kalastajilta ja kerääjiltä, ja varaa yöpaikka kävelymatkan päästä.",
+    "ctaLead": "Katso ravintolat paikkakunnan mukaan ja varaa majoitus läheltä.",
     "ctaBrowse": "Selaa ravintoloita",
     "ctaStay": "Varaa yöpaikka",
-    "ctaTours": "Kokkauskurssit & retket",
+    "ctaTours": "Ruokaretket",
     "whereToTaste": "Missä maistat",
-    "imageAlt": "{{name}} Suomen Lapissa",
     "chaptersLabel": "Tässä tarinassa"
   },
   "about": {
     "title": "Tietoa LaplandDiningista",
-    "description": "Tietoa LaplandDiningista: riippumaton toimituksellinen ravintolaopas Suomen Lappiin, osa LaplandVibes-verkostoa.",
+    "description": "Tietoa LaplandDiningista. Riippumaton toimituksellinen ravintolaopas Suomen Lappiin, osa LaplandVibes-verkostoa.",
     "heroH1": "Tietoa LaplandDiningista",
-    "heroLead": "Opas Suomen Lapin aitoihin, huolella valittuihin ravintoloihin.",
+    "heroLead": "Opas Suomen Lapin ravintoloihin.",
     "networkTitle": "LaplandVibes-verkosto",
-    "networkBodyA": "LaplandDining on osa <strong>LaplandVibes</strong>-ekosysteemiä, erikoistuneiden sivustojen perhettä, joka auttaa matkailijoita löytämään Suomen Lapin parhaat puolet. Jokainen sivusto keskittyy yhteen aiheeseen: majoitus, ruokailu, aktiviteetit, luonto, ostokset, yöelämä ja niin edelleen.",
-    "networkBodyB": "Jokainen LaplandDiningissa listattu ravintola on todellinen paikka. Listalla ei ole keksittyjä eikä paikanpidikkeenä toimivia ravintoloita. Tiedot on koottu julkisista lähteistä, Google Places -datasta ja ravintoloiden omilta sivuilta.",
+    "networkBodyA": "LaplandDining kuuluu <strong>LaplandVibes</strong>-verkostoon. Jokainen sivusto keskittyy yhteen aiheeseen, kuten majoitukseen, ravintoloihin tai retkiin.",
+    "networkBodyB": "Kokoamme tiedot Googlen kartoista, julkisista lähteistä ja ravintoloiden omilta sivuilta. Jos ravintola on lopettanut tai tieto on väärä, kerro meille.",
     "affiliateTitle": "Kumppanuusilmoitus",
     "affiliateBodyA": "Osa LaplandDiningin linkeistä on kumppanuuslinkkejä, pääosin hotellivarauksia kumppaneidemme Sembon ja Trip.comin kautta ja ruokaelämyksiä GetYourGuiden kautta. Sivusto saattaa saada pienen komission, jos varaat niiden kautta, ilman lisäkuluja sinulle. Komissiot pitävät tämän ilmaisen sivuston pystyssä ja kehittyvänä.",
     "affiliateBodyB": "Toimitukselliset poiminnat ovat riippumattomia. Kumppanuudet eivät vaikuta siihen, mitä ravintoloita nostetaan esiin tai miten ne kuvataan. Listalle pääsevät vain paikat, jotka näyttävät oikeasti hyviltä syömäpaikoilta.",
     "operatorTitle": "Ylläpitäjä",
-    "operatorBodyA": "LaplandDining.com-sivustoa ylläpitää <strong>LaPeso Oy</strong>, suomalainen yritys, jonka kotipaikka on Lapissa.",
-    "operatorBodyB": "Toimitukselliset kysymykset, korjaukset, kumppanuustiedustelut ja mediayhteydet:",
+    "operatorBodyA": "Sivustoa ylläpitää <strong>LaPeso Oy</strong>, suomalainen yritys.",
+    "operatorBodyB": "Kysymykset ja korjaukset osoitteeseen",
     "exploreTitle": "Tutustu ekosysteemiin"
   },
   "privacy": {
@@ -662,21 +615,25 @@
     "title": "Evästekäytäntö",
     "description": "Miten LaplandDining käyttää evästeitä. Evästeet ovat pieniä tekstitiedostoja, jotka tallentuvat laitteellesi vieraillessasi verkkosivustolla."
   },
-  "common": {
-    "cityTopPicksKicker": "Yksi valinta per kaupunki · {{count}} kohdetta",
-    "cityTopPicksHeadline": "Lapin paras pöytä, kaupungeittain",
-    "cityTopPicksLead": "Jokaiseen oppaan Lapin kohteeseen on valittu yksi ravintola, johon ensikertalainen kannattaa ohjata. Aitoja asiakassitaatteja Googlesta ja parina kävelymatkan päässä oleva hotelli.",
-    "dataRefreshed": "Tiedot päivitetty {{date}} Google Placesista.",
-    "howWeChoose": "Miten valinnat tehdään",
-    "seeMoreInCity": "Katso lisää {{city}}n ravintoloita",
-    "partnershipGold": "★ Yhteistyökumppani",
-    "partnershipPremium": "Yhteistyökumppani",
-    "partnershipVerified": "Esittelyssä",
-    "stayNearby": "Yövy lähellä"
-  },
   "relatedLinks": {
-    "kicker": "Jatka tutkimista",
     "headline": "Minne seuraavaksi",
-    "lead": "Täydennä reissu: istahda <bars>Lapin cocktail- ja jääbaareihin</bars>, katso <nightlife>minne mennä illallisen jälkeen</nightlife> ja selvitä <stays>missä yöpyä näiden ravintoloiden lähellä</stays>."
+    "lead": "Katso myös <bars>Lapin baarit</bars>, <nightlife>minne mennä illallisen jälkeen</nightlife> ja <stays>missä yöpyä</stays>."
+  },
+  "kortti": {
+    "tanaan": "Tänään",
+    "osoite": "Osoite",
+    "arvosteluja": "{{count}} arvostelua",
+    "kiinni": "Kiinni nyt",
+    "kiinniTanaan": "Kiinni tänään",
+    "ympariVuorokauden": "Ympäri vuorokauden",
+    "luettu": "Aukioloajat ja arviot Googlesta, luettu {{d}}. Juhlapyhinä ajat voivat poiketa.",
+    "lisaaListalla": "Lisää ravintoloita {{at}}",
+    "kumppanilinkki": "Kumppanilinkki"
+  },
+  "valitsin": {
+    "paikkakunta": "Paikkakunta",
+    "aukiNyt": "Näytä vain nyt auki olevat",
+    "eiAuki": "Yksikään ravintola, jonka aukioloajat tiedämme, ei ole nyt auki.",
+    "naytaKaikki": "Näytä kaikki"
   }
 }

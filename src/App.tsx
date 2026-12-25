@@ -42,15 +42,16 @@ const NotFound = lazy(() => import('./pages/NotFound'))
 function MainOrDiv({ children }: { children?: ReactNode }) {
   const { pathname } = useLocation();
   const Tag = /(^|\/)terms\/?$/.test(pathname) ? 'div' : 'main';
-  return <Tag className="pt-16">{children}</Tag>;
+  return <Tag className="lv-light">{children}</Tag>;
 }
 
 function useFooterPillarLinks() {
-  const { t, i18n } = useTranslation('common');
+  const { t, i18n } = useTranslation(['common', 'nav']);
   const tx = (key: string, fallback: string): string =>
     i18n.exists(`common:${key}`) ? (t(key) as string) : fallback;
   return [
     { name: tx('footer.pillars.restaurants', 'Restaurants'),         href: '/restaurants' },
+    { name: t('nav:links.cities') as string,                         href: '/cities' },
     { name: tx('footer.pillars.fineDining',  'Fine Dining'),         href: '/fine-dining' },
     { name: tx('footer.pillars.midnightSun', 'Midnight Sun Dining'), href: '/midnight-sun-dining' },
     { name: tx('footer.pillars.foodHistory', 'Food Story'),          href: '/food-history' },
@@ -146,26 +147,18 @@ function AppLayout() {
   const { locale } = useLocale();
   const pillarLinks = useFooterPillarLinks();
   const dict = useFooterDict();
-  // Etusivulla ei vapaan paikan myyntinauhaa heron yläpuolella (Vesa 8.12.2026: "Julkaise, rivi pois").
-  // Myyty pääkumppani näkyy yhä joka sivulla, myös etusivulla.
-  const { pathname } = useLocation();
-  const etusivu = /^\/(?:(?:fi|de|ja|es|br|cn|kr|fr|it|nl|sv)\/?)?$/.test(pathname);
   return (
-    <div className="min-h-screen bg-night text-white">
+    <div className="min-h-screen bg-[#F1F6FC] text-[#0F172A]">
       <ScrollToTop />
       <OsioonVieritys />
       <LocaleAutoRedirect />
       <LocaleSync />
       <Navbar />
       <MainOrDiv>
-        {/* Pääkumppaninauha — sivuston näkyvin mainospaikka, joka sivulla
-            heti navin alla. Tyhjänä myyntinauha → LV Media -portaali (ei etusivulla). */}
-        <SponsorStrip
-          partner={AD_SLOTS.mainPartner ?? null}
-          siteSlug={AD_SLOTS.siteSlug}
-          locale={locale}
-          showHouseAd={!etusivu}
-        />
+        {/* Myyty pääkumppani näkyy joka sivulla heti yläpalkin alla. Vapaata paikkaa ei näytetä kävijälle (Hero 25.12.2026). */}
+        {AD_SLOTS.mainPartner && (
+          <SponsorStrip partner={AD_SLOTS.mainPartner} siteSlug={AD_SLOTS.siteSlug} locale={locale} surface="light" className="mt-[67px]" />
+        )}
         <Suspense fallback={<div className="min-h-screen" />}>
           <Routes>
           {(['', '/fi', '/de', '/ja', '/es', '/br', '/cn', '/kr', '/fr', '/it', '/nl', '/sv'] as const).flatMap((prefix) => [

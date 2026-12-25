@@ -1,0 +1,158 @@
+/* Valkoinen yläpalkki (Vesa 18.12.2026: "kyllä" mallikuvalle ylapalkki-ja-alaosa-ehdotus.jpg).
+   Koskee yläpalkkia, puhelimen valikkoa, kielivalikkoa ja verkostovalikkoa. Verkostovalikko (src/shared/EcosystemMenu.tsx) ja
+   kielivalikko (src/i18n/LanguageMenu.tsx) ovat samat kaikilla sivustoilla, joten niiden tiedostoihin ei kosketa: hubin värit
+   annetaan tässä. Verkostovalikon tyylit tulevat sivulle vasta valikon mukana, siksi valitsimissa on :root edessä. */
+
+/* 1. Palkki */
+.yp { background: #fff; color: #0F172A; box-shadow: 0 14px 30px -22px rgb(0 47 108 / .55); transition: box-shadow .3s; }
+.yp--vieritetty { box-shadow: 0 16px 34px -18px rgb(0 47 108 / .6); }
+.yp::after { content: ""; position: absolute; left: 0; right: 0; bottom: -3px; height: 3px; background: #002F6C; pointer-events: none; }
+.yp a:focus-visible, .yp button:focus-visible, .yp-peite a:focus-visible, .yp-peite button:focus-visible { outline: 3px solid #002F6C; outline-offset: 2px; border-radius: 6px; }
+.yp button:focus-visible, .yp-peite button:focus-visible { border-radius: 999px; }
+
+/* Yläpalkin vasen pää on tummansininen, ja virallinen valkoinen ja pinkki sanamerkki on sen päällä (Vesa 19.12.2026 valkoisella
+   pohjalla olleesta logosta: "ihan paskan näköinen navissa"). Piirrosta ei muuteta, vain koko, väri ja tausta. */
+.yp .lv-wm path { color: #EC4899; }
+.yp .lv-wm path:nth-child(2) { color: #fff; }
+.yp .lv-navvasen { position: relative; align-self: stretch; padding-right: 44px; }
+.yp .lv-navvasen::before { content: ""; position: absolute; z-index: -1; top: 0; bottom: -3px; right: 0; left: -100vw; background: #002F6C; clip-path: polygon(0 0, 100% 0, calc(100% - 26px) 100%, 0 100%); }
+.yp .lv-navvasen :is(a, button):focus-visible { outline-color: #fff; }
+@media (min-width: 1280px) { .yp .lv-wm { font-size: 24px !important; } }
+@media (min-width: 1280px) and (max-width: 1439.98px) { .yp .lv-navrivi { column-gap: 12px; } .yp .lv-navvasen { padding-right: 36px; } }
+@media (min-width: 1440px) { .yp .lv-wm { font-size: 28px !important; } }
+@media (min-width: 1720px) { .yp .lv-wm { font-size: 40px !important; } }
+/* Uusi leveämpi sanamerkki (20.12.2026): 1280–1719 px tiiviimpi rivi, ettei oikeanpuoleisin nappi leikkaudu. */
+@media (min-width: 1280px) and (max-width: 1719.98px) {
+  .yp .lv-navrivi .lv-navvasen { gap: 14px; padding-right: 30px; }
+  .yp .lv-navrivi a.whitespace-nowrap:not(.rounded-full) { padding-inline: 5px; font-size: 13px; }
+  .yp .lv-navrivi a.rounded-full, .yp .lv-navrivi button { font-size: 13px; }
+}
+/* Tabletti: logo heti Verkosto-napin vieressä kuten tietokoneella. */
+@media (min-width: 768px) and (max-width: 1279.98px) {
+  .yp .lv-navrivi .lv-navvasen { flex: 0 0 auto; }
+  .yp .lv-navvasen .lv-wm-paikka { flex: 0 0 236px; }
+  .yp .lv-wm-paikka .lv-wm { --lv-wm-max: 40px; }
+}
+@media (max-width: 767.98px) {
+  .yp .lv-navrivi .lv-navvasen { padding-right: 18px; margin-right: 8px; }
+  .yp .lv-navvasen::before { clip-path: polygon(0 0, 100% 0, calc(100% - 16px) 100%, 0 100%); }
+  .yp .lv-wm-paikka .lv-wm { --lv-wm-max: 34px; }
+}
+.yp-peite [data-lv-merkki] path.text-vibe-pink { color: #DB2777; }
+
+/* Kieli- ja valikkonappi */
+.yp .yp-nappi, .yp button[aria-haspopup="listbox"], .yp-peite button[aria-haspopup="listbox"] { background: #F1F6FC; border: 1px solid #9DB4D2; color: #002F6C; }
+.yp .yp-nappi:hover, .yp button[aria-haspopup="listbox"]:hover, .yp-peite button[aria-haspopup="listbox"]:hover { background: #DCE9F7; border-color: #002F6C; }
+.yp [role="listbox"], .yp-peite [role="listbox"] { background: #fff; border-color: #B4C7DD; box-shadow: 0 24px 50px -18px rgb(0 47 108 / .45); }
+.yp [data-lang-option], .yp-peite [data-lang-option] { color: #14325C; }
+.yp [data-lang-option]:hover, .yp-peite [data-lang-option]:hover { background: #EAF2FB; color: #002F6C; }
+.yp [aria-selected="true"] > [data-lang-option], .yp-peite [aria-selected="true"] > [data-lang-option] { background: #DCE9F7; color: #002F6C; }
+.yp [aria-selected="true"] svg.lucide, .yp-peite [aria-selected="true"] svg.lucide { color: #DB2777; }
+
+/* Valikot avautuvat sinisen viivan alapuolelle, eivät sen päälle. */
+.yp [role="listbox"] { margin-top: 22px; }
+@media (min-width: 768px) { :root .lv-eco-panel { margin-top: 14px; max-height: calc(100vh - var(--lv-eco-t, 72px) - 28px); } }
+
+/* 2. Puhelimen valikko */
+.yp-peite { background: linear-gradient(180deg, #fff 0%, #F4F8FD 100%); color: #0F172A; }
+
+/* Valikon alareunan kielilista avautui vasemman reunan ja ruudun alareunan yli: nyt napin yläpuolelle ja keskelle. */
+.yp-peite [role="listbox"] { top: auto; bottom: 100%; right: auto; left: 50%; width: 240px; margin: 0 0 8px -120px; max-height: min(66vh, 35rem); transform-origin: bottom; }
+
+/* 3. Verkosto-nappi ja vihjekupla */
+:root .yp .lv-eco-btn { background: #fff; border-color: #fff; color: #002F6C; -webkit-backdrop-filter: none; backdrop-filter: none; }
+:root .yp .lv-eco-btn .lv-eco-grid { color: #DB2777; }
+:root .yp .lv-eco-btn:hover, :root .yp .lv-eco-btn[aria-expanded="true"] { background: #DCE9F7; border-color: #DCE9F7; color: #002F6C; }
+:root .yp .lv-eco-hint-pill { font-family: var(--font-body); }
+
+/* 4. Verkostovalikko(Vesa 19.12.2026: "verkosto on jotenkin nyt kontrastin puolesta huono, appi ei oikein erotu oikeasta
+   alakulmasta"). Kolme selvää kerrosta: sininen pohja, valkoiset laatikot joilla on tummansininen otsikkopalkki, ja sovelluskortti
+   sovellusmainoksen omassa violetin ja sinisen liuussa. Fontti on sama kuin muualla sivustolla. */
+:root .lv-eco-panel { background: #D3E1F2; border-color: #8CA3BD; color: #0F172A; font-family: var(--font-body); -webkit-backdrop-filter: none; backdrop-filter: none; box-shadow: 0 34px 80px -22px rgb(0 33 80 / .7); }
+:root .lv-eco-panel .lv-eco-brand { background: #fff; border-color: #8CA3BD; color: #0F172A; }
+:root .lv-eco-panel .lv-eco-brand:hover, :root .lv-eco-panel .lv-eco-brand.is-current { background: #fff; border-color: #002F6C; }
+:root .lv-eco-panel .lv-eco-brand-txt { gap: 6px; }
+/* Virallinen sanamerkki kirjoitetun tilalle, teksti jää ruudunlukijalle. */
+:root .lv-eco-panel .lv-eco-mark { display: block; width: min(176px, 100%); height: 23px; font-size: 0; background: url(/lv-sanamerkki-sininen.svg) left center / contain no-repeat; }
+:root .lv-eco-panel .lv-eco-sub { font-size: 14px; font-weight: 500; color: #334155; }
+:root .lv-eco-panel .lv-eco-brand .lv-eco-sep { clip-path: none; }
+:root .lv-eco-panel .lv-eco-brand .lv-eco-sep > span + span { display: none; }
+:root .lv-eco-panel .lv-eco-sep > span + span::before { content: none; }
+:root .lv-eco-panel .lv-eco-search { height: 46px; background: #fff; border: 1.5px solid #7C93B2; color: #475569; }
+:root .lv-eco-panel .lv-eco-search:focus-within { border-color: #002F6C; box-shadow: 0 0 0 3px rgb(0 47 108 / .22); color: #002F6C; }
+:root .lv-eco-panel .lv-eco-search input { font-size: 16px; color: #0F172A; }
+:root .lv-eco-panel .lv-eco-search input::placeholder { color: #56657B; }
+:root .lv-eco-panel .lv-eco-close { background: #002F6C; border-color: #002F6C; color: #fff; }
+:root .lv-eco-panel .lv-eco-rule { height: 0; margin: 14px 0 0; background: none; }
+:root .lv-eco-panel .lv-eco-group { padding: 0 0 8px; overflow: hidden; background: #fff; border: 1px solid #8CA3BD; box-shadow: 0 12px 22px -16px rgb(0 47 108 / .75); }
+:root .lv-eco-panel .lv-eco-h { margin: 0 0 6px; padding: 10px 14px; background: #002F6C; border-bottom: 0; font-family: var(--font-body); font-size: 17px; font-weight: 750; line-height: 1.3; letter-spacing: -.01em; text-transform: none; color: #fff; }
+:root .lv-eco-panel .lv-eco-h svg { color: #fff; }
+:root .lv-eco-panel .lv-eco-h .lv-eco-here { background: #fff; color: #002F6C; }
+/* Kapeassa palstassa "Olet tässä" ei mahdu otsikon viereen: näkyviin jää neula, teksti jää ruudunlukijalle. Nykyinen rivi on korostettu. */
+:root .lv-eco-panel .lv-eco-group:not(.lv-eco-group--app) { container-type: inline-size; }
+@container (max-width: 319.98px) {
+  :root .lv-eco-panel .lv-eco-h .lv-eco-here { gap: 0; padding: 5px; font-size: 0; }
+  :root .lv-eco-panel .lv-eco-h .lv-eco-here svg { width: 14px; height: 14px; }
+}
+:root .lv-eco-panel .lv-eco-group ul { padding: 0 6px; }
+:root .lv-eco-panel .lv-eco-row { padding: 4px 8px; color: #0F172A; }
+:root .lv-eco-panel .lv-eco-txt { gap: 0; }
+:root .lv-eco-panel .lv-eco-name { font-size: 16px; font-weight: 650; line-height: 1.3; color: #0F172A; }
+:root .lv-eco-panel .lv-eco-dom { font-size: 14px; line-height: 1.35; color: #475569; }
+:root .lv-eco-panel .lv-eco-arrow { color: #5B7699; }
+:root .lv-eco-panel .lv-eco-row:hover { background: #DCE9F7; }
+:root .lv-eco-panel .lv-eco-row:focus-visible { background: #DCE9F7; box-shadow: inset 0 0 0 2px #002F6C; }
+:root .lv-eco-panel .lv-eco-row:hover .lv-eco-arrow, :root .lv-eco-panel .lv-eco-row:focus-visible .lv-eco-arrow, :root .lv-eco-panel .lv-eco-brand:hover .lv-eco-arrow { color: #002F6C; }
+:root .lv-eco-panel .lv-eco-row.is-current { background: #DCE9F7; box-shadow: inset 0 0 0 1px #002F6C; }
+:root .lv-eco-panel .lv-eco-here { padding: 6px 12px; background: #002F6C; font-size: 14px; font-weight: 700; letter-spacing: 0; text-transform: none; color: #fff; }
+:root .lv-eco-panel .lv-eco-here svg { color: inherit; }
+:root .lv-eco-panel .lv-eco-empty { color: #334155; font-size: 16px; }
+:root .lv-eco-panel .lv-eco-brand:focus-visible, :root .lv-eco-panel .lv-eco-close:focus-visible { outline-color: #002F6C; }
+/* Sovelluskortti on valikon näkyvin kohta: ainoa tumma kortti, iso puhelin ja pinkki nappi. */
+:root .lv-eco-panel .lv-eco-group--app { padding: 0; overflow: visible; background: none; border: 0; box-shadow: none; }
+:root .lv-eco-panel .lv-eco-app { gap: 14px; padding: 12px 14px 12px 18px; background: linear-gradient(to bottom right, #3A0E2B, #241A3F 55%, #123152); border: 0; box-shadow: 0 18px 34px -16px rgb(36 26 63 / .9); color: #fff; }
+:root .lv-eco-panel .lv-eco-app:hover { color: #fff; box-shadow: 0 22px 40px -14px rgb(36 26 63 / 1); }
+:root .lv-eco-panel .lv-eco-app:focus-visible { box-shadow: 0 0 0 3px #fff, 0 0 0 6px #DB2777; color: #fff; }
+:root .lv-eco-panel .lv-eco-app-txt { gap: 12px; }
+:root .lv-eco-panel .lv-eco-app-title { font-family: var(--font-body); font-size: 21px; font-weight: 760; line-height: 1.16; letter-spacing: -.02em; color: #fff; }
+:root .lv-eco-panel .lv-eco-app-title .lv-eco-cjk { font-size: 1em; }
+/* Kolme lukua omissa ruuduissaan, ei pisteillä erotettuna rivinä. Luku on ensimmäisellä rivillä ja nimi sen alla. */
+:root .lv-eco-panel .lv-eco-app-stats { display: flex; flex-wrap: nowrap; justify-content: flex-start; gap: 22px; clip-path: none; font-size: 14px; line-height: 1.25; color: #E6E1F2; }
+:root .lv-eco-panel .lv-eco-app-stats > span { display: block; width: min-content; word-break: keep-all; }
+:root .lv-eco-panel .lv-eco-app-stats > span::first-line { font-size: 20px; font-weight: 760; color: #fff; }
+:root .lv-eco-panel .lv-eco-app-cta { padding: 11px 16px; border-radius: 999px; background: #DB2777; font-size: 15px; box-shadow: 0 10px 22px -10px rgb(219 39 119 / .9); }
+:root .lv-eco-panel .lv-eco-app:hover .lv-eco-app-cta { background: #BE185D; }
+:root .lv-eco-panel .lv-eco-app-shot { height: 212px; max-width: none; align-self: center; aspect-ratio: 480 / 1039; border: 2px solid rgb(255 255 255 / .5); box-shadow: 0 14px 30px -10px rgb(0 0 0 / .9); }
+/* Tietokoneella sovelluskortti vie kaksi viidesosaa alarivistä. Haun aikana ryhmiä on vähemmän ja ruudukko on tavallinen. */
+@media (min-width: 1024px) {
+  :root .lv-eco-panel .lv-eco-cols:has(> :nth-child(8):last-child) { grid-template-columns: repeat(20, minmax(0, 1fr)); }
+  :root .lv-eco-panel .lv-eco-cols:has(> :nth-child(8):last-child) > * { grid-column: span 4; }
+  :root .lv-eco-panel .lv-eco-cols:has(> :nth-child(8):last-child) > :nth-child(-n + 4) { grid-column: span 5; }
+  :root .lv-eco-panel .lv-eco-cols:has(> :nth-child(8):last-child) > .lv-eco-group--app { grid-column: span 8; }
+  :root .lv-eco-panel .lv-eco-app { padding: 8px 26px 8px 28px; }
+  :root .lv-eco-panel .lv-eco-app-title { font-size: 25px; }
+  :root .lv-eco-panel .lv-eco-app-stats > span::first-line { font-size: 24px; }
+}
+@media (min-width: 1200px) and (min-height: 940px) {
+  :root .lv-eco-panel .lv-eco-row { padding-block: 7px; }
+  :root .lv-eco-panel .lv-eco-app-shot { height: 252px; }
+  :root .lv-eco-panel .lv-eco-app-title { font-size: 28px; }
+  :root .lv-eco-panel .lv-eco-app-cta { padding: 13px 20px; font-size: 16px; }
+}
+@media (min-width: 768px) and (max-width: 1023.98px) { :root .lv-eco-panel .lv-eco-group--app { grid-column: span 2; } }
+@media (max-width: 767.98px) {
+  :root .lv-eco-panel .lv-eco-top { background: #fff; border-bottom: 3px solid #002F6C; }
+  :root .lv-eco-panel .lv-eco-cols { padding: 14px 14px 0; }
+  :root .lv-eco-panel .lv-eco-group { margin-bottom: 14px; }
+  :root .lv-eco-panel .lv-eco-h { font-size: 18px; }
+  :root .lv-eco-panel .lv-eco-row { min-height: 52px; padding: 6px 10px; }
+  :root .lv-eco-panel .lv-eco-app { padding: 16px 16px 16px 18px; }
+  :root .lv-eco-panel .lv-eco-app-shot { height: 222px; }
+  :root .lv-eco-panel .lv-eco-app-stats { gap: 10px; justify-content: space-between; }
+}
+/* Kapea kortti (puhelin alle 390 px): vanha kapean kortin ruudukko ei ole käytössä, teksti ja puhelin ovat vierekkäin. */
+@media (max-width: 389.98px) {
+  :root .lv-eco-panel .lv-eco-app { padding: 16px 14px; }
+  :root .lv-eco-panel .lv-eco-app-shot { height: 196px; }
+  :root .lv-eco-panel .lv-eco-app-stats { font-size: 13px; }
+}

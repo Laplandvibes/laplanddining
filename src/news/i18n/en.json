@@ -24,6 +24,10 @@
     "photo": "Photo",
     "latest": "Latest restaurant news",
     "allNews": "All restaurant news",
-    "moreNews": "More restaurant news"
+    "moreNews": "More restaurant news",
+    "readTime": "Read time",
+    "minShort": "min",
+    "writtenIn": "Written in Finland",
+    "cropped": "cropped"
   }
 }

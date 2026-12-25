@@ -1,0 +1,170 @@
+/* ── ARTIKKELIN MITAT ────────────────────────────────────────────────────────────────────────────────────────────
+   Sama osa kuin laplandvibes.comissa (hub 6b33da44, src/index.css "ARTIKKELIN MITAT", TEKIJÄKORTTI ja PÄÄKUVA JA KUVATEKSTI),
+   mitat ja perustelut OpenBot/Shared/artikkelin-typografia-20261223/MITAT.md. Vesa 23.12.2026: "artikkeli on hyvä nyt".
+   Ladataan news.css:n ja lisat.css:n jälkeen (site.tsx). Koskee vain juttua (.nwa-juttu), ei uutislistaa.
+
+   Jutussa on kuusi tekstikokoa. Puhelin: 28, 24, 20, 18, 16, 14. Leveämmät: 48, 30, 22, 19, 17, 15. Kaikki 12 kieltä käyttävät
+   samoja mittoja. Väli on pienin yhteen kuuluvien osien välissä (otsikko ja johdanto, kuva ja kuvateksti) ja suurin uuden
+   asian edessä. Kaikki alkaa samasta vasemmasta reunasta.
+
+   --ots on otsikkofontin kerroin. Hubin "LV Otsikko" piirtyy 77 %:n koossa (size-adjust), siksi siellä on 1.2987. Täällä otsikko on
+   tavallista Schibsted Groteskia (news.css ja Footer.tsx @font-face, ei size-adjustia), joten koko on se mitä lukee: 1.
+   Puhelimen otsikko on sama 28 px kuin hubissa. 34 px veisi yli puolet otsikoista neljälle riville 360 px:n puhelimella. */
+.nwa-juttu{
+  --ots:1;--tiivis:-.02em;
+  --k1:27.72px;--r1:38px;--k2:24px;--r2:30px;--k3:20px;--r3:26px;--kt:18px;--rt:28px;--rj:26px;--k5:16px;--r5:24px;--k6:14px;--r6:20px;
+  --v-kpl:16px;--v-h2:28px;--v-h2-ala:10px;--v-laatikko:24px;--v-kuva:20px;--laatikko:18px 16px;--v-otsake:8px;
+}
+.nwa-juttu:is(:lang(ja),:lang(zh),:lang(ko)){--tiivis:0em}
+@media(min-width:640px){
+  .nwa-juttu{
+    --k1:48px;--r1:54px;--k2:30px;--r2:36px;--k3:22px;--r3:28px;--kt:19px;--rt:30px;--rj:32px;--k5:17px;--r5:26px;--k6:15px;--r6:22px;
+    --v-kpl:18px;--v-h2:36px;--v-h2-ala:12px;--v-laatikko:30px;--v-kuva:28px;--laatikko:22px 24px;--v-otsake:10px;
+  }
+}
+
+/* Yläosa: aihe, otsikko, johdanto, tekijä ja kuva samasta reunasta. */
+.nwa-juttu > .nwa-sailio{padding-top:20px}
+.nw .nwa-juttu .nwa-alku{margin-bottom:16px}
+.nw .nwa-juttu .nwa-aihe{margin:0 0 6px;font-size:var(--k6);line-height:var(--r6)}
+/* Kosketusala 44 px ilman, että rivi kasvaa. */
+.nw .nwa-juttu .nwa-aihe a{display:inline-block;min-height:0;margin:-12px 0;padding:12px 0}
+.nw .nwa-juttu h1.nwa-otsikko{margin:0 0 10px;font-size:calc(var(--k1) * var(--ots));line-height:var(--r1);letter-spacing:var(--tiivis)}
+/* Japanin ja kiinan otsikko vaihtaa riviä vain merkityissä kohdissa (otsikko.tsx), ei selaimen omassa fraasijaossa. */
+.nw .nwa-juttu :is(h1,h2,h3):is(:lang(ja),:lang(zh)):has(> wbr){word-break:keep-all}
+.nw .nwa-juttu .nwa-johdanto{margin:0 0 18px;color:#1E293B;font-size:var(--kt);line-height:var(--rj);font-weight:450;text-wrap:pretty}
+@media(min-width:640px){
+  .nwa-juttu > .nwa-sailio{padding-top:32px}
+  .nw .nwa-juttu .nwa-alku{margin-bottom:20px}
+  .nw .nwa-juttu .nwa-aihe{margin-bottom:8px}
+  .nw .nwa-juttu h1.nwa-otsikko{margin-bottom:12px}
+  .nw .nwa-juttu .nwa-johdanto{margin-bottom:24px;font-size:var(--k3)}
+}
+
+/* ── TEKIJÄRIVI (TekijaRivi.tsx) ── alle 1024 px yksi matala rivi (68 px): kuvake, nimi, päivä ja lukuaika, jakokuvake. Tietokoneella
+   yksi rivi, jossa tiedot ovat omissa ruuduissaan. --osia on ruutujen määrä. */
+.nwa-tekijakortti{overflow:hidden;background:#fff;color:#0F172A;border:1px solid #B2C8E0}
+.nwa-tekija{display:flex;align-items:center;min-width:0}
+.nwa-tekija > img{flex:none;box-shadow:0 0 0 1px #C5D6E8}
+.nwa-tekija > div{min-width:0}
+.nwa .nwa-tekija-nimi{margin:0;font-weight:700;white-space:nowrap}
+.nwa .nwa-tekija-rooli{margin:1px 0 0;color:#475569;font-size:var(--k6);line-height:1.4}
+.nwa-tekija-tiedot{margin:0;text-align:center;white-space:nowrap}
+.nwa-tekija-tiedot dt{color:#475569;font-size:var(--k6);line-height:1.35}
+.nwa-tekija-tiedot dd{margin:0;font-size:var(--k6);line-height:1.4;font-weight:650}
+.nwa-tekija-jaa{display:flex;align-items:center;justify-content:center;gap:9px;border:0;background:#fff;color:#002F6C;font-family:inherit;font-weight:700;line-height:1.25;white-space:nowrap;cursor:pointer;transition:background-color .15s}
+.nwa-tekija-jaa:hover{background:#EDF3FB}
+.nwa-tekija-jaa:focus-visible{outline:3px solid #DB2777;outline-offset:-3px}
+.nwa-tekija-kohteet{padding:15px;border-top:1px solid #D5E2F0}
+@media(max-width:1023.98px){
+  .nwa-tekijakortti{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"tekija jako" "kohteet kohteet";align-items:center;padding:11px 5px 11px 12px;border-radius:16px}
+  .nwa-tekija{grid-area:tekija;gap:12px}
+  .nwa-tekija > img{width:40px;height:40px;border-radius:10px}
+  .nwa-tekija > div{flex:1 1 0;container-type:inline-size}
+  .nwa .nwa-tekija-nimi{display:flex;overflow:hidden;font-size:var(--k5);line-height:20px}
+  .nwa .nwa-tekija-rivi{display:flex;overflow:hidden;margin:1px 0 0;color:#475569;font-size:var(--k6);line-height:var(--r6);white-space:pre}
+  /* Osa näkyy kokonaan tai ei ollenkaan: leveystarve (em) lasketaan tekstistä (tekijanRivi.ts), 100cqi on rivin tila. */
+  .nwa-tekija :is(.nwa-tekija-koko,.nwa-tekija-lyhyt,.nwa-tekija-osa){flex:none;overflow:hidden}
+  .nwa-tekija :is(.nwa-tekija-koko,.nwa-tekija-osa){max-width:calc((100cqi - var(--tarve) * 1em + .1px) * 9999)}
+  .nwa-tekija .nwa-tekija-lyhyt{max-width:calc((var(--tarve) * 1em - 100cqi - .1px) * 9999)}
+  .nwa .nwa-tekija-rooli,.nwa-tekija-tiedot{display:none}
+  .nwa-tekija-jako{grid-area:jako}
+  .nwa-tekija-jaa{width:44px;height:44px;padding:0;border-radius:999px}
+  .nwa-tekija-jaa > svg{width:22px;height:22px}
+  .nwa-tekija-jaa > span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .nwa-tekija-kohteet{grid-area:kohteet;margin:11px -5px -11px -12px}
+}
+/* Kapea puhelin: nimi pienempänä, jotta se pysyy yhdellä rivillä. */
+@media(max-width:374.98px){.nwa .nwa-tekija-nimi{font-size:var(--k6)}}
+/* Tietokone: kasvu 1 : 2 : … : 2 : 1 jakaa tyhjän tilan niin, että jokaisen viivan kummallakin puolella on yhtä paljon tilaa. */
+@media(min-width:1024px){
+  .nwa-tekijakortti{display:flex;flex-wrap:wrap;align-items:stretch;border-radius:18px;box-shadow:0 20px 44px -32px rgba(0,47,108,.55),0 4px 14px -10px rgba(15,23,42,.22)}
+  .nwa-tekija,.nwa-tekija-tiedot,.nwa-tekija-jako{margin-block:15px}
+  .nwa-tekija{flex:1 0 auto;gap:14px;padding:0 8px 0 20px}
+  .nwa-tekija > img{width:50px;height:50px;border-radius:12px}
+  .nwa .nwa-tekija-nimi{font-size:var(--k5);line-height:1.3}
+  .nwa .nwa-tekija-rivi,.nwa-tekija-lyhyt{display:none}
+  .nwa-tekija-tiedot{display:flex;flex:calc(2 * var(--osia)) 0 auto}
+  .nwa-tekija-tiedot > div{display:flex;flex:1 0 auto;flex-direction:column;justify-content:center;padding:0 8px;border-left:1px solid #D5E2F0}
+  .nwa-tekija-jako{display:flex;flex:1 0 auto;align-items:center;justify-content:flex-end;padding:0 18px 0 8px;border-left:1px solid #D5E2F0}
+  .nwa-tekija-jaa{min-height:44px;padding:0 20px;border:1px solid #5E82AE;border-radius:999px;font-size:var(--k5)}
+  .nwa-tekija-jaa:hover{border-color:#002F6C}
+  .nwa-tekija-jaa:focus-visible{outline-offset:2px}
+  .nwa-tekija-kohteet{flex:0 0 100%;padding:18px 20px 20px}
+}
+/* 1024–1279 px: espanjan nimi ja jakonappi vievät 934 px 926:sta, joten ne ovat 15 px kuten hubin kumppanijutussa. */
+@media(min-width:1024px) and (max-width:1279.98px){.nwa .nwa-tekija-nimi,.nwa-tekija-jaa{font-size:var(--k6)}}
+
+/* ── PÄÄKUVA JA KUVATEKSTI (kuvaEmbed.tsx) ── palstan levyinen kuva ilman korttia ja varjoa, kulmat 16 px. Kuvateksti on heti kuvan
+   alla samasta reunasta: ensin tummempi kuvan aihe, sitten samalla rivillä kuvaaja ja lisenssi. Kuvan päällä ei ole mitään (sääntö 121). */
+.nwa-kuva{margin:0 0 var(--v-kuva)}
+.nwa-kuva img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:#DCE8F6;border-radius:16px}
+@media(min-width:1280px){.nwa-kuva img{aspect-ratio:2/1}}
+.nwa-kuvateksti{padding:8px 0 0;color:#475569;font-size:var(--k6);line-height:var(--r6);font-weight:450;text-align:left;text-wrap:pretty}
+.nwa-kuva-aihe{color:#1E293B}
+.nwa-kuva-aihe:not(:last-child)::after{content:"."}
+:is(:lang(ja),:lang(zh)) .nwa-kuva-aihe:not(:last-child)::after{content:"。"}
+.nwa-kuvateksti a{color:inherit;white-space:nowrap;text-decoration:underline;text-decoration-color:#9DB4D2;text-underline-offset:3px}
+.nwa-kuvateksti a:hover{color:#0F172A;text-decoration-color:currentColor}
+.nwa-lisenssi{white-space:nowrap}
+
+/* Arkki: puhelimella ja tabletilla teksti alkaa samasta viivasta kuin otsikko ja kuva (reunus 1 px on laskettu sisennykseen). */
+.nw .nwa.nwa-juttu .nwa-arkki.nw-sheet{margin:0 -16px;padding:24px 15px 28px;background:#fff;border:1px solid #B2C8E0;border-top:6px solid #DB2777;border-radius:18px;box-shadow:0 30px 70px -34px rgba(0,47,108,.5),0 6px 18px -12px rgba(15,23,42,.16)}
+.nwa-juttu .nwa-palstat{gap:var(--v-h2)}
+@media(min-width:640px){.nw .nwa.nwa-juttu .nwa-arkki.nw-sheet{margin:0 -24px;padding:30px 23px 34px;border-radius:24px}}
+@media(min-width:1024px){.nw .nwa.nwa-juttu .nwa-arkki.nw-sheet{margin:0;padding:42px 40px 46px}.nwa-juttu .nwa-palstat{gap:32px}}
+@media(min-width:1280px){.nw .nwa.nwa-juttu .nwa-arkki.nw-sheet{padding:50px 48px 54px}.nwa-juttu .nwa-palstat{gap:44px}}
+@media(min-width:1400px){.nw .nwa.nwa-juttu .nwa-arkki.nw-sheet{padding:58px 60px 62px}}
+
+/* Leipäteksti. Ensimmäinen kappale on samaa kokoa kuin muut, ja alkukirjain on kolme riviä korkea. */
+.nw .nwa-juttu .nw-prose{font-size:var(--kt);line-height:var(--rt);font-weight:430;color:#111827}
+.nw .nwa-juttu .nw-prose > :is(p,ul){margin:0 0 var(--v-kpl);color:inherit;font-size:inherit;line-height:inherit}
+.nw .nwa-juttu .nw-prose > p:first-child:not(.nw-linkp){color:#0F172A;text-wrap:pretty}
+.nw .nwa-juttu .nw-prose > ul:not([class]) > li{margin:0 0 8px}
+.nw .nwa-juttu .nw-prose > ul:not([class]) > li::before{top:calc(var(--rt) / 2 - 4px)}
+@supports (initial-letter:3) or (-webkit-initial-letter:3){
+  .nw .nwa-juttu .nw-prose:not(:is(:lang(ja),:lang(zh),:lang(ko))) > p:first-child:not(.nw-linkp)::first-letter{-webkit-initial-letter:3;initial-letter:3;margin-right:9px;color:#DB2777;font-weight:800}
+}
+.nw .nwa-juttu .nw-prose > h2{margin:var(--v-h2) 0 var(--v-h2-ala);padding-top:0;color:#0F172A;font-family:inherit;font-size:calc(var(--k2) * var(--ots));line-height:var(--r2);font-weight:700;letter-spacing:var(--tiivis);text-wrap:pretty}
+.nw .nwa-juttu .nw-prose > h2::before{content:"";display:block;position:static;width:100%;height:3px;margin-bottom:18px;border-radius:2px;background:linear-gradient(90deg,#DB2777 0 84px,#D5E2F0 84px 100%)}
+.nw .nwa-juttu .nw-prose > h2:first-child{margin-top:0}
+.nw .nwa-juttu .nw-prose > h2:first-child::before{display:none}
+.nw .nwa-juttu .nw-prose > .nw-note{padding-left:14px;border-left:4px solid #DB2777;color:#334155;font-size:var(--k5);line-height:var(--r5)}
+.nw .nwa-juttu .nw-prose > .nw-linkp{margin-bottom:12px;padding:13px 16px;border-radius:16px;font-size:var(--k5);line-height:var(--r5)}
+.nw .nwa-juttu .nw-prose > .nw-linkp .nw-inlink{margin-top:0}
+.nw .nwa-juttu .nw-linkit{display:flex;flex-wrap:wrap;gap:8px 20px}
+.nw .nwa-juttu .nw-linkteksti{display:block;margin-top:4px;color:#334155}
+
+/* Laatikot: tietolaatikko (rivit lisat.css), nosto ja lähteet ovat samaa sarjaa. */
+.nw .nwa-juttu :is(.nw-facts,.nw-act,.nw-sources){margin:var(--v-laatikko) 0;padding:var(--laatikko);background:#F1F6FC;border:1px solid #9DB4D2;border-radius:16px;box-shadow:none;color:#0F172A;font-size:var(--k5);line-height:var(--r5)}
+.nw .nwa-juttu :is(.nw-facts-title,.nw-sources-h){margin:0 0 var(--v-otsake);color:#0F172A;font-family:inherit;font-size:var(--k3);line-height:var(--r3);font-weight:700;letter-spacing:calc(var(--tiivis) / 2);text-wrap:balance}
+.nw .nwa-juttu .nw-facts-note{margin:8px 0 0;color:#1F2937;font-size:inherit;line-height:inherit}
+.nw .nwa-juttu :is(.nw-bars-legend,.nw-bar span){font-size:var(--k5)}
+.nw .nwa-juttu .nw-fact .nw-fact-head{font-size:var(--k3);line-height:var(--r3)}
+.nw .nwa-juttu .nw-act p.nw-act-eyebrow{margin:0 0 2px;color:#BE185D;font-size:var(--k6);line-height:var(--r6);font-weight:600}
+.nw .nwa-juttu .nw-act h3.nw-act-title{margin:0 0 6px;color:#0F172A;font-family:inherit;font-size:var(--k3);line-height:var(--r3);font-weight:700;letter-spacing:calc(var(--tiivis) / 2);text-wrap:balance}
+.nw .nwa-juttu .nw-act p.nw-act-text{margin:0 0 14px;color:#1F2937;font-size:var(--k5);line-height:var(--r5);text-wrap:pretty}
+.nw .nwa-juttu .nw-act-row{gap:4px 24px}
+.nw .nwa-juttu .nw-act a.nw-act-btn{font-size:var(--k5);line-height:1.25}
+.nw .nwa-juttu .nw-act a.nw-act-sec{font-size:var(--k5);line-height:1.3}
+/* Puhelimella napin teksti on yhdellä rivillä: enintään 267 px, ja 360 px:llä nuoli väistyy. */
+@media(max-width:479.98px){.nw .nwa-juttu .nw-act a.nw-act-btn{width:100%;gap:8px;padding-inline:10px}}
+@media(max-width:374.98px){.nw .nwa-juttu .nw-act a.nw-act-btn > span[aria-hidden]{display:none}}
+
+/* Lähteet. Nappi ei ole kiinni viimeisessä lähteessä (YHTEINEN-OSA.md, kohta 4). */
+.nw .nwa-juttu .nw-sources{margin-bottom:0}
+.nw .nwa-juttu .nw-sources ol{margin:0;padding-left:22px;gap:8px;color:#334155;font-size:inherit;line-height:inherit}
+.nw .nwa-juttu .nw-sources a{color:#002F6C}
+.nw .nwa-juttu .nw-src-more{margin-top:12px}
+.nw .nwa-juttu .nw-src-more > ol{margin-top:12px}
+.nw .nwa-juttu .nw-src-more summary{border:1px solid #5E82AE;background:#fff;color:#002F6C;font-size:var(--k5)}
+.nw .nwa-juttu .nw-src-more summary::after{font-size:var(--k6)}
+.nw .nwa-juttu .nw-src-more summary:focus-visible{outline:3px solid #002F6C;outline-offset:2px}
+
+/* Jutun loppu: jakaminen ja muut uutiset samoilla mitoilla. */
+.nw .nwa-juttu .nwa-jakoloppu{margin-top:var(--v-h2);padding-top:var(--v-h2);border-top:1px solid #D5E2F0}
+.nw .nwa-juttu :is(.nwa-jakoloppu,.nwa-sivu) > h2{margin:0 0 14px;font-size:var(--k3);line-height:var(--r3);letter-spacing:calc(var(--tiivis) / 2)}
+.nw .nwa-juttu .nwa-jako-laatta{font-size:var(--k6)}
+.nw .nwa-juttu .nwa-sivu li span{font-size:var(--k5)}
+.nw .nwa-juttu .nwa-sivu-kaikki{font-size:var(--k5)}
+@media(min-width:640px){.nw > .nwa-juttu + .nw-morepages a{font-size:17px}}

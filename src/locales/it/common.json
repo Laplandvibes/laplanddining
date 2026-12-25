@@ -1,8 +1,4 @@
 {
-  "site": {
-    "name": "LaplandDining",
-    "tagline": "Dove si mangia davvero in Lapponia"
-  },
   "lang": {
     "currentEN": "EN",
     "currentFI": "FI",
@@ -10,7 +6,7 @@
   },
   "footer": {
     "networkBadge": "Rete Lapponia finlandese",
-    "tagline": "La guida digitale di riferimento per viaggiare nella Lapponia finlandese.",
+    "tagline": "La guida online al turismo nella Lapponia finlandese.",
     "groups": {
       "stay": "Dormire",
       "eatDrink": "Mangiare e bere",
@@ -29,12 +25,12 @@
     },
     "about": {
       "eyebrow": "Su LaplandVibes",
-      "body": "La guida di riferimento alla Lapponia finlandese, dall'aurora boreale al sole di mezzanotte. Esperienze selezionate, consigli da locali e tutto ciò che serve per pianificare la Sua avventura artica.",
-      "badge": "Indipendente · fonti citate"
+      "body": "Una guida di viaggio alla Lapponia finlandese, dall’aurora boreale al sole di mezzanotte. Trova luoghi da visitare e consigli pratici, e le fonti sono indicate.",
+      "badge": "Guida indipendente, fonti indicate"
     },
     "spottedError": {
       "title": "Ha trovato un errore?",
-      "body": "Vede qualcosa da correggere? Ce lo dica, lo sistemiamo subito.",
+      "body": "Se qualcosa è sbagliato, ce lo dica. Lo correggeremo.",
       "cta": "Segnala un errore →"
     },
     "partner": {
@@ -62,7 +58,7 @@
       "whereToStay": "Dove dormire",
       "familyFriendly": "In famiglia",
       "localFood": "Cucina locale",
-      "fineDining": "Alta cucina",
+      "fineDining": "Ristoranti",
       "barsPubs": "Bar e pub",
       "activities": "Attività",
       "huskySafaris": "Safari con i husky",

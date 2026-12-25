@@ -1,243 +1,147 @@
 @import "tailwindcss";
 
-/* CRITICAL: Tailwind v4 must scan ../../shared/ for class names used by
-   the shared Footer/CookieBanner/NewsletterPopup/Legal components.
-   Without this, shared classes like bg-deep-night/text-vibe-pink/text-snow
-   are NOT emitted into the production CSS and shared components render
-   unstyled. See lv_critical_react_dedupe.md. */
+/* LaplandDining, uusi ilme (25.12.2026). Pohja sama kuin laplandskiresorts.comissa ja hubissa (BRANDIKITTI.md 23.12.2026).
+   Tailwind v4 lukee myös shared/-kansion, muuten alaosan, evästelipun ja uutiskirjeen luokat puuttuvat. */
 @source "./shared/**/*.{ts,tsx}";
 
+@source not "../scripts";
+@source not "../public";
+@source not "../dist";
+@source not "../node_modules";
+
 @theme {
-  --font-heading: 'Bebas Neue', sans-serif;
-  --font-body: 'DM Sans', sans-serif;
+  --font-heading: "Schibsted Grotesk", sans-serif;
+  --font-body: "Schibsted Grotesk", sans-serif;
 
-  /* LaplandDining warm-amber variant tokens (this site's identity) */
-  --color-amber: #F59E0B;
-  --color-amber-warm: #D97706;
-  --color-amber-deep: #B45309;
-  --color-night: #0F172A;
-  --color-night-light: #1E293B;
-  --color-gray-dark: #1F2937;
-
-  /* Editorial "fresh" card palette — cream cards float on the dark page,
-     giving food photography max contrast and an editorial-magazine feel. */
-  --color-cream: #FAF7F2;
-  --color-cream-warm: #F5EFE6;
-  --color-warm-ink: #1C1410;       /* dark text on cream — crisp, food-mag */
-  --color-warm-text: #44362A;      /* body text on cream */
-  /* Meta text on cream (card links, review counts, 10–12 px): 6.08:1 on cream,
-     5.68:1 on cream-warm, i.e. above WCAG AA 4.5:1 for small text and still
-     well below warm-text (10.88:1). Same value as --muted in news/news.css. */
-  --color-warm-muted: #6F5A49;
-  --color-spice: #C2410C;          /* warm red accent (paprika, autumn berry) */
-  --color-leaf: #4D7C0F;           /* fresh green accent (forest herb) */
-
-  /* Canonical LV ecosystem tokens — required so shared/ components
-     (Footer, CookieBanner, NewsletterPopup, Legal/*) render correctly.
-     Keep using amber/night for this site's own surfaces; these are for
-     shared components and selective LV-network accents. */
-  --color-deep-night: #0F172A;
-  --color-snow: #F9FAFB;
-  --color-vibe-pink: #EC4899;
-  --color-arctic-cyan: #06B6D4;
+  /* LaplandVibes brand kit palette (BRANDIKITTI.md 23.12.2026) */
+  --color-deep-night:   #F1F6FC;
+  --color-vibe-pink:    #DB2777;
+  --color-hero-pink:    #F9A8D4;
+  --color-snow:         #0F172A;
+  --color-arctic-cyan:  #002F6C;
+  --color-aurora-green: #047857;
+  --color-asphalt:      #DCE9F7;
   --color-finland-blue: #002F6C;
-  --color-aurora-green: #10B981;
+
+  /* Light surface tokens */
+  --color-surface:   #FFFFFF;
+  --color-surface-2: #E4EDF8;
+  --color-surface-3: #DCE9F7;
+
+  /* Legacy aliases mapped to brand kit */
+  --color-pink:  #DB2777;
+  --color-cyan:  #002F6C;
+  --color-night: #002F6C;
+  --color-ice:   #E4EDF8;
 }
 
-/* ── RAUHALLINEN VÄRILINJA ───────────────────────────────────────────────────
-   Kirkas väri tummalla pohjalla ei ole tekstin väri. Meripihka jää varausnappiin
-   (täyttö, tumma teksti), arvosanatähtiin ja logoon, pinkki logoon ja majoitusnappiin.
-   Muu korostus on lämmin vaalea sävy tai valkoinen, reunat neutraaleja, hehkuja ei ole.
-
-   Miten: luokat (text-amber, border-amber/30, bg-amber/10 …) pysyvät koodissa, mutta
-   teksti, reuna ja täyttö saavat kukin oman arvonsa. Arvo on muuttuja, jonka lähin
-   pinta tai rooli asettaa (alla @layer base). inline on pakollinen: ilman sitä
-   muuttuja ratkeaisi :rootissa eikä elementissä, jossa sitä käytetään. */
 @theme inline {
-  --text-color-amber:        var(--lv-ink-amber);
-  --text-color-amber-300:    var(--lv-ink-amber);
-  --text-color-yellow-300:   var(--lv-ink-amber);
-  --text-color-yellow-200:   var(--lv-ink-amber);
   --text-color-vibe-pink:    var(--lv-ink-pink);
-  --text-color-pink-300:     var(--lv-ink-pink);
+  --text-color-pink:         var(--lv-ink-pink);
   --text-color-arctic-cyan:  var(--lv-ink-cyan);
+  --text-color-cyan:         var(--lv-ink-cyan);
   --text-color-aurora-green: var(--lv-ink-green);
-  --text-color-emerald-300:  var(--lv-ink-green);
 
-  --border-color-amber:        var(--lv-line);
-  --border-color-amber-500:    var(--lv-line);
   --border-color-vibe-pink:    var(--lv-line);
+  --border-color-pink:         var(--lv-line);
   --border-color-arctic-cyan:  var(--lv-line);
+  --border-color-cyan:         var(--lv-line);
   --border-color-aurora-green: var(--lv-line);
-  --border-color-emerald-500:  var(--lv-line);
 
-  --ring-color-amber:       var(--lv-line);
   --ring-color-vibe-pink:   var(--lv-line);
   --ring-color-arctic-cyan: var(--lv-line);
-  --ring-color-yellow-300:  var(--lv-line);
-  --border-color-yellow-300: var(--lv-line);
 
-  --background-color-amber:       var(--lv-fill-amber);
-  --background-color-emerald-500: var(--lv-fill-lasi);
-  --background-color-arctic-cyan: var(--lv-fill-lasi);
-  --background-color-vibe-pink:   var(--lv-fill-pink);
+  --background-color-vibe-pink: var(--lv-fill-pink);
+  --background-color-pink:      var(--lv-fill-pink);
+  --background-color-arctic-cyan: var(--lv-fill-cyan);
+  --background-color-cyan:        var(--lv-fill-cyan);
 }
 
 @layer base {
-  /* RAUHALLINEN VÄRILINJA: oletus = tumma pohja. */
   :root {
-    --lv-ink-amber: #F8E3B0;   /* linkki, kuvake, korostus: lämmin vaalea */
-    --lv-ink-pink:  #F8E3B0;   /* jaettujen osien linkit samaa sävyä kuin sivuston omat */
-    --lv-ink-cyan:  #BAE6FD;
-    --lv-ink-green: #A7F3D0;   /* tilaväri pastellina */
-    --lv-line:      #94A3B8;   /* korostusreuna neutraalina; läpikuultavuus tulee luokasta (/30) */
-    --lv-fill-amber: #F59E0B;  /* varausnappi ja arvosanamerkki: sivun kirkas täyttö */
-    --lv-fill-lasi:  #CBD5E1;  /* sävytetty merkki tai laatta: neutraali lasi */
-    --lv-fill-pink:  #DB2777;
-  }
-  /* Sävytetty lasi (bg-amber/10 …) on neutraali. Vain umpinainen bg-amber on meripihkaa. */
-  :where([class~="bg-amber/5"], [class~="bg-amber/10"], [class~="bg-amber/15"], [class~="bg-amber/20"],
-         [class~="hover:bg-amber/10"], [class~="hover:bg-amber/20"]) {
-    --lv-fill-amber: #CBD5E1;
-  }
-  :where([class~="bg-vibe-pink/12"], [class~="hover:bg-vibe-pink/10"], [class~="bg-vibe-pink/10"], [class~="bg-vibe-pink/20"]) {
-    --lv-fill-pink: #CBD5E1;
-  }
-  /* Pieni versaaliyläotsikko: himmennetty versio ympäröivästä tekstiväristä, joten sama
-     sääntö käy tummalle ja vaalealle pinnalle. Linkissä ja napissa vahvempi. */
-  :where(.uppercase) {
-    --lv-ink-amber: color-mix(in oklab, currentColor 66%, transparent);
-    --lv-ink-pink:  color-mix(in oklab, currentColor 66%, transparent);
-    --lv-ink-cyan:  color-mix(in oklab, currentColor 66%, transparent);
-  }
-  :where(a.uppercase, button.uppercase, a .uppercase, button .uppercase) {
-    --lv-ink-amber: color-mix(in oklab, currentColor 86%, transparent);
-    --lv-ink-pink:  color-mix(in oklab, currentColor 86%, transparent);
-    --lv-ink-cyan:  color-mix(in oklab, currentColor 86%, transparent);
-  }
-  /* Otsikon korostussana ja otsikkofontilla ladottu iso luku ovat ympäröivän tekstin väriä:
-     ei kaksivärisiä otsikoita eikä värillisiä lukuja.
-     Tämän pitää olla versaalisäännön JÄLKEEN (versaaliotsikko on otsikko). */
-  :where(h1, h2, h3, h4, h5, h6, .font-heading) {
-    --lv-ink-amber: currentColor;
-    --lv-ink-pink:  currentColor;
-    --lv-ink-cyan:  currentColor;
-  }
-  /* Vaalea pinta (kermakortit, valkoiset laatat): korostus on syvä sävy. */
-  :where(.bg-white, .bg-snow, .bg-cream, .bg-cream-warm, .lv-vaalea) {
-    --lv-ink-amber: #92400E;
     --lv-ink-pink:  #BE185D;
-    --lv-ink-cyan:  #0E7490;
+    --lv-ink-cyan:  #002F6C;
     --lv-ink-green: #047857;
-    --lv-line:      #64748B;
-    --lv-fill-lasi: #64748B;
+    --lv-line:      #9DB4D2;
+    --lv-fill-pink: #DB2777;
+    --lv-fill-cyan: #002F6C;
   }
-  /* Tumma esine vaalean pinnan sisällä palauttaa tumman oletuksen. */
-  :where(.bg-deep-night, .bg-night, .bg-night-light, .bg-gray-dark, .bg-warm-ink, [class*="bg-night/"], [class*="bg-warm-ink/"], .lv-yo) {
-    --lv-ink-amber: #F8E3B0;
-    --lv-ink-pink:  #F8E3B0;
-    --lv-ink-cyan:  #BAE6FD;
+  :where(h1, h2, h3, h4, h5, h6, .font-heading) {
+    --lv-ink-pink: currentColor;
+    --lv-ink-cyan: currentColor;
+  }
+  :where(.lv-night, .lv-night *) {
+    --lv-ink-pink:  #F9A8D4;
+    --lv-ink-cyan:  #DCE9F7;
     --lv-ink-green: #A7F3D0;
-    --lv-line:      #94A3B8;
-    --lv-fill-lasi: #CBD5E1;
+    --lv-line:      rgba(255, 255, 255, 0.24);
+    --lv-fill-cyan: #E2E8F0;
   }
-  /* Logo pitää värinsä (yläpalkin piirros, heron ja tekstin sanamerkit). */
   [data-lv-sanamerkki], .notranslate {
-    --lv-ink-pink: #EC4899; --lv-ink-amber: #F59E0B;
+    --lv-ink-pink: #EC4899;
   }
-}
 
-*,
-*::before,
-*::after {
-  box-sizing: border-box;
-}
+  body {
+    font-family: var(--font-body);
+    font-weight: 450;
+    color: #0F172A;
+    background-color: #F1F6FC;
+  }
 
-html {
-  scroll-behavior: smooth;
-}
-
-/* Korea katkeaa vain sanojen välistä (20.10.2026, sama kuin appin 19.10. sääntö). Korean sanat
-   erotetaan välilyönnein, mutta selaimen oletus katkaisee minkä tahansa kahden tavun välistä:
-   /kr/city/ruka iskulause "식 / 탁들" ja ingressi "있 / 고". break-word: riviä pidempi sana katkeaa
-   silti eikä leikkaudu (ei anywhere: se kutistaa vähimmäisleveyden). Periytyvä arvo, joten
-   elementin omat break-*-luokat voittavat. Kieli tulee html langista (ko-KR). */
-html:lang(ko) {
-  word-break: keep-all;
-  overflow-wrap: break-word;
-}
-
-body {
-  font-family: var(--font-body);
-  color: #ffffff;
-  background-color: var(--color-night);
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-}
-
-h1, h2, h3, h4, h5, h6 {
-    /* Pitkä yhdyssana katkeaa ennemmin kuin leikkautuu reunaan (auditti 4.8.:
-       "Tietosuojaseloste" 411 px 311 px:n laatikossa @375). hyphens tuottaa
-       tavurajan siellä missä selaimella on sanakirja, break-word on verkko. */
+  h1, h2, h3, h4, h5, h6 {
     overflow-wrap: break-word;
-    hyphens: auto;
-    /* 🔴 Mitattu blogiarkki-portilla 19.9. (transport) ja 20.9. (hubi): selaimen
-       tavutussanakirja katkoi 375 px:lla LYHYITA sanoja otsikoissa — "Nacht-zug",
-       "Rei-sende", "Lap-pland", "ve-rano". Tavutus on pitkan yhdyssanan hatavara,
-       ei ladontakeino: vain >= 12-merkkinen sana saa katketa ja kummallekin
-       riville jaa >= 5 merkkia. Selaimet jotka eivat tue tata kayttaytyvat
-       kuten ennen — ei huonone. */
+    hyphens: manual;
     hyphenate-limit-chars: 12 5 5;
-  font-family: var(--font-heading);
-}
-
-::selection {
-  background-color: var(--color-amber);
-  color: var(--color-night);
-}
-
-@keyframes aurora-drift {
-  0%, 100% { opacity: 0.3; transform: translateY(0) scale(1); }
-  50% { opacity: 0.6; transform: translateY(-20px) scale(1.1); }
-}
-
-.aurora-glow {
-  position: relative;
-  overflow: hidden;
-}
-
-.aurora-glow::before {
-  content: '';
-  position: absolute;
-  top: -50%;
-  left: -50%;
-  width: 200%;
-  height: 200%;
-  background: radial-gradient(ellipse at 30% 50%, rgba(148, 163, 184, 0.04) 0%, transparent 50%),
-              radial-gradient(ellipse at 70% 50%, rgba(148, 163, 184, 0.03) 0%, transparent 50%);
-  animation: aurora-drift 12s ease-in-out infinite;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .aurora-glow::before {
-    animation: none;
+    font-family: var(--font-body);
+    font-weight: 740;
   }
 }
 
-.scrollbar-hide {
-  -ms-overflow-style: none;
-  scrollbar-width: none;
-}
-.scrollbar-hide::-webkit-scrollbar {
-  display: none;
+/* ── lv-* utilities required by shared/resortHubs components ── */
+.lv-surface {
+  position: relative;
+  background: #FFFFFF;
+  border: 1px solid #B4C7DD;
+  border-radius: 20px;
+  box-shadow: 0 1px 2px rgb(15 23 42 / .06), 0 14px 28px -18px rgb(0 47 108 / .42);
 }
 
-/* UKK:n kuva vaihtuu avatun kysymyksen mukaan. Pelkka CSS-haivytys:
-   verkoston saanto on ettei animaatiokirjastoja kayteta. */
-@keyframes faqFade { from { opacity: 0 } to { opacity: 1 } }
-.faq-shot { animation: faqFade 450ms ease-out both; }
-@media (prefers-reduced-motion: reduce) { .faq-shot { animation-duration: 0.01ms; } }
+.lv-lift {
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+.lv-lift:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 2px 4px rgb(15 23 42 / .05), 0 22px 44px -26px rgb(0 47 108 / .5);
+  border-color: #7F9CBF;
+}
+
+.lv-cta-glass {
+  background: #FFFFFF;
+  border: 1px solid #B4C7DD;
+  box-shadow: 0 1px 2px rgb(15 23 42 / .06), 0 14px 28px -18px rgb(0 47 108 / .42);
+}
+
+.lv-head-readable,
+.lv-display-glow {
+  color: #0F172A;
+  text-shadow: none;
+}
+
+.lv-rule {
+  background: linear-gradient(90deg, rgba(0, 47, 108, 0) 0%, rgba(157, 180, 210, 0.7) 50%, rgba(0, 47, 108, 0) 100%);
+}
+
+.card-dark {
+  background: #FFFFFF;
+  border: 1px solid #B4C7DD;
+  border-radius: 20px;
+  box-shadow: 0 1px 2px rgb(15 23 42 / .06), 0 14px 28px -18px rgb(0 47 108 / .42);
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid #B4C7DD;
+}
 
 /* LV-ORPOSANA:alku
    ─────────────────────────────────────────────────────────────────────────
@@ -276,17 +180,6 @@ h1 > span, h2 > span, h3 > span, h4 > span, button > span, summary > span {
 }
 /* LV-ORPOSANA:loppu */
 
-/* ── KOSKETUSKOKO: pieni tekstilinkki ─────────────────────────────────────────
-   Mitattu 14.9.2026 (768 px): kortin lopun tekstilinkit ("Katso kaikki",
-   "Lue lisaa") ovat 15-24 px korkeita, koska laatikko on tasan tekstirivin
-   korkuinen. WCAG 2.5.5 vaatii 44x44.
-
-   🔴 Korkeutta EI kasvateta: se tyontaisi kaiken alla olevan 24 px alaspain
-   196 paikassa. Sen sijaan piirretaan nakymaton 44 px korkea osuma-alue
-   linkin paalle. Nakyva koko ja asettelu pysyvat tasmalleen ennallaan.
-
-   🔴 Vain alle 1024 px: tyopoydalla osoitin osuu 20 px:n linkkiin hyvin, eika
-   ylimaaraista osuma-aluetta kannata jattaa sinne missa se voi peittaa muuta. */
 @media (max-width: 1023px) {
   .lv-tap { position: relative; }
   .lv-tap::after {
@@ -300,20 +193,12 @@ h1 > span, h2 > span, h3 > span, h4 > span, button > span, summary > span {
   }
 }
 
-/* Tabletti (640–1023 px, sm:grid-cols-2): pariton viimeinen kortti keskelle saman levyisenä kuin muut,
-   ei vasempaan reunaan yksin (Vesa 25.9.2026: "tabletin orpokortti keskitetään, ei venytetä").
-   Sama kuin laplandfoodin .lv-grid-3c, mutta diningin ruudukko vaihtaa kahteen sarakkeeseen jo
-   sm-rajalla ja väli on gap-8 (2rem). Käyttö: kaupunkisivun ja /cities-sivun ruudukot 20.10.2026. */
-@media (min-width: 640px) and (max-width: 1023.98px) {
-  .lv-grid-3c > :last-child:nth-child(odd) { grid-column: 1 / -1; justify-self: center; width: calc((100% - 2rem) / 2); }
-}
-
 /* LV-NAV-SANAMERKKI:alku
    Puhelin- ja tablettinavi (hampurilainen näkyy): sanamerkki keskellä vasemman napin ja oikeiden
    ohjainten välissä, koko --lv-wm-max (28 px; 768 px:stä --lv-wm-max-md, 30 px) tai pienempi vain sen
    verran, että väli kumpaankin naapuriin on vähintään 11 px.
    Rakenne: rivi .lv-navrivi > vasen ryhmä .lv-navvasen > [verkostonappi, .lv-wm-paikka > linkki > .lv-wm].
-   --lv-wm-k = sanamerkin leveys 1 px:n fontilla (Bebas Neue + tracking-wide), asetetaan .lv-wm:lle.
+   --lv-wm-k = sanamerkin leveys 1 px:n fontilla, asetetaan .lv-wm:lle.
    Valitsimissa kaksi luokkaa: ne voittavat Tailwindin yhden luokan apuluokat (text-*, gap-*, shrink-0)
    myös sivustoilla, joiden @tailwind utilities tulostuu tämän lohkon jälkeen.
    Leikkausraja 1280 px = tämän navin hampurilaisraja. */
@@ -335,19 +220,75 @@ h1 > span, h2 > span, h3 > span, h4 > span, button > span, summary > span {
 }
 /* LV-NAV-SANAMERKKI:loppu */
 
-/* LV-LOGO:alku  Uusi logo (Vesa 20.12.2026 "logo kyllä"). Sama korkeus kaikilla sivustoilla: puhelin 19 px, 768 px:stä 22,3 px,
-   linkkirivin kanssa 18,6 px (ei leveämpi kuin entinen merkki) ja 1720 px:stä 22,3 px. --lv-wm-s = kuvan leveys / korkeus.
-   Kuvan alareunassa on p-kirjaimen häntä, joten L-kirjain siirretään nappien keskilinjalle. */
-.lv-wm.lv-wm { display: inline-flex; align-items: center; gap: 0; --lv-wm-k: calc(var(--lv-wm-s) * .679); }
-.lv-wm .lv-merkki { width: calc(var(--lv-wm-k) * 1em); max-width: none; height: auto; transform: translateY(6.3%); }
-@media (min-width: 768px) { .lv-wm.lv-wm { --lv-wm-k: calc(var(--lv-wm-s) * .7433); --lv-wm-max-md: 30px; } }
-@media (min-width: 1280px) and (max-width: 1719.98px) { .lv-wm.lv-wm { --lv-wm-k: calc(var(--lv-wm-s) * .62); } }
-/* LV-LOGO:loppu */
+/* ── Vaalea pinta (BRANDIKITTI.md) ── */
+.lv-light {
+  --color-deep-night: #F1F6FC;
+  --color-night: #002F6C;
+  --color-snow: #0F172A;
+  --color-surface: #FFFFFF;
+  --color-surface-2: #E4EDF8;
+  --color-surface-3: #DCE9F7;
+  --color-asphalt: #DCE9F7;
+  --lv-ink-pink: #BE185D;
+  --lv-ink-cyan: #002F6C;
+  --lv-ink-green: #047857;
+  --lv-line: #9DB4D2;
+  --lv-fill-cyan: #002F6C;
+  background-color: #F1F6FC;
+  color: #0F172A;
+}
 
-/* Evästelipun fontti (src/shared/evasteet). Haetaan vasta, kun lippu tulee näkyviin. */
-@font-face {
-  font-family: 'Schibsted Grotesk';
-  font-weight: 400 900;
-  font-display: swap;
-  src: url('/kirje/schibsted-grotesk-latin.woff2') format('woff2');
+.lv-night,
+.lv-light .lv-night {
+  --color-deep-night: #0F172A;
+  --color-night: #0F172A;
+  --color-snow: #F9FAFB;
+  --color-surface: #161b2e;
+  --color-surface-2: #1e2440;
+  --color-surface-3: #252d4a;
+  --lv-ink-pink: #F9A8D4;
+  --lv-ink-cyan: #DCE9F7;
+  --lv-ink-green: #A7F3D0;
+  --lv-line: rgba(255, 255, 255, 0.24);
+  --lv-fill-cyan: #E2E8F0;
+  color: #F9FAFB;
+}
+
+/* Vanhojen border-white / bg-white -luokkien siisti muunnos vaalealle pohjalle (myös shared/resortHubs). */
+.lv-light :is([class~="border-white/5"], [class~="border-white/8"], [class~="border-white/10"], [class~="border-white/12"], [class~="divide-white/10"] > *) {
+  border-color: #C9DAEE;
+}
+.lv-light :is([class~="border-white/15"], [class~="border-white/20"], [class~="border-white/25"]) {
+  border-color: #B4C7DD;
+}
+.lv-light :is([class~="border-white/30"], [class~="border-white/35"], [class~="border-white/40"], [class~="border-white/45"], [class~="border-white/50"], [class~="border-white/60"]) {
+  border-color: #9DB4D2;
+}
+.lv-light :is([class~="bg-white/5"], [class~="bg-white/8"], [class~="bg-white/10"], [class~="bg-white/[0.05]"], [class~="bg-white/[0.04]"], [class~="bg-white/[0.06]"]) {
+  background-color: #EFF5FC;
+}
+.lv-light :is([class~="bg-white/[0.03]"], [class~="bg-white/[0.02]"]):not(.lv-night *, .lv-night) {
+  background-color: #FFFFFF;
+  border-color: #B4C7DD;
+  box-shadow: 0 1px 2px rgb(15 23 42 / .06), 0 14px 28px -18px rgb(0 47 108 / .42);
+}
+.lv-light .lv-night :is([class*="border-white/"], [class*="bg-white/"], [class~="divide-white/10"] > *) {
+  border-color: revert-layer;
+  background-color: revert-layer;
+}
+.lv-band { background: #E4EDF8; }
+
+/* Korea katkeaa vain sanojen välistä, pitkä sana katkeaa silti eikä leikkaudu. */
+html:lang(ko) { word-break: keep-all; overflow-wrap: break-word; }
+
+/* Uutisosio (src/news/news.css) vaalealla brändikitillä. */
+.lv-light .nw {
+  --night: #E4EDF8;
+  --surface: #FFFFFF;
+  --surface2: #EFF5FC;
+  --onNight: #0F172A;
+  --onNightMuted: #334155;
+  --lineNight: #B4C7DD;
+  --pink: #BE185D;
+  --sheet: #FFFFFF;
 }

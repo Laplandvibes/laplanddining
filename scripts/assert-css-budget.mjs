@@ -26,11 +26,11 @@ import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 const DIR = 'dist/assets';
-// Nykyinen koko ~117 kt. Raja on 15 % alle sen, mutta selvasti yli
-// alaskannatun buildin (~72 kt), jotta normaali vaihtelu ei laukaise tata.
-const MIN_BYTES = 99_000;
-// Luokat jotka tulevat VAIN taman sivuston src/:sta -- ei shared/:sta.
-const REQUIRED = ['text-night', 'text-cream', 'bg-warm-ink'];
+// Uusi ilme 25.12.2026: sivuston omat osat ovat dining.css:ssa (ld-*), ja Tailwindin luokkia on vahemman kuin ennen.
+const MIN_BYTES = 75_000;
+// Luokat jotka tulevat VAIN taman sivuston src/:sta -- ei shared/:sta. Kaksi ensimmaista on tyylitiedostosta, kolmas ja neljas
+// Tailwindin skannauksesta (components/Navbar.tsx), joten portti huomaa yha, jos src/ jaa skannaamatta.
+const REQUIRED = ['ld-rk-ruudukko', 'ld-minne', 'top-\\[67px\\]', 'w-\\[460px\\]'];
 
 const files = readdirSync(DIR).filter((f) => /^index-.*\.css$/.test(f));
 if (files.length !== 1) {

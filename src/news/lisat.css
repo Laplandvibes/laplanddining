@@ -1,0 +1,31 @@
+/* Uutispohjan lisät (Hero 23.12.2026). Ladataan news.css:n jälkeen, joten yhteisen pohjan päivitys ei poista näitä. */
+
+/* Tietolaatikko riveinä: otsake vasemmalla, tieto oikealla, ohut viiva välissä. Ei ruutuja. Otsakkeiden palsta on kaikilla riveillä yhtä leveä,
+   vähintään 84 px (MITAT.md) ja enintään 38 %. Koot tulevat jutun mitoista (mitat.css). */
+.nw .nwa .nw-facts:not(.nw-facts-bars) .nw-facts-rows{display:grid;grid-template-columns:fit-content(38%) minmax(0,1fr);gap:0 16px;margin:0}
+/* Puhelimella otsakkeelle 45 %, jotta pitkä yhdyssana (viikonloppulippu) ei katkea viimeisestä kirjaimesta. */
+@media(max-width:639.98px){.nw .nwa .nw-facts:not(.nw-facts-bars) .nw-facts-rows{grid-template-columns:fit-content(45%) minmax(0,1fr)}}
+.nw .nwa .nw-facts:not(.nw-facts-bars) .nw-fact{display:grid;grid-template-columns:subgrid;grid-column:1/-1;align-items:baseline;gap:0 16px;margin:0;padding:9px 0;background:none;border:0;border-radius:0}
+.nw .nwa .nw-facts:not(.nw-facts-bars) .nw-fact + .nw-fact{border-top:1px solid #C3D4E8}
+.nw .nwa .nw-facts:not(.nw-facts-bars) .nw-fact:last-child{padding-bottom:0}
+.nw .nwa .nw-facts:not(.nw-facts-bars) .nw-fact:first-child{padding-top:0}
+.nw .nwa .nw-facts:not(.nw-facts-bars) .nw-facts-title + .nw-facts-rows > .nw-fact:first-child{padding-top:9px;border-top:1px solid #C3D4E8}
+.nw .nwa .nw-facts:not(.nw-facts-bars) .nw-fact dt{min-width:84px;margin:0;font-size:var(--k5);line-height:var(--r5);font-weight:450;color:#475569;overflow-wrap:break-word;hyphens:auto}
+.nw .nwa .nw-facts:not(.nw-facts-bars) .nw-fact dd{margin:0;font-size:var(--k5);line-height:var(--r5);font-weight:650;color:#0F172A;overflow-wrap:break-word;hyphens:manual;text-wrap:pretty}
+.nw .nwa .nw-facts.nw-facts-pitka:not(.nw-facts-bars) .nw-fact dt{font-weight:650;color:#0F172A}
+.nw .nwa .nw-facts.nw-facts-pitka:not(.nw-facts-bars) .nw-fact dd{font-weight:450}
+.nw .nwa .nw-facts:not(.nw-facts-bars) .nw-fact dd :is(.nw-fact-head){font-size:inherit;line-height:inherit;font-weight:700}
+.nw .nwa .nw-facts:not(.nw-facts-bars) .nw-fact > dd:only-child{grid-column:1/-1}
+/* Pitkät tiedot: puhelimella otsake jää omalle rivilleen, muuten tekstipalsta olisi vain muutaman sanan levyinen. */
+@media(max-width:559.98px){
+  .nw .nwa .nw-facts.nw-facts-pitka .nw-fact{display:block}
+  .nw .nwa .nw-facts.nw-facts-pitka:not(.nw-facts-bars) .nw-fact dt{margin:0 0 2px}
+}
+@media(min-width:760px){
+  .nw .nwa .nw-facts:not(.nw-facts-bars) .nw-facts-rows{gap:0 28px}
+  .nw .nwa .nw-facts:not(.nw-facts-bars) .nw-fact{grid-template-columns:subgrid;gap:0 28px}
+}
+
+/* Kuva tekstin sisällä: koko 3:2-kuva näkyy kaikilla leveyksillä. Kehys ja kuvateksti ovat samat kuin pääkuvassa (mitat.css). */
+.nwa .nwa-kuva--tekstissa{margin:24px 0 var(--v-kuva)}
+.nwa .nwa-kuva--tekstissa img{aspect-ratio:3/2}

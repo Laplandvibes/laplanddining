@@ -1,5 +1,6 @@
 /**
- * Uutisosio — tietomalli (kopioitu laplandflights.fi:n mallista 24.9.2026).
+ * Uutisosio — tietomalli (kopioitu laplandflights.fi:n mallista 24.9.2026; laplandskiresorts.com
+ * 28.9.2026 laplandworkin kopiosta + laplandnaturen isot/AVIF-herot, a6547fe).
  *
  * Kaksi tiedostotyyppiä per juttu, ei koskaan tekstiä koodissa:
  *   articles/<slug>/meta.json   kieliriippumaton: päivä, kuva + lisenssikuitti, lähteet, upotukset
@@ -28,7 +29,7 @@ export type NewsBlock =
    *  tekstin sisällä: ryömittävä runko poimii tekstin sellaisenaan, ja markdown-merkit
    *  ("[..](..)") näkyisivät siellä raakana. `href` ilman kieliprefiksiä. */
   | { t: 'link'; text: string; label: string; href: string }
-  /** Sivuston oma komponentti (tässä: aitakuva). Kieliriippumaton data meta.jsonin
+  /** Sivuston oma komponentti (laplandnaturella aitakuva; skiresortsilla ei vielä upotuksia). Kieliriippumaton data meta.jsonin
    *  `embeds[id]`:ssä, kielikohtaiset tekstit tässä lohkossa.
    *  🔴 `items` on laplandnaturen lisäys flightsin malliin (24.9.2026): kuvan selitteet
    *  ovat lukijalle näkyvää tekstiä, ja `items`-nimisenä ne kulkevat portin läpi
@@ -53,6 +54,8 @@ export interface NewsText {
 export interface PhotoCredit {
   author: string;
   license: string;
+  /** Kuvaa on rajattu: lisenssi vaatii maininnan. */
+  cropped?: boolean;
   licenseUrl: string;
   /** Kuvan sivu lähteessä (Commons-tiedostosivu tms.). */
   sourceUrl: string;
@@ -85,6 +88,15 @@ export interface NewsHero {
   src: string;
   /** Pieni versio kortteihin (800 px). */
   srcSmall: string;
+  /**
+   * laplandnature 26.9.2026 (Vesa: "pikselöityy"): 2 000 px:n näytöllä 1600 px:n kuva venyi.
+   * Isoin versio (2400 px) juttusivun herolle; kortit eivät tarvitse sitä.
+   */
+  srcLarge?: string;
+  /** Isoimman version leveys, kun alkuperäinen on alle 2400 px (oletus 2400). */
+  srcLargeWidth?: number;
+  /** Sama kolmen koon sarja AVIF-muodossa (800 / 1600 / 2400), sama järjestys kuin webp. */
+  avif?: { small: string; src: string; large: string };
   width: number;
   height: number;
   /** object-position 16:9-kehyksessä, kun kuva on eri kuvasuhteessa (vain näyttö, tiedostoa ei rajata). */
@@ -103,6 +115,12 @@ export interface NewsMeta {
   embeds?: Record<string, Record<string, unknown>>;
   /** Kontekstuaalinen mainosruudukko jutun alla (sivustokohtainen). */
   ads?: Record<string, unknown>;
+  /**
+   * Jakokortti (scripts/news-prerender.mjs → routes.json → scripts/og/gen_page_cards.mjs).
+   * `hero` = kortin oma kuva, kun jutun hero on CC BY-SA (§34.2, laplandskiresorts 2.10.2026);
+   * ilman sitä kortti tehdään jutun herosta. `credit` on kortin kuvan kuitti (ei näy sivulla).
+   */
+  ogCard?: { line: string; focus?: string; hero?: string; credit?: Omit<PhotoCredit, 'licenseUrl'> & { licenseUrl?: string } };
 }
 
 export interface NewsUi {
@@ -132,5 +150,10 @@ export interface NewsUi {
     latest: string;
     allNews: string;
     moreNews: string;
+    /** Tekijärivin tiedot (TekijaRivi.tsx), samat sanat kuin hubin artikkeleissa, ja BY- ja BY-SA-kuvan merkintä "rajattu". */
+    readTime: string;
+    minShort: string;
+    writtenIn: string;
+    cropped: string;
   };
 }

@@ -1,9 +1,8 @@
 {
   "home": {
     "title": "Restauranger i Levi, Rovaniemi och finska Lappland",
-    "description": "Handplockade restauranger i finska Lappland: kåtaeldar, samisk matkultur och fine dining i Rovaniemi, Levi och Inari, med riktiga gästcitat och menylänkar.",
-    "heroH1": "Upptäck Lapplands bästa restauranger",
-    "heroLead": "Riktiga, handplockade restauranger i hela finska Lappland – från traditionell samisk fine dining till matlagning över kåtaeld och arktiska råvaror du inte hittar någon annanstans.",
+    "description": "Restauranger i finska Lappland. Mat vid elden i kåta, samisk mat och fine dining i Rovaniemi, Levi och Inari, med Google-betyg, öppettider och menylänkar.",
+    "heroH1": "Restauranger i Levi, Rovaniemi och finska Lappland",
     "heroCities": {
       "title": "Var ska vi äta?",
       "lead": "Välj en ort och se vilka restauranger i vår guide som har öppet just nu.",
@@ -11,128 +10,92 @@
       "openCount": "{{count}} öppna",
       "openNow": "Öppet nu",
       "until": "till kl. {{time}}",
-      "andMore_one": "och en till",
-      "andMore_other": "och {{count}} till",
       "nextOpen": "Öppnar härnäst",
       "at": "kl. {{time}}",
       "tomorrowAt": "i morgon kl. {{time}}",
       "dayAt": "på {{day}} kl. {{time}}",
       "noHours": "Inga öppettider att visa just nu.",
       "read": "Öppettider från Google, uppdaterade {{d}}",
-      "pictured": "På bilden: {{name}}",
-      "priceAt": "Priser och lediga rum: {{partner}}",
-      "disclosure": "Partnerlänk: vi får en liten provision om du bokar. Det kostar dig inget extra.",
       "openCount_one": "{{count}} öppen",
       "openCount_other": "{{count}} öppna"
     },
     "heroAlt": "Interiör från en restaurang i Lappland",
-    "heroCtaExplore": "Utforska alla restauranger",
-    "heroCtaStay": "Bo nära maten",
     "heroCtaFine": "Fine dining i Lappland",
-    "picksKicker": "Redaktionens val",
     "picksHeadline": "Börja med dessa sex",
-    "picksLead": "Samisk fine dining, kåtaeldar och kök uppe på fjället. Sex ställen vi själva skulle boka först.",
+    "picksLead": "Sex restauranger i olika delar av Lappland. Boka bord i god tid, för många ställen är små.",
     "picksCtaAll": "Se alla {{count}} restauranger",
-    "midnightKicker": "Sommar i Lappland",
     "midnightHeadline1": "Middag utomhus,",
     "midnightHeadline2": "när solen inte går ner.",
-    "midnightBadge": "Rovaniemi, 6 juni–7 juli",
     "midnightBody": "I Rovaniemi går solen inte ner från 6 juni till 7 juli. Längre norrut varar det längre. Då kan du äta på terrassen på kvällen och läsa menyn utan lampa. Kolla öppettiderna, för en del restauranger har stängt på sommaren.",
     "midnightCtaGuide": "Läs sommarens matguide",
     "midnightCtaStays": "Hitta sommarboenden",
-    "cuisineHeadline": "Höjdpunkter i köket",
-    "cuisineLead": "Tre pelare i Lapplands unika matscen.",
+    "cuisineHeadline": "Vad man äter i Lappland",
+    "cuisineLead": "Tre sätt att äta i Lappland.",
     "cuisineCards": [
       {
         "title": "Fine dining",
-        "desc": "Prisbelönta avsmakningsmenyer som förvandlar arktiska råvaror till kulinarisk konst. Från samiska traditioner till nordisk innovation."
+        "desc": "Middagar i flera rätter med ren, fisk och bär. Restaurangen visar meny och pris på sin egen webbplats."
       },
       {
-        "title": "Kåtaupplevelse",
-        "desc": "Ät inne i en traditionell samisk kåta runt öppen eld. Flamgrillad lax, ren och vilt i en oförglömlig stämning."
+        "title": "Middag i kåta",
+        "desc": "I kåtan sitter man runt elden, och maten tillagas intill den. Ofta serveras lax eller ren."
       },
       {
-        "title": "Arktiska råvaror",
-        "desc": "Vilda örter, ren, insjöfisk, hjortron och svamp plockade från orörd arktisk vildmark. Extremt lokalt, säsongsbetonat och rent."
+        "title": "Råvaror från Lappland",
+        "desc": "Ren, insjöfisk, hjortron, lingon och svamp. På sommaren och hösten är många av dem färska."
       }
     ],
-    "destinationsHeadline": "Bläddra efter destination",
-    "destinationsLead": "Välj en stad och se vad som står på bordet.",
-    "statsVerified": "Utvalda restauranger",
-    "statsDestinations": "Destinationer",
-    "statsYear": "Uppdaterad i år",
-    "stayKicker": "Bo där du äter",
+    "destinationsHeadline": "Restauranger i Lappland ort för ort",
+    "destinationsLead": "Välj en ort så ser du restaurangerna där.",
     "stayHeadline": "Boka ett hotell nära kvällens bord",
-    "stayLead": "Middagar i Lappland drar ofta ut på tiden och slutar långt från stan. Det smartaste är ett boende på gångavstånd från restaurangen, och Sembo ger dig den tydligaste överblicken över vad som faktiskt finns ledigt intill varje kåta, fjällhotell och isrestaurang.",
-    "stayAffiliateNote": "Affiliatelänkar – vi kan få provision utan att det kostar dig något extra.",
+    "stayLead": "Om du bor nära restaurangen behöver du ingen bil på kvällen. Se hotell ort för ort.",
+    "stayAffiliateNote": "Länkarna är partnerlänkar. Vi får en liten provision på bokningen, och du betalar samma pris.",
     "stayAffiliateLink": "Varför vi länkar så här",
-    "toursKicker": "Ät med en guide",
-    "toursHeadline": "Matturer, matlagningskurser & bryggeribesök",
-    "toursLead": "För dig som vill ha sammanhang till måltiden – samiska smakvandringar, lappländska matlagningskurser, bryggerimiddagar och laxupplevelser. Bokas via GetYourGuide med fri avbokning fram till 24 timmar innan.",
-    "tourLinks": [
-      "Matturer i Lappland",
-      "Matlagningskurser",
-      "Mat & dryck i Rovaniemi",
-      "Mat & dryck i Levi"
-    ],
     "faq": {
-      "eyebrow": "Vanliga frågor",
       "headline": "Vanliga frågor om att äta i Lappland",
-      "lead": "De frågor resenärer oftast ställer innan de bokar bord i Lappland – de kända ställena, signaturrätten, kåtaeldarna och att äta under midnattssolen.",
+      "lead": "Svar innan du bokar bord.",
       "stillWonderingKicker": "Undrar du fortfarande?",
       "stillWonderingBodyPrefix": "Mejla ",
       "stillWonderingBodySuffix": ", vi svarar oftast samma dag.",
       "items": [
         {
-          "question": "Vilken är den mest kända restaurangen i Lappland?",
-          "answer": "Restaurant Aanaar i Inari är en av Lapplands mest kända fine dining-restauranger. Den hyllar det samiska matarvet med avsmakningsmenyer byggda kring fisk som dragits upp ur Enare träsk samma morgon, handplockade vilda örter och ren från lokala renskötare."
+          "question": "Var i Lappland finns det fine dining?",
+          "answer": "I Enare finns restaurangen Aanaar och i Rovaniemi finns flera. Där äter man många rätter, med ren, fisk och bär. Boka bord i förväg och meddela allergier."
         },
         {
           "question": "Vad är poronkäristys?",
-          "answer": "Poronkäristys är Lapplands mest ikoniska rätt – tunt skavd ren som fräses i smör och serveras med potatismos och lingonsylt. Enkelt, ärligt och djupt tillfredsställande. Du hittar den överallt, från vägkrogar till fine dining-salar."
+          "answer": "Renskav (poronkäristys) är tunna skivor renkött som tillagas i panna. Till det äter man potatismos och lingon. Det finns på de flesta restauranger i Lappland."
         },
         {
-          "question": "Vad är en kåtamiddag?",
-          "answer": "En kåta är ett traditionellt samiskt tält med öppen eld i mitten. Kåtarestauranger som Kammi på Hullu Poro i Levi här sitter du på renfällar runt elden medan rökt lax, renkorv och grillat vilt tillagas framför dig – en fast meny kostar runt 64 € per person."
+          "question": "Hur är det att äta i en kåta?",
+          "answer": "Kåtan är samernas traditionella bostad, med en eld i mitten. Du sitter runt elden, och maten tillagas där. I Levi kan du äta i kåta på Saamen Kammi. Fråga restaurangen om pris och lediga tider."
         },
         {
           "question": "När är bästa tiden att äta utomhus i Lappland?",
           "answer": "Från juni till augusti, när kvällarna är ljusa. I Rovaniemi går solen inte ner från 6 juni till 7 juli, och längre norrut varar det längre. Fråga restaurangen när terrassen är öppen. Ta med en jacka, för nätterna är svala."
         },
         {
-          "question": "Vilka lokala råvaror bygger Lapplands mat på?",
+          "question": "Vad äter man i Lappland?",
           "answer": "Ren, sik, röding och lax. Dessutom lingon, blåbär och hjortron samt svamp från skogen. Hjortronen mognar på myrarna i juli och äts som sylt på vintern."
         }
       ]
     }
   },
   "restaurants": {
-    "title": "Restauranger i och kring finska Lappland",
-    "description": "Handplockade restauranger ort för ort: Rovaniemi, Levi, Saariselkä, Inari, Ylläs med flera. Google-betyg, riktiga gästcitat och menylänkar.",
-    "heroKicker": "Arktisk matguide",
-    "heroH1": "Alla restauranger",
-    "heroLeadTemplate": "{{restaurantCount}} handplockade restauranger på {{cityCount}} destinationer i och kring Lappland. Google-betyg, riktiga gästcitat och en menylänk där köket publicerar sin meny – i par med ett hotell inom gångavstånd.",
-    "heroChipKota": "Kåtamiddag",
-    "heroChipWilderness": "Vildmark",
-    "heroChipArctic": "Arktis",
+    "title": "Alla restauranger i Lappland, betyg och menyer",
+    "description": "Restauranger i Lappland ort för ort. Rovaniemi, Levi, Saariselkä, Inari, Ylläs med flera. Google-betyg, menylänkar och ett hotell i närheten.",
+    "heroH1": "Alla restauranger i Lappland",
+    "heroLeadTemplate": "Listan har {{restaurantCount}} restauranger och {{cityCount}} orter. För de flesta ser du öppettider, Google-betyg och en länk till menyn.",
     "filterAll": "Alla städer",
     "showAllInCity": "Visa alla {{count}} restauranger i {{city}}",
-    "cityTopPickLabel": "Stadens topptips",
     "cityRestaurantsSingular": "restaurang",
     "cityRestaurantsPlural": "restauranger",
     "websiteLabel": "Besök webbplatsen",
     "mapsLabel": "Öppna i Maps",
-    "readReviews": "Läs alla {{count}} recensioner på Google →",
-    "googleReview": "Google-recension →",
-    "stayKicker": "Bo nära de här borden",
-    "stayHeadlineTemplate": "Boka hotell i {{city}}, promenera till middagen",
-    "stayBtnTemplate": "Bläddra bland boenden i {{city}}",
-    "foodToursBtnTemplate": "Matturer i {{city}}",
-    "stayNearby": "Bo i närheten",
-    "stayInTemplate": "Bo i {{city}}",
-    "bottomHeadlineTemplate": "Kurerat från {{count}} riktiga restauranger",
-    "bottomLead": "Katalogen är hämtad från Google Places (betyg × antal recensioner, snabbmatskedjor borträknade) och sedan redaktionellt topp-1-utvald per stad. Varje citat på den här sidan kommer från en riktig Google-recension. Uppdaterad {{date}}.",
-    "bottomPartner": "Är du restaurangägare? Annonser märkta Utvald partner får redaktionell text, menytips och ett uppgraderat kort.",
+    "foodToursBtnTemplate": "Matturer ({{city}})",
+    "bottomHeadlineTemplate": "Så valde vi {{count}} restauranger",
+    "bottomLead": "Listan bygger på betygen på Google och antalet recensioner. Vi tog inte med snabbmatskedjor. På varje ort lyfte vi fram en favorit. Uppdaterad {{date}}.",
+    "bottomPartner": "Äger du en restaurang? Som partner får du ett större kort, en egen presentation och utvalda rätter ur menyn.",
     "cityVibes": {
       "Rovaniemi": "Lapplands största stad, flest restauranger",
       "Levi": "Restauranger intill backarna",
@@ -154,26 +117,24 @@
       "Salla": "En fjällby nära östgränsen",
       "Posio": "Sjöar och hantverk, nära Riisitunturi"
     },
-    "editorsPick": "Redaktionens val",
+    "editorsPick": "Vi rekommenderar",
     "menuLabel": "Meny",
     "menuLabelPdf": "Meny (PDF)",
-    "introP1": "Betygen är Googles egna och länkar direkt till recensionerna de kommer från.",
-    "introP2": "Öppettiderna följer säsongen, och i Lappland kan \"stängt för säsongen\" betyda månader. Kolla restaurangens egen sida innan du kör iväg."
+    "introP1": "Betygen kommer från Google. Via länken kan du läsa recensionerna själv.",
+    "introP2": "Många restauranger har stängt en del av året. Kolla öppettiderna på restaurangens egen webbplats innan du åker."
   },
   "cities": {
     "title": "Var man äter i finska Lappland, ort för ort",
     "description": "Restauranger i Rovaniemi, Levi, Ylläs, Saariselkä, Enare, Kemi och åtta orter till i finska Lappland, var och en på en egen sida. Betyg och menylänkar.",
-    "h1": "Lappland, ort för ort",
-    "lead": "{{count}} restauranger på {{cities}} destinationer, varje ort på en egen sida.",
-    "moreLead": "Muonio, Hetta, Salla och Posio har tillsammans för få bord för en egen sida. De finns ändå med på hela listan.",
+    "h1": "Var man äter i finska Lappland",
+    "lead": "{{count}} restauranger, {{cities}} orter. Varje ort har en egen sida.",
+    "moreLead": "Restaurangerna i Muonio, Hetta, Salla och Posio hittar du i hela listan.",
     "shared": {
-      "kicker": "Var man äter",
       "countLabel": "{{count}} restauranger i {{at}}",
       "countLabel_one": "En restaurang i {{at}}",
-      "bestRated": "Högst betyg {{rating}}",
-      "hoursNote": "Öppettiderna följer säsongen. Kolla restaurangens egen sida innan du kör dit.",
+      "hoursNote": "Öppettiderna varierar med årstiden. Kolla dem på restaurangens egen webbplats.",
       "stayHeadline": "Bor du i {{at}}?",
-      "stayLead": "Boka rum nära borden ovan.",
+      "stayLead": "Se rum nära restaurangerna.",
       "stayCta": "Hitta boende i {{at}}",
       "otherCities": "Ät någon annanstans i Lappland",
       "allRestaurants": "Alla restauranger →",
@@ -181,275 +142,268 @@
     },
     "rovaniemi": {
       "name": "Rovaniemi",
-      "title": "Restauranger i Rovaniemi: var man äter",
-      "description": "Åtta restauranger i Rovaniemi, från renfilé på Valtakatu till ett koreanskt kök på Korkalonkatu. Betyg, recensionscitat och menylänkar.",
+      "title": "Restauranger i Rovaniemi, Finland. Var man äter",
+      "description": "Åtta restauranger i Rovaniemi, från renfilé på Valtakatu till ett koreanskt kök på Korkalonkatu. Google-betyg och menylänkar.",
       "h1": "Restauranger i Rovaniemi",
-      "tagline": "Lapplands tätaste klunga av bord: fem av dem ryms på fyra gator.",
-      "intro": "Rovaniemi är den enda staden i Lappland där man väljer restaurang till fots. Nili och Arctic Restaurant ligger nästan mitt emot varandra på Valtakatu och sköter ren och hjortron. Ett par hundra meter bort är Roka Street Bistro på Ainonkatu och Cafe & Bar 21 på Rovakatu de rum dit lokalborna går en vanlig tisdag. Och när det har blivit nog med ren lagar Hanki på Korkalonkatu koreanskt.",
+      "tagline": "I centrum kan du välja restaurang till fots.",
+      "intro": "Nili och Arctic Restaurant ligger nära varandra på Valtakatu och har ren och annan lappländsk mat. Roka Street Bistro ligger på Ainonkatu och Cafe & Bar 21 på Rovakatu. Koreansk mat får du på Hanki på Korkalonkatu.",
       "know": [
-        "De fem restaurangerna i centrum ligger inom 500 m från varandra, så hela urvalet är en promenad.",
-        "Tre ligger utanför centrum: Sky Kitchen & View 2,4 km, Kotahovi 6,8 km längs vägen till Tomtens by och All About Salmon i själva byn.",
-        "Hanki på Korkalonkatu är koreansk, inte lappländsk, och ligger i samma täta centrum som de andra."
+        "De fem restaurangerna i centrum ligger inom 500 meter.",
+        "Tre ligger längre bort. Sky Kitchen & View ligger på Ounasvaara, Kotahovi på vägen till Jultomtens verkstadsby och All About Salmon i själva verkstadsbyn.",
+        "Boka bord i mycket god tid i december."
       ],
       "at": "Rovaniemi"
     },
     "levi": {
       "name": "Levi",
-      "title": "Restauranger i Levi: var man äter",
-      "description": "Åtta restauranger i Levi. De flesta ligger i byns centrum och en uppe på fjället. Betyg och länkar till menyerna.",
+      "title": "Restauranger i Levi, Finland. Var man äter",
+      "description": "Åtta restauranger i Levi. Panoramasalen på fjället, italienskt vid backarna och Sirkka bys egna ställen.",
       "h1": "Restauranger i Levi",
       "tagline": "Restauranger i byn och en uppe på fjället.",
-      "intro": "Byn vid fjällets fot heter officiellt Sirkka, och nästan varje adress säger det. Panoramic Restaurant TUIKKU ligger uppe på fjället, 2,4 km från centrum. Ämmilä och Wanha Hullu Poro är grannar på Rakkavaarantie, Ristorante Renna gör italienskt en gata bort, och Saamen Kammi, Boneless och Kekäle fyller centrum.",
+      "intro": "De flesta restaurangerna ligger i byns centrum. Ämmilä och Wanha Hullu Poro ligger sida vid sida på Rakkavaarantie, och Ristorante Renna serverar italiensk mat. Saamen Kammi, Boneless och Kekäle ligger också i närheten. Panoramic Restaurant TUIKKU ligger uppe på fjället.",
       "know": [
-        "På Levis postadresser står Sirkka eller Kittilä. Det är samma ort: byn heter Sirkka, kommunen Kittilä.",
-        "Kittilä kyrkby ligger 17 km bort och har inte en enda restaurang på den här sajten.",
-        "Panoramic Restaurant TUIKKU ligger 2,4 km från byns centrum, uppe på fjället: planera hur du tar dig dit och tillbaka."
+        "I adresserna står det Sirkka eller Kittilä. Båda betyder Levi.",
+        "Kittilä kyrkby är en annan plats, 17 km från Levi.",
+        "Till Tuikku måste du ta dig upp på fjället. Tänk i förväg ut hur du kommer ner på kvällen."
       ],
       "at": "Levi"
     },
     "yllas": {
       "name": "Ylläs",
-      "title": "Restauranger i Ylläs: var man äter",
+      "title": "Restauranger i Ylläs, Finland. Var man äter",
       "description": "Sju restauranger i Ylläs, fördelade mellan Äkäslompolo och Ylläsjärvi på var sin sida av fjället, samt en på toppen. Betyg och menylänkar.",
       "h1": "Restauranger i Ylläs",
-      "tagline": "Två byar, ett fjäll och ungefär 11 km mellan ditt bord och det andra.",
-      "intro": "Ylläs är inte en by utan två, på var sin sida av fjället. I norra Äkäslompolo finns Ravintola Rouhe, Ylläksen Eväskori & Joiku Pub och Los Lompolo's; i södra Ylläsjärvi Ravintola Otso och Restaurant Ylläskota. Däremellan är Ylläskammis adress själva fjälltoppen.",
+      "tagline": "Restauranger i två byar och en på fjällets topp.",
+      "intro": "Ylläs har två byar på var sin sida av fjället. I Äkäslompolo finns Ravintola Rouhe, Ylläksen Eväskori & Joiku Pub och Los Lompolo's. I Ylläsjärvi finns Ravintola Otso och Restaurant Ylläskota. Ylläskammi ligger på fjällets topp.",
       "know": [
-        "Äkäslompolo och Ylläsjärvi ligger ungefär 11 km isär runt fjället. Kolla vilken by din restaurang ligger i innan du åker.",
-        "Ylläskammi ligger uppe på fjället, inte i någon av byarna.",
-        "Ylläs betyder Äkäslompolo på den här sajten när ingen by nämns, men Ylläsjärvi nämns alltid."
+        "Kolla vilken by restaurangen ligger i. Mellan byarna behöver du bil eller buss.",
+        "Ylläskammi ligger uppe på fjället, så kolla öppettiderna och vädret.",
+        "Om ingen by nämns ligger restaurangen i Äkäslompolo."
       ],
       "at": "Ylläs"
     },
     "saariselka": {
       "name": "Saariselkä",
-      "title": "Restauranger i Saariselkä: var man äter",
-      "description": "Åtta restauranger i Saariselkä, alla inom gångavstånd: ett hotellkök, en gastropub, en lávvu och byns hamburgerställe.",
+      "title": "Restauranger i Saariselkä, Finland. Var man äter",
+      "description": "Åtta restauranger i Saariselkä, alla inom gångavstånd. Ett hotellkök, en gastropub, en lávvu och byns hamburgerställe.",
       "h1": "Restauranger i Saariselkä",
-      "tagline": "En liten fjällby där varje bord ligger inom gångavstånd.",
-      "intro": "Saariselkä är kompakt nog att valet blir en promenad och inte en bilresa, och två av ställena ligger på samma gata. Spannet är brett: Fieno och Gáldu serverar vid bordet, Kieppi Kitchen & Bar är Wilderness Hotel Kieppis restaurang, och ScanBurger, Lieggâ Láávu och Bistro & Cafe Kuukkeli står för det snabba. Gastropub Giitu för Google under Enare, men den ligger i Saariselkä.",
+      "tagline": "En liten by där du når alla restauranger till fots.",
+      "intro": "Fieno och Gáldu har bordsservering. Kieppi Kitchen & Bar ligger i Wilderness Hotel Kieppi. En snabb måltid får du på ScanBurger, Lieggâ Láávu eller Bistro & Cafe Kuukkeli. Även Gastropub Giitu ligger i Saariselkä.",
       "know": [
-        "Kieppi Kitchen & Bar är restaurangen inne på Wilderness Hotel Kieppi vid Raitopolku.",
-        "Allt på den här sidan ligger inne i byn. Närmaste flygplats är Ivalo, ungefär 25 minuter bort.",
-        "Saariselkä hör till Enare kommun, så på andra håll förs det ofta under Enare."
+        "Kieppi Kitchen & Bar är hotellets restaurang på Raitopolku.",
+        "Från Ivalo flygplats är det cirka 25 km till Saariselkä.",
+        "Saariselkä hör till Enare (Inari) kommun. Därför kan det stå Inari i adresserna."
       ],
       "at": "Saariselkä"
     },
     "inari": {
       "name": "Enare",
-      "title": "Restauranger i Enare: var man äter",
-      "description": "Restauranger i Enare kommun: Aanaar och Restaurant Aurora i Enare by, två restauranger vid älven i Ivalo och Muotkan Ruoktu längs vägen mot Karigasniemi.",
+      "title": "Restauranger i Enare, Finland. Var man äter",
+      "description": "Restauranger i Enare kommun. Aanaar och Restaurant Aurora i Enare by, två restauranger vid älven i Ivalo och Muotkan Ruoktu längs vägen mot Karigasniemi.",
       "h1": "Restauranger i Enare",
-      "tagline": "Finlands största kommun. Fyra kök, och mycket väg emellan.",
-      "intro": "Enare är Finlands största kommun, och restaurangerna fördelar sig mellan olika byar. I själva Enare by ligger fine dining-restaurangen Aanaar vid vattnet på Saarikoskentie och Restaurant Aurora på Hotel Inari på Inarintie 40, på gångavstånd från varandra. Omkring 40 km söderut i Ivalo ligger både Kultahippu och Arctic River Resort vid Ivalo älv, medan Muotkan Ruoktu ligger 55 km norr om Enare by längs vägen mot Karigasniemi.",
+      "tagline": "Restaurangerna finns på tre platser, och avstånden mellan dem är långa.",
+      "intro": "I Enare by finns Aanaar och Ravintola Aurora på Hotelli Inari. De ligger på gångavstånd från varandra. Kultahippu och Arctic River Resort ligger i Ivalo, cirka 40 km söderut. Muotkan Ruoktu ligger vid vägen mot Karigasniemi, 55 km från Enare.",
       "know": [
-        "I Enare by ligger Aanaar och Hotel Inaris Restaurant Aurora på gångavstånd från varandra. Till Ivalo och Muotkan Ruoktu behöver du bil eller buss.",
-        "Kultahippu och Arctic River Resort ligger i Ivalo vid Ivalo älv, cirka 40 km söder om Enare by.",
-        "Muotkan Ruoktu ligger 55 km norr om Enare by längs vägen mot Karigasniemi, ungefär 40 minuter med bil."
+        "Till Ivalo och Muotkan Ruoktu behöver du bil eller buss.",
+        "Kultahippu och Arctic River Resort ligger vid älven Ivalojoki.",
+        "Ring Muotkan Ruoktu innan du kör dit, för vägen är lång."
       ],
       "at": "Enare"
     },
     "kemi": {
       "name": "Kemi",
-      "title": "Restauranger i Kemi: var man äter",
-      "description": "Fem restauranger i Kemi vid Bottenviken: paviljongen vid havet, två på Valtakatu och ett kök i hamnen. Betyg och menylänkar.",
+      "title": "Restauranger i Kemi, Finland. Var man äter",
+      "description": "Fem restauranger i Kemi vid Bottenviken. Paviljongen vid havet, två på Valtakatu och ett kök i hamnen. Betyg och menylänkar.",
       "h1": "Restauranger i Kemi",
-      "tagline": "En stad vid havet, och borden följer vattnet.",
-      "intro": "Kemi äter längs två linjer: stranden och huvudgatan. Kemin Puistopaviljonki och Pizzeria San Milano delar samma adress vid havet på Meripuistonpolku, och Sataman Krouwi ja Perämeren Jähti ligger nere i hamnen. I centrum står Pieni Lohikäärme och Ravintola Mori mitt emot varandra över Valtakatu.",
+      "tagline": "Restauranger vid havet och i centrum.",
+      "intro": "Puistopaviljonki och Pizzeria San Milano ligger vid havet på Meripuistonpolku. Sataman Krouwi ja Perämeren Jähti ligger i hamnen. Pieni Lohikäärme och Ravintola Mori ligger i centrum på Valtakatu.",
       "know": [
-        "Två av dem delar en adress vid havet: Puistopaviljonki och San Milano.",
-        "Kemi ligger vid huvudbanan från Helsingfors, så det är en av få lappländska städer man når utan bil.",
-        "Hamnrestaurangen lever på en annan säsong än de i centrum: på vintern drar SnowCastle folket."
+        "Puistopaviljonki och San Milano har samma adress.",
+        "Du kan ta tåget till Kemi, och stationen ligger i centrum.",
+        "Restaurangen i hamnen ligger nära snöslottet LumiLinna. På vintern är det som mest folk där."
       ],
       "at": "Kemi"
     },
     "tornio": {
       "name": "Torneå",
-      "title": "Restauranger i Torneå: var man äter",
-      "description": "Fem restauranger i Torneå vid svenska gränsen, tre av dem på samma gata. Betyg, citat och länkar till deras egna menyer.",
+      "title": "Restauranger i Torneå, Finland. Var man äter",
+      "description": "Fem restauranger i Torneå vid svenska gränsen, tre av dem på samma gata. Google-betyg och länkar till deras egna menyer.",
       "h1": "Restauranger i Torneå",
-      "tagline": "En gränsstad där tre av fem delar en gata.",
-      "intro": "Utbudet i Torneå är ovanligt tätt: Ravintola Umpitunneli, Mustaparran Päämaja och Tmi Hevi Pizza ligger alla på Hallituskatu, ett par minuter från varandra. Ravintola Golden Flower ligger på Eliaksenkatu, och Amico fyller ut listan på Torikatu. På andra sidan älven ligger Haparanda, som är Sverige och har en egen sida.",
+      "tagline": "Tre av de fem restaurangerna ligger på samma gata.",
+      "intro": "Ravintola Umpitunneli, Mustaparran Päämaja och Tmi Hevi Pizza ligger på Hallituskatu. Golden Flower ligger på Eliaksenkatu och Amico på Torikatu. På andra sidan älven ligger Haparanda i Sverige, som har en egen sida.",
       "know": [
-        "Tre av dem ligger på Hallituskatu, så du hinner läsa alla tre menyerna på en promenad.",
-        "Haparanda ligger över bron och i Sverige: annan valuta, och klockan går tillbaka en timme.",
-        "Torneå och Haparanda fungerar i praktiken som en stad, så ett bord på andra sidan är en promenad, inte en resa."
+        "De tre restaurangerna på Hallituskatu ligger nära varandra.",
+        "I Haparanda betalar man i kronor, och klockan ligger en timme efter den finska.",
+        "Du kan gå över till Haparanda och äta. Ha pass eller id-kort med dig."
       ],
       "at": "Torneå"
     },
     "haparanda": {
       "name": "Haparanda",
-      "title": "Restauranger i Haparanda",
-      "description": "Fem restauranger i Haparanda mitt emot Torneå: hotellet vid torget, en klassiker 15 km uppströms, sushi och thai. Betyg och menylänkar.",
+      "title": "Restauranger i Haparanda. Var man äter",
+      "description": "Fem restauranger i Haparanda mitt emot Torneå. Hotellet vid torget, en klassiker 15 km uppströms, sushi och thai. Betyg och menylänkar.",
       "h1": "Restauranger i Haparanda",
-      "tagline": "Över bron från Torneå: i praktiken samma stad, på papperet ett annat land.",
-      "intro": "Haparanda ligger i Sverige, vilket ändrar tre praktiska saker: priserna är i kronor, klockan går en timme efter Finland, och centrum delas ändå med Torneå. Haparanda Stadshotell ligger vid torget, Leilani och Haparanda Sushi & Indiskt ett par gator bort, och Cape East ute på Sundholmen. Kukkolaforsen ligger 15 km uppströms och är en medveten utflykt snarare än en promenad.",
+      "tagline": "På den svenska sidan, på gångavstånd från Torneå.",
+      "intro": "Haparanda Stadshotell ligger vid torget. Leilani och Haparanda Sushi & Indiskt ligger några gator bort, och Cape East ligger på Sundholmen. Kukkolaforsen ligger 15 km norrut vid älven.",
       "know": [
-        "Sverige, inte Finland: priser i SEK, och lokal tid ligger en timme efter Torneå.",
-        "Kukkolaforsen ligger 15 km norrut längs älven. Planera för bil.",
-        "Finland och Sverige är båda med i Schengen; att gå över från Torneå tar minuter."
+        "Priserna är i svenska kronor. Klockan ligger en timme efter den finska.",
+        "Till Kukkolaforsen behöver du bil.",
+        "Vid gränsen kontrolleras vanligtvis inga papper. Ha ändå pass eller id-kort med dig."
       ],
       "at": "Haparanda"
     },
     "sodankyla": {
       "name": "Sodankylä",
-      "title": "Restauranger i Sodankylä: var man äter",
-      "description": "Fem restauranger i Sodankylä, tre av dem längs Ishavsvägen genom orten. Betyg, citat och länkar till deras egna menyer.",
+      "title": "Restauranger i Sodankylä, Finland. Var man äter",
+      "description": "Fem restauranger i Sodankylä, tre av dem längs Ishavsvägen genom orten. Google-betyg och länkar till deras egna menyer.",
       "h1": "Restauranger i Sodankylä",
-      "tagline": "Ett stopp vid Ishavsvägen, och det mesta ligger längs den.",
-      "intro": "Sodankylä är halvvägs på den långa körningen norrut, och restaurangerna ställer upp sig därefter: Sodankylän turkinpippuri, Ravintola RuusuSuola och Sodankylän Olohuone Tähti ligger alla vid Jäämerentie, vägen som till slut når Ishavet. Tori-Kioski Mikkola och Piitsi Pubi fyller ut vid sidan av huvudvägen.",
+      "tagline": "Ett bra ställe att äta på när du kör norrut.",
+      "intro": "Sodankylän turkinpippuri, Ravintola RuusuSuola och Sodankylän Olohuone Tähti ligger på Jäämerentie, som går genom byn. Tori-Kioski Mikkola och Piitsi Pubi ligger lite vid sidan av.",
       "know": [
-        "Tre av dem ligger vid Jäämerentie, huvudvägen genom orten, så det är lätt att kombinera med en körpaus.",
-        "Orten fylls i mitten av juni under Midnattssolens filmfestival; bord blir knappa den veckan.",
-        "Luosto ligger ungefär 32 km bort och har en egen sida."
+        "Restaurangerna på Jäämerentie är lätta att stanna till vid på vägen.",
+        "I juni är det filmfestival. Boka bord i god tid då.",
+        "Luosto har en egen sida."
       ],
       "at": "Sodankylä"
     },
     "pyhatunturi": {
       "name": "Pyhätunturi",
-      "title": "Restauranger vid Pyhätunturi",
-      "description": "Sex ställen att äta på vid Pyhätunturi och runt Pelkosenniemi: ett kafé vid nationalparkens port, ett hotellkök och en bistro i den gamla prästgården.",
-      "h1": "Restauranger vid Pyhätunturi",
-      "tagline": "En nationalparksby där ett av borden står i den gamla prästgården.",
-      "intro": "Pyhä är en liten ort vid kanten av nationalparken Pyhä-Luosto, i Pelkosenniemi kommun. Café Loimu ligger vid Luontotie intill parkporten; Ravintola Popolo och Restaurant CAMP Kitchen & Bar delar hotelladressen på Kultakeronkatu i centrum. Två till ligger utanför orten: Bistro Vanha Pappila på Kirkkotie och Sunday Morning Resort.",
+      "title": "Restauranger i Pyhä (Pyhätunturi), Finland. Var man äter",
+      "description": "Sex ställen att äta på vid Pyhätunturi och runt Pelkosenniemi. Ett kafé vid nationalparkens port, ett hotellkök och en bistro i den gamla prästgården.",
+      "h1": "Restauranger i Pyhätunturi",
+      "tagline": "En by intill nationalparken.",
+      "intro": "Café Loimu ligger på Luontotie nära nationalparkens entré. Ravintola Popolo och CAMP Kitchen & Bar ligger i hotellet på Kultakeronkatu. Bistro Vanha Pappila och Sunday Morning Resort ligger längre bort, ute i byarna.",
       "know": [
-        "Pyhä hör till Pelkosenniemi kommun, så i en del adresser står Pelkosenniemi i stället för Pyhätunturi.",
-        "Vanha Pappila och Sunday Morning Resort ligger nere i byarna, inte uppe i orten.",
-        "Luosto är den andra halvan av samma nationalpark, 21 km bort, och har en egen sida."
+        "Pyhä ligger i Pelkosenniemi kommun, så det kan stå Pelkosenniemi i adresserna.",
+        "Till Vanha Pappila och Sunday Morning Resort behöver du bil.",
+        "Luosto ligger på andra sidan av samma nationalpark och har en egen sida."
       ],
       "at": "Pyhätunturi"
     },
     "luosto": {
       "name": "Luosto",
-      "title": "Restauranger i Luosto: var man äter",
-      "description": "Fyra ställen att äta på i Luosto, den lugnare halvan av Pyhä-Luosto: hotellets kelorestaurang, gårdens kök och stoppet vid backen.",
+      "title": "Restauranger i Luosto, Finland. Var man äter",
+      "description": "Fyra ställen att äta på i Luosto, den lugnare halvan av Pyhä-Luosto. Hotellets kelorestaurang, gårdens kök och matstället vid backen.",
       "h1": "Restauranger i Luosto",
-      "tagline": "Nationalparkens lugnare halva: fyra kök, ingen kö.",
-      "intro": "Luosto är den mindre och lugnare av Pyhä-Luostos två orter, och listan är kort nog att läsas på en minut. Restaurant Punakettu ligger vid Luostontie, Keloravintola Lapland Hotels Luostotunturi vid Luppokeino och Luoston Hovi vid Ellitsantie, och Skiknööli är stoppet vid backen. Luosto hör till Sodankylä kommun, så flera adresser säger Sodankylä.",
+      "tagline": "En liten by, fyra ställen att äta på.",
+      "intro": "Restaurant Punakettu ligger på Luostontie och Luoston Hovi på Ellitsantie. Skiknööli ligger intill backarna. Restaurangen i torrfura på Lapland Hotels Luostotunturi öppnar på beställning, men i hotellets Bistro kan du äta även annars.",
       "know": [
-        "Med bara fyra ställen på listan lönar det sig att boka i förväg under de fulla skidveckorna.",
-        "På postadresserna står det ofta Sodankylä. Själva orten ligger ungefär 32 km bort.",
-        "Pyhä ligger 21 km tvärs över parken och har en egen sida."
+        "Boka bord i god tid under sportlovsveckorna, för platserna är få.",
+        "I adresserna kan det stå Sodankylä, eftersom Luosto ligger i Sodankylä kommun.",
+        "Pyhä har en egen sida."
       ],
       "at": "Luosto"
     },
     "ruka": {
       "name": "Ruka",
-      "title": "Restauranger i Ruka: var man äter",
-      "description": "Tolv restauranger i Ruka by och runt fjället: en viltrestaurang, färsk pasta, en backrestaurang, hotellkök och ett hus vid sjön.",
+      "title": "Restauranger i Ruka, Finland. Var man äter",
+      "description": "Tolv restauranger i Ruka by och runt fjället. En viltrestaurang, färsk pasta, en backrestaurang, hotellkök och ett hus vid sjön.",
       "h1": "Restauranger i Ruka",
-      "tagline": "Byn vid fjällets fot, och borden strax bortom den.",
-      "intro": "De flesta av Rukas bord ligger på kort promenadavstånd från varandra, i byn nedanför framsidans backar. På Rukatunturintie ligger Restaurant Burger Cafe & Bar Ruka, Pizzeria Ruka, Riipisen Riistaravintola, Ravintola Vespino och Talonpöytäs kafé i köpcentret Kumpare; på Rukankyläntie Colorado Bar & Grill Ruka, Ravintola Kaltiokivi på Scandic Rukahovi och Rinneravintola Piste. Längre ut ligger Royal Ruka på fjällets södra sida, Ruka Treks kafé på Vuosselintie, CAMP Kitchen & Bar i Ruka Valley och Iisakin Talo vid sjön Rukajärvi.",
+      "tagline": "De flesta restaurangerna ligger i byn intill backarna.",
+      "intro": "På Rukatunturintie ligger Burger Cafe & Bar Ruka, Pizzeria Ruka, Riipisen Riistaravintola, Ravintola Vespino och kaféet på Talonpöytä. På Rukankyläntie ligger Colorado Bar & Grill, Kaltiokivi på Scandic och Rinneravintola Piste. Längre bort ligger Royal Ruka, kaféet hos Ruka Trek, CAMP Kitchen & Bar i Ruka Valley och Iisakin Talo vid Rukajärvi.",
       "know": [
-        "Ruka hör till Kuusamo, så i adresserna står Kuusamo eller Rukatunturi, trots att Kuusamo stad ligger 22 km söderut.",
-        "Vissa kök håller stängt under delar av hösten och öppnar igen i november inför skidsäsongen, så kolla restaurangens egen sida innan du åker dit.",
-        "Kuusamo stad har sin egen sida, med restaurangerna 22 km söder om backarna."
+        "I adresserna kan det stå Kuusamo. Kuusamo centrum ligger 22 km söder om Ruka.",
+        "En del restauranger har stängt på hösten och öppnar när skidsäsongen börjar.",
+        "Restaurangerna i centrala Kuusamo har en egen sida."
       ],
       "at": "Ruka"
     },
     "kuusamo": {
       "name": "Kuusamo",
-      "title": "Restauranger i Kuusamo: var man äter i centrum",
-      "description": "Fem ställen att äta på i Kuusamo stad, 22 km söder om Ruka: två lunchbufféer, ett franskt kafé, en pubrestaurang och en sportbar på spahotellet.",
+      "title": "Restauranger i Kuusamo, Finland. Var man äter",
+      "description": "Fem ställen att äta på i Kuusamo stad, 22 km söder om Ruka. Två lunchbufféer, ett franskt kafé, en pubrestaurang och en sportbar på spahotellet.",
       "h1": "Restauranger i Kuusamo",
-      "tagline": "Kuusamo centrum, 22 km söder om Rukas backar.",
-      "intro": "Kuusamo stad ligger 22 km söder om Rukas backar, och borden här håller andra tider än skidortens. Talonpöytä på Kirkkotie och Torin Vintti på övervåningen i Torikeskus serverar båda lunchbuffé på vardagar, The French Café på Kitkantie bakar bakverk och ordnar söndagsbrunch en gång i månaden, och Wanha Mestari på Ouluntaival är pubrestaurangen. O'Learys ligger på spahotellet Holiday Club Kuusamon Tropiikki, cirka 4 km norr om centrum.",
+      "tagline": "En stad 22 km söder om Ruka.",
+      "intro": "Talonpöytä och Torin Vintti serverar lunchbuffé på vardagar. The French Café bakar sina bakverk själv. Wanha Mestari är en pubrestaurang. O'Learys ligger på spahotellet Kuusamon Tropiikki, cirka 4 km från centrum.",
       "know": [
-        "Ruka ligger 22 km norr om stan och har sin egen sida.",
-        "I centrum har de flesta ställen öppet på dagtid: lunchbufféerna serverar bara på vardagar, så planera middagen i förväg.",
-        "Kuusamo hör till Norra Österbotten och inte till egentliga Lappland."
+        "Ruka har en egen sida.",
+        "Lunchbufféerna är bara öppna på vardagar. Kolla i förväg var du kan äta middag.",
+        "Kuusamo ligger i Norra Österbotten, söder om gränsen till Lappland."
       ],
       "at": "Kuusamo"
     },
     "kemijarvi": {
       "name": "Kemijärvi",
-      "title": "Restauranger i Kemijärvi: var man äter",
-      "description": "Fem restauranger i Kemijärvi, alla inom 800 m från varandra i centrum. Betyg, citat och länkar till deras egna menyer.",
+      "title": "Restauranger i Kemijärvi, Finland. Var man äter",
+      "description": "Fem restauranger i Kemijärvi, alla inom 800 m från varandra i centrum. Google-betyg och länkar till deras egna menyer.",
       "h1": "Restauranger i Kemijärvi",
-      "tagline": "Hela urvalet ryms på 800 meter.",
-      "intro": "Kemijärvi är sajtens mest gångvänliga stad: varje restaurang här ligger inom 800 meter från de andra i centrum, två av dem som grannar på Vapaudenkatu. Mestarin Kievari ligger på Kirkkokatu, Jauri Resort och Restaurant Susa's Bistro några minuter bort, och Rosa Pizza Kebab och Pizza Mestarit täcker vardagen.",
+      "tagline": "Alla restauranger ligger nära varandra i centrum.",
+      "intro": "Mestarin Kievari ligger på Kirkkokatu. Susa's Bistro och Rosa Pizza Kebab ligger sida vid sida på Vapaudenkatu. Jauri Resort och Pizza Mestarit ligger några minuters promenad bort.",
       "know": [
-        "Alla ligger inom 800 m, så du hinner titta på varje meny under en promenad.",
-        "Susa's Bistro och Rosa Pizza Kebab är grannar på Vapaudenkatu.",
-        "Kemijärvi ligger vid järnvägen, så det går att ta sig dit utan bil."
+        "Restaurangerna ligger inom 800 meter från varandra.",
+        "I en liten stad kan köket stänga tidigt, så kolla tiderna.",
+        "Du kan också ta tåget till Kemijärvi."
       ],
       "at": "Kemijärvi"
     }
   },
   "fineDining": {
     "title": "Fine dining i och kring Lappland",
-    "description": "De högst rankade i vårt Lapplandsurval, sorterade efter Google-betyg: matsalar, vildmarkskök och kåtabord, med gästcitat och menylänkar.",
+    "description": "Restaurangerna i Lappland med högst Google-betyg. Matsalar, vildmarkskök och kåtabord, med länkar till recensioner och menyer.",
     "heroH1": "Fine dining i och kring Lappland",
-    "heroLeadTemplate": "Lapplands högst betygsatta bord, valda ur {{count}} restauranger: matsalar, vildmarkskök och kåtaeldar.",
-    "websiteLabel": "Webbplats",
-    "mapsLabel": "Maps",
-    "stayInTemplate": "Bo i {{city}}",
-    "readAllReviews": "Läs alla {{count}} recensioner på Google →",
-    "statsAvgRating": "Genomsnittligt Google-betyg",
+    "heroLeadTemplate": "De bästa Google-betygen bland {{count}} restauranger. Här finns hotellrestauranger, små kök och kåtor.",
+    "stayInTemplate": "Bo i närheten ({{city}})",
     "introTitle": "Innan du bokar bord",
-    "introP1": "Stjärnmärket på varje kort öppnar Googles recensioner, så du ser själv var poängen kommer ifrån och hur färsk den är. Samma poäng kan ändå betyda två helt olika kvällar: en avsmakningsmeny och en slipad hotellmatsal är inte samma sak.",
-    "introP2": "Menyerna följer säsongen, så samma kök läses olika i februari och i augusti. Salarna är små och vintern fylls tidigt, så boka i tid."
+    "introP1": "Via stjärnan kommer du till recensionerna på Google. Titta också på menyn, för samma betyg kan betyda väldigt olika kvällar.",
+    "introP2": "Menyn ändras med årstiden. Många restauranger är små, så boka bord i god tid och meddela allergier."
   },
   "midnightSunDining": {
     "title": "Middag i midnattssol i Lappland",
     "description": "Var du äter under midnattssolen. Terrasser, kåtaeldar och sena middagar i Rovaniemi, Levi, Enare och Saariselkä när solen inte går ner.",
-    "heroBadge": "Rovaniemi, 6 juni–7 juli",
-    "heroH1Line1": "Middag i midnattssol",
-    "heroH1Line2": "i Lappland",
     "heroLead": "På sommaren kan du äta ute långt in på kvällen, eftersom det är ljust. I Rovaniemi går solen inte ner från 6 juni till 7 juli. Längre norrut varar det längre. Kolla restaurangens sommartider innan du åker.",
     "heroCtaWhere": "Se ställena",
     "heroCtaStays": "Hitta boende för sommaren",
-    "whyKicker": "Vad som förändras",
     "whyHeadline": "När solen aldrig går ner",
     "whyParagraphs": [
-      "Norrsken, snö och ren i mörkret: så är Lappland nio månader om året. De andra tre månaderna är något helt annat – och matkulturen reser sig för att möta dem.",
+      "På sommaren är det lugnare i Lappland än på vintern. En del restauranger har stängt, och en del öppnar terrassen.",
       "I Rovaniemi går solen inte ner mellan 6 juni och 7 juli, och i Enare varar den nattlösa tiden från slutet av maj till slutet av juli. Klockan ett på natten kan du läsa en meny utomhus utan ficklampa. Terrasser som stänger klockan 21 på vintern håller öppet till midnatt. Kåtor kör sommarmiddagar vid tider som känns omöjliga.",
       "På sommaren finns det ofta insjöfisk och färskpotatis på menyn. Hjortronen mognar i slutet av juli, sedan blåbären och svampen i augusti."
     ],
     "citiesHeadline": "Fyra städer, fyra sätt att äta solen",
-    "citiesLead": "Var och en ger dig en egen vinkel på middag i midnattssol. Kombinera måltiden med ett boende inom gångavstånd – det här är fönstren då rätt hotell betyder lika mycket som rätt bord.",
+    "citiesLead": "Bo på gångavstånd från restaurangen, så slipper du köra bil på kvällen.",
     "summerCities": [
       {
         "name": "Rovaniemi",
-        "angle": "Terrasser vid älven",
-        "body": "Kemijoki och Ounasjoki möts i centrum – terrassborden på Nili och Roka håller öppet medan solen slingrar över älven klockan ett på natten. Beställ lax som fångats samma morgon."
+        "angle": "Vid älven",
+        "body": "Älvarna Kemijoki och Ounasjoki möts intill centrum. Ät i centrum och promenera sedan längs stranden i solen."
       },
       {
         "name": "Levi",
-        "angle": "Middagar på fjälltopp",
-        "body": "Hullu Poros terrass + Levis gondol i sommartrafik ger dig 360° fjällvyer med lappländska smårätter. Ta med ett lager extra – även klockan två på natten kan det sjunka till 8 °C."
+        "angle": "Vid fjällets fot",
+        "body": "I Levi by finns många restauranger, och en del har öppet även på sommaren. Före middagen kan du gå upp på fjället."
       },
       {
         "name": "Inari",
-        "angle": "Midnattsgrillar vid Enare träsk",
-        "body": "Aanaar serverar en sommaravsmakningsmeny byggd kring insjöfisk som dragits upp samma morgon. Ät ute mot sjön medan solen snuddar vid horisonten utan att någonsin dyka under."
+        "angle": "Nära Enare träsk",
+        "body": "Ravintola Aanaar serverar fisk och annan mat från norr. Boka bord i förväg och kolla sommartiderna."
       },
       {
         "name": "Saariselkä",
-        "angle": "Vildmarkskåtor med solen fortfarande uppe",
-        "body": "Pirkon Pirtti och Star Arctic gör renmiddagar över öppen eld vid tider som känns omöjliga – start klockan elva på kvällen som slutar i fullt dagsljus. Kåtaröken mot den gyllene himlen är fotot."
+        "angle": "Intill nationalparken",
+        "body": "I Saariselkä når du restaurangerna till fots. Ät efter turen och ta dig sedan upp på Kaunispää på kvällen för att se utsikten."
       }
     ],
-    "stayInTemplate": "Bo i {{city}}",
+    "stayInTemplate": "Bo i närheten ({{city}})",
     "summerFoodTours": "Matturer på sommaren",
     "bottomHeadline": "Bygg din midnattssolsresa",
-    "bottomLead": "Kombinera de här borden med resten av den lappländska sommaren – fjällvandringar, sjöbad klockan elva på kvällen och den sällsynta stillheten i en arktisk midsommar. Börja med restaurangerna du vill ha och boka resten runt dem.",
+    "bottomLead": "Välj först restaurang och boka sedan boende i närheten.",
     "bottomCtaBrowse": "Bläddra bland alla restauranger",
-    "bottomCtaArctic": "Läs om arktiska råvaror"
+    "bottomCtaArctic": "Läs om arktiska råvaror",
+    "heroH1": "Middag i midnattssol i Lappland"
   },
   "foodHistory": {
     "title": "Lapplands mathistoria och det samiska köket",
-    "description": "Hur överlevnad i Arktis formade Lapplands mat: samiska mattraditioner, renskötsel, rökt fisk, vilda bär, kåtans eld och det nya nordiska köket.",
-    "heroH1": "En historia berättad genom mat",
-    "heroLead": "Hur tusentals år av arktisk överlevnad formade en av världens mest särpräglade matkulturer.",
-    "intro": "Röken stiger från en kåtaeld innan solen är helt uppe. Renköttsremsor torkar under takfoten på en trästuga. En lax glider genom älvdimman. I Lappland började maten aldrig i köket – den började på marken. Det här är berättelsen om varför.",
+    "description": "Hur överlevnad i Arktis formade Lapplands mat. Samiska mattraditioner, renskötsel, rökt fisk, vilda bär, kåtans eld och det nya nordiska köket.",
+    "heroH1": "Lapplands mathistoria och det samiska köket",
+    "heroLead": "Vad man åt i Lappland förr och hur det syns på restaurangerna i dag.",
+    "intro": "I Lappland räckte åkrarna inte till för att föda människorna. Maten kom från älvarna, sjöarna, skogen och renen.",
     "sections": [
       {
         "title": "Jordbruk fungerade aldrig här. Jakt, fiske och insamling gjorde det.",
         "paragraphs": [
-          "Närmaste åker som ger något ligger hundratals kilometer söderut, och även då bara ibland. Så såg vardagen ut i tusentals år.",
-          "Maten kom från det som fanns nära – älvar täta av lax och röding, skogar med vilt och vilda bär, tundra där renen rörde sig med årstiderna. För samerna, urfolket i norra Europa, var maten aldrig skild från marken. Den <em>var</em> marken.",
-          "Det finska köket längre söderut växte fram ur jordbruk som går tillbaka till förhistorien. Men i norr var odling aldrig pålitlig. Jakt, fiske och insamling var ingen bisak. De var hela planen."
+          "Sommaren är kort i norr, och frosten kan ta skörden. Därför odlade man bara lite säd.",
+          "Älvarna gav lax och sik, skogarna vilt och bär. Samerna är norra Europas urfolk, och deras mat har kommit från samma platser i tusentals år.",
+          "Maten måste bevaras till vintern. Kött och fisk torkades, saltades och röktes. Samma metoder används fortfarande."
         ],
         "figures": [
           {
@@ -466,9 +420,9 @@
       {
         "title": "Renen var aldrig bara kött",
         "paragraphs": [
-          "Förhållandet mellan samer och ren går mycket längre tillbaka än renskötseln gör. Men skötselmodellen som vi känner den tog form på 1800-talet, när den ersatte jakt och fiske som huvudnäring i östra Sápmi. Relationen har aldrig bara handlat om kött – päls, horn, senor och ben kom alla till användning.",
-          "Till skillnad från Norge och Sverige är renskötseln i Finland inte förbehållen samerna – vilken EU-medborgare som helst kan delta med rätt tillstånd. Men kunskapen, bandet till marken och traditionerna som får renköttet att smaka som det gör kommer från århundraden av samisk förvaltning.",
-          "Signaturrätten är <strong>poronkäristys</strong>: tunt skavd ren som fräses i smör och serveras med potatismos och lingonsylt. Enkelt, ärligt, djupt mättande. Du hittar den på varenda restaurang i Lappland, från vägkrogar till fine dining-salar."
+          "Allt på renen användes. Köttet blev mat, skinnen kläder och hornen verktyg. Först jagade man renar, och senare började man hålla dem i hjordar.",
+          "I Finland får även andra än samer äga renar. Renskötselåret 2024–2025 fanns det 4 197 renägare. Renarna sköts inom renbeteslag, och antalet renar har en övre gräns.",
+          "Den mest kända renrätten är <strong>renskav</strong> (poronkäristys). Det är tunna skivor ren med potatismos och lingon. Det finns på de flesta restauranger i Lappland."
         ],
         "figures": [
           {
@@ -501,9 +455,9 @@
       {
         "title": "Det här är levande traditioner, inte rekonstruktioner",
         "paragraphs": [
-          "Lax, sik, abborre, röding och gädda bar familjerna genom de mörkaste vintrarna och de ljusaste midnattssolssomrarna. Fiskerätter tillhörde familjer vid älven i århundraden, avgjorda av släktled och sedvänja, inte av pengar.",
-          "De traditionella teknikerna lever kvar i restaurangerna. Lax flamgrillad på en träspjäla bredvid öppen eld. Sik rökt i näver. Fisksoppa gjord fyllig med grädde och färsk dill. Det här är inga \"rekonstruktioner\" av gamla recept – de är levande traditioner, förda vidare från generation till generation.",
-          "Enare träsk, Finlands tredje största sjö, ger en del av den finaste sötvattenfisken i Europa. Restaurant Aanaar i Inari bygger hela avsmakningsmenyer kring det som lokala fiskare drar upp ur dess vatten samma morgon."
+          "Lax, sik, röding, abborre och gädda har varit viktig mat året runt. Fisken fångades med nät, håv och fördämningar.",
+          "Loimulohi är lax som tillagas på en träbräda bredvid elden. Siken röks, och i laxsoppan finns grädde och dill. De här rätterna får du på många restauranger.",
+          "I Enare träsk fiskar man sik, röding och öring. Fråga restaurangen varifrån dagens fisk kommer."
         ],
         "quote": "Lapplands vatten har alltid varit det andra skafferiet."
       },
@@ -511,7 +465,7 @@
         "title": "Arktis guld mognar ett par veckor om året",
         "paragraphs": [
           "I skogarna växer blåbär och lingon, på myrarna hjortron. På sensommaren plockar man karljohan och kantareller.",
-          "Hjortronet har en särskild plats. Kallat <strong>lakka</strong> på finska växer det bara på arktiska och subarktiska myrar, mognar under ett par veckor i juli och går inte att odla kommersiellt. Dess bärnstensfärg, honungssötma och sällsynthet gör det till \"Arktis guld\". Du hittar det i desserter, likörer och som garnering på nästan varje fine dining-restaurang i Lappland.",
+          "Hjortron heter <strong>lakka</strong> eller hilla på finska. De mognar under några veckor i juli och plockas för hand. Därför är de dyra. Hjortron äts ofta med kaffeost (leipäjuusto).",
           "Bären fryses in eller kokas till sylt inför vintern. Därför finns de på menyerna året runt."
         ],
         "quote": "Gå genom en lappländsk skog i sensommaren och du går genom en mataffär."
@@ -519,18 +473,18 @@
       {
         "title": "Noma ändrade hur Lappland såg på sin egen bakgård",
         "paragraphs": [
-          "Rökning, torkning, saltning – tekniker födda ur nödvändighet, inte kreativitet. Kryddor utöver salt var nästan okända. Maten var ärlig och närande, men ingen lade upp den på handgjord keramik.",
-          "Det ändrades med den nynordiska rörelsen. När Noma i Köpenhamn började hylla extremt lokala, plockade råvaror på 2000-talet började kockar i hela Norden se på sina egna bakgårdar med nya ögon. I Lappland fann de råvaror som större delen av världen aldrig smakat och traditioner redan århundraden gamla.",
-          "I dag gör restauranger som Aanaar i Inari, Nili i Rovaniemi och Gustav i Rovaniemi något anmärkningsvärt: de hedrar samiska traditioner samtidigt som de tänjer på vad arktisk mat kan vara. En renrätt på Aanaar är inte bara mat – det är en berättelse om urfolksarv, miljöförvaltning och kulinarisk nytolkning på en och samma tallrik."
+          "Förr var maten enkel. Det viktigaste var att den höll sig och höll hungern borta.",
+          "På 2000-talet gjorde restaurangen Noma i Köpenhamn nordiska råvaror kända. Även kockarna i Lappland började använda mer fisk, bär och örter från det egna området.",
+          "Nu kan du på många restauranger äta en middag där gamla råvaror har tillagats på ett nytt sätt. Aanaar ligger i Enare och Nili i Rovaniemi."
         ],
         "quote": "Under större delen av sin historia handlade det lappländska köket om konservering och om att mätta människor."
       },
       {
         "title": "I århundraden var kåtan hem, kök och samlingsplats",
         "paragraphs": [
-          "Det är <strong>kåtan</strong> – ett traditionellt samiskt tält, konformat, med en eldstad i mitten. I århundraden var kåtan hem, kök och samlingsplats. Mat lagades över öppen låga, historier berättades, röken bar böner mot himlen.",
-          "I dag håller kåtarestauranger som Kammi på Hullu Poro i Levi traditionen vid liv. Du sitter på renfällar runt en sprakande eld medan rökt lax, renkorv och grillat vilt tillagas framför dig. Måltiden kostar runt 64 € per person, men stunden är svår att prissätta.",
-          "Det är det här som gör att äta i Lappland annorlunda. Det handlar inte bara om vad som ligger på tallriken – det är elden, röken, snön utanför, norrskenet ovanför och de tusentals år av mänsklig uppfinningsrikedom som gjorde måltiden möjlig."
+          "<strong>Kåtan</strong> är samernas traditionella bostad. Den är konformad, och elden brinner i mitten. I kåtan bodde man, lagade mat och tog emot gäster.",
+          "En del restauranger serverar middag i en kåta. I Levi kan du göra det på Saamen Kammi. Du sitter runt elden, och maten tillagas framför dig.",
+          "Klä dig i lager, för nära elden är det hett och vid dörren svalt. Röklukten fastnar i kläderna."
         ],
         "quote": "Kanske är den mest särpräglade matupplevelsen i Lappland inte en restaurang alls."
       }
@@ -539,117 +493,116 @@
     "chaptersLabel": "I den här berättelsen"
   },
   "localFood": {
-    "title": "Lokal mat i Lappland: ren, bär, fisk",
-    "description": "Vad 'lokalt' betyder på en meny i Lappland: frigående renar, röding, hjortron, lingon, vild svamp och plockade örter, säsong för säsong.",
-    "heroH1": "Lokal mat & råvaror",
-    "heroLead": "Varför Lappland ger några av de renaste, mest näringstäta råvarorna på jorden – och hur finsk livsmedelsproduktion sätter standarden för renhet.",
-    "intro": "En fiskare drar upp en röding ur Enare träsk före soluppgången. Kocken i grannbyn vet om det inom tjugo minuter. Livsmedelskedjan i Lappland är så kort – och det är därför maten smakar som den gör.",
+    "title": "Lokal mat i Lappland. Ren, bär och fisk",
+    "description": "Vad ”lokalt” betyder på en meny i Lappland. Frigående renar, röding, hjortron, lingon, vild svamp och plockade örter, säsong för säsong.",
+    "heroH1": "Lokal mat i Lappland",
+    "heroLead": "Vad som hamnar på tallriken från Lapplands skogar, sjöar och renbeten, och när.",
+    "intro": "Fisk, ren, bär och svamp kommer ofta från trakten. Här ser du när varje råvara är färsk.",
     "sections": [
       {
-        "title": "Vem som helst får plocka var som helst, oavsett vem som äger marken",
+        "title": "Alla får plocka bär och svamp",
         "paragraphs": [
-          "Sensommaren i en lappländsk skog är, i praktiken, matinköp. Allemansrätten, <strong>jokamiehenoikeus</strong>, gör det möjligt: vem som helst, lokalbo eller besökare, får gå, plocka och samla var som helst i naturen oavsett vem som äger marken.",
+          "I Finland får alla gå i skogen och plocka bär och svamp. Det behövs inget tillstånd. Det här kallas allemansrätten. Den gäller inte på tomter och åkrar.",
           "I Finlands skogar mognar varje år uppskattningsvis 500 miljoner kilo vilda bär. Av dem plockas 3–10 procent.",
-          "Många av Lapplands bästa restauranger har professionella plockare på lönelistan, som tillbringar sommaren på fjället och i kanten av gammelskogen. \"Farm-to-table\" beskriver det inte. Det här är skog-till-bord – och skogen börjar bakom köksdörren."
+          "Restaurangerna köper också bär och svamp av plockare. Om du plockar själv, ät bara arter som du är helt säker på."
         ],
         "quote": "Plocka bara de bär och svampar som du känner till."
       },
       {
         "title": "Nät på morgonen, soppa på bordet till kvällen",
         "paragraphs": [
-          "Enare träsk ger röding, sik och öring. Nordligaste Finland är fullt av sjöar med vatten renare än de flesta länder kan föreställa sig.",
-          "Den finska fisketraditionen här uppe är nästan i hushållsskala – nät läggs på morgonen, soppa på bordet till kvällen. Lax rökt i näver. Sik loimu-grillad på en träspjäla bredvid öppen eld. Grädde och dill flyter i soppan.",
-          "I Torneälvdalen, på gränsen mellan Finland och Sverige, lever den gamla lippokalastus-traditionen kvar: ett långskaftat nät som doppas mot strömmen från en träplattform. Vid Kukkolaforsen på den svenska sidan kan du köpa den rökta fisken på plats att ta med hem från middagen."
+          "Från Enare träsk kommer sik, röding och öring. Från andra sjöar kommer siklöja, abborre och gädda.",
+          "Fisken tillagas vid elden, röks och kokas till soppa. Siklöjorna steks i smör och äts hela.",
+          "I Torne älv fångar man sik med lippo, en håv med långt skaft. På sommaren kan du titta på fisket vid Kukkolaforsen."
         ],
         "quote": "Torneälven är en av Europas få laxälvar där vild lax fortfarande fångas ur genuint vilda bestånd."
       },
       {
-        "title": "Inget spannmålsuppfött djur kommer i närheten",
+        "title": "Renarna betar fritt",
         "paragraphs": [
           "Renarna går fritt i skogar och på fjäll. De äter lav, gräs, löv och svamp. Renskötarna samlar ihop dem vid renskiljningar.",
           "Renkött är magert och smakar lite som vilt. Av det gör man renskav, rökt kött, soppa och korv.",
-          "Finlands rennäring drivs genom 54 renbeteslag med lagstadgade maxantal för hjordarna. Höstens skiljningar avgör hur många som kan slaktas för att hålla hjordarna friska och landskapet i balans. Den årliga produktionen ligger runt 2 miljoner kilo kött."
+          "Antalet renar har en övre gräns, som är 203 700 livrenar i hela området. Det produceras 1,6–2 miljoner kilo renkött per år."
         ],
         "quote": "Varenda ren i finska Lappland lever fritt."
       },
       {
-        "title": "Ett vilt blåbär har 3–4 gånger mer antocyaniner än ett odlat",
+        "title": "Vilda blåbär är blå också inuti",
         "paragraphs": [
-          "Antibiotikaanvändningen i djurhållningen är bland de lägsta i Europa. Kalla vintrar fungerar som naturlig skadedjursbekämpning – insekter som plågar varmare klimat överlever helt enkelt inte den arktiska kylan. Resultatet är mindre kemiska ingrepp och renare råvaror.",
-          "Kranvattnet går att dricka överallt i landet. I Lappland kommer det direkt från några av de renaste grundvattenkällorna på kontinenten – ofta samma vatten som föll som snö på en renbetesmark två dagar tidigare.",
+          "Blåbär från skogen är mörkblå inuti och färgar fingrarna. Odlade amerikanska blåbär är ljusa inuti. I Lappland får du oftast skogsblåbär på tallriken.",
+          "Kranvattnet går bra att dricka, så på restaurangen kan du be om vatten i kanna.",
           "Bären äts i gröt, i paj och till kött. Vill du köpa med dig bär hem? Frysta och torkade finns i mataffären."
         ],
         "quote": "Finskt jordbruk använder mindre bekämpningsmedel per hektar än nästan något annat EU-land."
       }
     ],
     "ingredientsHeadline": "Lapplands råvaror",
-    "ingredientsLead": "Vad som hamnar på din tallrik – och var det kommer ifrån.",
+    "ingredientsLead": "Åtta råvaror och deras säsong.",
     "seasonLabel": "Säsong",
     "ingredients": [
       {
         "name": "Ren",
         "fact": "Renkött finns året runt. Den mest kända rätten är renskav med potatismos och lingon. Prova även torkat och rökt renkött.",
-        "season": "Året runt (höstslakt)"
+        "season": "Året runt"
       },
       {
         "name": "Röding och lax",
         "fact": "Röding och sik fiskas i Lapplands sjöar. Laxen på restaurang är ofta odlad, så fråga om du vill ha vild fisk. Loimulohi är lax som tillagas på en bräda bredvid elden.",
-        "season": "Sommar & höst"
+        "season": "Sommar och höst"
       },
       {
-        "name": "Hjortron (lakka)",
-        "fact": "Det bärnstensfärgade 'Arktis guld' växer bara på subarktiska myrar, mognar två till tre veckor i juli och låter sig inte odlas kommersiellt, så nästan varje bär plockas för hand. Klassiskt serveras det som varma hjortron över leipäjuusto, den finska brödosten.",
-        "season": "juli–augusti"
+        "name": "Hjortron",
+        "fact": "Hjortron växer på myrar och mognar i juli. De plockas för hand. Ät dem med varm kaffeost (leipäjuusto).",
+        "season": "Juli och augusti"
       },
       {
         "name": "Blåbär",
         "fact": "Blåbär växer i nästan varje skog. De är mörka även inuti. Den klassiska efterrätten är blåbärspaj.",
-        "season": "juli–september"
+        "season": "Juli till september"
       },
       {
         "name": "Lingon",
         "fact": "Lingon är syrliga. Krossade håller de länge. Därför har de alltid serverats till kött.",
-        "season": "augusti–oktober"
+        "season": "September"
       },
       {
         "name": "Svamp",
         "fact": "I skogarna plockar man karljohan, kantareller och trattkantareller. Alla får plocka svamp, men ät bara sådan som du är helt säker på.",
-        "season": "augusti–oktober"
+        "season": "Augusti till oktober"
       },
       {
         "name": "Dalripa",
         "fact": "Dalripan lever på fjäll och myrar. Den jagas bara under jaktsäsongen, så den finns sällan på menyn.",
-        "season": "september–mars"
+        "season": "Höst och vinter"
       },
       {
         "name": "Vilda örter",
         "fact": "Kvanne, älgört och mjölkört används som krydda, i te och i drycker.",
-        "season": "juni–augusti"
+        "season": "Juni till augusti"
       }
     ],
     "ctaHeadline": "Smaka den där den växer",
-    "ctaLead": "Du förstår inte Lapplands matkultur förrän du äter den. Hitta restaurangerna som köper direkt från lokala renskötare, fiskare och plockare – och boka sedan ett boende inom gångavstånd.",
+    "ctaLead": "Se restaurangerna ort för ort och boka boende i närheten.",
     "ctaBrowse": "Utforska restauranger",
     "ctaStay": "Boka ett boende i Lappland",
-    "ctaTours": "Matlagnings- & matturer",
+    "ctaTours": "Matturer",
     "whereToTaste": "Var du smakar det",
-    "imageAlt": "{{name}} i finska Lappland",
     "chaptersLabel": "I den här berättelsen"
   },
   "about": {
     "title": "Om LaplandDining",
-    "description": "Om LaplandDining: oberoende redaktionell restaurangguide till finska Lappland, en del av LaplandVibes-nätverket.",
+    "description": "Om LaplandDining. Oberoende redaktionell restaurangguide till finska Lappland, en del av LaplandVibes-nätverket.",
     "heroH1": "Om LaplandDining",
-    "heroLead": "Din guide till riktiga, handplockade restauranger i hela finska Lappland.",
+    "heroLead": "En guide till restaurangerna i finska Lappland.",
     "networkTitle": "LaplandVibes-nätverket",
-    "networkBodyA": "LaplandDining är en del av ekosystemet <strong>LaplandVibes</strong> – en familj av specialiserade webbplatser som hjälper resenärer att upptäcka det bästa av finska Lappland. Varje sajt fokuserar på en särskild del av Lapplandsupplevelsen: boende, mat, aktiviteter, natur, shopping, nattliv och mer.",
-    "networkBodyB": "Varje restaurang på LaplandDining är ett verkligt ställe. Vi listar inga fiktiva eller platshållar-restauranger. Listningarna sammanställs från offentliga register, data från Google Places och restaurangernas egna webbplatser.",
+    "networkBodyA": "LaplandDining ingår i nätverket <strong>LaplandVibes</strong>. Varje webbplats har ett eget ämne, till exempel boende, restauranger eller turer.",
+    "networkBodyB": "Vi samlar uppgifterna från Google Maps, offentliga källor och restaurangernas egna webbplatser. Om en restaurang har lagt ner eller en uppgift är fel, berätta det för oss.",
     "affiliateTitle": "Affiliateinformation",
     "affiliateBodyA": "Vissa länkar på LaplandDining är affiliatelänkar, främst hotellbokningar via våra partner Sembo och Trip.com samt matupplevelser via GetYourGuide. Vi kan få en liten provision om du bokar via dem, utan att det kostar dig något extra. Provisionerna hjälper oss att underhålla och förbättra den här kostnadsfria resursen.",
     "affiliateBodyB": "De redaktionella valen är oberoende. Affiliatesamarbeten påverkar inte vilka restauranger som lyfts fram eller hur de beskrivs – bara restauranger som ser ut att vara genuint bra ställen att äta på tar sig med.",
     "operatorTitle": "Operatör",
-    "operatorBodyA": "LaplandDining.com drivs av <strong>LaPeso Oy</strong>, ett finskt bolag med säte i Lappland.",
-    "operatorBodyB": "Redaktionella frågor, rättelser, partnerförfrågningar, pressförfrågningar:",
+    "operatorBodyA": "Webbplatsen drivs av <strong>LaPeso Oy</strong>, ett finländskt företag.",
+    "operatorBodyB": "Frågor och rättelser skickas till",
     "exploreTitle": "Utforska ekosystemet"
   },
   "privacy": {
@@ -664,21 +617,25 @@
     "title": "Cookiepolicy",
     "description": "Hur LaplandDining använder cookies. Cookies är små textfiler som lagras på din enhet när du besöker en webbplats."
   },
-  "common": {
-    "cityTopPicksKicker": "Ett val per stad · {{count}} destinationer",
-    "cityTopPicksHeadline": "Lapplands bästa bord, stad för stad",
-    "cityTopPicksLead": "För varje Lappland-destination i den här guiden väljs en restaurang ut som första stället att prova. Riktiga kundcitat från Google, i par med ett hotell inom gångavstånd.",
-    "dataRefreshed": "Data uppdaterad {{date}} från Google Places.",
-    "howWeChoose": "Så väljer vi",
-    "seeMoreInCity": "Se fler restauranger i {{city}}",
-    "partnershipGold": "★ Utvald partner",
-    "partnershipPremium": "Utvald partner",
-    "partnershipVerified": "Utvald",
-    "stayNearby": "Bo i närheten"
-  },
   "relatedLinks": {
-    "kicker": "Fortsätt utforska",
     "headline": "Vart härnäst",
-    "lead": "Runda av resan: slå dig ner vid baren på <bars>Lapplands cocktail- och isbarer</bars>, hitta <nightlife>vart du ska gå efter middagen</nightlife> och ordna <stays>var du ska bo nära de här restaurangerna</stays>."
+    "lead": "Se även <bars>barer i Lappland</bars>, <nightlife>vart du går efter middagen</nightlife> och <stays>var du kan bo</stays>."
+  },
+  "kortti": {
+    "tanaan": "I dag",
+    "osoite": "Adress",
+    "arvosteluja": "{{count}} recensioner",
+    "kiinni": "Stängt nu",
+    "kiinniTanaan": "Stängt i dag",
+    "ympariVuorokauden": "Dygnet runt",
+    "luettu": "Öppettider och betyg från Google, hämtade {{d}}. På helgdagar kan tiderna avvika.",
+    "lisaaListalla": "Fler restauranger i {{at}}",
+    "kumppanilinkki": "Partnerlänk"
+  },
+  "valitsin": {
+    "paikkakunta": "Ort",
+    "aukiNyt": "Visa bara öppna nu",
+    "eiAuki": "Ingen av de restauranger vars öppettider vi känner till är öppen nu.",
+    "naytaKaikki": "Visa alla"
   }
 }

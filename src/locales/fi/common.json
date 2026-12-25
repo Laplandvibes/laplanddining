@@ -1,8 +1,4 @@
 {
-  "site": {
-    "name": "LaplandDining",
-    "tagline": "Missä Lapissa oikeasti syödään"
-  },
   "lang": {
     "currentEN": "EN",
     "currentFI": "FI",
@@ -10,7 +6,7 @@
   },
   "footer": {
     "networkBadge": "Suomen Lapin verkosto",
-    "tagline": "Suomen Lapin matkailun kattavin opas verkossa.",
+    "tagline": "Suomen Lapin matkailun opas verkossa.",
     "groups": {
       "stay": "Majoitus",
       "eatDrink": "Syö ja juo",
@@ -29,12 +25,12 @@
     },
     "about": {
       "eyebrow": "Tietoa LaplandVibesistä",
-      "body": "Suomen Lapin matkaopas, revontulista keskiyön aurinkoon. Käsin valittuja kohteita, käytännön vinkkejä ja avoimet lähteet.",
-      "badge": "Riippumattomasti ylläpidetty · lähteet näkyvillä"
+      "body": "Suomen Lapin matkaopas, revontulista keskiyön aurinkoon. Löydät kohteita ja käytännön neuvoja, ja lähteet ovat näkyvissä.",
+      "badge": "Riippumaton opas, lähteet näkyvillä"
     },
     "spottedError": {
       "title": "Huomasitko virheen?",
-      "body": "Jos jokin kaipaa korjausta, kerro meille, niin korjaamme sen heti.",
+      "body": "Jos jokin on väärin, kerro meille. Korjaamme sen.",
       "cta": "Ilmoita virheestä →"
     },
     "partner": {
@@ -62,7 +58,7 @@
       "whereToStay": "Missä yöpyä",
       "familyFriendly": "Perheille",
       "localFood": "Paikallinen ruoka",
-      "fineDining": "Hienot ravintolat",
+      "fineDining": "Ravintolat",
       "barsPubs": "Baarit ja pubit",
       "activities": "Aktiviteetit",
       "huskySafaris": "Huskysafarit",

@@ -381,9 +381,11 @@ export function adSlotsCopy(locale?: string): AdSlotsCopy {
  * LV Media -portaalin per-sivu-URL (piiloportaali, noindex).
  * Portaalissa on vain fi/en-reitit → fi saa /fi-prefiksin, kaikki muut → en.
  */
-export function mediaSiteUrl(siteSlug: string, locale?: string): string {
+export function mediaSiteUrl(siteSlug: string, locale?: string, slotId?: string): string {
   const fi = normalizeAdLocale(locale) === 'fi';
-  return `https://laplandvibes.com${fi ? '/fi' : ''}/media/site/${siteSlug}`;
+  // Pääkumppanin paikan hinta ja sisältö ovat hintasivun omassa kohdassa (MediaSite.tsx, id="paakumppani").
+  const kohta = slotId?.startsWith('main_partner') ? '#paakumppani' : '';
+  return `https://laplandvibes.com${fi ? '/fi' : ''}/media/site/${siteSlug}${kohta}`;
 }
 
 /** GA4-event tyhjän paikan CTA-klikille. gtag puuttuu → ei kaadu. */

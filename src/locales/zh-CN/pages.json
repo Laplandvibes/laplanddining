@@ -1,9 +1,8 @@
 {
   "home": {
-    "title": "芬兰拉普兰餐厅指南：罗瓦涅米、莱维与伊纳里",
-    "description": "精选芬兰拉普兰餐厅：传统柴火帐篷、萨米风味，以及罗瓦涅米、莱维和伊纳里的精致餐饮。每家餐厅附真实评价引用、菜单链接与营业季节，帮你在出发前就知道该预订哪一家。",
-    "heroH1": "发现拉普兰最棒的餐厅",
-    "heroLead": "遍布芬兰拉普兰、真实存在、精心挑选的餐厅，从传统的萨米高级餐饮到 kota 篝火料理，以及别处难得一见的北极食材。",
+    "title": "芬兰拉普兰餐厅指南，罗瓦涅米、莱维与伊纳里",
+    "description": "芬兰拉普兰餐厅指南。柴火小屋（kota）、萨米风味，以及罗瓦涅米、莱维和伊纳里的精致餐饮。附 Google 评分、营业时间与菜单链接。",
+    "heroH1": "芬兰拉普兰餐厅指南",
     "heroCities": {
       "title": "去哪儿吃饭？",
       "lead": "选择目的地，看看本指南收录的餐厅中哪些现在正在营业。",
@@ -11,127 +10,91 @@
       "openCount": "{{count}}家营业中",
       "openNow": "正在营业",
       "until": "营业至{{time}}",
-      "andMore_one": "还有{{count}}家",
-      "andMore_other": "还有{{count}}家",
       "nextOpen": "下一家开门的餐厅",
       "at": "{{time}}开门",
       "tomorrowAt": "明天{{time}}开门",
       "dayAt": "{{day}}{{time}}开门",
       "noHours": "暂时无法获取营业时间。",
       "read": "营业时间来自 Google，{{d}}更新",
-      "pictured": "图为 {{name}}",
-      "priceAt": "价格与空房：{{partner}}",
-      "disclosure": "这是联盟营销链接，您预订后我们会获得少量佣金。您无需支付额外费用。",
       "openCount_other": "{{count}}家营业中"
     },
     "heroAlt": "拉普兰餐厅内景",
-    "heroCtaExplore": "浏览全部餐厅",
-    "heroCtaStay": "入住餐厅附近",
     "heroCtaFine": "拉普兰高级餐厅",
-    "picksKicker": "编辑精选",
     "picksHeadline": "从这六家开始",
-    "picksLead": "萨米高级料理、科塔篝火晚餐、山顶餐厅。这是我们自己会最先预订的六家。",
+    "picksLead": "拉普兰各地的六家餐厅。许多餐厅很小，请尽早订座。",
     "picksCtaAll": "浏览全部 {{count}} 家餐厅",
-    "midnightKicker": "拉普兰的夏天",
     "midnightHeadline1": "在户外吃晚餐，",
     "midnightHeadline2": "太阳不落的季节。",
-    "midnightBadge": "罗瓦涅米 6月6日至7月7日",
     "midnightBody": "罗瓦涅米在6月6日至7月7日太阳不落山。再往北，持续时间更长。这时您可以晚上在露台用餐，不开灯也能看清菜单。有些餐厅夏季休息，请先查看营业时间。",
     "midnightCtaGuide": "阅读夏季美食指南",
     "midnightCtaStays": "寻找夏季住宿",
-    "cuisineHeadline": "美食亮点",
-    "cuisineLead": "拉普兰独特餐饮文化的三大支柱。",
+    "cuisineHeadline": "在拉普兰吃什么",
+    "cuisineLead": "在拉普兰用餐的三种方式。",
     "cuisineCards": [
       {
         "title": "高级餐饮",
-        "desc": "屡获大奖的品尝菜单，将北极食材化作料理艺术。从萨米传统到北欧创新。"
+        "desc": "有多道菜的晚餐，包括驯鹿肉、鱼和浆果。菜单和价格请看餐厅自己的网站。"
       },
       {
-        "title": "Kota 体验",
-        "desc": "在传统萨米帐篷内围着明火用餐。火焰炙烤的三文鱼、驯鹿肉与野味，在难以忘怀的氛围中端上桌。"
+        "title": "在科塔帐篷里吃晚餐",
+        "desc": "在科塔帐篷（Kota）里，大家围着火坐，食物就在火边做熟。常见的是三文鱼或驯鹿肉。"
       },
       {
-        "title": "北极食材",
-        "desc": "野生香草、驯鹿肉、湖鱼、云莓与蘑菇，采自未受打扰的北极荒野。极致本地、严守时令、纯粹自然。"
+        "title": "拉普兰的食材",
+        "desc": "驯鹿肉、湖鱼、云莓、越橘和蘑菇。夏天和秋天，其中许多都是新鲜的。"
       }
     ],
-    "destinationsHeadline": "按目的地浏览",
-    "destinationsLead": "选一座城市，看看今晚还有哪些餐厅可订。",
-    "statsVerified": "精选餐厅",
-    "statsDestinations": "目的地",
-    "statsYear": "本年度更新",
-    "stayKicker": "在用餐的地方过夜",
+    "destinationsHeadline": "按城镇查找拉普兰餐厅",
+    "destinationsLead": "选择一个地点，就能看到那里的餐厅。",
     "stayHeadline": "在今晚餐桌附近预订酒店",
-    "stayLead": "拉普兰的晚餐常常吃到很晚，且离市中心较远。最聪明的做法是入住步行可达餐厅的酒店，而 Trip.com 能最清楚地呈现每个科塔、山地酒店与冰雪餐厅旁实际可预订的房源。",
-    "stayAffiliateNote": "联盟营销链接，我们可能获得佣金，您无需支付任何额外费用。",
+    "stayLead": "住在餐厅附近，晚上就不需要车。请按地点查看酒店。",
+    "stayAffiliateNote": "这些是合作推广链接。您预订后，我们会获得少量佣金，您支付的价格不变。",
     "stayAffiliateLink": "为什么我们这样推荐",
-    "toursKicker": "跟随向导一起品尝",
-    "toursHeadline": "美食之旅、烹饪课程与酒厂探访",
-    "toursLead": "为想在用餐之外了解更多文化的旅行者准备了：萨米美食徒步之旅、拉普兰烹饪课、啤酒厂晚宴、三文鱼烹饪体验。通过 GetYourGuide 预订，可在 24 小时前免费取消。",
-    "tourLinks": [
-      "拉普兰美食之旅",
-      "烹饪课程",
-      "罗瓦涅米 餐饮",
-      "莱维 餐饮"
-    ],
     "faq": {
-      "eyebrow": "常见问题",
-      "headline": "拉普兰餐饮 FAQ",
-      "lead": "旅行者在拉普兰订位前最常问的问题，那些有名的餐厅、招牌菜、kota 篝火，以及在午夜太阳下用餐。",
+      "headline": "刚到就饿了？附近的餐馆都在手机里。",
+      "lead": "订座前可以先看看这些解答。",
       "stillWonderingKicker": "还有疑问？",
       "stillWonderingBodyPrefix": "写信到 ",
       "stillWonderingBodySuffix": "，我们通常当天回复。",
       "items": [
         {
-          "question": "拉普兰最有名的餐厅是哪家？",
-          "answer": "伊纳里的 Restaurant Aanaar 是拉普兰最知名的高级餐厅之一。它以当天清晨从伊纳里湖捕捞的鱼、手工采摘的野生香草和当地牧民的驯鹿构建品尝菜单，致敬萨米饮食传统。"
+          "question": "拉普兰哪里有高级餐厅（fine dining）？",
+          "answer": "伊纳里有Aanaar餐厅，罗瓦涅米有好几家。那里的一餐有多道菜，包括驯鹿肉、鱼和浆果。请提前订座，并告知过敏情况。"
         },
         {
           "question": "什么是 poronkäristys？",
-          "answer": "Poronkäristys 是拉普兰最具代表性的菜肴，薄切驯鹿肉以黄油煎炒，佐以土豆泥和越橘酱。简单、实在、令人由衷满足，从路边咖啡馆到高级餐厅，随处可见。"
+          "answer": "Poronkäristys（炒驯鹿肉）是用平底锅做熟的驯鹿肉薄片。配土豆泥和越橘吃。拉普兰大多数餐厅都有。"
         },
         {
-          "question": "什么是 kota 用餐？",
-          "answer": "Kota 是萨米人的传统帐篷，中央设有明火。莱维 Hullu Poro 的 Kammi 等 kota 餐厅让你坐在驯鹿皮上围着火焰，烟熏三文鱼、驯鹿香肠和烤野味就在你眼前烹制，一套菜单约为每人 64 欧元。"
+          "question": "在科塔帐篷里用餐是什么样的？",
+          "answer": "科塔帐篷（Kota）是萨米人的传统居所，中间生着火。您围着火坐，食物就在火上做熟。在莱维，您可以在Saamen Kammi的科塔帐篷里用餐。价格和可订时间请向餐厅询问。"
         },
         {
           "question": "在拉普兰，什么时候最适合在户外用餐？",
           "answer": "6月到8月，傍晚很明亮。罗瓦涅米在6月6日至7月7日太阳不落山，再往北持续时间更长。露台何时开放请向餐厅确认。夜里凉，请带件外套。"
         },
         {
-          "question": "拉普兰美食建立在哪些本地食材之上？",
+          "question": "在拉普兰吃什么？",
           "answer": "驯鹿、白鲑、北极红点鲑和三文鱼。还有越橘、黑果越橘、云莓以及森林里的蘑菇。云莓7月在沼泽里成熟，冬天做成果酱食用。"
         }
       ]
     }
   },
   "restaurants": {
-    "title": "芬兰拉普兰及周边的餐厅",
-    "description": "按城市精选的拉普兰餐厅：罗瓦涅米、莱维、萨利色尔卡、伊纳里、于拉斯等。附 Google 评分、真实点评引文与菜单链接。",
-    "heroKicker": "北极餐饮指南",
-    "heroH1": "全部餐厅",
-    "heroLeadTemplate": "{{cityCount}} 个拉普兰及周边目的地、{{restaurantCount}} 家精选餐厅。Google 评分、真实点评引文，以及餐厅公开菜单时的菜单链接，并搭配一家步行可达的酒店。",
-    "heroChipKota": "Kota 用餐",
-    "heroChipWilderness": "荒野",
-    "heroChipArctic": "北极",
+    "title": "拉普兰餐厅大全，评分与菜单",
+    "description": "按城镇查找拉普兰餐厅。罗瓦涅米、莱维、萨利色尔卡、伊纳里、于拉斯等地。附 Google 评分、菜单链接与附近酒店。",
+    "heroH1": "拉普兰餐厅大全",
+    "heroLeadTemplate": "清单上有{{cityCount}}个地点的{{restaurantCount}}家餐厅。大多数餐厅都能看到营业时间、Google评分和菜单链接。",
     "filterAll": "所有城市",
     "showAllInCity": "查看{{city}}的全部 {{count}} 家餐厅",
-    "cityTopPickLabel": "本城首选",
     "cityRestaurantsSingular": "家餐厅",
     "cityRestaurantsPlural": "家餐厅",
     "websiteLabel": "访问网站",
     "mapsLabel": "在地图中打开",
-    "readReviews": "在 Google 上阅读全部 {{count}} 条评价 →",
-    "googleReview": "Google 评价 →",
-    "stayKicker": "入住这些餐桌附近",
-    "stayHeadlineTemplate": "预订 {{city}} 的酒店，步行去用餐",
-    "stayBtnTemplate": "查看 {{city}} 的住宿",
-    "foodToursBtnTemplate": "{{city}} 美食之旅",
-    "stayNearby": "入住附近",
-    "stayInTemplate": "入住 {{city}}",
-    "bottomHeadlineTemplate": "从 {{count}} 家真实餐厅中精选",
-    "bottomLead": "目录来自 Google Places（按评分 × 评价数量，排除快餐连锁），再由编辑为每座城市精选出一家首选。本页的每一条引语都出自真实的 Google 评价。更新于 {{date}}。",
-    "bottomPartner": "您是餐厅老板吗？成为推荐合作伙伴，即可获得编辑撰写的介绍文案、菜单亮点和一张升级版卡片。",
+    "foodToursBtnTemplate": "美食之旅（{{city}}）",
+    "bottomHeadlineTemplate": "我们如何选出 {{count}} 家餐厅",
+    "bottomLead": "这份清单依据Google评分和评价数量。我们排除了快餐连锁店。我们在每个地点选出一家最喜欢的餐厅。更新于{{date}}。",
+    "bottomPartner": "您是餐厅老板吗？成为合作伙伴后，您将获得更大的卡片、专属介绍和菜单亮点。",
     "cityVibes": {
       "Rovaniemi": "拉普兰最大的城市，餐厅最多",
       "Levi": "雪道旁的餐厅",
@@ -153,26 +116,24 @@
       "Salla": "靠近东部边境的山村",
       "Posio": "湖泊与手工艺，靠近Riisitunturi"
     },
-    "editorsPick": "编辑推荐",
+    "editorsPick": "我们推荐",
     "menuLabel": "菜单",
     "menuLabelPdf": "菜单（PDF）",
-    "introP1": "评分来自 Google，并直接链接到评分所依据的评论。",
-    "introP2": "营业时间随季节变化，在拉普兰，“季节性停业”可能意味着数月。开车前往前，请先查看餐厅自己的页面。"
+    "introP1": "评分来自Google。点击链接可以自己阅读评价。",
+    "introP2": "许多餐厅一年中有一段时间不营业。出发前，请在餐厅自己的网站上查看营业时间。"
   },
   "cities": {
     "title": "拉普兰吃什么，按城镇分",
-    "description": "罗瓦涅米、莱维、于拉斯、萨利色尔卡、伊纳里、凯米等芬兰拉普兰14个城镇的餐厅，每镇一页，附评分与菜单链接。",
-    "h1": "拉普兰，按城镇看",
-    "lead": "{{cities}}个目的地共{{count}}家餐厅，每个城镇各有一页。",
-    "moreLead": "穆奥尼奥、赫塔、萨拉和波西奥的餐厅太少，没有单独页面，但仍在完整名单里。",
+    "description": "罗瓦涅米、莱维、于拉斯、萨里塞尔卡、伊纳里、凯米等芬兰拉普兰14个城镇的餐厅，每镇一页，附评分与菜单链接。",
+    "h1": "在拉普兰去哪里吃",
+    "lead": "{{count}}家餐厅，{{cities}}个地点。每个地点都有自己的页面。",
+    "moreLead": "穆奥尼奥、赫塔、萨拉和波西奥的餐厅，请在完整清单中查看。",
     "shared": {
-      "kicker": "去哪儿吃",
       "countLabel": "{{at}}的{{count}}家餐厅",
       "countLabel_one": "{{at}}的1家餐厅",
-      "bestRated": "最高评分 {{rating}}",
-      "hoursNote": "营业时间随季节变动。开车前往之前，请先看餐厅自己的页面。",
+      "hoursNote": "营业时间随季节变化。请在餐厅自己的网站上查看。",
       "stayHeadline": "住在{{at}}吗？",
-      "stayLead": "在上面这些餐桌附近订间房。",
+      "stayLead": "查看餐厅附近的客房。",
       "stayCta": "查看{{at}}住宿",
       "otherCities": "去拉普兰别处吃",
       "allRestaurants": "全部餐厅 →",
@@ -180,275 +141,268 @@
     },
     "rovaniemi": {
       "name": "罗瓦涅米",
-      "title": "罗瓦涅米餐厅：去哪儿吃",
-      "description": "8家罗瓦涅米餐厅，从瓦尔塔卡图街的驯鹿里脊到科尔卡隆卡图街的一家韩餐。评分、评论摘录与菜单链接。拉普兰餐桌最密集的一座城，其中五家挤在四条街里。",
+      "title": "罗瓦涅米餐厅与美食，去哪里吃",
+      "description": "8家罗瓦涅米餐厅，从瓦尔塔卡图街的驯鹿里脊到科尔卡隆卡图街的一家韩餐。附 Google 评分与菜单链接。其中五家都在市中心500米范围内。",
       "h1": "罗瓦涅米餐厅",
-      "tagline": "拉普兰餐桌最密集的一座城，其中五家挤在四条街里。",
-      "intro": "罗瓦涅米是拉普兰唯一一座能靠步行挑餐厅的城市。Nili和Arctic Restaurant在瓦尔塔卡图街几乎面对面，主打驯鹿和云莓。两百米开外，艾诺卡图街的Roka Street Bistro和罗瓦卡图街的Cafe & Bar 21，是本地人平常周二会去的地方。想暂别驯鹿、换换口味的话，科尔卡隆卡图街的Hanki做韩餐。",
+      "tagline": "在市中心，步行就能挑选餐厅。",
+      "intro": "Nili和Arctic Restaurant都在Valtakatu街，离得很近，供应驯鹿肉和其他拉普兰菜。Roka Street Bistro在Ainonkatu街，Cafe & Bar 21在Rovakatu街。想吃韩国菜，可以去Korkalonkatu街的Hanki。",
       "know": [
-        "市中心的五家彼此相距不到500米，全部选择就是一段步行。",
-        "有三家在市中心之外：Sky Kitchen & View 2.4公里，Kotahovi在通往圣诞老人村的路上6.8公里，All About Salmon就在村里。",
-        "科尔卡隆卡图街的Hanki做的是韩餐而不是拉普兰菜，和其他几家同在紧凑的市中心。"
+        "市中心的五家餐厅都在500米范围内。",
+        "有三家离得更远。Sky Kitchen & View在Ounasvaara，Kotahovi在去圣诞老人村的路上，All About Salmon在圣诞老人村里。",
+        "12月请提早订座。"
       ],
       "at": "罗瓦涅米"
     },
     "levi": {
       "name": "莱维",
-      "title": "莱维餐厅：去哪儿吃",
-      "description": "莱维的八家餐厅。大多数位于村中心，还有一家在高处的山丘上。这里可以看到每家餐厅的评分，以及通往菜单的链接。",
+      "title": "莱维餐厅与美食，去哪里吃",
+      "description": "莱维的八家餐厅，包括距村中心2.4公里、位于山上的全景餐厅TUIKKU、雪道旁的意大利餐厅，以及锡尔卡村的本地餐馆。",
       "h1": "莱维餐厅",
       "tagline": "村里的餐厅，还有一家在山丘上。",
-      "intro": "山脚下的村子正式名称是锡尔卡，几乎每个地址都这么写。Panoramic Restaurant TUIKKU在山上，离中心区2.4公里。Ämmilä和Wanha Hullu Poro在拉卡瓦拉兰蒂路上比邻，Ristorante Renna隔一条街做意大利菜，Saamen Kammi、Boneless和Kekäle填满了中心区。",
+      "intro": "大多数餐厅在村中心。Ämmilä和Wanha Hullu Poro在Rakkavaarantie路上相邻，Ristorante Renna供应意大利菜。Saamen Kammi、Boneless和Kekäle也在附近。Panoramic Restaurant TUIKKU在山丘上。",
       "know": [
-        "莱维的邮寄地址写的是锡尔卡或基蒂莱。它们是同一个度假区：村子叫锡尔卡，市镇叫基蒂莱。",
-        "基蒂莱镇中心在17公里之外，本站没有一家餐厅在那里。",
-        "Panoramic Restaurant TUIKKU距村中心2.4公里，在山上，往返交通最好提前想好。"
+        "地址上写的是Sirkka或Kittilä。两者都指莱维。",
+        "Kittilä的中心村是另一个地方，距莱维17公里。",
+        "去Tuikku需要先上山丘。请提前想好晚上怎么下来。"
       ],
       "at": "莱维"
     },
     "yllas": {
       "name": "于拉斯",
-      "title": "于拉斯餐厅：去哪儿吃",
+      "title": "于拉斯餐厅与美食，去哪里吃",
       "description": "7家于拉斯餐厅，分布在山两侧的阿卡斯隆波洛和于拉斯耶尔维，另有一家在山顶。评分与菜单链接。两个村子、一座山，你这桌与那桌之间大约11公里。",
       "h1": "于拉斯餐厅",
-      "tagline": "两个村子、一座山，你这桌与那桌之间大约11公里。",
-      "intro": "于拉斯不是一个村子，而是两个，分处山的两侧。北边的阿卡斯隆波洛有Ravintola Rouhe、Ylläksen Eväskori & Joiku Pub和Los Lompolo's；南边的于拉斯耶尔维有Ravintola Otso和Restaurant Ylläskota。两者之间，Ylläskammi的地址就是山顶本身。",
+      "tagline": "两个村庄里的餐厅，还有一家在山丘顶上。",
+      "intro": "于拉斯有两个村庄，分别在山丘两侧。阿卡斯隆波洛有Ravintola Rouhe、Ylläksen Eväskori & Joiku Pub和Los Lompolo's。于拉斯耶尔维有Ravintola Otso和Restaurant Ylläskota。Ylläskammi在山丘顶上。",
       "know": [
-        "阿卡斯隆波洛与于拉斯耶尔维绕山相距约11公里。出发前先确认你的餐厅在哪个村。",
-        "Ylläskammi在山顶，不属于任何一个村子。",
-        "本站若未点名村子，于拉斯即指阿卡斯隆波洛；于拉斯耶尔维一定会写明。"
+        "请确认餐厅在哪个村庄。往返两个村庄需要开车或坐公交车。",
+        "Ylläskammi在山丘上，请查看营业时间和天气。",
+        "如果没有注明村庄，餐厅就在阿卡斯隆波洛。"
       ],
       "at": "于拉斯"
     },
     "saariselka": {
       "name": "萨利色尔卡",
-      "title": "萨利色尔卡餐厅：去哪儿吃",
-      "description": "8家萨利色尔卡餐厅，全都步行可达：一家酒店餐厅、一间美食酒馆、一座拉武帐篷，还有村里的汉堡店。一个小小的山村，每一桌都在步行距离内。",
+      "title": "萨利色尔卡餐厅与美食，去哪里吃",
+      "description": "萨利色尔卡有8家餐厅，全都步行可达。一家酒店餐厅、一间美食酒馆、一座萨米式帐篷（lávvu），还有村里的汉堡店。",
       "h1": "萨利色尔卡餐厅",
-      "tagline": "一个小小的山村，每一桌都在步行距离内。",
-      "intro": "萨利色尔卡紧凑到挑餐厅只需散步而不必开车，其中两家还在同一条街上。选择跨度很大：Fieno和Gáldu是坐下来点菜的餐厅，Kieppi Kitchen & Bar是Wilderness Hotel Kieppi酒店的餐厅，ScanBurger、Lieggâ Láávu和Bistro & Cafe Kuukkeli则负责快餐那一端。Gastropub Giitu被谷歌归到伊纳里名下，实际就在萨利色尔卡。",
+      "tagline": "一个小村庄，步行就能到所有餐厅。",
+      "intro": "Fieno和Gáldu提供餐桌服务。Kieppi Kitchen & Bar在Wilderness Hotel Kieppi里。想吃得快一点，可以去ScanBurger、Lieggâ Láávu或Bistro & Cafe Kuukkeli。Gastropub Giitu也在萨利色尔卡。",
       "know": [
-        "Kieppi Kitchen & Bar是赖托波尔库路上Wilderness Hotel Kieppi酒店里的餐厅。",
-        "本页所有餐厅都在村内。最近的机场是伊瓦洛，约25分钟车程。",
-        "萨利色尔卡属伊纳里市镇，因此在别处常被归入伊纳里。"
+        "Kieppi Kitchen & Bar是酒店的餐厅，位于Raitopolku路。",
+        "从伊瓦洛机场到萨利色尔卡约25公里。",
+        "萨利色尔卡属于伊纳里市镇。所以地址上可能写着Inari。"
       ],
       "at": "萨利色尔卡"
     },
     "inari": {
       "name": "伊纳里",
-      "title": "伊纳里餐厅：去哪儿吃",
-      "description": "伊纳里市镇餐厅指南：伊纳里村内的Aanaar与Restaurant Aurora、伊瓦洛河畔的两家餐厅，以及卡里加斯尼耶米公路沿线的Muotkan Ruoktu。",
+      "title": "伊纳里餐厅与美食，去哪里吃",
+      "description": "伊纳里市镇餐厅指南。伊纳里村内的Aanaar与Restaurant Aurora、伊瓦洛河畔的两家餐厅，以及卡里加斯尼耶米公路沿线的Muotkan Ruoktu。",
       "h1": "伊纳里餐厅",
-      "tagline": "芬兰面积最大的市镇。四个厨房，中间是很长的路。",
-      "intro": "伊纳里是芬兰面积最大的市镇，餐厅分布在几处村镇。在伊纳里村内，萨里科斯肯蒂路水边的精致餐厅Restaurant Aanaar与Inarintie 40号Hotel Inari内的Restaurant Aurora彼此在步行距离之内。向南约40公里的伊瓦洛镇上，Kultahippu与Arctic River Resort都位于伊瓦洛河畔；而Muotkan Ruoktu则在伊纳里村以北55公里的卡里加斯尼耶米公路旁。",
+      "tagline": "餐厅分布在三个地方，彼此相距很远。",
+      "intro": "伊纳里村有Aanaar和Hotelli Inari的Ravintola Aurora。两家之间步行可到。Kultahippu和Arctic River Resort在伊瓦洛，往南约40公里。Muotkan Ruoktu在通往Karigasniemi的公路旁，距伊纳里55公里。",
       "know": [
-        "在伊纳里村内，Restaurant Aanaar与Hotel Inari的Restaurant Aurora之间可以步行到达。前往伊瓦洛或Muotkan Ruoktu需要驾车或乘巴士。",
-        "Kultahippu与Arctic River Resort都位于有机场的伊瓦洛镇伊瓦洛河畔，距伊纳里村向南约40公里。",
-        "Muotkan Ruoktu位于伊纳里村以北55公里的卡里加斯尼耶米公路沿线，车程约40分钟。"
+        "去伊瓦洛和Muotkan Ruoktu需要开车或坐公交车。",
+        "Kultahippu和Arctic River Resort在伊瓦洛河边。",
+        "开车去Muotkan Ruoktu之前，请先打电话，因为路程很远。"
       ],
       "at": "伊纳里"
     },
     "kemi": {
       "name": "凯米",
-      "title": "凯米餐厅：去哪儿吃",
-      "description": "5家波的尼亚湾畔凯米的餐厅：海边的亭阁、瓦尔塔卡图街的两家，以及港口的一家。评分与菜单链接。凯米沿两条线吃饭：海岸和主街。",
+      "title": "凯米餐厅与美食，去哪里吃",
+      "description": "波的尼亚湾畔的凯米有5家餐厅。海边的亭阁餐厅、瓦尔塔卡图街（Valtakatu）的两家，以及港口的一家。附评分与菜单链接。",
       "h1": "凯米餐厅",
-      "tagline": "一座海边城市，餐桌也跟着水走。",
-      "intro": "凯米沿两条线吃饭：海岸和主街。Kemin Puistopaviljonki和Pizzeria San Milano共用梅里普伊斯通波尔库同一个海边地址，Sataman Krouwi ja Perämeren Jähti在港口。市中心，Pieni Lohikäärme和Ravintola Mori隔着瓦尔塔卡图街相望。",
+      "tagline": "海边和市中心的餐厅。",
+      "intro": "Puistopaviljonki和Pizzeria San Milano在海边的Meripuistonpolku路。Sataman Krouwi ja Perämeren Jähti在港口。Pieni Lohikäärme和Ravintola Mori在市中心的Valtakatu街。",
       "know": [
-        "其中两家共用一个海边地址：Puistopaviljonki和San Milano。",
-        "凯米在从赫尔辛基北上的干线铁路上，是少数不用开车就能抵达的拉普兰城市之一。",
-        "港口那家的旺季与市中心不同：冬天把人拉过去的是雪堡。"
+        "Puistopaviljonki和San Milano在同一个地址。",
+        "可以坐火车到凯米，车站就在市中心。",
+        "港口的餐厅靠近冰雪城堡LumiLinna。那里冬天客人最多。"
       ],
       "at": "凯米"
     },
     "tornio": {
       "name": "托尔尼奥",
-      "title": "托尔尼奥餐厅：去哪儿吃",
-      "description": "5家瑞典边境城市托尔尼奥的餐厅，其中三家在同一条街上。评分、评论摘录与各店菜单链接。过桥就是瑞典的哈帕兰达，时钟回拨一小时。",
+      "title": "托尔尼奥餐厅与美食，去哪里吃",
+      "description": "5家瑞典边境城市托尔尼奥的餐厅，其中三家在同一条街上。附 Google 评分与各店菜单链接。过桥就是瑞典的哈帕兰达，时钟回拨一小时。",
       "h1": "托尔尼奥餐厅",
-      "tagline": "一座边境城市，五家里有三家共用一条街。",
-      "intro": "托尔尼奥的选择异常集中：Ravintola Umpitunneli、Mustaparran Päämaja和Tmi Hevi Pizza都在哈利图斯卡图街，彼此不过几分钟。埃利亚克森卡图街有Ravintola Golden Flower，托里卡图街的Amico补足名单。河对岸是哈帕兰达，那已是瑞典，另有专页。",
+      "tagline": "五家餐厅中有三家在同一条街上。",
+      "intro": "Ravintola Umpitunneli、Mustaparran Päämaja和Tmi Hevi Pizza在Hallituskatu街。Golden Flower在Eliaksenkatu街，Amico在Torikatu街。河对岸是瑞典的哈帕兰达，它有自己的页面。",
       "know": [
-        "其中三家在哈利图斯卡图街，一段步行就能把三份菜单读完。",
-        "哈帕兰达在桥的另一头、在瑞典：货币不同，时钟回拨一小时。",
-        "托尔尼奥和哈帕兰达实际上像一座城市，去对岸吃饭是散步，不是出行。"
+        "Hallituskatu街的三家餐厅离得很近。",
+        "在哈帕兰达用瑞典克朗付款，当地时间慢一小时。",
+        "您可以步行去哈帕兰达吃饭。请随身携带护照或身份证件。"
       ],
       "at": "托尔尼奥"
     },
     "haparanda": {
       "name": "哈帕兰达",
-      "title": "瑞典哈帕兰达的餐厅",
-      "description": "5家与托尔尼奥隔河相望的哈帕兰达餐厅：广场上的酒店、上游15公里的老店、寿司与泰餐。评分与菜单链接。与托尔尼奥一桥之隔，实际上是同一座城，在纸面上却是另一个国家。",
+      "title": "哈帕兰达餐厅与美食，去哪里吃",
+      "description": "与托尔尼奥隔河相望的哈帕兰达有5家餐厅。广场上的酒店、上游15公里的老店、寿司与泰餐。附评分与菜单链接。",
       "h1": "哈帕兰达餐厅",
-      "tagline": "与托尔尼奥一桥之隔，实际上是同一座城，在纸面上却是另一个国家。",
-      "intro": "哈帕兰达在瑞典，这在实务上改变了三件事：价格以克朗计，时钟比芬兰慢一小时，而市中心仍与托尔尼奥共用。Haparanda Stadshotell面向广场，Leilani和Haparanda Sushi & Indiskt在两条街外，Cape East在孙德霍尔门。Kukkolaforsen在上游15公里处，是专程的一趟，而非散步。",
+      "tagline": "在瑞典一侧，从托尔尼奥步行可到。",
+      "intro": "Haparanda Stadshotell在广场边上。Leilani和Haparanda Sushi & Indiskt离那里几条街，Cape East在Sundholmen。Kukkolaforsen在往北15公里的河边。",
       "know": [
-        "这里是瑞典不是芬兰：价格用瑞典克朗，当地时间比托尔尼奥慢一小时。",
-        "Kukkolaforsen沿河往北15公里，请备车。",
-        "芬兰与瑞典同属申根区，从托尔尼奥步行过境只需几分钟。"
+        "价格以瑞典克朗计。时间比芬兰慢一小时。",
+        "去Kukkolaforsen需要开车。",
+        "过边境时通常不查证件。不过还是请随身携带护照或身份证件。"
       ],
       "at": "哈帕兰达"
     },
     "sodankyla": {
       "name": "索丹屈莱",
-      "title": "索丹屈莱餐厅：去哪儿吃",
-      "description": "5家索丹屈莱的餐厅，其中三家就在通往北冰洋的公路旁。评分、评论摘录与各店菜单链接。北冰洋公路上的一站，多数餐厅就在这条路上。",
+      "title": "索丹屈莱餐厅与美食，去哪里吃",
+      "description": "5家索丹屈莱的餐厅，其中三家就在通往北冰洋的公路旁。附 Google 评分与各店菜单链接。北上途中，适合在这里停下来吃饭。",
       "h1": "索丹屈莱餐厅",
-      "tagline": "北冰洋公路上的一站，多数餐厅就在这条路上。",
-      "intro": "索丹屈莱是北上长途的中点，餐厅也照此排开：Sodankylän turkinpippuri、Ravintola RuusuSuola和Sodankylän Olohuone Tähti都在耶迈伦蒂路上，也就是最终通往北冰洋的那条路。Tori-Kioski Mikkola和Piitsi Pubi在主路稍外侧补上。",
+      "tagline": "开车北上时用餐的好地方。",
+      "intro": "Sodankylän turkinpippuri、Ravintola RuusuSuola和Sodankylän Olohuone Tähti都在穿过村庄的Jäämerentie路上。Tori-Kioski Mikkola和Piitsi Pubi离主路稍远。",
       "know": [
-        "其中三家在贯穿镇子的干道耶迈伦蒂路旁，正好与行车休息配在一起。",
-        "六月中旬午夜阳光电影节期间镇子会挤满人，那一周餐位紧张。",
-        "卢奥斯托在约32公里外，另有专页。"
+        "Jäämerentie路上的餐厅，途中停下来很方便。",
+        "6月有电影节。那时请尽早订座。",
+        "卢奥斯托有自己的页面。"
       ],
       "at": "索丹屈莱"
     },
     "pyhatunturi": {
       "name": "皮哈图恩图里",
-      "title": "皮哈图恩图里的餐厅",
-      "description": "6处皮哈图恩图里与佩尔科森涅米一带的吃饭去处：国家公园门口的咖啡馆、酒店厨房，以及一家开在旧牧师住宅里的小馆。",
-      "h1": "皮哈图恩图里的餐厅",
-      "tagline": "一个国家公园村落，其中一桌就在旧牧师住宅里。",
-      "intro": "皮哈是皮哈-卢奥斯托国家公园边缘的小度假区，属佩尔科森涅米市镇。Café Loimu在公园门口的卢翁托蒂路上；Ravintola Popolo和Restaurant CAMP Kitchen & Bar共用度假区中心库尔塔凯龙卡图街的酒店地址。另外两家在度假区之外：基尔科蒂路的Bistro Vanha Pappila和Sunday Morning Resort。",
+      "title": "皮哈图恩图里餐厅与美食，去哪里吃",
+      "description": "皮哈图恩图里与佩尔科森涅米一带有6处用餐地点。国家公园门口的咖啡馆、酒店餐厅，以及一家开在旧牧师住宅里的小酒馆。",
+      "h1": "皮哈图恩图里餐厅",
+      "tagline": "国家公园旁的村庄。",
+      "intro": "Café Loimu在Luontotie路，靠近国家公园入口。Ravintola Popolo和CAMP Kitchen & Bar在Kultakeronkatu街的酒店里。Bistro Vanha Pappila和Sunday Morning Resort在更远的村庄里。",
       "know": [
-        "皮哈属佩尔科森涅米市镇，因此有些地址写的是佩尔科森涅米而不是皮哈图恩图里。",
-        "Vanha Pappila和Sunday Morning Resort在山下村里，不在上面的度假区。",
-        "卢奥斯托是同一座国家公园的另一半，21公里外，另有专页。"
+        "皮哈属于Pelkosenniemi市镇，所以地址上可能写着Pelkosenniemi。",
+        "去Vanha Pappila和Sunday Morning Resort需要开车。",
+        "卢奥斯托在同一座国家公园的另一侧，它有自己的页面。"
       ],
       "at": "皮哈图恩图里"
     },
     "luosto": {
       "name": "卢奥斯托",
-      "title": "卢奥斯托餐厅：去哪儿吃",
-      "description": "4处卢奥斯托的吃饭去处。皮哈-卢奥斯托较安静的一侧：酒店的枯木餐厅、旅馆厨房，以及雪道旁的一站。国家公园较安静的那一半：四个厨房，不用排队。",
+      "title": "卢奥斯托餐厅与美食，去哪里吃",
+      "description": "卢奥斯托是皮哈-卢奥斯托较安静的一侧，有4处用餐地点。酒店的枯松木（kelo）餐厅、旅馆的厨房，以及雪道旁的一家。",
       "h1": "卢奥斯托餐厅",
-      "tagline": "国家公园较安静的那一半：四个厨房，不用排队。",
-      "intro": "卢奥斯托是皮哈-卢奥斯托两个度假区里较小也较安静的一个，名单短到一分钟就能看完。Restaurant Punakettu在卢奥斯托蒂路，Keloravintola Lapland Hotels Luostotunturi在卢波凯伊诺路，Luoston Hovi在埃利灿蒂路，Skiknööli是雪道边的一站。卢奥斯托属索丹屈莱市镇，因此不少地址写着索丹屈莱。",
+      "tagline": "小村庄，四个吃饭的地方。",
+      "intro": "Restaurant Punakettu在Luostontie路，Luoston Hovi在Ellitsantie路。Skiknööli在雪道旁。Lapland Hotels Luostotunturi的枯立松木（kelo）餐厅需要预订才开放，不过其他时间也可以在酒店的Bistro用餐。",
       "know": [
-        "名单上只有四家，滑雪旺季的那几周最好提前订位。",
-        "邮寄地址常写索丹屈莱，而镇子本身在约32公里外。",
-        "皮哈在穿过公园21公里处，另有专页。"
+        "冬季假期那几周请尽早订座，因为位子不多。",
+        "地址上可能写着Sodankylä，因为卢奥斯托属于索丹屈莱市镇。",
+        "皮哈有自己的页面。"
       ],
       "at": "卢奥斯托"
     },
     "ruka": {
       "name": "鲁卡",
-      "title": "鲁卡餐厅：芬兰鲁卡去哪儿吃",
-      "description": "在鲁卡找地方吃饭？鲁卡村及山丘周边共有12家餐厅：一家野味餐厅、现做意面、雪道旁的小屋餐厅、几家酒店厨房，还有一座湖畔老屋。",
-      "h1": "鲁卡的餐厅",
-      "tagline": "山丘脚下的村子，和村外不远处的餐桌。",
-      "intro": "鲁卡的大部分餐桌都在前山雪道脚下的村子里，彼此相隔不远，步行即到。Rukatunturintie 路上有 Restaurant Burger Cafe & Bar Ruka、Pizzeria Ruka、Riipisen Riistaravintola、Ravintola Vespino，以及 Kumpare 购物中心里的 Talonpöytä 咖啡馆；Rukankyläntie 路上有 Colorado Bar & Grill Ruka、Scandic Rukahovi 酒店的 Ravintola Kaltiokivi 和 Rinneravintola Piste。稍远一些的有山丘南侧的 Royal Ruka、Vuosselintie 路上 Ruka Trek 的咖啡馆、鲁卡谷（Ruka Valley）的 CAMP Kitchen & Bar，以及鲁卡湖（Rukajärvi）畔的 Iisakin Talo。",
+      "title": "鲁卡餐厅与美食，去哪里吃",
+      "description": "在鲁卡找地方吃饭？鲁卡村及山丘周边共有12家餐厅。一家野味餐厅、现做意面、雪道旁的小屋餐厅、几家酒店厨房，还有一座湖畔老屋。",
+      "h1": "鲁卡餐厅",
+      "tagline": "大多数餐厅在雪道旁的村庄里。",
+      "intro": "Rukatunturintie路上有Burger Cafe & Bar Ruka、Pizzeria Ruka、Riipisen Riistaravintola、Ravintola Vespino和Talonpöytä的咖啡馆。Rukankyläntie路上有Colorado Bar & Grill、Scandic的Kaltiokivi和Rinneravintola Piste。更远处有Royal Ruka、Ruka Trek的咖啡馆、Ruka Valley的CAMP Kitchen & Bar，以及Rukajärvi湖边的Iisakin Talo。",
       "know": [
-        "鲁卡属于库萨莫市镇，所以地址上写的是 Kuusamo 或 Rukatunturi，尽管库萨莫镇在南边22公里处。",
-        "有些餐厅秋季会歇业一段时间，到十一月滑雪季再重新开门，出发前请先查看餐厅自己的网站。",
-        "库萨莫镇另有专页，介绍雪道以南22公里处的餐厅。"
+        "地址上可能写着Kuusamo。库萨莫市中心在鲁卡以南22公里。",
+        "部分餐厅秋季停业，滑雪季开始时开门。",
+        "库萨莫市中心的餐厅有单独的页面。"
       ],
       "at": "鲁卡"
     },
     "kuusamo": {
       "name": "库萨莫",
-      "title": "库萨莫餐厅：库萨莫镇上去哪儿吃",
-      "description": "库萨莫镇上的5处吃饭去处，位于鲁卡以南22公里：两家午餐自助餐厅、一家法式咖啡馆、一家酒馆餐厅，以及水疗酒店里的一家体育酒吧。",
-      "h1": "库萨莫镇的餐厅",
-      "tagline": "库萨莫镇中心，在鲁卡雪道以南22公里。",
-      "intro": "库萨莫镇在鲁卡雪道以南22公里，这里餐厅的营业时间和度假区不一样。Kirkkotie 路上的 Talonpöytä 和 Torikeskus 大楼楼上的 Torin Vintti 都在工作日供应午餐自助；Kitkantie 路上的 The French Café 烘焙糕点，每月举办一次周日早午餐；Ouluntaival 路上的 Wanha Mestari 则是酒馆餐厅。O'Learys 在 Holiday Club Kuusamon Tropiikki 水疗酒店里，位于镇中心以北约4公里。",
+      "title": "库萨莫餐厅与美食，去哪里吃",
+      "description": "库萨莫镇上有5处用餐地点，位于鲁卡以南22公里。两家午餐自助餐厅、一家法式咖啡馆、一家酒馆餐厅，以及水疗酒店里的一家体育酒吧。",
+      "h1": "库萨莫餐厅",
+      "tagline": "鲁卡以南22公里的城市。",
+      "intro": "Talonpöytä和Torin Vintti工作日供应自助午餐。The French Café自己烘焙糕点。Wanha Mestari是酒馆餐厅。O'Learys在Kuusamon Tropiikki水疗酒店里，距市中心约4公里。",
       "know": [
-        "鲁卡在镇北22公里处，另有专页。",
-        "镇中心大多是白天营业的地方：午餐自助只在工作日供应，晚餐最好提前安排。",
-        "库萨莫属于北博滕区，而不属于严格意义上的拉普兰。"
+        "鲁卡有自己的页面。",
+        "自助午餐只在工作日供应。请提前确认晚餐去哪里吃。",
+        "库萨莫位于北博滕区（Pohjois-Pohjanmaa），在拉普兰边界以南。"
       ],
       "at": "库萨莫"
     },
     "kemijarvi": {
       "name": "凯米耶尔维",
-      "title": "凯米耶尔维餐厅：去哪儿吃",
-      "description": "5家凯米耶尔维的餐厅，全部集中在市中心800米范围内。评分、评论摘录与各店菜单链接。凯米耶尔维在铁路线上，不开车也能到。",
+      "title": "凯米耶尔维餐厅与美食，去哪里吃",
+      "description": "5家凯米耶尔维的餐厅，全部集中在市中心800米范围内。附 Google 评分与各店菜单链接。凯米耶尔维在铁路线上，不开车也能到。",
       "h1": "凯米耶尔维餐厅",
-      "tagline": "全部选择都装在800米里。",
-      "intro": "凯米耶尔维是本站最适合步行的城市：每家餐厅都在市中心彼此800米之内，其中两家在瓦帕乌登卡图街比邻。Mestarin Kievari在基尔科卡图街，Jauri Resort和Restaurant Susa's Bistro离它几分钟路程，Rosa Pizza Kebab和Pizza Mestarit撑起日常那一端。",
+      "tagline": "所有餐厅都在市中心，离得很近。",
+      "intro": "Mestarin Kievari在Kirkkokatu街。Susa's Bistro和Rosa Pizza Kebab在Vapaudenkatu街上相邻。Jauri Resort和Pizza Mestarit步行几分钟就到。",
       "know": [
-        "全都在800米以内，一段步行就能把每份菜单看一遍。",
-        "Susa's Bistro和Rosa Pizza Kebab在瓦帕乌登卡图街比邻。",
-        "凯米耶尔维在铁路线上，不开车也能到。"
+        "餐厅之间相距都在800米以内。",
+        "小城市的厨房可能很早关门，请查看营业时间。",
+        "坐火车也能到凯米耶尔维。"
       ],
       "at": "凯米耶尔维"
     }
   },
   "fineDining": {
     "title": "拉普兰及周边的高级餐饮",
-    "description": "编辑精选中评分最高的餐厅，按 Google 评分排序：从雅致餐室到科塔餐厅，附点评引文与菜单链接。每个评分都来自谷歌本身，并链接到对应评论，因此分数和它的新旧你都能自己核对。",
+    "description": "拉普兰 Google 评分最高的餐厅，按评分排序。从室内餐厅、野外厨房到柴火小屋（kota）餐厅，附评论与菜单链接。",
     "heroH1": "拉普兰及周边的高级餐饮",
-    "heroLeadTemplate": "从 {{count}} 家餐厅中挑出的拉普兰最高分餐桌：餐厅大堂、荒野厨房与科塔篝火。",
-    "websiteLabel": "网站",
-    "mapsLabel": "地图",
-    "stayInTemplate": "入住 {{city}}",
-    "readAllReviews": "在 Google 上阅读全部 {{count}} 条评价 →",
-    "statsAvgRating": "Google 平均评分",
+    "heroLeadTemplate": "{{count}}家餐厅中Google评分最高的几家。有酒店餐厅、小厨房和科塔帐篷（Kota）。",
+    "stayInTemplate": "住在附近（{{city}}）",
     "introTitle": "订位之前",
-    "introP1": "每张卡片上的星标都能打开谷歌评论，你可以自己核对分数的来源和新旧。不过同样的分数可能意味着两种截然不同的夜晚：品尝菜单与考究的酒店餐厅并不是一回事。",
-    "introP2": "菜单随季节变化，同一个厨房在二月与八月读起来并不相同。餐厅座位少，冬季很早就满，请提前订位。"
+    "introP1": "点击星标可以阅读Google评价。也请看看菜单，因为同样的评分可能意味着完全不同的夜晚。",
+    "introP2": "菜单随季节更换。许多餐厅很小，请尽早订座，并告知过敏情况。"
   },
   "midnightSunDining": {
     "title": "拉普兰午夜太阳下的用餐",
-    "description": "在午夜阳光下用餐。太阳不落的季节里，罗瓦涅米、莱维、伊纳里与萨利色尔卡的露台、科塔篝火与深夜晚餐。",
-    "heroBadge": "罗瓦涅米 6月6日至7月7日",
-    "heroH1Line1": "午夜阳光下的晚餐",
-    "heroH1Line2": "尽在拉普兰",
+    "description": "在拉普兰的午夜阳光下用餐。太阳不落的季节里，罗瓦涅米、莱维、伊纳里与萨利色尔卡的露台、科塔篝火与深夜晚餐。",
     "heroLead": "夏天天色明亮，很晚也能在户外用餐。罗瓦涅米在6月6日至7月7日太阳不落山。再往北，持续时间更长。出发前请查看餐厅的夏季营业时间。",
     "heroCtaWhere": "查看餐厅",
     "heroCtaStays": "寻找夏季住宿",
-    "whyKicker": "有何不同",
     "whyHeadline": "当太阳永不落下",
     "whyParagraphs": [
-      "黑暗中的极光、白雪与驯鹿，这是拉普兰一年里的九个月。剩下的三个月则全然不同，而餐饮文化恰好与之相称。",
+      "拉普兰的夏天比冬天安静。有些餐厅停业，有些会开放露台。",
       "在罗瓦涅米，6 月 6 日至 7 月 7 日太阳不落；在伊纳里，白夜从五月下旬持续到七月下旬。凌晨 1 点，你无需手电就能在户外看清菜单。冬天晚上 9 点就打烊的露台，如今一直营业到午夜。kota 帐篷会在看似不可能的时段供应夏季晚餐。",
       "夏季菜单上常有湖鱼和新土豆。云莓在7月下旬成熟，接着是黑果越橘，8月是蘑菇。"
     ],
     "citiesHeadline": "四座城市，四种把太阳吃进口中的方式",
-    "citiesLead": "每一座都让你从不同角度体味午夜阳光下的用餐。把这一餐与步行可达的住宿搭配起来，正是在这些日子里，选对酒店与选对餐桌同样重要。",
+    "citiesLead": "住在步行能到餐厅的地方，晚上就不用开车。",
     "summerCities": [
       {
         "name": "罗瓦涅米",
-        "angle": "河畔露台",
-        "body": "凯米河与奥纳斯河在市中心交汇，凌晨 1 点，太阳在河面上空划出弧线，Nili 和 Roka 的露台座位仍然开放。点一份当天清晨捕获的三文鱼。"
+        "angle": "河边",
+        "body": "凯米河和奥纳斯河在市中心旁汇合。先在市中心吃饭，再到河边晒着太阳散步。"
       },
       {
         "name": "莱维",
-        "angle": "山顶晚餐",
-        "body": "Hullu Poro 的露台，加上莱维缆车的夏季运营，让你在 360° 山景中享用拉普兰小盘菜。记得多带一件衣服，即便凌晨 2 点，气温也可能降到 8 °C。"
+        "angle": "山丘脚下",
+        "body": "莱维村有很多餐厅，有些夏天也营业。晚餐前，您可以步行上山丘。"
       },
       {
         "name": "伊纳里",
-        "angle": "伊纳里湖的午夜炙烤",
-        "body": "Aanaar 推出一套以当天清晨捕捞的湖鱼为核心的夏季品尝菜单。坐在户外面朝湖泊用餐，看太阳掠过地平线而始终不沉。"
+        "angle": "伊纳里湖附近",
+        "body": "Aanaar餐厅供应鱼和其他北方菜。请提前订座，并查看夏季营业时间。"
       },
       {
         "name": "萨利色尔卡",
-        "angle": "太阳高悬时的荒野 kota",
-        "body": "Pirkon Pirtti 与 Star Arctic 在看似不可能的时段供应明火驯鹿晚餐，晚上 11 点开席，直到满天大亮才散场。kota 的炊烟映着金色天空，正是那张照片。"
+        "angle": "国家公园旁",
+        "body": "在萨利色尔卡，步行就能到餐厅。徒步回来后吃饭，晚上再去Kaunispää看风景。"
       }
     ],
-    "stayInTemplate": "入住 {{city}}",
+    "stayInTemplate": "住在附近（{{city}}）",
     "summerFoodTours": "夏季美食之旅",
     "bottomHeadline": "规划你的午夜阳光之旅",
-    "bottomLead": "把这些餐桌与更广阔的拉普兰夏天结合起来，山地徒步、晚上 11 点的湖中畅泳，以及北极仲夏难得的宁静。先定下你想去的餐厅，再围绕它们安排其余行程。",
+    "bottomLead": "先选餐厅，再在附近预订住宿。",
     "bottomCtaBrowse": "浏览全部餐厅",
-    "bottomCtaArctic": "了解北极食材"
+    "bottomCtaArctic": "了解北极食材",
+    "heroH1": "拉普兰午夜太阳下的用餐"
   },
   "foodHistory": {
     "title": "拉普兰美食史与萨米料理",
-    "description": "北极生存塑造的拉普兰饮食：萨米食俗、驯鹿放牧、烟熏鱼、野生浆果、科塔篝火，以及走向新北欧料理的转变。",
-    "heroH1": "用食物讲述的故事",
-    "heroLead": "数千年的北极生存如何塑造出世界上最独特的饮食文化之一。",
-    "intro": "太阳尚未完全升起，kota 的篝火已升起炊烟。一条条驯鹿肉在木屋的屋檐下风干。一尾三文鱼滑过河上的薄雾。在拉普兰，食物从来不是从厨房开始的，它始于这片土地。这就是其中的缘由。",
+    "description": "北极生存塑造的拉普兰饮食。萨米食俗、驯鹿放牧、烟熏鱼、野生浆果、科塔篝火，以及走向新北欧料理的转变。",
+    "heroH1": "拉普兰美食史与萨米料理",
+    "heroLead": "从前在拉普兰吃什么，如今在餐厅里又能看到什么。",
+    "intro": "在拉普兰，光靠田地养活不了人。食物来自河流、湖泊、森林和驯鹿。",
     "sections": [
       {
         "title": "农耕在这里从不奏效，狩猎、捕鱼与采集才行",
         "paragraphs": [
-          "最近的、能出产些什么的农田远在数百公里之外的南方，而且也只是偶尔有收成。这是数千年来的日常生活。",
-          "食物取自身边，河里满是三文鱼与北极红点鲑，森林里藏着野味与野莓，苔原上驯鹿随季节迁徙。对于北欧的原住民萨米人来说，食物从来不与土地分离。它<em>就是</em>这片土地。",
-          "芬兰其他地区的料理，源自可追溯到史前的农耕。但在北方，耕作从不可靠。狩猎、捕鱼与采集并非可有可无的旁支，而是全部的生计所在。"
+          "北方夏天短，霜冻可能毁掉收成。所以谷物种得很少。",
+          "人们从河里捕三文鱼和白鲑，从森林里获得野味和浆果。萨米人是欧洲北部的原住民，几千年来，他们的食物都来自这些地方。",
+          "食物必须储存起来过冬。人们把肉和鱼晾干、腌制和烟熏。这些方法至今还在使用。"
         ],
         "figures": [
           {
@@ -465,9 +419,9 @@
       {
         "title": "驯鹿从来不只是肉",
         "paragraphs": [
-          "萨米人与驯鹿的关系，远比放牧本身更为久远。但我们今天所知的放牧模式，成形于 19 世纪，彼时它取代狩猎与捕鱼，成为东萨普米地区的主要生计。这种关系从来不只关乎鹿肉，皮毛、鹿角、筋腱与骨头，都各有用处。",
-          "与挪威和瑞典不同，芬兰的驯鹿放牧并不为萨米人所专有，任何欧盟公民只要持有相应许可即可参与。但那份让驯鹿肉成其滋味的知识、与土地的联结以及种种传统，都来自萨米人数百年的悉心守护。",
-          "招牌菜是 <strong>poronkäristys</strong>:薄切驯鹿肉以黄油煎炒，佐以土豆泥和越橘酱。简单、实在，令人由衷满足。从路边咖啡馆到高级餐厅，拉普兰的每一家餐厅都能见到它。"
+          "驯鹿全身都会用上。肉做成食物，皮做成衣服，角做成工具。起初人们猎捕驯鹿，后来开始成群放养。",
+          "在芬兰，萨米人以外的人也可以拥有驯鹿。2024–2025驯鹿养殖年度有4,197名驯鹿所有者。驯鹿由各个放牧区（paliskunta）照管，数量有上限。",
+          "最有名的驯鹿菜是<strong>炒驯鹿肉（poronkäristys）</strong>。它是薄片驯鹿肉，配土豆泥和越橘。拉普兰大多数餐厅都有。"
         ],
         "figures": [
           {
@@ -500,9 +454,9 @@
       {
         "title": "这些不是复刻，而是活着的传统",
         "paragraphs": [
-          "三文鱼、白鲑、鲈鱼、北极红点鲑与狗鱼，陪伴一个个家庭熬过最黑暗的冬天、度过午夜阳光最明亮的夏天。数百年来，捕鱼权属于河畔的各个家族，由血脉与习俗划定，而非金钱。",
-          "传统技法至今仍在餐厅里延续。三文鱼钉在木板上，贴着明火炙烤。白鲑用桦树皮熏制。鱼汤以奶油和新鲜莳萝煮得浓稠。这些并非旧食谱的“复刻”，而是代代相传、依然鲜活的传统。",
-          "伊纳里湖是芬兰第三大湖，出产全欧洲数一数二的淡水鱼。伊纳里的 Restaurant Aanaar，会围绕当地渔民当天清晨从湖中捕得的渔获，构建出整套品尝菜单。"
+          "三文鱼、白鲑、北极红点鲑、河鲈和狗鱼，一年四季都是重要的食物。人们用渔网、长柄抄网和鱼梁捕鱼。",
+          "Loimulohi是放在木板上、在火边烤熟的三文鱼。白鲑用来烟熏，三文鱼汤里有奶油和莳萝。许多餐厅都能吃到。",
+          "伊纳里湖里可以捕到白鲑、北极红点鲑和褐鳟。您可以问问餐厅，当日鲜鱼来自哪里。"
         ],
         "quote": "拉普兰的水域一直是另一座食物仓廪。"
       },
@@ -510,7 +464,7 @@
         "title": "北极之金，一年只熟两周",
         "paragraphs": [
           "森林里长着黑果越橘和越橘，沼泽里长着云莓。夏末人们采牛肝菌和鸡油菌。",
-          "云莓占据着特别的位置。它在芬兰语中叫 <strong>lakka</strong>，只生长在北极与亚北极的沼泽中，七月里成熟短短两周，无法商业化种植。它琥珀般的色泽、蜜一般的甜味与稀有，让它成为“北极之金”。在拉普兰几乎每一家高级餐厅，你都能在甜点、利口酒和摆盘点缀中见到它。",
+          "云莓在芬兰语里叫hilla，也叫<strong>lakka</strong>。它在7月的几周内成熟，要用手采摘。因此很贵。人们常配芬兰烤奶酪（leipäjuusto）吃。",
           "浆果会冷冻起来，或做成果酱过冬。所以菜单上全年都有。"
         ],
         "quote": "夏末时分走进一片拉普兰的森林，就如同走进一座超市。"
@@ -518,18 +472,18 @@
       {
         "title": "Noma 让拉普兰重新看见自家后院",
         "paragraphs": [
-          "熏制、风干、腌渍，皆是因需要而生的技法，而非创意。除了盐，香料几乎无人知晓。食物诚实而养人，却没人会把它盛进手工陶器里精心摆盘。",
-          "新北欧料理运动改变了这一切。2000 年代，哥本哈根的 Noma 开始推崇极致本地、野外采集的食材，北欧各国的厨师也随之以新的眼光打量自家后院。在拉普兰，他们发现了世界大多数人从未尝过的食材，以及早已有数百年历史的传统。",
-          "今天，伊纳里的 Aanaar、罗瓦涅米的 Nili 与 Gustav 等餐厅做着了不起的事：既尊崇萨米传统，又拓展着北极料理的边界。Aanaar 的一道驯鹿菜不只是食物，它是一盘之上的原住民传承、生态守护与料理再创造的故事。"
+          "从前的食物很简单。最重要的是能保存、能填饱肚子。",
+          "2000年代，哥本哈根的餐厅Noma让北欧食材出了名。拉普兰的厨师也开始更多地使用本地的鱼、浆果和香草。",
+          "如今在许多餐厅，您可以吃到用新方法烹制老食材的晚餐。Aanaar在伊纳里，Nili在罗瓦涅米。"
         ],
         "quote": "在其历史的大部分时间里，拉普兰的烹饪都关乎保存与果腹。"
       },
       {
         "title": "数百年来，kota 既是家，也是厨房和聚会之所",
         "paragraphs": [
-          "那是 <strong>kota</strong>，一种锥形的传统萨米帐篷，中央设有火塘。数百年来，kota 既是家、是厨房，也是聚会之所。食物在明火上烹煮，故事在其间讲述，炊烟把祈愿带向天空。",
-          "如今，像莱维 Hullu Poro 的 Kammi 这样的 kota 餐厅，让这一传统延续至今。你坐在驯鹿皮上，围着噼啪作响的篝火，看熏三文鱼、驯鹿香肠与炙烤野味在眼前烹制。一餐约合每人 64 欧元，但那一刻的价值难以标价。",
-          "这正是拉普兰用餐与众不同之处。它不只关乎盘中之物，更关乎火焰、炊烟、屋外的白雪、头顶的北极光，以及让这一餐成为可能的、数千年的人类智慧。"
+          "<strong>科塔帐篷（Kota）</strong>是萨米人的传统居所。它呈圆锥形，中间生着火。人们在里面居住、做饭、接待客人。",
+          "有些餐厅在科塔帐篷里供应晚餐。在莱维，可以去Saamen Kammi。您围着火坐，食物就在眼前做熟。",
+          "请多穿几层，因为火边很热，门口很凉。衣服会沾上烟味。"
         ],
         "quote": "拉普兰最独特的用餐体验，也许根本不是一家餐厅。"
       }
@@ -538,117 +492,116 @@
     "chaptersLabel": "本文脉络"
   },
   "localFood": {
-    "title": "拉普兰本地食材：驯鹿、浆果、鱼",
-    "description": "拉普兰菜单上的“本地”意味着什么：自由放牧的驯鹿、北极红点鲑、云莓、越橘、野生蘑菇与采集香草，按季节呈现。",
-    "heroH1": "本地食物与食材",
-    "heroLead": "为什么拉普兰出产地球上最洁净、最富营养的一些食物，以及芬兰的食品生产如何为纯净立下标杆。",
-    "intro": "日出之前，一位渔民从伊纳里湖里拉起一条北极红点鲑。不到二十分钟，邻村的厨师便已知晓。拉普兰的食物链就是这么短，这也正是食物如此美味的原因。",
+    "title": "拉普兰本地美食，驯鹿、浆果与鱼",
+    "description": "拉普兰菜单上的“本地”意味着什么。自由放牧的驯鹿、北极红点鲑、云莓、越橘、野生蘑菇与采集香草，按季节呈现。",
+    "heroH1": "拉普兰本地美食",
+    "heroLead": "看看拉普兰的森林、湖泊和驯鹿牧场在什么时节为餐桌带来什么。",
+    "intro": "鱼、驯鹿肉、浆果和蘑菇往往来自附近。在这里可以看到每样食材什么时候新鲜。",
     "sections": [
       {
-        "title": "不论土地属于谁，人人都可以采摘",
+        "title": "人人都可以采浆果和蘑菇",
         "paragraphs": [
-          "夏末时节在拉普兰的森林里，几乎就是在采买杂货。“人人享有权”，<strong>jokamiehenoikeus</strong>，让这成为可能：无论是本地人还是访客，都可以在大自然中行走、采集与采摘，不论那片土地归谁所有。",
+          "在芬兰，人人都可以在森林里行走，采摘浆果和蘑菇。不需要许可。这叫“人人享有的权利”（jokaisenoikeus）。它不适用于住宅院子和农田。",
           "据估计，芬兰的森林每年成熟约5亿公斤野生浆果。其中有3%至10%被采摘。",
-          "拉普兰许多最好的餐厅都长期聘用专业采集者，让他们整个夏天在山地与原始林边缘忙碌。“从农场到餐桌”不足以形容它。这是从森林到餐桌，而森林，就从厨房门后开始。"
+          "餐厅也向采摘者购买浆果和蘑菇。如果您自己采，请只吃您确实认识的种类。"
         ],
         "quote": "只采您认识的浆果和蘑菇。"
       },
       {
         "title": "清晨下网，傍晚汤已上桌",
         "paragraphs": [
-          "伊纳里湖出产北极红点鲑、白鲑与褐鳟。芬兰的最北端遍布湖泊，水质之洁净，超乎多数国家的想象。",
-          "这里的芬兰捕鱼传统几乎是家庭作坊式的，清晨下网，傍晚汤已上桌。三文鱼用桦树皮熏制。白鲑钉在木板上，贴着明火以 loimu 方式炙烤。奶油与莳萝浮在汤面上。",
-          "在芬兰与瑞典交界的托尔尼奥河谷，古老的 lippokalastus 传统仍在延续：从木制平台上，把一柄长杆网逆流探入水中。在瑞典一侧的 Kukkolaforsen，晚餐后你可以买上一份现场熏制的鱼带回家。"
+          "伊纳里湖出产白鲑、北极红点鲑和褐鳟。其他湖泊出产欧白鲑、河鲈和狗鱼。",
+          "鱼可以在火边烤，可以烟熏，也可以煮汤。欧白鲑用黄油煎，整条吃。",
+          "在托尔尼奥河，人们用长柄抄网（lippo）捕白鲑。夏天，您可以在Kukkolankoski急流观看捕鱼。"
         ],
         "quote": "托尔尼奥河是欧洲少数几条仍能捕到真正野生种群三文鱼的三文鱼河之一。"
       },
       {
-        "title": "谷饲牲畜无从相比",
+        "title": "驯鹿自由觅食",
         "paragraphs": [
           "驯鹿在森林和山丘上自由走动。它们吃地衣、草、树叶和蘑菇。牧人在分群时把它们赶到一起。",
           "驯鹿肉脂肪少，略带野味的味道。可以做成炒肉片、熏肉、汤和香肠。",
-          "芬兰的驯鹿产业由 54 个放牧合作社运营，鹿群的最大规模有法律上限。秋季的集结会决定可宰杀的数量，以保持鹿群健康、维持景观平衡。年产鹿肉约 200 万公斤。"
+          "驯鹿的数量有上限，整个养殖区为203,700头。每年生产驯鹿肉160万至200万公斤。"
         ],
         "quote": "芬兰拉普兰的每一头驯鹿都自由生活。"
       },
       {
-        "title": "野生越橘的花青素是栽培蓝莓的 3 到 4 倍",
+        "title": "野生黑果越橘里外都是蓝色",
         "paragraphs": [
-          "牲畜的抗生素使用量在欧洲也属最低之列。寒冷的冬天起到天然的虫害防治作用，折磨温暖气候的昆虫，根本熬不过北极的严寒。结果便是更少的化学干预与更洁净的产出。",
-          "全国各地的自来水都可以直接饮用。在拉普兰，它直接来自全欧洲最纯净的一些地下水源，往往就是两天前以雪的形态落在放牧草场上的那同一片水。",
+          "野生黑果越橘里面是深蓝色的，会把手指染上颜色。栽培蓝莓里面颜色浅。在拉普兰，端上餐桌的通常是森林里的黑果越橘。",
+          "自来水可以饮用，所以在餐厅可以要一壶水。",
           "浆果可以配粥、做派，也可以配肉吃。想带一些回家吗？超市里有冷冻的和晒干的。"
         ],
         "quote": "芬兰农业每公顷的农药用量，几乎低于其他任何欧盟国家。"
       }
     ],
     "ingredientsHeadline": "拉普兰的食材",
-    "ingredientsLead": "最终摆上你餐盘的东西，以及它们从何而来。",
+    "ingredientsLead": "八种食材和它们的季节。",
     "seasonLabel": "时令",
     "ingredients": [
       {
         "name": "驯鹿",
         "fact": "驯鹿肉全年都有。最有名的菜是炒驯鹿肉（poronkäristys），配土豆泥和越橘。也可以尝尝风干和烟熏的驯鹿肉。",
-        "season": "全年（秋季宰杀）"
+        "season": "全年"
       },
       {
         "name": "北极红点鲑与三文鱼",
         "fact": "北极红点鲑和白鲑产自拉普兰的湖泊。餐厅的三文鱼多为养殖，想吃野生鱼请问一问。Loimulohi是放在木板上、在火边烤熟的三文鱼。",
-        "season": "夏季与秋季"
+        "season": "夏季和秋季"
       },
       {
-        "name": "云莓(Lakka)",
-        "fact": "这种琥珀色的“北极黄金”只生长在亚北极的沼泽，七月里熟上两三周，且难以商业化种植，因此几乎每一颗都靠手工采摘。经典吃法，是把温热的云莓浇在 leipäjuusto（芬兰面包奶酪）上。",
-        "season": "7月–8月"
+        "name": "云莓（hilla或lakka）",
+        "fact": "云莓长在沼泽里，7月成熟。要用手采摘。请配温热的芬兰烤奶酪（leipäjuusto）吃。",
+        "season": "7月和8月"
       },
       {
         "name": "野生黑果越橘",
         "fact": "黑果越橘几乎在每片森林里都有。果肉里面也是深色的。经典甜点是黑果越橘派。",
-        "season": "7月–9月"
+        "season": "7月至9月"
       },
       {
         "name": "越橘",
         "fact": "越橘味道酸涩。捣碎后可以保存很久。所以一直用来配肉吃。",
-        "season": "8月–10月"
+        "season": "9月"
       },
       {
         "name": "蘑菇",
         "fact": "人们在森林里采牛肝菌、鸡油菌和漏斗鸡油菌。谁都可以采蘑菇，但只吃您确实认识的。",
-        "season": "8月–10月"
+        "season": "8月至10月"
       },
       {
         "name": "柳雷鸟",
         "fact": "柳雷鸟生活在山丘和沼泽。只有狩猎季才能猎取，所以菜单上很少见。",
-        "season": "9月–3月"
+        "season": "秋季和冬季"
       },
       {
         "name": "野生香草",
         "fact": "当归、旋果蚊子草和柳兰可用来调味、泡茶和做饮料。",
-        "season": "6月–8月"
+        "season": "6月至8月"
       }
     ],
     "ctaHeadline": "在它生长的地方品尝它",
-    "ctaLead": "不亲口尝过，就无法真正读懂拉普兰的饮食文化。找到那些直接从本地牧人、渔民与采集者进货的餐厅，再预订一处步行可达的住宿。",
+    "ctaLead": "按地点查看餐厅，并预订附近的住宿。",
     "ctaBrowse": "浏览全部餐厅",
     "ctaStay": "预订拉普兰的住宿",
-    "ctaTours": "烹饪课程与美食之旅",
+    "ctaTours": "美食之旅",
     "whereToTaste": "在哪里品尝",
-    "imageAlt": "芬兰拉普兰的{{name}}",
     "chaptersLabel": "本文脉络"
   },
   "about": {
     "title": "关于 LaplandDining",
-    "description": "关于 LaplandDining：芬兰拉普兰的独立编辑餐厅指南，隶属 LaplandVibes 网络。你的指南，带你走遍芬兰拉普兰真实、精心挑选的餐厅。",
+    "description": "关于 LaplandDining。独立编写的芬兰拉普兰餐厅指南，隶属 LaplandVibes 网络，带您认识精心挑选的真实餐厅。",
     "heroH1": "关于 LaplandDining",
-    "heroLead": "你的指南，带你走遍芬兰拉普兰真实、精心挑选的餐厅。",
+    "heroLead": "芬兰拉普兰餐厅指南。",
     "networkTitle": "LaplandVibes 网络",
-    "networkBodyA": "LaplandDining 是 <strong>LaplandVibes</strong> 生态系统的一部分，这是一组专门的网站，致力于帮助旅行者发现芬兰拉普兰的精华。每个网站各自专注于拉普兰体验的某一方面：住宿、餐饮、活动、自然、购物、夜生活等等。",
-    "networkBodyB": "LaplandDining 上列出的每一家餐厅，都是真实存在的店家。我们不会列出虚构或占位用的餐厅。所有信息均依据公开记录、Google Places 数据以及餐厅自己的网站整理。",
+    "networkBodyA": "LaplandDining属于<strong>LaplandVibes</strong>网络。每个网站专注于一个主题，例如住宿、餐厅或行程。",
+    "networkBodyB": "我们从Google地图、公开来源和餐厅自己的网站收集信息。如果某家餐厅已经永久停业，或者信息有误，请告诉我们。",
     "affiliateTitle": "联盟营销披露",
     "affiliateBodyA": "LaplandDining 上的部分链接为联盟营销链接，主要是通过合作伙伴 Sembo 和 Trip.com 预订酒店，以及通过 GetYourGuide 预订美食体验。若你通过它们预订，我们可能获得少量佣金，而你无需支付任何额外费用。这些佣金帮助我们维护并改进这份免费的资源。",
     "affiliateBodyB": "编辑推荐独立公正。联盟合作不会影响哪些餐厅被推荐、以及如何被描述，只有看起来确实值得一去的餐厅才会入选。",
     "operatorTitle": "运营方",
-    "operatorBodyA": "LaplandDining.com 由 <strong>LaPeso Oy</strong> 运营，这是一家总部位于拉普兰的芬兰公司。",
-    "operatorBodyB": "编辑事宜、内容更正、合作咨询、媒体采访：",
+    "operatorBodyA": "本网站由芬兰公司<strong>LaPeso Oy</strong>运营。",
+    "operatorBodyB": "问题和更正请发送至",
     "exploreTitle": "探索这个生态系统"
   },
   "privacy": {
@@ -663,21 +616,25 @@
     "title": "Cookie 政策",
     "description": "LaplandDining 如何使用 Cookie。Cookie 是您访问网站时存储在您设备上的小型文本文件。它们帮助网站记住您的偏好，并了解您如何使用该网站。"
   },
-  "common": {
-    "cityTopPicksKicker": "每座城市一项精选 · {{count}} 个目的地",
-    "cityTopPicksHeadline": "拉普兰最好的餐桌，按城市",
-    "cityTopPicksLead": "对于本指南中的每一个拉普兰目的地，我们都精选出一家餐厅，作为最先值得一试的去处。来自 Google 的真实顾客引语，并搭配一家步行可达的酒店。",
-    "dataRefreshed": "数据于 {{date}} 自 Google Places 更新。",
-    "howWeChoose": "我们如何挑选",
-    "seeMoreInCity": "查看更多 {{city}} 的餐厅",
-    "partnershipGold": "★ 推荐合作伙伴",
-    "partnershipPremium": "推荐合作伙伴",
-    "partnershipVerified": "推荐",
-    "stayNearby": "入住附近"
-  },
   "relatedLinks": {
-    "kicker": "继续探索",
     "headline": "接下来去哪儿",
-    "lead": "让行程更完整：到<bars>拉普兰的鸡尾酒吧与冰酒吧</bars>坐一坐，看看<nightlife>晚餐后去哪里</nightlife>，再安排<stays>在这些餐厅附近住哪里</stays>。"
+    "lead": "也请看看<bars>拉普兰的酒吧</bars>、<nightlife>晚餐后去哪里</nightlife>和<stays>在哪里过夜</stays>。"
+  },
+  "kortti": {
+    "tanaan": "今天",
+    "osoite": "地址",
+    "arvosteluja": "{{count}}条评价",
+    "kiinni": "休息中",
+    "kiinniTanaan": "今天休息",
+    "ympariVuorokauden": "24小时营业",
+    "luettu": "营业时间和评分来自Google，读取日期为{{d}}。节假日营业时间可能不同。",
+    "lisaaListalla": "{{at}}的更多餐厅",
+    "kumppanilinkki": "合作推广链接"
+  },
+  "valitsin": {
+    "paikkakunta": "地点",
+    "aukiNyt": "只看现在营业的",
+    "eiAuki": "在我们知道营业时间的餐厅中，现在没有一家在营业。",
+    "naytaKaikki": "显示全部"
   }
 }

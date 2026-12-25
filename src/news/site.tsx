@@ -7,8 +7,7 @@
  *
  * Erot staysin versioon, kaikki sivuston omasta rakenteesta:
  *  1. Navi ja alatunniste tulevat App.tsx:stä ⇒ NewsChrome kääriytyy vain omaan juureensa.
- *     Navi on kiinteä (`Navbar` + App.tsx:n `pt-16`), joten osion yläpalkki ei varaa sille
- *     tilaa itse — toisin kuin staysilla, jossa uutisosio hoitaa padding-topin news.css:ssä.
+ *     Navi on kiinteä, ja sivu varaa sille tilan itse (dining.css .nwa, uusi ilme 25.12.2026).
  *  2. Tällä sivustolla EI ole erillistä <SEO>-komponenttia: sivut latovat `<title>`,
  *     `<meta>` ja `<Hreflang path>` suoraan JSX:ään ja React 19 nostaa ne headiin. Siksi
  *     useNewsHead palauttaa juuri sen, mitä muutkin sivut (Restaurants, FineDining, …) latovat.
@@ -19,8 +18,8 @@
  *  4. Murupolun BreadcrumbListiä EI latota tässä: esirenderöijä kirjoittaa sen jokaiselle
  *     reitille kanonisesta polusta (scripts/_prerender_routes.mjs), joten oma lohko tuottaisi
  *     sivulle kaksi BreadcrumbListiä (mitattu laplandnaturella 24.9.2026).
- *  5. Jutun alle ei tule mainosruudukkoa. Sivuston oma kumppaninauha (SponsorStrip) on
- *     App.tsx:ssä ja näkyy siis myös uutissivuilla — omaa mainospintaa ei lisätä.
+ *  5. Jutun alle ei tule mainosruudukkoa. Myyty pääkumppani (SponsorStrip) on App.tsx:ssä ja
+ *     näkyy siis myös uutissivuilla.
  */
 import type { ReactNode } from 'react'
 import { Link } from 'react-router-dom'
@@ -30,7 +29,11 @@ import { useLocalePath } from '../i18n/useLang'
 import type { NewsBlock, NewsMeta } from './types'
 import { renderFactsEmbed } from './factsEmbeds'
 import './news.css'
+import './lisat.css'
+import './mitat.css'
 import JsonLd from '../components/JsonLd'
+import SiteNotFound from '../pages/NotFound'
+import { renderKuvaEmbed } from './kuvaEmbed'
 import { renderActionEmbed } from './actionEmbed'
 
 export const SITE = {
@@ -38,6 +41,8 @@ export const SITE = {
   origin: 'https://laplanddining.com',
   /** Osion polku ilman kieliprefiksiä. Sama arvo scripts/news-prerender.mjs:ssä. */
   path: '/news',
+  /** Osion etusivun "kaikki"-linkki (i18n index.allRoutes): koko ravintolaluettelo. */
+  allRoutesPath: '/restaurants',
 } as const
 
 /** Sivuston omat aihesivut jutun perään — sama linkkijoukko kuin alatunnisteen pilareissa. */
@@ -106,6 +111,8 @@ export function renderEmbed(block: Extract<NewsBlock, { t: 'embed' }>, meta: New
   // Toimintanappi (actionEmbed.tsx, 26.11.2026) ensin: type 'action'.
   const action = renderActionEmbed(block, meta)
   if (action) return action
+  const kuva = renderKuvaEmbed(block, meta)
+  if (kuva) return kuva
   const facts = renderFactsEmbed(block, meta)
   if (facts) return facts
   return null
@@ -117,13 +124,5 @@ export function NewsAds(_: { meta: NewsMeta }) {
 }
 
 export function NotFoundPage() {
-  return (
-    <div className="nw">
-      <header className="nw-head">
-        <div className="wrap">
-          <h1 className="nw-h1">404</h1>
-        </div>
-      </header>
-    </div>
-  )
+  return <SiteNotFound />
 }

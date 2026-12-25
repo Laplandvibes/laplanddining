@@ -1,8 +1,4 @@
 {
-  "site": {
-    "name": "LaplandDining",
-    "tagline": "Waar u echt eet in Lapland"
-  },
   "lang": {
     "currentEN": "EN",
     "currentFI": "FI",
@@ -10,7 +6,7 @@
   },
   "footer": {
     "networkBadge": "Netwerk Fins Lapland",
-    "tagline": "De gezaghebbende digitale gids voor reizen door Fins Lapland.",
+    "tagline": "De online reisgids voor Fins Lapland.",
     "groups": {
       "stay": "Overnachten",
       "eatDrink": "Eten en drinken",
@@ -29,12 +25,12 @@
     },
     "about": {
       "eyebrow": "Over LaplandVibes",
-      "body": "De toonaangevende gids voor Fins Lapland, van het noorderlicht tot de middernachtzon. Zorgvuldig gekozen ervaringen, insidertips en alles wat u nodig heeft om uw poolreis te plannen.",
-      "badge": "Onafhankelijk beheerd · bronnen vermeld"
+      "body": "Een reisgids voor Fins Lapland, van het noorderlicht tot de middernachtzon. U vindt er bestemmingen en praktisch advies, en de bronnen staan erbij.",
+      "badge": "Onafhankelijke gids, bronnen vermeld"
     },
     "spottedError": {
       "title": "Fout gezien?",
-      "body": "Ziet u iets wat fout staat? Laat het ons weten, we passen het direct aan.",
+      "body": "Klopt er iets niet? Laat het ons weten. We passen het aan.",
       "cta": "Meld een fout →"
     },
     "partner": {
@@ -62,7 +58,7 @@
       "whereToStay": "Waar te verblijven",
       "familyFriendly": "Gezinsvriendelijk",
       "localFood": "Lokale keuken",
-      "fineDining": "Fine dining",
+      "fineDining": "Restaurants",
       "barsPubs": "Bars en pubs",
       "activities": "Activiteiten",
       "huskySafaris": "Husky-safari's",

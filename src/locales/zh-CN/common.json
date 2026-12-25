@@ -1,8 +1,4 @@
 {
-  "site": {
-    "name": "LaplandDining",
-    "tagline": "拉普兰真正值得就餐的地方"
-  },
   "lang": {
     "currentEN": "EN",
     "currentFI": "FI",
@@ -10,7 +6,7 @@
   },
   "footer": {
     "networkBadge": "芬兰拉普兰网络",
-    "tagline": "芬兰拉普兰旅行的权威数字向导。",
+    "tagline": "芬兰拉普兰旅行在线指南。",
     "groups": {
       "stay": "住宿",
       "eatDrink": "餐饮",
@@ -29,12 +25,12 @@
     },
     "about": {
       "eyebrow": "关于 LaplandVibes",
-      "body": "芬兰拉普兰的权威指南，从 revontulet（北极光）到午夜阳光。精选体验、本地人的内行建议，以及规划您北极之旅所需要的一切。",
-      "badge": "独立运营 · 注明出处"
+      "body": "芬兰拉普兰旅行指南，从北极光到午夜阳光。您可以找到值得去的地方和实用建议，我们也会标明信息来源。",
+      "badge": "独立指南，标明来源"
     },
     "spottedError": {
       "title": "发现错误了吗？",
-      "body": "看到需要修正的地方？请告诉我们，我们会立即更正。",
+      "body": "如果有错误，请告诉我们。我们会改正。",
       "cta": "报告错误 →"
     },
     "partner": {
@@ -62,7 +58,7 @@
       "whereToStay": "住宿选择",
       "familyFriendly": "亲子游",
       "localFood": "当地美食",
-      "fineDining": "精致餐饮",
+      "fineDining": "餐厅",
       "barsPubs": "酒吧",
       "activities": "活动",
       "huskySafaris": "哈士奇雪橇之旅",

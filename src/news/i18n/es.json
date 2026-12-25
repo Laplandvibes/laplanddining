@@ -24,6 +24,10 @@
     "photo": "Foto",
     "latest": "Últimas noticias de restaurantes",
     "allNews": "Todas las noticias de restaurantes",
-    "moreNews": "Más noticias de restaurantes"
+    "moreNews": "Más noticias de restaurantes",
+    "readTime": "Lectura",
+    "minShort": "min",
+    "writtenIn": "Escrito en Finlandia",
+    "cropped": "recortada"
   }
 }

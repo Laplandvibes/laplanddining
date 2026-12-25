@@ -24,6 +24,10 @@
     "photo": "Foto",
     "latest": "Nieuwste restaurantnieuws",
     "allNews": "Al het restaurantnieuws",
-    "moreNews": "Meer restaurantnieuws"
+    "moreNews": "Meer restaurantnieuws",
+    "readTime": "Leestijd",
+    "minShort": "min",
+    "writtenIn": "Geschreven in Finland",
+    "cropped": "bijgesneden"
   }
 }

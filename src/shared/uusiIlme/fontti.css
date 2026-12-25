@@ -1,0 +1,55 @@
+/* Verkoston uusi ilme: fontti Schibsted Grotesk ja yhteiset kirjasinsäännöt (Vesa 18.12.2026). Kanoninen lähde, hubin src/fontti.css:n yleinen osa.
+   Sivustokohtaiset osiosäännöt (main.lv-premium …) eivät kuulu tänne. Kirjasintiedostot: shared/uusiIlme/public/fonts → sivuston public/fonts. */
+/* Hubin fontti: Schibsted Grotesk (Vesa 18.12.2026: "on todella hyvä fontti, ja leipätekstit erottaa nyt"). Avoin lisenssi,
+   public/fonts/SchibstedGrotesk-OFL.txt. Tuodaan index.css:n jälkeen (main.tsx). Muuttujat --font-heading ja --font-body ohjaavat kaikkea.
+   Japani, korea ja kiina käyttävät varafonttejaan, koska näissä tiedostoissa ei ole niiden merkkejä.
+   Sanamerkit (#LAPLANDVIBES ja sisarsivustot) pysyvät Bebas Neuella. */
+@font-face { font-family: "Schibsted Grotesk"; font-weight: 400 900; font-display: swap; src: url(/fonts/SchibstedGrotesk-latin.woff2) format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Schibsted Grotesk"; font-weight: 400 900; font-display: swap; src: url(/fonts/SchibstedGrotesk-latin-ext.woff2) format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+1EF2-1EFF, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+/* Otsikkofontti on lihava (740) ja 77 % kokoinen, koska otsikkokoot on mitoitettu kapealle Bebasille. */
+@font-face { font-family: "LV Otsikko"; font-weight: 400 900; font-display: swap; size-adjust: 77%; src: url(/fonts/SchibstedGrotesk-otsikko-latin.woff2) format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "LV Otsikko"; font-weight: 400 900; font-display: swap; size-adjust: 77%; src: url(/fonts/SchibstedGrotesk-otsikko-latin-ext.woff2) format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+1EF2-1EFF, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+:root { --font-heading: "LV Otsikko", "Schibsted Grotesk", sans-serif; --font-body: "Schibsted Grotesk", sans-serif; }
+/* Ohut 400 näyttää haalealta vaalealla pohjalla, joten leipäteksti on 450. */
+body { font-weight: 450; }
+/* Bebas tarvitsi harvennuksen ja versaalit, tämä fontti ei kumpaakaan. Tailwindin tracking- ja uppercase-luokat ovat kerroksessa, joten
+   kerrokseton sääntö voittaa ne. */
+.font-heading:not(.notranslate, .notranslate *) { letter-spacing: -.02em; text-transform: none; }
+:is(:lang(ja), :lang(zh), :lang(ko)) .font-heading:not(.notranslate, .notranslate *) { letter-spacing: 0; }
+.notranslate.font-heading, [data-lv-sanamerkki].font-heading { font-family: "Bebas Neue", Impact, sans-serif; }
+/* Yläpalkin Verkosto-nappi ei ole logo: sama fontti kuin valikossa, leveys kuten ennen. */
+.lv-eco-btn { font-family: var(--font-body) !important; font-size: 12px !important; font-weight: 700; letter-spacing: .06em !important; }
+.lv-eco-btn .lv-eco-lbl { transform: none !important; }
+/* Schibsted on hieman DM Sansia leveämpi: englannin valikko meni 1280 px:n ikkunassa 14 px yli reunan. */
+@media (max-width: 1439.98px) { :root:not(:lang(ja), :lang(ko), :lang(zh)) nav.xl\:flex > a { letter-spacing: -.018em; } }
+/* Sovelluskortti kaikilla sivuilla (jaettu osa kirjoittaa omat fonttinsa). */
+.lvap { font-family: var(--font-body) !important; }
+.lvap-title { font-family: var(--font-heading) !important; letter-spacing: -.02em !important; line-height: 1.02 !important; }
+.lvap-lab { font-family: var(--font-body) !important; font-weight: 700 !important; font-size: 17.5px !important; line-height: 1.25 !important; letter-spacing: -.014em !important; }
+.lvap-cta { font-family: var(--font-body) !important; }
+.lvap-cjk :is(.lvap-title, .lvap-lab) { letter-spacing: 0 !important; line-height: 1.22 !important; }
+
+
+/* Pienessä koossa 77 %:n otsikkofontti jäisi 11–14 px:iin: napit ja pikkuotsikot saavat leipäfontin lihavana. */
+.font-heading:is(.text-xs, .text-sm, .text-base, .text-lg, a, button):not(.notranslate, .notranslate *) { font-family: var(--font-body); font-weight: 700; letter-spacing: -.01em; }
+/* Japani, korea ja kiina: otsikot lihavana varafontilla. */
+:is(:lang(ja), :lang(zh), :lang(ko)) .font-heading:not(.notranslate, .notranslate *) { font-weight: 700; letter-spacing: 0; }
+/* Tasalevyiset numerot levittivät Schibsted Groteskissa myös pisteen. */
+.tabular-nums { font-variant-numeric: lining-nums; }
+::marker { font-variant-numeric: normal; }
+/* Alaosa (shared/uusiIlme/Footer.tsx): leveys ja reuna samoilla mitoilla kuin sivun sisältö. Sivusto voi ylikirjoittaa --lvf-max ja --lvf-reuna. */
+.lvf { --lvf-reuna: 16px; --lvf-max: 1472px; font-family: var(--font-body); }
+@media (min-width: 640px) { .lvf { --lvf-reuna: 32px; } }
+@media (min-width: 1720px) and (max-width: 2079.98px) { .lvf { --lvf-max: 1280px; } }
+/* Alaosan lumihanki (clamp(30px, 4.4vw, 64px), Footer.tsx) nousee sivun päälle: viimeisen kortin alle jää aina 28 px tyhjää. Uutiskirjeosiolla (.ev-kirje) on oma tilansa. */
+/* Uusi #-merkki kaikkiin sanamerkkeihin (Vesa 18.12.2026: "eikö tuo logo ole vanhalla # merkillä vielä?"). Hubin omat merkit piirtää
+   components/Sanamerkki.tsx. Tämä sääntö vaihtaa Bebasin ohuen #:n viralliseen muotoon niissä jaetuissa osissa, joiden tiedostoja
+   hubissa ei muokata (src/shared: verkostovalikko, uutiskirjeikkuna, sovelluskortti), ja mainospaikkojen pienoismalleissa. Muoto =
+   LV_SANAMERKKI_PIENI.d[0], väri = elementin oma väri. */
+.lv-risuaita, .lv-eco-mark > i:first-child, .lv-nl-wm > span:first-child, .lvap-wm > b:first-child {
+  display: inline-block; box-sizing: border-box; width: .679em; height: .694em; margin-right: .045em; overflow: hidden; line-height: 1;
+  -webkit-text-fill-color: transparent; background: currentColor;
+  -webkit-mask: var(--lv-risuaita) 0 0 / 100% 100% no-repeat; mask: var(--lv-risuaita) 0 0 / 100% 100% no-repeat;
+}
+:root { --lv-risuaita: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 726 742' preserveAspectRatio='none'%3E%3Cpath fill-rule='evenodd' d='M194 52L199 37L207 23L219 12L233 5L252 0L290 0L315 5L328 12L339 23L347 35L352 49L353 69L342 133L347 148L361 156L448 156L460 151L466 142L484 44L491 30L501 17L517 6L537 1L583 0L598 3L612 9L623 19L635 35L640 49L641 69L630 133L634 145L646 155L688 156L708 165L715 172L723 185L726 195L725 209L715 264L707 278L696 289L683 298L668 303L613 305L604 309L598 318L581 412L581 421L586 430L593 436L642 439L658 447L668 457L674 470L676 484L667 538L662 553L655 563L644 574L633 580L614 586L564 587L551 595L547 605L530 698L523 712L513 725L497 736L474 742L426 741L403 733L391 723L382 711L373 688L373 673L384 609L379 594L365 586L281 586L269 590L260 600L243 694L237 709L228 722L212 734L194 741L138 741L123 737L106 727L94 711L88 698L85 673L96 609L92 597L80 587L38 586L22 579L11 570L5 561L0 547L0 536L10 482L17 468L27 455L43 444L58 439L115 436L124 431L129 419L145 330L145 321L138 310L130 305L92 304L78 301L65 293L56 282L51 269L50 254L58 208L63 193L77 173L93 162L112 156L162 155L173 149L179 137ZM308 326L315 313L329 305L409 304L419 307L427 313L432 324L433 335L418 418L413 428L405 435L393 438L313 437L304 433L297 425L294 418L294 407Z'/%3E%3C/svg%3E"); }
+

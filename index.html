@@ -5,7 +5,7 @@
     <script>
       (function () {
         try {
-          var T = {"en":"LaplandDining: Where to Eat in Finnish Lapland","fi":"LaplandDining: Lapin ravintolaopas","de":"LaplandDining: Wo man in Finnisch-Lappland gut isst","ja":"LaplandDining：ラップランドのレストランガイド","es":"LaplandDining: dónde comer en la Laponia finlandesa","pt-br":"LaplandDining: onde comer na Lapônia finlandesa","zh-cn":"LaplandDining：芬兰拉普兰餐厅指南","kr":"LaplandDining: 라플란드 레스토랑 가이드","fr":"LaplandDining : où manger en Laponie finlandaise","it":"LaplandDining: dove mangiare nella Lapponia finlandese","nl":"LaplandDining: waar u eet in Fins Lapland","sv":"LaplandDining: var du äter i finska Lappland"};
+          var T = {"en":"Restaurants in Rovaniemi, Levi and Lapland, Where to Eat","fi":"LaplandDining: Lapin ravintolaopas","de":"LaplandDining: Wo man in Finnisch-Lappland gut isst","ja":"LaplandDining：ラップランドのレストランガイド","es":"LaplandDining: dónde comer en la Laponia finlandesa","pt-br":"LaplandDining: onde comer na Lapônia finlandesa","zh-cn":"LaplandDining：芬兰拉普兰餐厅指南","kr":"LaplandDining: 라플란드 레스토랑 가이드","fr":"LaplandDining : où manger en Laponie finlandaise","it":"LaplandDining: dove mangiare nella Lapponia finlandese","nl":"LaplandDining: waar u eet in Fins Lapland","sv":"LaplandDining: var du äter i finska Lappland"};
           var path = location.pathname || '/';
           var map = { fi: 'fi', de: 'de', ja: 'ja', es: 'es', br: 'pt-br', cn: 'zh-cn', kr: 'kr', fr: 'fr', it: 'it', nl: 'nl', sv: 'sv' };
           var loc = 'en';
@@ -16,7 +16,7 @@
           // reitti kantaa yha kuoren EN-oletusta (= esirenderoimaton reitti). Vertailu tehdaan
           // readyState 'interactive' -hetkella, kun title-elementti on jasennetty.
           // Lahde: scripts/lib/otsikkovartija.mjs, ala muokkaa kasin.
-          var oletus = "LaplandDining: Where to Eat in Finnish Lapland";
+          var oletus = "Restaurants in Rovaniemi, Levi and Lapland, Where to Eat";
           var aseta = function () {
             try {
               var nyt = (document.title || '').trim();
@@ -84,8 +84,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- Favicons / app icons -->
-    <title>LaplandDining: Where to Eat in Finnish Lapland</title>
-    <meta name="description" content="Hand-picked restaurants across Finnish Lapland: kota fires, Sámi kitchens and fine dining in Rovaniemi, Levi and Inari, with review quotes and menu links." />
+    <title>Restaurants in Rovaniemi, Levi and Lapland, Where to Eat</title>
+    <meta name="description" content="Restaurants in Finnish Lapland. Meals by a kota fire, Sámi cooking and fine dining in Rovaniemi, Levi and Inari. Google ratings, opening hours and menu links." />
     <!-- No static canonical here: the Hreflang component (src/i18n/Hreflang.tsx) is the
          single canonical emitter at runtime; the prerenderer injects per-route canonicals
          into the static HTML. A hardcoded root canonical would conflict on SPA-fallback routes. -->
@@ -105,21 +105,17 @@
         l.rel = "preload"; l.as = "image"; l.setAttribute("fetchpriority", "high");
         l.setAttribute("imagesizes", "100vw");
         l.setAttribute("imagesrcset", summer
-          ? "/images/commons/kemi-meripuisto-pavilion-summer-800.webp 800w, /images/commons/kemi-meripuisto-pavilion-summer-1280.webp 1280w, /images/commons/kemi-meripuisto-pavilion-summer-1920.webp 1920w, /images/commons/kemi-meripuisto-pavilion-summer-2560.webp 2560w"
+          ? "/images/own/ruka-terrace-july-800.webp 800w, /images/own/ruka-terrace-july-1280.webp 1280w, /images/own/ruka-terrace-july-1920.webp 1920w"
           : "/images/commons/kemi-meripuisto-pavilion-winter-800.webp 800w, /images/commons/kemi-meripuisto-pavilion-winter-1280.webp 1280w, /images/commons/kemi-meripuisto-pavilion-winter-1920.webp 1920w, /images/commons/kemi-meripuisto-pavilion-winter-2560.webp 2560w");
         document.head.appendChild(l);
       })();
     </script>
 
-    <!-- DNS warmup for hot third parties -->
-    <link rel="preconnect" href="https://lh3.googleusercontent.com" crossorigin />
-    <link rel="dns-prefetch" href="https://lh3.googleusercontent.com" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="preconnect" href="https://go.laplandvibes.com" />
 
-    <!-- Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet" />
+    <!-- Schibsted Grotesk omalta palvelimelta (BRANDIKITTI.md): perusleikkaus ja otsikot heti, muut merkistöt vasta kun sivu tarvitsee niitä. -->
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/SchibstedGrotesk-latin.woff2" />
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/SchibstedGrotesk-otsikko-latin.woff2" />
 
     <!-- Evästelupa ja sen takana olevat mittaukset. Rakennus kirjoittaa ne seuraavan merkin kohdalle tiedostoista src/evasteasetukset.ts
          ja src/shared/evasteet/lupa.ts. Mitään niistä ei ladata ennen lupaa. -->
@@ -129,13 +125,13 @@
     <!-- Open Graph / WhatsApp / Social -->
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="LaplandDining" />
-    <meta property="og:title" content="LaplandDining: Where to Eat in Finnish Lapland" />
-    <meta property="og:description" content="Hand-picked restaurants across Finnish Lapland: kota fires, Sámi kitchens and fine dining in Rovaniemi, Levi and Inari, with review quotes and menu links." />
+    <meta property="og:title" content="Restaurants in Rovaniemi, Levi and Lapland, Where to Eat" />
+    <meta property="og:description" content="Restaurants in Finnish Lapland. Meals by a kota fire, Sámi cooking and fine dining in Rovaniemi, Levi and Inari. Google ratings, opening hours and menu links." />
     <meta property="og:url" content="https://laplanddining.com/" />
     <meta property="og:locale" content="en_US" />
     <meta name="twitter:site" content="@laplandvibes" />
-    <meta name="twitter:title" content="LaplandDining: Where to Eat in Finnish Lapland" />
-    <meta name="twitter:description" content="Hand-picked restaurants across Finnish Lapland: kota fires, Sámi kitchens and fine dining in Rovaniemi, Levi and Inari, with review quotes and menu links." />
+    <meta name="twitter:title" content="Restaurants in Rovaniemi, Levi and Lapland, Where to Eat" />
+    <meta name="twitter:description" content="Restaurants in Finnish Lapland. Meals by a kota fire, Sámi cooking and fine dining in Rovaniemi, Levi and Inari. Google ratings, opening hours and menu links." />
     <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
 
 
@@ -190,7 +186,7 @@
     <link rel="alternate icon" href="/favicon.ico?v=20261114" sizes="32x32" type="image/png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=20261114" sizes="180x180" />
     <link rel="manifest" href="/site.webmanifest" />
-    <meta name="theme-color" content="#0F172A" />
+    <meta name="theme-color" content="#002F6C" />
     <meta name="apple-mobile-web-app-title" content="LaplandDining" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="mobile-web-app-capable" content="yes" />

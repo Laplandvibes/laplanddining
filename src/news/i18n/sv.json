@@ -24,6 +24,10 @@
     "photo": "Foto",
     "latest": "Senaste restaurangnyheterna",
     "allNews": "Alla restaurangnyheter",
-    "moreNews": "Fler restaurangnyheter"
+    "moreNews": "Fler restaurangnyheter",
+    "readTime": "Lästid",
+    "minShort": "min",
+    "writtenIn": "Skrivet i Finland",
+    "cropped": "beskuren"
   }
 }

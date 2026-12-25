@@ -257,7 +257,7 @@ export default function PartnerSlot({ partner, variant, locale, className, place
       return (
         <a
           data-partner-slot="house-ad-banner"
-          href={mediaSiteUrl(placeholder.siteSlug, locale)}
+          href={mediaSiteUrl(placeholder.siteSlug, locale, placeholder.slotId)}
           onClick={() => fireAdvertiseHereClick(placeholder.siteSlug, placeholder.slotId)}
           className={[
             'group relative flex flex-wrap items-center justify-between gap-x-6 gap-y-3 w-full',
@@ -307,7 +307,7 @@ export default function PartnerSlot({ partner, variant, locale, className, place
     return (
       <a
         data-partner-slot="house-ad"
-        href={mediaSiteUrl(placeholder.siteSlug, locale)}
+        href={mediaSiteUrl(placeholder.siteSlug, locale, placeholder.slotId)}
         onClick={() => fireAdvertiseHereClick(placeholder.siteSlug, placeholder.slotId)}
         className={[
           'group relative flex h-full flex-col items-center justify-center text-center gap-2.5',

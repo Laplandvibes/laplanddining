@@ -46,13 +46,41 @@ export type PhotoCreditEntry = {
   /** Rajattu tai muokattu CC BY -kuva: merkintä "rajattu" näkyy krediitissä (CC BY 4.0 §3(a)(1)(B)). */
   modified?: true;
   /** Hakupäivä: 4.10.2026 yön kuvavaihto, 8.10.2026 viimeistelyn korvaukset (sisarruututuplat), 20.10.2026 Kuusamon kaupunkikuva. */
-  fetched: '2026-10-04' | '2026-10-08' | '2026-10-18' | '2026-10-20';
+  fetched: '2026-10-04' | '2026-10-08' | '2026-10-18' | '2026-10-20' | '2026-12-25';
+  /** Kuvapankin nimi, kun se ei ole Wikimedia Commons. */
+  source?: 'Flickr';
   cost: '0 €';
 };
 
 
 /** Avain = kuvan polku ilman kokoliitettä ja päätettä: '/images/commons/<nimi>'. */
 export const PHOTO_CREDITS: Record<string, PhotoCreditEntry> = {
+  // 25.12.2026 uusi ilme: Tornion ja Luoston kuvat talvella. Ennen Tornion sivulla oli lokakuun oma kuva kesämaisemasta ja Luostolla tekoälykuvitus.
+  '/images/commons/tornio-railway-bridge-winter': {
+    author: "Estormiz",
+    license: "CC0 1.0",
+    licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Torne_River_railway_bridge_20160308_01.JPG",
+    title: "Torne River railway bridge 20160308 01.JPG",
+    taken: "2016-03-08",
+    changes: "Vain pienennys, WebP 800/1280/1920/2400 px. Sama kuva hubin blogissa (haparanda-tornio-day-trip).",
+    sha1: "hubin tiedostosta (vibes src/blog/posts/haparanda-tornio-day-trip.tsx)",
+    fetched: '2026-12-25',
+    cost: '0 €',
+  },
+  '/images/commons/luosto-slope-winter': {
+    author: "bmgnrs",
+    license: "CC BY-SA 2.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/",
+    sourceUrl: "https://www.flickr.com/photos/gigl/5444946280/",
+    title: "P1020098",
+    taken: "2011-02-10",
+    changes: "Vain pienennys, ei rajausta (BY-SA), WebP 800/1280/1920 px. Sama kuva laplandskiresorts.comissa (resorts/luosto).",
+    sha1: "087a83f14d2ff479e612b4669c4e55e8b9903c81",
+    source: 'Flickr',
+    fetched: '2026-12-25',
+    cost: '0 €',
+  },
   '/images/commons/rovaniemi-lordin-aukio-winter': {
     author: "Floppyjb",
     license: "CC BY-SA 4.0",
@@ -602,7 +630,7 @@ export const PHOTO_CREDITS: Record<string, PhotoCreditEntry> = {
  */
 export function creditFor(src?: string): PhotoCreditEntry | undefined {
   if (!src) return undefined;
-  const key = src.split('?')[0].replace(/\.(webp|avif|jpe?g|png)$/i, '').replace(/-(800|1280|1920|2560)$/, '');
+  const key = src.split('?')[0].replace(/\.(webp|avif|jpe?g|png)$/i, '').replace(/-(800|1280|1920|2400|2560)$/, '');
   return PHOTO_CREDITS[key];
 }
 

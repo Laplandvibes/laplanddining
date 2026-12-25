@@ -1,8 +1,4 @@
 {
-  "site": {
-    "name": "LaplandDining",
-    "tagline": "Where to actually eat in Lapland"
-  },
   "lang": {
     "currentEN": "EN",
     "currentFI": "FI",
@@ -10,7 +6,7 @@
   },
   "footer": {
     "networkBadge": "Finnish Lapland Network",
-    "tagline": "The definitive digital home for Finnish Lapland travel.",
+    "tagline": "Your guide to Finnish Lapland, online.",
     "groups": {
       "stay": "Stay",
       "eatDrink": "Eat & Drink",
@@ -29,12 +25,12 @@
     },
     "about": {
       "eyebrow": "About LaplandVibes",
-      "body": "The definitive guide to Finnish Lapland, from the revontulet to the midnight sun. Curated experiences, insider tips, and the practical basics for your Arctic trip.",
-      "badge": "Independently maintained · sources cited"
+      "body": "A guide to Finnish Lapland, from the northern lights to the midnight sun. You find places to go and practical advice, and we show our sources.",
+      "badge": "Independent guide, sources shown"
     },
     "spottedError": {
       "title": "Spotted an Error?",
-      "body": "See something that needs fixing? Tell us and we'll correct it immediately.",
+      "body": "Is something wrong? Tell us and we will correct it.",
       "cta": "Report an Error →"
     },
     "partner": {
@@ -62,7 +58,7 @@
       "whereToStay": "Where to Stay",
       "familyFriendly": "Family Friendly",
       "localFood": "Local Food",
-      "fineDining": "Fine Dining",
+      "fineDining": "Restaurants",
       "barsPubs": "Bars & Pubs",
       "activities": "Activities",
       "huskySafaris": "Husky Safaris",
