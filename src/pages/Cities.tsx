@@ -22,7 +22,7 @@ const HERO = seasonal('commons/rovaniemi-lordin-aukio-winter', 'commons/rovaniem
  */
 export default function Cities() {
   const { t } = useTranslation('pages');
-  const { locale, to } = useLocale();
+  const { to } = useLocale();
   const aukiolot = useAukiolot();
   const rivit = DINING_CITIES.map((c) => ({ c, lista: restaurantsForCity(c.city) }));
   const yhteensa = rivit.reduce((n, r) => n + r.lista.length, 0);

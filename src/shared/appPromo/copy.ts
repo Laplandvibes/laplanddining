@@ -13,7 +13,7 @@
  *  - title = aiheen otsikko, lukijan tilanne tällä sivustolla (CLAUDE.md "Mainos rakennetaan sivun aiheesta käsin").
  *  - UNIT_COPY = laplandvisitin revontuli- (8.9.) ja hätänumeroyksiköt (9.9.) sellaisinaan.
  *
- * "Everything Lapland." EI ole tässä: brändiohjeen §1 mukaan se kulkee logon mukana englanniksi kaikilla kielillä
+ * "Everything Lapland." EI ole tässä: brändiohjeen §1 mukaan se kulkee logon mukana englanniksi, suomeksi "Kaikki Lapista."
  * (komponentin Lockup), ja otsikko on kokonaan sivun kielellä (Vesa 1.10.2026).
  *
  * 🔴 CJK-otsikoissa ja -otsakkeissa | = fraasiraja: komponentti tekee siitä <wbr>-katkokohdan ja asettaa keep-all, jotta
@@ -97,8 +97,8 @@ export const COPY: Record<string, Copy> = {
       near: ['Lähellä', 'Ravintolat, saunat, kaupat'],
       weather: ['Sää ja keli', 'Tunneittain, Ilmatieteen laitos'],
       sos: ['Hätänumerot', '112 ja muut numerot soittonappeina'],
-      routes: ['Kelkkareitit', 'Kaikki merkityt urat kunnittain'],
-      ski: ['Hiihtokeskukset', '{slopes} rinnettä ja {lifts} hissiä, {resorts} keskusta'],
+      routes: ['Kelkka\u00ADreitit', 'Kaikki merkityt urat kunnittain'],
+      ski: ['Hiihto\u00ADkeskukset', '{slopes} rinnettä ja {lifts} hissiä, {resorts} keskusta'],
       taxi: ['Taksi', 'Paikalliset numerot kohteittain'],
       carhelp: ['Auto rikki', 'Hinaus, renkaat ja korjaamot, lähin ensin'],
       outdoors: ['Ulkoilu', 'Reitit, leirintä, laavut'],
@@ -160,7 +160,7 @@ export const COPY: Record<string, Copy> = {
       now: ['Jetzt vor Ort', 'Wetter, Polarlicht-Chance und Wind am Reiseziel'],
       near: ['In der Nähe', 'Restaurants, Saunen, Läden'],
       weather: ['Wetter', 'Stunde für Stunde, offizielle Vorhersage'],
-      sos: ['Notrufnummern', '112 und weitere Nummern direkt anrufen'],
+      sos: ['Notruf\u00ADnummern', '112 und weitere Nummern direkt anrufen'],
       routes: ['Schneemobil', 'Alle markierten Strecken, nach Gemeinden'],
       ski: ['Skigebiete', '{slopes} Pisten und {lifts} Lifte in {resorts} Skigebieten'],
       taxi: ['Taxi', 'Lokale Nummern je Ort'],
@@ -288,14 +288,14 @@ export const COPY: Record<string, Copy> = {
       now: ['Nu ter plaatse', 'Weer, kans op noorderlicht en wind op uw bestemming'],
       near: ['Dichtbij', 'Restaurants, sauna\'s, winkels'],
       weather: ['Weer', 'Uur voor uur, officiële verwachting'],
-      sos: ['Alarmnummers', '112 en andere nummers als belknoppen'],
-      routes: ['Sneeuwscooter', 'Alle gemarkeerde routes, per gemeente'],
+      sos: ['Alarm\u00ADnummers', '112 en andere nummers als belknoppen'],
+      routes: ['Sneeuw\u00ADscooter', 'Alle gemarkeerde routes, per gemeente'],
       ski: ['Skigebieden', '{slopes} pistes en {lifts} liften in {resorts} skigebieden'],
       taxi: ['Taxi', 'Lokale nummers per plaats'],
       carhelp: ['Pechhulp', 'Sleepdienst, banden en garages, dichtstbijzijnde eerst'],
       outdoors: ['Buiten', 'Routes, camping, schuilhutten'],
       activities: ['Activiteiten', 'Tochten om te boeken op uw bestemming'],
-      events: ['Evenementen', 'Festivals en wedstrijden'],
+      events: ['Evene\u00ADmenten', 'Festivals en wedstrijden'],
     },
   },
   'pt-BR': {

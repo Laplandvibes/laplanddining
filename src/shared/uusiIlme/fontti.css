@@ -28,6 +28,7 @@ body { font-weight: 450; }
 .lvap-lab { font-family: var(--font-body) !important; font-weight: 700 !important; font-size: 17.5px !important; line-height: 1.25 !important; letter-spacing: -.014em !important; }
 .lvap-cta { font-family: var(--font-body) !important; }
 .lvap-cjk :is(.lvap-title, .lvap-lab) { letter-spacing: 0 !important; line-height: 1.22 !important; }
+@container (max-width: 559.98px) { .lvap-three .lvap-a .lvap-lab { font-size: 14px !important; line-height: 17px !important; } }
 
 
 /* Pienessä koossa 77 %:n otsikkofontti jäisi 11–14 px:iin: napit ja pikkuotsikot saavat leipäfontin lihavana. */
@@ -38,9 +39,8 @@ body { font-weight: 450; }
 .tabular-nums { font-variant-numeric: lining-nums; }
 ::marker { font-variant-numeric: normal; }
 /* Alaosa (shared/uusiIlme/Footer.tsx): leveys ja reuna samoilla mitoilla kuin sivun sisältö. Sivusto voi ylikirjoittaa --lvf-max ja --lvf-reuna. */
-.lvf { --lvf-reuna: 16px; --lvf-max: 1472px; font-family: var(--font-body); }
+.lvf { --lvf-reuna: 16px; --lvf-max: var(--ev-max, 1472px); font-family: var(--font-body); }
 @media (min-width: 640px) { .lvf { --lvf-reuna: 32px; } }
-@media (min-width: 1720px) and (max-width: 2079.98px) { .lvf { --lvf-max: 1280px; } }
 /* Alaosan lumihanki (clamp(30px, 4.4vw, 64px), Footer.tsx) nousee sivun päälle: viimeisen kortin alle jää aina 28 px tyhjää. Uutiskirjeosiolla (.ev-kirje) on oma tilansa. */
 /* Uusi #-merkki kaikkiin sanamerkkeihin (Vesa 18.12.2026: "eikö tuo logo ole vanhalla # merkillä vielä?"). Hubin omat merkit piirtää
    components/Sanamerkki.tsx. Tämä sääntö vaihtaa Bebasin ohuen #:n viralliseen muotoon niissä jaetuissa osissa, joiden tiedostoja

@@ -22,8 +22,8 @@
 }
 @media (min-width: 640px) { :root { --ev-reuna: 32px; --ev-rako: 18px; --ev-vali: 84px; } }
 @media (min-width: 1024px) { :root { --ev-rako: 20px; --ev-vali: 108px; --ev-varjo: 0 1px 2px rgb(15 23 42 / .06), 0 18px 38px -24px rgb(0 47 108 / .45); --ev-varjo-iso: 0 2px 4px rgb(15 23 42 / .05), 0 26px 50px -30px rgb(0 47 108 / .6); } }
-/* Sivumainokset (BrandRail) vievät marginaalit leveyksillä 1720–2079 px, siksi sisältö on siellä 1280 px. */
-@media (min-width: 1720px) and (max-width: 2079.98px) { :root { --ev-max: 1280px; } }
+/* Sivulla on yksi leveys kaikilla näytöillä (sääntö 119): yläpalkki, sisältö, uutiskirje ja alaosa lukevat saman --ev-max-arvon.
+   1720–2079 px:n kavennus sivumainoksille poistui 25.12.2026, koska sivumainoksia ei ole enää millään sivustolla. */
 @media (min-width: 2080px) { :root { --ev-rako: 24px; --ev-vali: 124px; } }
 
 .ev-sisus { width: min(100% - 2 * var(--ev-reuna), var(--ev-max)); margin-inline: auto; }

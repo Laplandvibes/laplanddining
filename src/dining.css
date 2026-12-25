@@ -7,12 +7,6 @@ main.lv-light { padding-top: 0; }
 .ld-pieni { font-size: 15px; line-height: 1.5; color: #334155; }
 .ld-linkki { color: #002F6C; font-weight: 700; text-decoration: underline !important; text-underline-offset: 3px; }
 
-/* Yksi leveys 1472 px myös 1920 px:n näytöllä (ei sivumainoksia, sama reuna kuin yläpalkki). */
-@media (min-width: 1720px) and (max-width: 2079.98px) {
-  :root { --ev-max: 1472px; }
-  .lvf { --lvf-max: 1472px; }
-}
-
 /* ── Verkosto-napin kupla kuten hubissa: pinkki pohja ja valkoinen teksti ── */
 :root .yp.yp .lv-eco-hint-pill { background: #DB2777; box-shadow: 0 14px 28px -12px rgb(131 24 67 / .6), 0 2px 6px rgb(15 23 42 / .18); color: #fff; }
 :root .yp.yp .lv-eco-hint-arrow { background: #DB2777; box-shadow: none; }
@@ -173,14 +167,6 @@ main.lv-light { padding-top: 0; }
   .ev-kortit--rivit .ev-kortti-sisus .ev-kortti-teksti { font-size: 15px; line-height: 1.42; }
   .ev-kortit--rivit .ev-kortti-sisus .ev-linkki { padding-top: 2px; font-size: 14.5px; }
   .ev-kortit--rivit > a.ev-kortti .ev-kortti-sisus > .ev-linkki:not(:has(+ *)) { display: none; } /* koko rivi on linkki */
-  /* Oman sovelluksen kortti enintään noin 520 px (SAANNOT 124) */
-  .ld-sovellus .lvap-phone { display: none; }
-  .ld-sovellus .lvap-in { gap: 10px; }
-  .ld-sovellus .lvap-list li { min-height: 0; }
-  .ld-sovellus .lvap-list li > * { padding-block: 7px; }
-  .ld-sovellus .lvap-lead { margin-top: 8px; line-height: 1.5; }
-  .ld-sovellus .lvap-card { padding: 18px 20px; }
-  .ld-sovellus .lvap-more { margin-top: 0; }
 }
 
 /* Yksin jäävä kortti täyttää rivin: kuva vasemmalla, teksti oikealla (SAANNOT 40, 73) */
@@ -276,18 +262,6 @@ html:lang(ja) :is(summary, b, .ev-nappi, .ev-linkki) { word-break: auto-phrase; 
 /* ── Uutissivut: varmistetaan yläpalkin väli ── */
 .nwa { padding-top: 67px; }
 
-/* Sovelluskortti ja sen pieni ikkuna: jaettu osa kirjoittaa omat fonttinsa (Bebas, DM Sans), joita uusi ilme ei lataa. Sama ratkaisu
-   kuin hubin fontti.css:ssä: rakenne ja värit ennallaan, vain fontti vaihtuu. Sanamerkki pysyy omassa fontissaan. */
-.lvap, .lvap-cta, .lvap-nudge { font-family: var(--font-body) !important; }
-.lvap-ncard *, .lvap-slogan, .lvap-wm { font-family: var(--font-body) !important; }
-.lvap-wm { font-weight: 720; letter-spacing: 0 !important; }
-.lvap-title { font-family: "LV Otsikko", var(--font-body) !important; font-weight: 740 !important; letter-spacing: -.02em !important; line-height: 1.02 !important; }
-.lvap-lab { font-family: var(--font-body) !important; font-weight: 700 !important; font-size: 17.5px !important; line-height: 1.25 !important; letter-spacing: -.014em !important; }
-.lvap-ntitle { font-weight: 740 !important; font-size: 17px !important; line-height: 1.2 !important; letter-spacing: -.02em !important; }
-@media (min-width: 640px) { .lvap-ntitle { font-size: 19px !important; } }
-.lvap-cjk :is(.lvap-title, .lvap-lab, .lvap-ntitle) { letter-spacing: 0 !important; line-height: 1.25 !important; }
-/* Puhelimella sana APP jäisi sulkunapin alle. */
-@media (max-width: 639.98px) { .lvap-nudge .lvap-wm { font-size: 15px !important; } }
 /* Jaettu alaosa: japanin pitkät linkit levittivät tabletilla koko sivun 814 px:iin (768 px:n näytöllä). */
 @media (min-width: 640px) and (max-width: 1023.98px) { html:lang(ja) .lvf-palsta { min-width: 0; } html:lang(ja) .lvf-palsta :is(a, h3, span) { word-break: normal; overflow-wrap: anywhere; } }
 .ld-pallot--tiivis { gap: 6px; } .ld-pallot--tiivis > li { font-size: 15px; line-height: 1.45; padding-left: 18px; }

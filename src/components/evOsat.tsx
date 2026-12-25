@@ -43,6 +43,17 @@ export function Nuoli({ suunta = 'oikea' }: { suunta?: keyof typeof NUOLI }) {
   )
 }
 
+/** Linkin teksti ja nuoli tekstin seassa: nuoli pysyy viimeisen sanan kanssa samalla rivillä. */
+export function TekstiJaNuoli({ teksti, suunta }: { teksti: string; suunta?: keyof typeof NUOLI }) {
+  const i = /[\u3040-\u30ff\u4e00-\u9fff]/.test(teksti) ? teksti.length : teksti.lastIndexOf(' ') + 1
+  return (
+    <>
+      {teksti.slice(0, i)}
+      <span className="whitespace-nowrap">{teksti.slice(i)}<Nuoli suunta={suunta} /></span>
+    </>
+  )
+}
+
 /** Kahdesta osasta koottu otsikko: japanissa ja kiinassa osien väliin ei tule välilyöntiä. */
 const ilmanCjkValia = (o: ReactNode): ReactNode =>
   typeof o === 'string' ? o.replace(/([\u3040-\u30ff\u4e00-\u9fff、。？！]) (?=[\u3040-\u30ff\u4e00-\u9fff])/g, '$1') : o

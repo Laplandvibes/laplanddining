@@ -1,16 +1,40 @@
 # LaplandDining
 
-> Hand-picked restaurants across Finnish Lapland, Sami fine dining, kota fire cooking and Arctic ingredients in Rovaniemi, Levi, Inari, Saariselkä and Ylläs.
+> Guide to restaurants in Finnish Lapland. 97 restaurants in 19 towns, with opening hours, Google ratings, addresses and links to the restaurants' own menus.
 
 ## Main pages
 
-- [Home](https://laplanddining.com/): Independent restaurant guide to Finnish Lapland, from local pubs to fine dining
-- [Restaurants](https://laplanddining.com/restaurants): 60+ hand-picked restaurants in and around Finnish Lapland with menus, hours and direct booking links
-- [Fine dining](https://laplanddining.com/fine-dining): Lapland's fine-dining rooms: Restaurant Aanaar, Nili, Rakas, with tasting menus and what to book
-- [Midnight sun dining](https://laplanddining.com/midnight-sun-dining): Where to eat under the midnight sun: late dinners, terrace seats, summer-only menus
-- [Food history](https://laplanddining.com/food-history): The story of Lapland food: Sami foodways, reindeer cuisine, eight-season eating
-- [Local food](https://laplanddining.com/local-food): What "local" means on a Lapland menu: reindeer, Arctic char, cloudberries, foraged herbs
-- [About](https://laplanddining.com/about): About LaplandDining, an independent editorial restaurant guide to Finnish Lapland
+- [Home](https://laplanddining.com/): Choose a town and see which of its restaurants are open now
+- [Restaurants](https://laplanddining.com/restaurants/): All restaurants by town, with a filter for places open now
+- [Towns](https://laplanddining.com/cities/): Fourteen town pages, each with its own restaurants
+- [Fine dining](https://laplanddining.com/fine-dining/): Dinner restaurants such as Restaurant Aanaar in Inari and Nili in Rovaniemi
+- [Midnight sun dining](https://laplanddining.com/midnight-sun-dining/): Eating out in summer, when the sun does not set
+- [Food history](https://laplanddining.com/food-history/): What people have eaten in Lapland, from reindeer and river fish to berries
+- [Local food](https://laplanddining.com/local-food/): Reindeer, lake fish, berries and mushrooms, and when each is in season
+- [News](https://laplanddining.com/news/): Restaurant news from Lapland with named sources
+- [About](https://laplanddining.com/about/): Who runs the guide and how the information is collected
+
+## Town pages
+
+- [Rovaniemi](https://laplanddining.com/city/rovaniemi/)
+- [Levi](https://laplanddining.com/city/levi/)
+- [Ylläs](https://laplanddining.com/city/yllas/)
+- [Saariselkä](https://laplanddining.com/city/saariselka/)
+- [Inari](https://laplanddining.com/city/inari/)
+- [Kemi](https://laplanddining.com/city/kemi/)
+- [Tornio](https://laplanddining.com/city/tornio/)
+- [Haparanda, Sweden](https://laplanddining.com/city/haparanda/)
+- [Sodankylä](https://laplanddining.com/city/sodankyla/)
+- [Pyhätunturi](https://laplanddining.com/city/pyhatunturi/)
+- [Luosto](https://laplanddining.com/city/luosto/)
+- [Ruka](https://laplanddining.com/city/ruka/)
+- [Kuusamo](https://laplanddining.com/city/kuusamo/)
+- [Kemijärvi](https://laplanddining.com/city/kemijarvi/)
+
+## How the information is kept
+
+- Opening hours, ratings and review counts come from Google. They are read once a week, and the page shows the date.
+- Restaurants close for part of the year. Check the hours on the restaurant's own website before travelling.
 
 ## Languages
 

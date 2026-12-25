@@ -48,7 +48,9 @@
  * Poistettu tietoisesti: UUTTA-pilleri (harvennettu versaali, eikä appi ole enää uusi), 2×2-luvut 31/211/105/478 (appin
  * varastolukuja, joista rinteet ja hissit eivät kuulu kelkka- tai majoitussivulle; luku näkyy nyt vain siellä missä se
  * kertoo jotain: hiihtoaiheen rivillä), 7 kohdan yleislista ja vihreä "Ota koko pohjoinen taskuusi" -rivi.
- * "Everything Lapland." kulkee logon mukana englanniksi (brändiohje §1), otsikko on kokonaan sivun kielellä.
+ * "Everything Lapland." kulkee logon mukana englanniksi, suomeksi hyväksytty muoto "Kaikki Lapista." (brändiohje §1, Hero
+ * 23.12.2026). Muita käännöksiä iskulauseesta ei tehdä. Otsikko on kokonaan sivun kielellä. Logo on virallinen tiedosto
+ * public/lv-logo-tumma.svg (Shared\brandi\logo-tummalle.svg) ja fontti sivuston oma (--font-body).
  *
  * 🔴 TYYLIT OVAT TÄSSÄ TIEDOSTOSSA, EI TAILWINDISSA. Kortti renderöidään 28 sivustolla, joista neljä on Tailwind v3:lla
  * (pointer-fine-varianttia ei ole), ja jaettujen kansioiden arbitrary-luokat ovat jääneet emittoimatta ennenkin (26.7.2026).
@@ -59,9 +61,9 @@
  * scripts/app_promo_shots.mjs). Vanha app-screenshot.webp oli englanniksi kaikilla 12 kielellä.
  * Luvut tulevat ../appStats.ts:stä (laskettu appin datamoduuleista), ei käännöksestä.
  */
-import { Fragment, useEffect, useState } from 'react';
+import { Fragment, useEffect, useState, type CSSProperties } from 'react';
 import { useLocation } from 'react-router-dom';
-import { ChevronRight, Download, X } from 'lucide-react';
+import { CalendarDays, CloudSun, Car, ChevronRight, Download, MapPin, Mountain, Phone as PhoneIcon, Route, Sun, Ticket, TreePine, Wrench, X, type LucideIcon } from 'lucide-react';
 import APP_STATS from '../appStats';
 import { merkitseNosto, odotettava, seuraaOmaaVieritysta, VALI_MS } from '../nostot';
 import { COPY, UNIT_COPY, type Copy, type TextFocus } from './copy';
@@ -96,9 +98,12 @@ const articleUrl = (locale: string): string =>
   `https://laplandvibes.com/${ARTICLE_PREFIX[locale] ?? ''}blog/laplandvibes-app-features/`;
 const QR_SRC = '/images/app-qr.svg';
 const SEEN_KEY = 'lv_app_promo_seen';
+/** Kelluvan kortin malli. Valinta tehdään esikatselun jälkeen, toinen malli poistetaan. */
+const NUDGE_VARIANT: 'a' | 'b' = 'b';
 
 const copyFor = (locale: string): Copy => COPY[locale] ?? COPY.en;
-const plain = (s: string): string => s.split('|').join('');
+/** Ruudunlukijalle ja listoille: ilman | -merkkejä ja pehmeitä tavuviivoja (\u00AD: pitkän sanan katkokohta kapeassa kortissa). */
+const plain = (s: string): string => s.replace(/[|\u00AD]/g, '');
 /** CJK-fraasirajat: | ⇒ <wbr>, ja otsikolle keep-all (cjk_otsikot_rivitys_20260927). Muilla kielillä | ei esiinny. */
 function Phr({ text }: { text: string }) {
   const osat = text.split('|');
@@ -116,6 +121,12 @@ function Lauseet({ text }: { text: string }) {
   const raja = /[？、，]$/.test(eka) ? <wbr /> : ' ';
   return <><span className="lvap-s"><Phr text={eka} /></span>{raja}<span className="lvap-s"><Phr text={toka} /></span></>;
 }
+/** Otsikon pisimmän lauseen arvioitu leveys em-yksikköinä: matalassa puhelinkortissa kumpikin lause mahtuu omalle rivilleen. */
+const lauseenLeveys = (title: string, cjk: boolean): number => {
+  const m = LAUSERAJA.exec(title);
+  const pisin = Math.max(...(m ? [m[1], m[2]] : [title]).map((o) => [...plain(o)].length));
+  return Math.round(pisin * (cjk ? 0.95 : 0.47) * 10) / 10;
+};
 const fill = (s: string): string =>
   s.replace('{slopes}', String(APP_STATS.slopes)).replace('{lifts}', String(APP_STATS.lifts)).replace('{resorts}', String(APP_STATS.skiResorts));
 
@@ -148,20 +159,22 @@ function track(placement: string) {
  * selaimelle (gate:kommentit, hubi 6.10.2026). JS-kommentin minifioija poistaa.
  */
 const CSS = `
-.lvap{width:100%;margin:32px 0;font-family:'DM Sans',system-ui,sans-serif;color:#F9FAFB;container-type:inline-size}
+.lvap{width:100%;margin:32px 0;font-family:var(--font-body,'Schibsted Grotesk'),system-ui,sans-serif;color:#F9FAFB;container-type:inline-size}
 .lvap *{box-sizing:border-box}
 .lvap-card{position:relative;overflow:hidden;border-radius:24px;border:1px solid rgba(255,255,255,.16);background:linear-gradient(to bottom right,#3a0e2b,#241a3f,#123152);padding:20px}
 /* Ei sumeita väripalloja. Elementti jää DOMiin, jotta rakenne ei muutu. */
 .lvap-glow{display:none}
 .lvap-in{position:relative;display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
 .lvap-title,.lvap-lead,.lvap-lab,.lvap-line,.lvap-feat{overflow-wrap:break-word}
-.lvap-lockup{margin:0;display:flex;flex-wrap:wrap;align-items:baseline;column-gap:10px;row-gap:2px}
-.lvap-wm{font-family:'Bebas Neue','Arial Narrow',sans-serif;font-size:22px;line-height:1;letter-spacing:.025em;color:#F9FAFB}
-.lvap-wm b{font-weight:400;color:#EC4899}
-.lvap-slogan{font-size:13px;color:rgba(249,250,251,.7)}
-.lvap-title{margin:12px 0 0;font-family:'Bebas Neue','Arial Narrow',sans-serif;font-weight:400;font-size:31px;line-height:.98;letter-spacing:.025em;color:#F9FAFB;text-wrap:balance;text-transform:none}
+.lvap-lockup{margin:0;display:flex;flex-wrap:wrap;align-items:center;column-gap:14px;row-gap:6px}
+.lvap-logo{display:block;width:auto;height:22px;margin:0;max-width:none}
+.lvap-slogan{font-size:15px;font-weight:600;line-height:1.3;color:rgba(249,250,251,.85)}
+.lvap-title{margin:18px 0 0;font-family:inherit;font-weight:750;font-size:clamp(20px,6.4cqi,26px);line-height:1.14;letter-spacing:-.02em;color:#F9FAFB;text-wrap:balance;text-transform:none}
+/* Leipäteksti: korean sana ei katkea keskeltä, japani katkeaa sanojen väliin. */
+.lvap:lang(ko) .lvap-in{word-break:keep-all;overflow-wrap:break-word}
+.lvap:lang(ja) .lvap-in{word-break:auto-phrase}
 .lvap-cjk .lvap-title,.lvap-cjk .lvap-lab{word-break:keep-all;overflow-wrap:anywhere;letter-spacing:0;line-height:1.15;font-weight:700}
-.lvap-cjk .lvap-title{font-size:26px}
+.lvap-cjk .lvap-title{font-size:23px}
 .lvap-s{display:inline-block}
 .lvap-col{min-width:0}
 .lvap-lead{margin:12px 0 0;max-width:60ch;font-size:15px;line-height:1.6;color:rgba(249,250,251,.85);text-wrap:pretty}
@@ -176,7 +189,7 @@ const CSS = `
 .lvap-row:hover .lvap-chev{transform:translateX(2px)}
 .lvap .lvap-row:hover,.lvap .lvap-b a:hover{color:#F9FAFB}
 .lvap-txt{min-width:0;flex:1}
-.lvap-lab{display:block;font-family:'Bebas Neue','Arial Narrow',sans-serif;font-size:20px;line-height:1;letter-spacing:.025em;color:#F9FAFB}
+.lvap-lab{display:block;font-family:inherit;font-weight:700;font-size:17px;line-height:1.25;letter-spacing:-.005em;color:#F9FAFB}
 .lvap-line{display:block;margin-top:4px;font-size:13px;line-height:1.4;color:rgba(249,250,251,.75);text-wrap:pretty}
 .lvap-feat{display:block;padding:12px 0;font-size:14px;line-height:1.45;color:rgba(249,250,251,.85)}
 .lvap-chev{flex-shrink:0;width:16px;height:16px;margin-top:2px;color:#BAE6FD;transition:transform .2s cubic-bezier(.22,1,.36,1)}
@@ -187,7 +200,7 @@ const CSS = `
 .lvap-b .lvap-lab{margin-top:14px;display:flex;align-items:center;gap:4px}
 .lvap-side{display:none}
 .lvap-act{display:grid;gap:16px}
-.lvap-cta{display:inline-flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:52px;border-radius:9999px;background:#DB2777;padding:14px 28px;font-family:'DM Sans',system-ui,sans-serif;font-size:16px;font-weight:700;line-height:1.2;color:#fff;text-decoration:none;box-shadow:0 10px 30px -12px rgba(2,6,23,.6);transition:transform .15s ease,background-color .15s ease}
+.lvap-cta{display:inline-flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:52px;border-radius:9999px;background:#DB2777;padding:14px 28px;font-family:var(--font-body,'Schibsted Grotesk'),system-ui,sans-serif;font-size:16px;font-weight:700;line-height:1.2;color:#fff;text-decoration:none;box-shadow:0 10px 30px -12px rgba(2,6,23,.6);transition:transform .15s ease,background-color .15s ease}
 .lvap-cta:hover{background:#BE185D;color:#fff}
 .lvap-cta:active{transform:scale(.98)}
 .lvap-cta svg{width:20px;height:20px;flex-shrink:0}
@@ -212,15 +225,16 @@ const CSS = `
 }
 @container (max-width:319.98px){
  .lvap-card{padding:16px}
- .lvap-title{font-size:27px}
+ .lvap-title{font-size:20px}
  .lvap-a{gap:12px}
  .lvap-a .lvap-phone{width:clamp(120px,44cqi,140px)}
- .lvap-lab{font-size:17px}
+ .lvap-lab{font-size:16px}
 }
 @container (min-width:560px){
  .lvap-card{padding:28px}
- .lvap-title{font-size:38px}
- .lvap-cjk .lvap-title{font-size:32px}
+ .lvap-logo{height:26px}
+ .lvap-title{font-size:31px}
+ .lvap-cjk .lvap-title{font-size:29px}
  .lvap-in{gap:24px}
  .lvap-three .lvap-a{display:none}
  .lvap-three .lvap-b{display:grid;grid-template-columns:repeat(3,minmax(0,224px));justify-content:space-between;gap:20px}
@@ -232,8 +246,8 @@ const CSS = `
  .lvap-cta{width:auto;font-size:18px;white-space:nowrap}
 }
 @container (min-width:680px){
- .lvap-title{font-size:42px}
- .lvap-cjk .lvap-title{font-size:34px}
+ .lvap-title{font-size:34px}
+ .lvap-cjk .lvap-title{font-size:32px}
  .lvap-one .lvap-in{grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:32px}
  .lvap-one .lvap-a .lvap-phone{display:none}
  .lvap-one .lvap-side{display:flex;flex-direction:column;align-items:center;gap:20px;grid-row:1/span 3;grid-column:2}
@@ -250,7 +264,8 @@ const CSS = `
 @media (pointer:fine){@container (min-width:560px){.lvap-qr{display:flex}}}
 @container (min-width:900px){
  .lvap-card{padding:36px}
- .lvap-title{font-size:40px}
+ .lvap-logo{height:28px}
+ .lvap-title{font-size:36px}
  .lvap-lead{font-size:16px}
  .lvap-three .lvap-in{grid-template-columns:minmax(0,1fr) auto;column-gap:40px;row-gap:0}
  .lvap-three .lvap-txt0{display:contents}
@@ -266,61 +281,52 @@ const CSS = `
  .lvap-qr img{width:140px;height:140px;padding:10px}
 }
 @container (min-width:1100px){
- .lvap-title{font-size:48px}
+ .lvap-title{font-size:40px}
  .lvap-lead{font-size:18px}
  .lvap-qr img{width:152px;height:152px}
  .lvap-qr span{font-size:15px}
 }
 @container (max-width:899.98px){.blog-sheet .lvap-lead,.nw-sheet .lvap-lead{font-size:16px}}
 .blog-sheet .lvap-note,.nw-sheet .lvap-note{font-size:16px;color:rgba(249,250,251,.85)}
+@container (max-width:559.98px){
+ .lvap-three .lvap-card{padding:0 0 18px}
+ .lvap-three .lvap-in{display:flex;flex-direction:column;gap:0}
+ .lvap-three .lvap-b{order:-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;height:200px;padding:26px 14px 0;overflow:hidden}
+ .lvap-three .lvap-b li:nth-child(2){margin-top:-14px}
+ .lvap-three .lvap-b .lvap-lab,.lvap-three .lvap-b .lvap-line{display:none}
+ .lvap-three .lvap-txt0{padding:14px 20px 0;text-align:left}
+ .lvap-three .lvap-lockup{justify-content:flex-start;flex-wrap:nowrap;column-gap:10px}
+ .lvap-three .lvap-logo{height:19px}
+ .lvap-three .lvap-slogan{font-size:14.5px;white-space:nowrap}
+ .lvap-three .lvap-title{margin-top:10px;font-size:clamp(16px,min(5.95cqi,(100cqi - 40px)/var(--lvap-em,14)),24px);line-height:1.13}
+ .lvap-three .lvap-lead{margin:7px 0 0;max-width:none;text-align:left;font-size:14.5px;line-height:21px;text-wrap:pretty}
+ .lvap-three .lvap-a{padding:12px 20px 0;display:block}
+ .lvap-three .lvap-a .lvap-phone,.lvap-three .lvap-a .lvap-line,.lvap-three .lvap-a .lvap-chev{display:none}
+ .lvap-three .lvap-list{display:grid;grid-template-columns:minmax(0,1fr) max-content minmax(0,1fr);column-gap:5px;border:solid var(--lvap-viiva,rgba(255,255,255,.16));border-width:1px 0}
+ .lvap-three .lvap-list li{border-top:0}
+ .lvap-three .lvap-list li:last-child{border-bottom:0}
+ .lvap-three .lvap-list li+li{border-left:1px solid var(--lvap-viiva,rgba(255,255,255,.16));padding-left:5px}
+ .lvap-three .lvap-list li:nth-child(2){padding-right:6px;text-align:center}
+ .lvap-three .lvap-list li:nth-child(3){text-align:right}
+ .lvap-three .lvap-row{min-height:44px;align-items:center;padding:0}
+ .lvap-three .lvap-a .lvap-lab{font-size:14px;line-height:17px}
+ .lvap-three .lvap-act{padding:14px 20px 0;gap:0}
+ .lvap-three .lvap-cta{min-height:50px;padding:12px 20px}
+ .lvap-three .lvap-note,.lvap-three .lvap-more{display:none}
+}
+@container (max-width:339.98px){
+ .lvap-three .lvap-lockup{column-gap:8px}
+ .lvap-three .lvap-logo{height:16.5px}
+ .lvap-three .lvap-slogan{font-size:14px;letter-spacing:-.01em}
+}
 @media (prefers-reduced-motion:reduce){.lvap-chev,.lvap-cta{transition:none}}
-.lvap-nudge{position:fixed;left:0;right:0;bottom:0;z-index:40;padding:12px;padding-bottom:calc(12px + env(safe-area-inset-bottom));animation:lvSlideUp .45s cubic-bezier(.22,1,.36,1);font-family:'DM Sans',system-ui,sans-serif;color:#F9FAFB}
-.lvap-nudge *{box-sizing:border-box}
-.lvap-ncard{position:relative;margin:0 auto;max-width:672px;overflow:hidden;border-radius:18px;border:1px solid rgba(255,255,255,.15);background:#0F172A;box-shadow:0 24px 60px -16px rgba(0,0,0,.75),0 0 0 1px rgba(255,255,255,.10)}
-.lvap-naur{pointer-events:none;position:absolute;inset:0;background:radial-gradient(80% 120% at 100% 0%,rgba(74,18,54,.6),transparent 60%),radial-gradient(70% 100% at 0% 100%,rgba(18,49,82,.65),transparent 60%)}
-.lvap-nrow{position:relative;display:flex;align-items:center;gap:14px;padding:14px}
-.lvap-nudge .lvap-phone{width:84px;padding:3px}
-.lvap-ntxt{min-width:0;flex:1}
-.lvap-nudge .lvap-lockup{padding-right:40px}
-.lvap-nudge .lvap-wm{font-size:24px}
-.lvap-nudge .lvap-slogan{font-size:12px}
-.lvap-ntitle{margin:6px 0 0;font-family:'Bebas Neue','Arial Narrow',sans-serif;font-weight:400;font-size:19px;line-height:1.02;letter-spacing:.025em;color:#F9FAFB;text-wrap:balance}
-.lvap-nudge.lvap-cjk .lvap-ntitle{font-size:16px;line-height:1.25;letter-spacing:0;font-weight:700;word-break:keep-all;overflow-wrap:anywhere}
-.lvap-nfeat{display:none;flex-wrap:wrap;gap:6px;margin:10px 0 0;padding:0;list-style:none}
-.lvap-nfeat li{margin:0;padding:4px 10px;border-radius:9999px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.08);font-size:12px;line-height:1.35;color:rgba(249,250,251,.92);white-space:nowrap}
-.lvap-nclose{position:absolute;top:6px;right:6px;z-index:1;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:9999px;border:1px solid rgba(255,255,255,.4);background:rgba(15,23,42,.6);color:#fff;cursor:pointer;padding:0}
-.lvap-nclose:hover{background:rgba(255,255,255,.3)}
-.lvap-nclose svg{width:20px;height:20px}
-.lvap-ncta{position:relative;display:flex;align-items:center;justify-content:center;gap:8px;margin:12px 0 0;min-height:44px;border-radius:9999px;background:#DB2777;padding:11px 16px;font-size:14px;font-weight:700;line-height:1.25;text-align:center;color:#fff;text-decoration:none;box-shadow:0 12px 28px -12px rgba(2,6,23,.7)}
-.lvap-ncta:hover{background:#BE185D;color:#fff}
-.lvap-ncta svg{width:16px;height:16px;flex-shrink:0}
-.lvap-nnote{position:relative;margin:6px auto 0;width:fit-content;max-width:100%;text-align:left;font-size:11px;line-height:1.35;color:rgba(249,250,251,.6);text-wrap:pretty}
-@media (max-width:359px){
- .lvap-nrow{gap:10px;padding:12px}
- .lvap-nudge .lvap-phone{width:64px}
- .lvap-nudge .lvap-wm{font-size:20px}
- .lvap-nnote{display:none}
-}
-@media (min-width:640px){
- .lvap-nudge{left:auto;width:35rem;max-width:calc(100vw - 2rem);padding:16px}
- .lvap-ncard{margin:0;max-width:none}
- .lvap-nrow{gap:18px;padding:16px}
- .lvap-nudge .lvap-phone{width:116px;padding:4px}
- .lvap-nudge .lvap-wm{font-size:30px}
- .lvap-nudge .lvap-slogan{font-size:13px}
- .lvap-ntitle{margin-top:8px;font-size:22px}
- .lvap-nudge.lvap-cjk .lvap-ntitle{font-size:18px}
- .lvap-nfeat{display:flex}
-}
-@keyframes lvSlideUp{from{transform:translateY(110%);opacity:0}to{transform:translateY(0);opacity:1}}
-@media (prefers-reduced-motion:reduce){.lvap-nudge{animation:none}}
 `;
 
-function Lockup() {
+function Lockup({ lang }: { lang: string }) {
   return (
     <p className="lvap-lockup">
-      <span translate="no" className="lvap-wm notranslate"><b>#</b>LAPLAND<b>VIBES</b> APP</span>
-      <span lang="en" className="lvap-slogan">Everything Lapland.</span>
+      <img className="lvap-logo" src="/lv-logo-tumma.svg" alt="LaplandVibes" width={183} height={22} decoding="async" />
+      {lang === 'fi' ? <span className="lvap-slogan">Kaikki Lapista.</span> : <span lang="en" className="lvap-slogan">Everything Lapland.</span>}
     </p>
   );
 }
@@ -392,13 +398,13 @@ export function AppPromoHero({ focus, placement = 'hero' }: Props) {
       ));
 
   return (
-    <section className={`lvap not-prose ${one ? 'lvap-one' : 'lvap-three'}${CJK.has(lang) ? ' lvap-cjk' : ''}`} aria-label={plain(title)}>
+    <section className={`lvap not-prose ${one ? 'lvap-one' : 'lvap-three'}${CJK.has(lang) ? ' lvap-cjk' : ''}`} aria-label={plain(title)} style={{ '--lvap-em': lauseenLeveys(title, CJK.has(lang)) } as CSSProperties}>
       <style>{CSS}</style>
       <div className="lvap-card">
         <div aria-hidden className="lvap-glow" />
         <div className="lvap-in">
           <div className="lvap-txt0" style={{ minWidth: 0 }}>
-            <Lockup />
+            <Lockup lang={lang} />
             <h2 className="lvap-title"><Lauseet text={title} /></h2>
             <div className="lvap-col">
               <p className="lvap-lead">{lead}</p>
@@ -451,6 +457,107 @@ export function AppPromoHero({ focus, placement = 'hero' }: Props) {
   );
 }
 
+
+/*
+ * Kelluva appinosto (20.12.2026, Vesa: "apin pop up mainos ei ole nyt meidän standardien mukainen, se pitää suunnitella uudestaan").
+ * Vain vaalea. Oma fontti ja omat tyylit, joten sama kortti näyttää samalta jokaisella sivustolla (myös ennen sivuston omaa uutta ilmettä).
+ * Logo vain tiedostosta lv-logo-vaalea.svg (Shared\brandi\logo-vaalealle.svg), aina yhdellä rivillä. Yksi nappi.
+ */
+const NUDGE_CSS = `
+@font-face{font-family:"Schibsted Grotesk";font-weight:400 900;font-display:swap;src:url(/fonts/SchibstedGrotesk-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Schibsted Grotesk";font-weight:400 900;font-display:swap;src:url(/fonts/SchibstedGrotesk-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+1EF2-1EFF,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+.lvn{position:fixed;left:0;right:0;bottom:0;z-index:40;padding:10px 10px calc(10px + env(safe-area-inset-bottom));font-family:"Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;font-weight:450;color:#0F172A;animation:lvnUp .4s cubic-bezier(.22,1,.36,1);pointer-events:none}
+.lvn *{box-sizing:border-box}
+.lvn-card{pointer-events:auto;position:relative;margin:0 auto;max-width:480px;border-radius:18px;border:1px solid #9DB4D2;background:#fff;padding:12px;box-shadow:0 20px 44px -16px rgba(0,47,108,.5),0 2px 8px rgba(0,47,108,.14)}
+.lvn-top{display:flex;align-items:flex-start;gap:12px;padding-right:34px}
+.lvn-ikoni{flex:none;width:40px;height:40px;border-radius:10px;margin:0}
+.lvn-txt{min-width:0;flex:1}
+.lvn-logo{display:none;width:auto;height:17px;margin:0 0 7px}
+.lvn-ots{margin:0;font-size:15px;line-height:1.25;font-weight:800;letter-spacing:-.012em;color:#002F6C;text-wrap:balance;overflow-wrap:break-word}
+.lvn-cjk .lvn-ots{letter-spacing:0;word-break:keep-all;overflow-wrap:anywhere;line-height:1.35;font-weight:700}
+.lvn-hyodyt{display:none;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:4px 8px;margin:10px 0 0;padding:0;list-style:none}
+.lvn-hyodyt li{display:flex;align-items:flex-start;gap:5px;margin:0;padding:0;font-size:13px;line-height:1.25;font-weight:650;color:#002F6C;overflow-wrap:break-word}
+.lvn-hyodyt svg{flex:none;width:16px;height:16px;margin-top:-0.5px;color:#DB2777}
+.lvn-puh{display:none}
+.lvn-cta{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:44px;margin:10px 0 0;padding:8px 20px;border-radius:999px;background:#DB2777;font-size:16px;font-weight:700;line-height:1.2;text-align:center;color:#fff;text-decoration:none;transition:background .15s}
+.lvn-cta:hover{background:#BE185D;color:#fff}
+.lvn-cta svg{width:18px;height:18px;flex:none}
+.lvn-cta:focus-visible{outline:3px solid #002F6C;outline-offset:3px}
+.lvn-note{display:none;margin:8px 0 0;font-size:13px;line-height:1.4;color:#475569;text-wrap:pretty}
+.lvn-x{position:absolute;top:4px;right:4px;z-index:1;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;padding:0;border:0;border-radius:999px;background:transparent;color:#475569;cursor:pointer}
+.lvn-x:hover{background:#EDF3FB;color:#0F172A}
+.lvn-x:focus-visible{outline:3px solid #002F6C;outline-offset:-3px}
+.lvn-x svg{width:20px;height:20px}
+.lvn[data-v="b"] .lvn-hyodyt{display:grid}
+@media (min-width:640px){
+ .lvn{left:auto;width:480px;max-width:calc(100vw - 16px);padding:16px}
+ .lvn-card{max-width:none;padding:16px}
+ .lvn-ots{font-size:19px}
+ .lvn-ikoni{width:48px;height:48px;border-radius:12px}
+ .lvn-cta{min-height:48px;margin-top:12px;padding:10px 20px}
+ .lvn-hyodyt{grid-template-columns:minmax(0,1fr);justify-content:start;gap:6px;margin-top:12px}
+ .lvn-hyodyt li{font-size:15px;gap:8px;align-items:center}
+ .lvn-hyodyt svg{width:18px;height:18px;margin-top:0}
+ .lvn[data-v="b"] .lvn-card{display:grid;grid-template-columns:112px minmax(0,1fr);column-gap:18px;align-items:center}
+ .lvn[data-v="b"] .lvn-puh{display:block;padding:3px;border-radius:15%/7%;border:1px solid #9DB4D2;background:#F3F7FC}
+ .lvn[data-v="b"] .lvn-puh img{display:block;width:100%;height:auto;aspect-ratio:480/1039;border-radius:12.5%/6%;margin:0;max-width:none}
+ .lvn[data-v="b"] .lvn-ikoni{display:none}
+ .lvn[data-v="b"] .lvn-logo{display:block}
+ .lvn[data-v="b"] .lvn-top{padding-right:34px}
+ .lvn[data-v="b"] .lvn-note{display:block}
+}
+@keyframes lvnUp{from{transform:translateY(110%);opacity:0}to{transform:translateY(0);opacity:1}}
+@media (prefers-reduced-motion:reduce){.lvn{animation:none}.lvn-cta{transition:none}}
+`;
+
+/** Hyödyn pieni työkalukuvake (reitti, puhelu, kartta): jokainen on appin oma näkymä. */
+const SCREEN_ICON: Record<Screen, LucideIcon> = {
+  now: Sun, near: MapPin, weather: CloudSun, sos: PhoneIcon, routes: Route, ski: Mountain, taxi: Car, carhelp: Wrench,
+  outdoors: TreePine, activities: Ticket, events: CalendarDays, aurora: Sun,
+};
+
+type NudgeProps = { v: 'a' | 'b'; lang: string; c: Copy; focus: TextFocus; onClose?: () => void; onCta?: () => void };
+/** Kortti ilman ajoitusta, jotta sen voi piirtää sellaisenaan (esikatselu, testit). */
+export function NudgeCard({ v, lang, c, focus, onClose, onCta }: NudgeProps) {
+  const first = FOCUS_SCREENS[focus][0];
+  const title = c.title[focus];
+  return (
+    <div role="complementary" aria-label={plain(title)} data-v={v} className={`lvn${CJK.has(lang) ? ' lvn-cjk' : ''}`}>
+      <style>{NUDGE_CSS}</style>
+      <div className="lvn-card">
+        <button type="button" onClick={onClose} aria-label={c.dismiss} className="lvn-x">
+          <X aria-hidden strokeWidth={2.5} />
+        </button>
+        {v === 'b' && first !== 'aurora' && (
+          <span className="lvn-puh" aria-hidden>
+            <img src={shotSrc(first, lang)} alt="" width={480} height={1039} loading="lazy" decoding="async" />
+          </span>
+        )}
+        <div>
+          <div className="lvn-top">
+            <img className="lvn-ikoni" src="/lv-app-ikoni.png" alt="" width={48} height={48} decoding="async" />
+            <div className="lvn-txt">
+              <img className="lvn-logo" src="/lv-logo-vaalea.svg" alt="LaplandVibes" width={137} height={17} decoding="async" />
+              <p className="lvn-ots"><Phr text={title} /></p>
+            </div>
+          </div>
+          <ul className="lvn-hyodyt">
+            {FOCUS_SCREENS[focus].filter((s) => s !== 'aurora').map((s) => {
+              const Ikoni = SCREEN_ICON[s];
+              return <li key={s}><Ikoni aria-hidden />{plain(c.screens[s as Exclude<Screen, 'aurora'>][0])}</li>;
+            })}
+          </ul>
+          <a href={appUrl('', 'nudge')} data-umami-event="app_cta" data-umami-event-surface="promo_nudge" onClick={onCta} className="lvn-cta">
+            <Download aria-hidden />
+            {c.cta}
+          </a>
+          <p className="lvn-note">{c.note}</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
 /* ──────────────────────────────────────────────────────────────────────────
    Muualla: sitoutumisen jälkeen ilmestyvä kortti.
    ────────────────────────────────────────────────────────────────────────── */
@@ -459,7 +566,6 @@ export function AppPromoNudge({ focus }: Props) {
   const lang = localeFromPath(location.pathname);
   const c = copyFor(lang);
   const textFocus: TextFocus = focus === 'aurora' || focus === 'emergency' ? 'general' : focus;
-  const first = FOCUS_SCREENS[textFocus][0];
   const [show, setShow] = useState(false);
   // Etusivulla on jo kiinteä lohko: kaksi pyyntöä samalla ruudulla näyttää siltä, että lohko epäonnistui.
   const onFrontPage = isFrontPage(location.pathname);
@@ -549,32 +655,5 @@ export function AppPromoNudge({ focus }: Props) {
   // 🔴 Etusivutarkistus myös tässä: efekti päättää aloittamisesta, mutta ei piilota jo näkyvää korttia, kun lukija siirtyy
   // etusivulle (Vesa 1.8.2026: "se tulee itse asiassa laplandvibes sivulle myös nyt").
   if (!show || onFrontPage || modalUp) return null;
-  const title = c.title[textFocus];
-
-  return (
-    <div role="complementary" aria-label={plain(title)} className={`lvap-nudge${CJK.has(lang) ? ' lvap-cjk' : ''}`}>
-      <style>{CSS}</style>
-      <div className="lvap-ncard">
-        <div aria-hidden className="lvap-naur" />
-        <button type="button" onClick={close} aria-label={c.dismiss} className="lvap-nclose">
-          <X aria-hidden strokeWidth={2.5} />
-        </button>
-        <div className="lvap-nrow">
-          <Phone screen={first} lang={lang} alt={first === 'aurora' ? '' : plain(c.screens[first][0])} />
-          <div className="lvap-ntxt">
-            <Lockup />
-            <p className="lvap-ntitle"><Phr text={title} /></p>
-            <ul className="lvap-nfeat">
-              {FOCUS_SCREENS[textFocus].map((s) => (s === 'aurora' ? null : <li key={s}>{plain(c.screens[s][0])}</li>))}
-            </ul>
-            <a href={appUrl('', 'nudge')} data-umami-event="app_cta" data-umami-event-surface="promo_nudge" onClick={() => { track('nudge'); close(); }} className="lvap-ncta">
-              <Download aria-hidden />
-              {c.cta}
-            </a>
-            <p className="lvap-nnote">{c.note}</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  );
+  return <NudgeCard v={NUDGE_VARIANT} lang={lang} c={c} focus={textFocus} onClose={close} onCta={() => { track('nudge'); close(); }} />;
 }

@@ -167,7 +167,7 @@ export default function Home() {
       </section>
 
       {/* Myydyt mainospaikat. Vapaata paikkaa ei näytetä kävijälle. */}
-      {AD_SLOTS.cards.some(Boolean) && (
+      {AD_SLOTS.cards?.some(Boolean) && (
         <section className="ev-osio ld-ads" style={taustat('lumi', 'lumi')}>
           <div className="ev-sisus"><HomeAdSlots config={AD_SLOTS} locale={locale} /></div>
         </section>

@@ -1,4 +1,4 @@
-// Kaupunkisivujen heron kuvateksti lukijan kielellä (src/data/photoCredit.ts).
+// Omien kuvien tekijärivi sivun lopussa lukijan kielellä (src/data/photoCredit.ts).
 //
 // Rivi piirtyy vasta selaimessa, joten kielipuhtausportti (esirenderöity HTML) ei näe
 // sitä. Tämä testi on se paikka, jossa jokaisen kielen tulos luetaan.
@@ -16,10 +16,6 @@ process.env.TZ = 'Pacific/Honolulu';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 const LOCALES = ['en', 'fi', 'de', 'ja', 'es', 'pt-BR', 'zh-CN', 'ko', 'fr', 'it', 'nl', 'sv'];
-const WORD = {
-  en: 'Photo', fi: 'Kuva', de: 'Foto', ja: '写真', es: 'Foto', 'pt-BR': 'Foto',
-  'zh-CN': '图片', ko: '사진', fr: 'Photo', it: 'Foto', nl: 'Foto', sv: 'Foto',
-};
 const pages = Object.fromEntries(LOCALES.map((l) => [
   l, JSON.parse(readFileSync(resolve(ROOT, `src/locales/${l}/pages.json`), 'utf8')),
 ]));
@@ -28,55 +24,44 @@ const canStrip = Boolean(process.features?.typescript);
 const mod = canStrip ? await import('../../src/data/photoCredit.ts') : null;
 const opts = canStrip ? {} : { skip: 'Node ilman TypeScript-tukea (process.features.typescript)' };
 
-test('Levin kuvateksti kaikilla 12 kielellä, sivuston omalla paikannimellä', opts, () => {
+test('Levin kuvan rivi kaikilla 12 kielellä, sivuston omalla paikannimellä', opts, () => {
   const expected = {
-    en: 'Photo: LaplandVibes · Levi, July 2026',
-    fi: 'Kuva: LaplandVibes · Levi, heinäkuu 2026',
-    de: 'Foto: LaplandVibes · Levi, Juli 2026',
-    ja: '写真：LaplandVibes · レヴィ、2026年7月',
-    es: 'Foto: LaplandVibes · Levi, julio de 2026',
-    'pt-BR': 'Foto: LaplandVibes · Levi, julho de 2026',
-    'zh-CN': '图片：LaplandVibes · 莱维，2026年7月',
-    ko: '사진: LaplandVibes · 레비, 2026년 7월',
-    fr: 'Photo\u00A0: LaplandVibes · Levi, juillet 2026',
-    it: 'Foto: LaplandVibes · Levi, luglio 2026',
-    nl: 'Foto: LaplandVibes · Levi, juli 2026',
-    sv: 'Foto: LaplandVibes · Levi, juli 2026',
+    en: 'Levi, LaplandVibes, July 2026',
+    fi: 'Levi, LaplandVibes, heinäkuu 2026',
+    de: 'Levi, LaplandVibes, Juli 2026',
+    ja: 'レヴィ、LaplandVibes、2026年7月',
+    es: 'Levi, LaplandVibes, julio de 2026',
+    'pt-BR': 'Levi, LaplandVibes, julho de 2026',
+    'zh-CN': '莱维、LaplandVibes、2026年7月',
+    ko: '레비, LaplandVibes, 2026년 7월',
+    fr: 'Levi, LaplandVibes, juillet 2026',
+    it: 'Levi, LaplandVibes, luglio 2026',
+    nl: 'Levi, LaplandVibes, juli 2026',
+    sv: 'Levi, LaplandVibes, juli 2026',
   };
-  for (const l of LOCALES) {
-    const place = pages[l].cities.levi.name;
-    assert.equal(mod.ownPhotoCredit(WORD[l], place, '2026-07', l), expected[l], l);
-  }
-});
-
-test('Rukan kuvateksti tulee OTHER_PHOTO_PLACES-taulusta (Kuusamon sivu)', opts, () => {
-  const expected = {
-    en: 'Photo: LaplandVibes · Ruka, July 2026',
-    ja: '写真：LaplandVibes · ルカ、2026年7月',
-    'zh-CN': '图片：LaplandVibes · 鲁卡，2026年7月',
-    ko: '사진: LaplandVibes · 루카, 2026년 7월',
-    sv: 'Foto: LaplandVibes · Ruka, juli 2026',
-  };
-  for (const [l, want] of Object.entries(expected)) {
-    assert.equal(mod.ownPhotoCredit(WORD[l], mod.OTHER_PHOTO_PLACES.ruka[l], '2026-07', l), want, l);
-  }
+  for (const l of LOCALES) assert.equal(mod.omaKuvaTeksti(pages[l].cities.levi.name, '2026-07', l), expected[l], l);
 });
 
 test('ei suomea muilla kielillä, ja kuukausi on UTC:ssä (ei kesäkuuta Havaijilla)', opts, () => {
-  const FI = /heinäkuu|kesäkuu|Kuva:|Kuvituskuva/;
-  for (const l of LOCALES.filter((x) => x !== 'fi')) {
-    const s = mod.ownPhotoCredit(WORD[l], 'X', '2026-07', l);
-    assert.doesNotMatch(s, FI, `${l}: ${s}`);
-  }
+  for (const l of LOCALES.filter((x) => x !== 'fi')) assert.doesNotMatch(mod.omaKuvaTeksti('X', '2026-07', l), /heinäkuu|kesäkuu/, l);
   assert.equal(mod.monthYear('2026-07', 'en'), 'July 2026');
   assert.equal(mod.monthYear('2026-01', 'en'), 'January 2026');
   assert.equal(mod.monthYear('2026-12', 'fi'), 'joulukuu 2026');
 });
 
+test('jokaisella omalla kuvalla on kelvollinen kuukausi ja paikka, joka löytyy 12 kielellä', opts, () => {
+  const rivit = Object.entries(mod.OMAT_KUVAT);
+  assert.ok(rivit.length >= 10, `omia kuvia vain ${rivit.length}`);
+  for (const [nimi, { place, month }] of rivit) {
+    assert.match(month, /^\d{4}-(0[1-9]|1[0-2])$/, nimi);
+    if (place) for (const l of LOCALES) assert.ok(mod.OTHER_PHOTO_PLACES[place]?.[l] ?? pages[l].cities?.[place]?.name, `${nimi}: ei paikkaa kielellä ${l}`);
+  }
+});
+
 test('virheellinen kuukausi ei kaada sivua: merkintä jää ilman kuukautta', opts, () => {
   assert.equal(mod.monthYear('heinäkuu 2026', 'en'), '');
   assert.equal(mod.monthYear('2026-13', 'en'), '');
-  assert.equal(mod.ownPhotoCredit('Photo', 'Levi', '2026-7', 'en'), 'Photo: LaplandVibes · Levi');
+  assert.equal(mod.omaKuvaTeksti('Levi', '2026-7', 'en'), 'Levi, LaplandVibes');
 });
 
 test('jokaisen kaupunkisivun kuvan paikka löytyy kaikilla 12 kielellä', opts, () => {
