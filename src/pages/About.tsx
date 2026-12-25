@@ -7,6 +7,7 @@ import { PHOTO_BY } from '../data/restaurants';
 import { ownPhotoCredit, OTHER_PHOTO_PLACES } from '../data/photoCredit';
 import { imageAlt } from '../data/imageAlts';
 import { useLocale } from '../i18n/useLocale';
+import { sisterHref } from '../lib/sisterHref';
 import PageBreadcrumb from '../components/PageBreadcrumb';
 
 export default function About() {
@@ -144,7 +145,7 @@ export default function About() {
               ].map((link) => (
                 <a
                   key={link.label}
-                  href={link.url}
+                  href={sisterHref(link.url, locale)}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-2 text-amber hover:text-white text-sm font-medium transition-colors no-underline"
