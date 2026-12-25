@@ -609,3 +609,5 @@ html:lang(ja) :is(summary, b, .ev-nappi, .ev-linkki) { word-break: auto-phrase; 
 .nw .nwa.nwl { background: linear-gradient(180deg, #CFE2F7 0, #DFEDFC 40%, #EDF3FB 100%); }
 .nw > .nwa.nwa + .nw-morepages { background: linear-gradient(180deg, #EDF3FB 0, #F1F6FC 100%); }
 @media (min-width: 1024px) { .nw > .nwa.nwl + .nw-morepages > .nw-wrap { width: min(100% - 2 * var(--ev-reuna), var(--ev-max)); max-width: none; padding-inline: 0; } }
+/* Majoituslinkki ja merkintä "Kumppanilinkki" ovat puhelimella aina allekkain, joten jokainen kortti on samanlainen. */
+@media (max-width: 639.98px) { .ld-rk-majoitus { flex-direction: column; align-items: flex-start; justify-content: center; } }

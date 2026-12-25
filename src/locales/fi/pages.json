@@ -80,7 +80,7 @@
     "heroH1": "Kaikki ravintolat Lapissa",
     "heroLeadTemplate": "Listalla on {{restaurantCount}} ravintolaa ja {{cityCount}} paikkakuntaa. Useimmista näet aukioloajat, Google-arvion ja linkin ruokalistaan.",
     "filterAll": "Kaikki paikat",
-    "showAllInCity": "Näytä kaikki {{city}}-alueen {{count}} ravintolaa",
+    "showAllInCity": "Näytä kaikki {{count}} ravintolaa",
     "cityRestaurantsSingular": "ravintola",
     "cityRestaurantsPlural": "ravintolaa",
     "websiteLabel": "Nettisivut",
