@@ -34,8 +34,8 @@
     "midnightKicker": "De Laplandse zomer",
     "midnightHeadline1": "Diner om 1 uur 's nachts.",
     "midnightHeadline2": "De zon staat nog hoog.",
-    "midnightBadge": "6 juni → 7 juli",
-    "midnightBody": "Tweeëndertig dagen lang zakt de zon ten noorden van de Poolcirkel nooit onder de horizon. Terrassen aan de rivier in Rovaniemi, kota-vuren in Saariselkä, het proefmenu van Aanaar met uitzicht op het meer, alles in een ononderbroken gouden licht. De stilste, beste helft van het Laplandse culinaire jaar.",
+    "midnightBadge": "Rovaniemi, 6 juni tot 7 juli",
+    "midnightBody": "In de zomer blijft de zon in Rovaniemi 32 dagen en in Inari twee maanden boven de horizon. Terrassen aan de rivier in Rovaniemi, kota-vuren in Saariselkä, het proefmenu van Aanaar met uitzicht op het meer, alles in een ononderbroken gouden licht. De stilste, beste helft van het Laplandse culinaire jaar.",
     "midnightCtaGuide": "Lees de gids over de middernachtzon",
     "midnightCtaStays": "Vind zomerverblijven",
     "cuisineHeadline": "Pijlers van de Laplandse keuken",
@@ -95,7 +95,7 @@
         },
         {
           "question": "Wanneer eet u in Lapland het best buiten?",
-          "answer": "In de 32 dagen met middernachtzon van 6 juni tot 7 juli, wanneer de zon boven de Poolcirkel nooit ondergaat. Terrassen blijven tot middernacht open, kota-vuren blijven branden en de tafels aan het meer in Inari en Saariselkä baden in onafgebroken gouden licht."
+          "answer": "Midden in de zomer, als de zon niet ondergaat. In Rovaniemi is dat van 6 juni tot 7 juli, in Inari ongeveer van 22 mei tot 22 juli. Terrassen blijven tot middernacht open, kota-vuren blijven branden en de tafels aan het meer in Inari en Saariselkä baden in onafgebroken gouden licht."
         },
         {
           "question": "Op welke lokale ingrediënten is de Laplandse keuken gebouwd?",
@@ -194,9 +194,9 @@
     "levi": {
       "name": "Levi",
       "title": "Restaurants in Levi: waar u eet",
-      "description": "Acht restaurants in Levi, het grootste skigebied van Finland: de panoramazaal, Italiaans bij de pistes en de zalen van het dorp Sirkka.",
+      "description": "Acht restaurants in Levi. De panoramazaal op de berg, Italiaans bij de pistes en de eetadressen in het dorp Sirkka.",
       "h1": "Restaurants in Levi",
-      "tagline": "Het grootste skigebied van Finland eet daarnaar: volle eetzalen, terrassen en een tafel boven op de fjäll.",
+      "tagline": "Volle eetzalen, terrassen en een tafel boven op de fjäll.",
       "intro": "Het dorp aan de voet van de fjäll heet officieel Sirkka, en bijna elk adres zegt dat ook. Panoramic Restaurant TUIKKU ligt boven op de fjäll, 2,4 km van het centrum. Ämmilä en Wanha Hullu Poro zijn buren aan de Rakkavaarantie, Ristorante Renna doet Italiaans een straat verderop, en Saamen Kammi, Boneless en Kekäle vullen het centrum.",
       "know": [
         "Op de postadressen van Levi staat Sirkka of Kittilä. Het is hetzelfde gebied: het dorp is Sirkka, de gemeente Kittilä.",
@@ -390,18 +390,18 @@
   },
   "midnightSunDining": {
     "title": "Dineren onder de middernachtzon in Lapland",
-    "description": "Waar u eet onder de middernachtzon: terrassen, kotavuren en late diners in Rovaniemi, Levi, Inari en Saariselkä, 32 dagen lang zonder zonsondergang.",
-    "heroBadge": "6 juni → 7 juli · 32 dagen",
+    "description": "Waar u eet onder de middernachtzon. Terrassen, kotavuren en late diners in Rovaniemi, Levi, Inari en Saariselkä als de zon niet ondergaat.",
+    "heroBadge": "Rovaniemi, 6 juni tot 7 juli",
     "heroH1Line1": "Een bord buiten,",
     "heroH1Line2": "de zon boven u.",
-    "heroLead": "Een maand lang zakt de zon ten noorden van de Poolcirkel nooit onder de horizon. Terrassen blijven open. Kota-vuren blijven branden. Restaurants schuiven stilletjes naar een zomer-palet van meer en rivier en Lapland wordt de meest onderschatte zomerdining-bestemming van Europa.",
+    "heroLead": "In Rovaniemi blijft de zon een maand lang boven de horizon, in Inari twee maanden. Terrassen blijven open. Kota-vuren blijven branden. Restaurants schuiven stilletjes naar een zomer-palet van meer en rivier en Lapland wordt de meest onderschatte zomerdining-bestemming van Europa.",
     "heroCtaWhere": "Waar te eten onder de middernachtzon",
     "heroCtaStays": "Vind middernachtzon-verblijven",
     "whyKicker": "Wat verandert er",
     "whyHeadline": "Wanneer de zon nooit ondergaat",
     "whyParagraphs": [
       "Noorderlicht, sneeuw en rendieren in het donker: zo is Lapland negen maanden per jaar. De andere drie maanden zijn iets heel anders en de eetcultuur komt eraan tegemoet.",
-      "Van begin juni tot begin juli gaat de zon boven de Poolcirkel niet onder. Zelfs ten zuiden van die lijn, in Rovaniemi, vervangt schemering de duisternis, om 1 uur 's nachts leest u buiten een menu zonder zaklamp. Terrassen die in de winter om 21.00 uur sluiten, blijven open tot middernacht. Kota-tenten serveren in de zomer diners op uren die onmogelijk lijken.",
+      "In Rovaniemi gaat de zon van 6 juni tot 7 juli niet onder, en in Inari duurt die periode van eind mei tot eind juli. Om 1 uur 's nachts leest u buiten een menu zonder zaklamp. Terrassen die in de winter om 21.00 uur sluiten, blijven open tot middernacht. Kota-tenten serveren in de zomer diners op uren die onmogelijk lijken.",
       "Ook de ingrediënten veranderen. Wilde kruiden fotosynthetiseren rond de klok. Meervis voedt zich in ondiep warm water. Bospaddenstoelen zijn er nog niet, maar kruipbramen rijpen op de venen tegen het eind van het venster. Restaurants die hun naam op winterwild bouwden, schuiven stilletjes naar een lichter, meer-en-rivier-palet."
     ],
     "citiesHeadline": "Vier steden, vier manieren om de zon te eten",
@@ -510,7 +510,7 @@
         "paragraphs": [
           "Blauwe bosbessen, vossenbessen, kruipbramen en duindoorn groeien wild. Cantharellen, eekhoorntjesbrood en de gewaardeerde matsutake duwen door het mos omhoog. Wilde kruiden als engelwortel, moerasspirea en Arctische tijm vullen de lucht met hun geur.",
           "De kruipbraam heeft een bijzondere plaats. In het Fins <strong>lakka</strong> genoemd, groeit hij alleen in Arctische en subarctische venen, rijpt een paar weken in juli en is commercieel niet te telen. De amberkleur, honingzoetheid en zeldzaamheid maken er het ‘goud van de Arctis’ van. U vindt het in desserts, likeuren en als garnering in vrijwel elk fine-diningrestaurant in Lapland.",
-          "Wat deze ingrediënten zo bijzonder maakt is niet alleen hun smaak, het is hun omgeving. Arctische omstandigheden, 24-uurs zomerlicht, schone lucht en sommige van 's werelds zuiverste waters leveren bessen met hogere concentraties vitamines, antioxidanten en flavonoïden dan hun zuidelijke verwanten."
+          "Wat deze ingrediënten zo bijzonder maakt is niet alleen hun smaak, het is hun omgeving. Arctische omstandigheden en 24-uurs zomerlicht leveren bessen met hogere concentraties vitamines, antioxidanten en flavonoïden dan hun zuidelijke verwanten."
         ],
         "quote": "Loop in de nazomer door een Laplands bos en u loopt door een supermarkt."
       },
