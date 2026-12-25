@@ -1,0 +1,30 @@
+{
+ "sivusto": {
+  "tagline": "Restaurants in Rovaniemi, Levi and Lapland",
+  "taglineKesa": "Restaurants in Rovaniemi, Levi and Lapland",
+  "taglineTalvi": "Restaurants in Rovaniemi, Levi and Lapland",
+  "taglineKesaFi": "Lapin ravintolat\nLevi, Rovaniemi, Saariselkä ja Ylläs",
+  "taglineTalviFi": "Lapin ravintolat\nLevi, Rovaniemi, Saariselkä ja Ylläs",
+  "og": {
+   "kuvaus": {
+    "kesa": "Wooden tables on a summer terrace at Ruka in July. #LAPLANDDINING",
+    "talvi": "Lapland restaurant interior. #LAPLANDDINING"
+   },
+   "focus": "50% 66%"
+  }
+ },
+ "etusivut": {
+  "molemmat": {
+   "sv": "Restauranger i Levi, Rovaniemi och finska Lappland",
+   "de": "Restaurants in Rovaniemi, Levi und Lappland",
+   "fr": "Restaurants à Rovaniemi, à Levi et en Laponie",
+   "it": "Ristoranti a Rovaniemi, Levi e in Lapponia",
+   "nl": "Restaurants in Rovaniemi, Levi en Lapland",
+   "es": "Restaurantes en Rovaniemi, Levi y Laponia",
+   "pt-BR": "Restaurantes em Rovaniemi, Levi e na Lapônia",
+   "ja": "ラップランドのレストラン\nロヴァニエミ・サーリセルカ・レヴィ",
+   "ko": "로바니에미 맛집과 레비 레스토랑\n라플란드 가이드",
+   "zh-CN": "芬兰拉普兰餐厅指南\n罗瓦涅米、莱维与伊纳里"
+  }
+ }
+}

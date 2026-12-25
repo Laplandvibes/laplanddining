@@ -1,0 +1,63 @@
+name: Jakokuvien piirto (ei julkaise)
+on:
+  push:
+    branches: [jakokuvat-piirto]
+concurrency:
+  group: jakokuvat-piirto
+  cancel-in-progress: true
+jobs:
+  piirto:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    strategy:
+      fail-fast: false
+      max-parallel: 13
+      matrix:
+        osa: [kaikki]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: Laplandvibes/lv-ops
+          ref: afd6614cf728a63f69b615e6f638999fdf963391
+          ssh-key: ${{ secrets.LV_OPS_DEPLOY_KEY }}
+          path: _lv-ops
+          sparse-checkout: |
+            /scripts/
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - name: Työkalut ja kirjasimet
+        run: |
+          mv _lv-ops "$RUNNER_TEMP/ops"; node .github/og/oma.mjs "$RUNNER_TEMP/ops"; cp .github/og/pw.cjs "$RUNNER_TEMP/ops/pw.cjs"; J="$RUNNER_TEMP/juuri"; mkdir -p "$J/_og_sources/heroes" "$J/lapland-blog-new"
+          cp .github/og/heroes/* "$J/_og_sources/heroes/"; ln -s "$GITHUB_WORKSPACE" "$J/laplanddining-new"
+          echo '{"name":"juuri","private":true}' > "$J/package.json"; cp "$J/package.json" "$J/lapland-blog-new/package.json"
+          (cd "$J" && npm i --no-audit --no-fund playwright-core@1.56 > /dev/null && mkdir -p node_modules/playwright && cp ../ops/pw.cjs node_modules/playwright/index.js)
+          (cd "$J/lapland-blog-new" && npm i --no-audit --no-fund sharp > /dev/null)
+          case "${{ matrix.osa }}" in kaikki|etusivu|ja|ko|zh-CN)
+            for i in 1 2 3; do timeout 120 sudo apt-get install -y -qq fonts-noto-cjk > /dev/null 2>&1 && break; sudo apt-get update -qq > /dev/null 2>&1; done
+            fc-list | grep -q "Noto Sans CJK JP" || { echo "KIRJASIN PUUTTUU"; exit 1; }
+            mkdir -p ~/.config/fontconfig; { echo '<?xml version="1.0"?><!DOCTYPE fontconfig SYSTEM "fonts.dtd"><fontconfig>'
+            for p in "JP" "KR" "SC" "TC"; do echo "<match target=\"pattern\"><test name=\"family\"><string>Noto Sans $p</string></test><edit name=\"family\" mode=\"assign\" binding=\"same\"><string>Noto Sans CJK $p</string></edit></match>"; done; echo '</fontconfig>'; } > ~/.config/fontconfig/fonts.conf; fc-cache -f; fc-match "Noto Sans JP:bold";;
+          esac
+      - name: Piirto
+        env:
+          OSA: ${{ matrix.osa }}
+          LV_OG_RINNAN: "4"
+        run: |
+          export LV_JUURI="$RUNNER_TEMP/juuri" LV_BRANDI_DIR="$GITHUB_WORKSPACE/.github/og/brandi"; U="$RUNNER_TEMP/ulos"; mkdir -p "$U/sivusto" "$U/og-out"; WS="$GITHUB_WORKSPACE"
+          if [ "$OSA" != etusivu ]; then rm -f public/og-pages-report.json; fi
+          touch "$RUNNER_TEMP/alku"; sleep 1; cd "$RUNNER_TEMP/ops"
+          if [ "$OSA" = etusivu ]; then node scripts/og/gen_cards.mjs --only laplanddining-new --out "$U/og-out" && node scripts/og/install.mjs --only laplanddining-new --from "$U/og-out" --siteDir "$WS"; K=$?
+          else node scripts/og/gen_page_cards.mjs --site laplanddining-new --kielet kaikki --only news-gallis-rovaniemi-bon-bistro-levi --siteDir "$WS"; K=$?; fi
+          cd "$WS"; find public functions scripts src index.html package.json -type f -newer "$RUNNER_TEMP/alku" -not -path '*/node_modules/*' | cpio -pdm "$U/sivusto" 2>/dev/null; find "$U/sivusto" -type f | wc -l; echo "LOPPU $K"; exit $K
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: og-${{ matrix.osa }}
+          path: ${{ runner.temp }}/ulos
+          retention-days: 2
+          compression-level: 0

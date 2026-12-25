@@ -1,0 +1,18 @@
+{
+ "laplanddining-new": {
+  "summer": {
+   "season": "summer",
+   "kind": "korttikuva",
+   "url": "https://laplanddining.com/images/own/ruka-terrace-july-1920.webp",
+   "alt": "Wooden tables on a summer terrace at Ruka in July",
+   "file": "laplanddining-new-summer.webp"
+  },
+  "winter": {
+   "season": "winter",
+   "kind": "korttikuva",
+   "url": "https://laplanddining.com/images/commons/kemi-meripuisto-pavilion-winter-1920.webp",
+   "alt": "Lapland restaurant interior",
+   "file": "laplanddining-new-winter.webp"
+  }
+ }
+}
