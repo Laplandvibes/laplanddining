@@ -64,6 +64,7 @@ export const KORTIN_TYYLIT = `
 .lvuk.lvuk.lvuk-cjk .lvuk-otsikko { font-size: clamp(27px, 20px + 1.5vw, 48px); font-weight: 700; line-height: 1.22; letter-spacing: 0; word-break: keep-all; overflow-wrap: anywhere; }
 .lvuk.lvuk.lvuk-cjk :is(p, strong) { word-break: keep-all; overflow-wrap: anywhere; }
 .lvuk.lvuk.lvuk-ko { word-break: keep-all; overflow-wrap: break-word; }
+.lvuk.lvuk:lang(ja) { word-break: auto-phrase; line-break: strict; }
 @keyframes lvuk-pyorii { to { transform: rotate(360deg); } }
 @media (prefers-reduced-motion: reduce) { .lvuk.lvuk * { transition: none; } }
 `;
