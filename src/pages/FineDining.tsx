@@ -40,12 +40,12 @@ export default function FineDining() {
         '@type': 'Article',
         mainEntityOfPage: 'https://laplanddining.com/fine-dining',
         headline: 'Fine Dining in Finnish Lapland',
-        description: 'Dinner restaurants in Finnish Lapland, sorted by Google rating: hotel dining rooms, wilderness kitchens and kota tables.',
+        description: 'Dinner restaurants in Finnish Lapland, with a set menu or a dinner of several courses, sorted by Google rating.',
         publisher: { '@type': 'Organization', name: 'LaplandDining', logo: { '@type': 'ImageObject', url: 'https://laplanddining.com/favicon.svg' } },
         datePublished: '2026-05-03',
         inLanguage: 'en',
         author: { '@type': 'Organization', name: 'LaplandDining', url: 'https://laplanddining.com' },
-        dateModified: '2026-12-25T00:00:00+02:00',
+        dateModified: '2026-12-31T00:00:00+02:00',
         image: 'https://laplanddining.com/images/commons/inari-wilderness-hotel-restaurant-1920.webp',
       }} />
 

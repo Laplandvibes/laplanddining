@@ -1,19 +1,24 @@
-import { restaurants } from './restaurants';
-
 /**
- * Fine dining -sivun ravintolat: paikkakunnan oma nosto, kun hintataso on vähintään €€€ tai Googlen arvosana on vähintään 4,5, ja kolme
- * illallisravintolaa, jotka paikkakunnan nosto jätti ennen pois: Aanaar (Googlen luokka fine dining, 4,8), Arctic Restaurant (€€€, 4,7) ja
- * Sky Kitchen & View (4,5). Arvosanat tilannekuvasta 21.12.2026. Ennen 25.12.2026 sivulta puuttui Aanaar, vaikka etusivun vastaus nimeää
- * sen ensimmäisenä. Sama joukko on palvelimen HTML:ssä (scripts/ravintolat-html.mjs).
+ * Fine dining -sivun ravintolat. Sivu lupaa monen ruokalajin illallisen, joten mukana on vain ravintola, jonka oma sivu tai ruokalista
+ * näyttää joko valmiin menun (vähintään kolme ruokalajia) tai illallislistan, jossa on omat alkuruoat, pääruoat ja jälkiruoat Lapin
+ * raaka-aineista. Jokainen luettiin ravintolan omalta sivulta 31.12.2026 (Heron päätös samana päivänä):
+ *   Aanaar 5 ruokalajin maistelumenut · Arctic Restaurant Arctic Menu 56 € · Nili à la carte, jouluna oma menu · Saamen Kammi menu 69 € ·
+ *   Sky Kitchen & View yllätysmenu 99 € · Laanilan Kievari à la carte · Huttuhippu menut 62 ja 69 € · Kieppi Menu 66 € ·
+ *   Riipisen Riistaravintola talon menut 49-73 €
  *
- * Pois on jätetty kaksi paikkaa, jotka vanha sääntö toi listalle pelkän arvosanan takia: Ruka Trek (kahvila ja vierashuoneita, kiinni
- * klo 17) ja Sallatunturin Tuvat (mökkikylä ja pubi). Kumpikaan ei ole monen ruokalajin illallispaikka. Ne näkyvät ravintolaluettelossa.
+ * Pois tältä sivulta samana päivänä, mutta yhä ravintolaluettelossa ja paikkakuntasivulla: Muotkan Ruoktu (keittoja, burgereita ja yksittäisiä
+ * annoksia), Hotelli Hetan Majatalo (pitopöytä tilauksesta), Lapland Restaurant Kotahovi (suljetaan klo 17, ei illallista), Fieno
+ * (italialainen ravintola ja pizzeria) ja Bistro Vanha Pappila (ruokalistaa ei löydy). Ruka Trek ja Sallatunturin Tuvat jäivät pois jo 25.12.
+ * Sama joukko on palvelimen HTML:ssä (scripts/ravintolat-html.mjs).
  */
-const LISAKSI = new Set(['inari-restaurant-aanaar', 'rovaniemi-arctic-restaurant', 'posio-restaurant-sky-kitchen-view']);
-const EI_ILLALLISIA = new Set(['kuusamo-ruka-trek-gasthaus-hard-trek-cafe', 'salla-sallatunturin-tuvat']);
-
-export const FINE_DINING: ReadonlySet<string> = new Set(
-  restaurants
-    .filter((r) => LISAKSI.has(r.slug) || (!EI_ILLALLISIA.has(r.slug) && r.topPick && (r.priceRange === '€€€' || r.priceRange === '€€€€' || (r.rating ?? 0) >= 4.5)))
-    .map((r) => r.slug),
-);
+export const FINE_DINING: ReadonlySet<string> = new Set([
+  'inari-restaurant-aanaar',
+  'rovaniemi-arctic-restaurant',
+  'rovaniemi-nili-restaurant',
+  'kittila-saamen-kammi',
+  'posio-restaurant-sky-kitchen-view',
+  'saariselka-laanilan-kievari',
+  'pyhatunturi-huttuhippu',
+  'saariselka-kieppi-kitchen-bar',
+  'kuusamo-riipisen-riistaravintola',
+]);
