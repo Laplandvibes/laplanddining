@@ -131,7 +131,8 @@
       "stayCta": "查看{{at}}住宿",
       "otherCities": "去拉普兰别处吃",
       "allRestaurants": "全部餐厅 →",
-      "cityPageCta": "{{at}}餐厅指南 →"
+      "cityPageCta": "{{at}}餐厅指南 →",
+      "goodToKnow": "实用信息"
     },
     "rovaniemi": {
       "name": "罗瓦涅米",
@@ -408,7 +409,7 @@
             "label": "个月的冬天"
           },
           {
-            "value": "-40 °C",
+            "value": "-40 °C",
             "label": "最冷时"
           }
         ],

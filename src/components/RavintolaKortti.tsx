@@ -35,7 +35,7 @@ export function ruokalista(r: Restaurant, locale: Locale): { url: string; pdf: b
 
 export type Kampanja = 'restaurants' | 'toppicks' | 'finedining';
 
-const osoite = (r: Restaurant): string => (r.shortAddress ?? r.address).replace(/,\s*[^,]*$/, '').trim() || r.address;
+const osoite = (r: Restaurant): string => (r.shortAddress ?? r.address).replace(/,\s*[^,]*$/, '').replace(/(\d) - (\d)/g, '$1–$2').trim() || r.address;
 const luku = (n: number, locale: Locale): string => new Intl.NumberFormat(locale, { minimumFractionDigits: 1, maximumFractionDigits: 1 }).format(n);
 
 /** Auki- tai kiinni-merkki. Tyhjä, kun ravintolan aukioloja ei tiedetä. */

@@ -82,6 +82,10 @@ export const MIN_RESTAURANTS_FOR_CITY_PAGE = 4;
 const BY_SLUG = new Map(DINING_CITIES.map((c) => [c.slug, c]));
 const BY_CITY = new Map(DINING_CITIES.map((c) => [c.city, c]));
 
+/** Majoitushaun paikka. Sembo (fi, sv, de) ei tunne Haaparantaa ja vei etusivulleen, joten nappi vie sillan yli Tornioon ja kertoo sen. */
+export const majoituspaikka = (city: DiningCity, locale: string): DiningCity =>
+  city.slug === 'haparanda' && ['fi', 'sv', 'de'].includes(locale) ? DINING_CITIES.find((c) => c.slug === 'tornio') ?? city : city;
+
 export function cityBySlug(slug: string | undefined): DiningCity | undefined {
   return slug ? BY_SLUG.get(slug) : undefined;
 }

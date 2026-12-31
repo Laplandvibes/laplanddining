@@ -15,7 +15,7 @@ import { paivays } from '../components/aukiolo/aukiolo';
 import { useAukiolot } from '../components/aukiolo/useAukiolot';
 import { ilmanNuolta, Nuoli, OsionOtsikko, taustat } from '../components/evOsat';
 import { cuisineLabel } from '../data/restaurants';
-import { cityBySlug, DINING_CITIES, restaurantsForCity } from '../data/diningCities';
+import { cityBySlug, DINING_CITIES, majoituspaikka, restaurantsForCity } from '../data/diningCities';
 import { PARTNERS } from '../data/partners';
 import { JUHLAPYHA_TEKSTI } from '../shared/openNow/juhlapyhat';
 import NotFound from './NotFound';
@@ -45,6 +45,7 @@ export default function CityPage() {
   const name = tx(`${cityKey}.name`, city.name);
   /** Paikannimi "kaupungissa X" -lauseissa. Suomessa nimi taipuu (Kuusamossa, Ylläksellä), muissa kielissä prepositio hoitaa taivutuksen. */
   const at = tx(`${cityKey}.at`, name);
+  const yopaikka = majoituspaikka(city, locale);
   const knowRaw = t(`${cityKey}.know`, { returnObjects: true });
   const know: string[] = Array.isArray(knowRaw) ? (knowRaw as string[]) : [];
 
@@ -118,6 +119,7 @@ export default function CityPage() {
         <div className="ev-sisus ld-allekkain">
           {know.length > 0 && (
             <div className="ld-vinkki ld-vinkki--iso">
+              <h2 className="ld-vinkki-ots">{t('cities.shared.goodToKnow')}</h2>
               <ul className="ld-pallot">{know.map((x) => <li key={x}>{x}</li>)}</ul>
             </div>
           )}
@@ -127,8 +129,8 @@ export default function CityPage() {
               <p>{t('cities.shared.stayLead')}</p>
             </div>
             <div>
-              <AffiliateCTA partner="hotels" sid={`city_${city.slug}_stay`} destination={city.city} className="ev-nappi ev-nappi--teko">
-                {t('cities.shared.stayCta', { at })}<Nuoli suunta="ulos" />
+              <AffiliateCTA partner="hotels" sid={`city_${city.slug}_stay`} destination={yopaikka.city} className="ev-nappi ev-nappi--teko">
+                {t('cities.shared.stayCta', { at: tx(`cities.${yopaikka.slug}.at`, yopaikka.name) })}<Nuoli suunta="ulos" />
               </AffiliateCTA>
               <p className="ld-pieni">{t('kortti.kumppanilinkki')}</p>
             </div>

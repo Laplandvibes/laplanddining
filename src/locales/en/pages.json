@@ -105,7 +105,7 @@
       "Muonio": "A village by the river near the Pallas fells",
       "Hetta": "The main village of Enontekiö",
       "Ruka": "Ski village at the foot of Rukatunturi fell",
-      "Kuusamo": "The town centre, about 22 km south of the Ruka slopes",
+      "Kuusamo": "The town centre, about 22 km south of the Ruka slopes",
       "Kemijärvi": "A town by a lake",
       "Salla": "A fell village near the eastern border",
       "Posio": "Lakes and crafts, near Riisitunturi"
@@ -130,7 +130,8 @@
       "stayCta": "Find stays in {{at}}",
       "otherCities": "Eat somewhere else in Lapland",
       "allRestaurants": "All restaurants →",
-      "cityPageCta": "Restaurants in {{at}} →"
+      "cityPageCta": "Restaurants in {{at}} →",
+      "goodToKnow": "Good to know"
     },
     "rovaniemi": {
       "name": "Rovaniemi",
@@ -155,7 +156,7 @@
       "intro": "Most restaurants are in the village centre. Ämmilä and Wanha Hullu Poro are side by side on Rakkavaarantie, and Ristorante Renna serves Italian food. Saamen Kammi, Boneless and Kekäle are close too. Panoramic Restaurant TUIKKU is up on the fell.",
       "know": [
         "Addresses say Sirkka or Kittilä. Both mean Levi.",
-        "Kittilä village is a different place, 17 km from Levi.",
+        "Kittilä village is a different place, 17 km from Levi.",
         "Tuikku is up on the fell. Plan how you get down in the evening."
       ],
       "at": "Levi"
@@ -183,7 +184,7 @@
       "intro": "Fieno and Gáldu have table service. Kieppi Kitchen & Bar is in Wilderness Hotel Kieppi. For a quick meal go to ScanBurger, Lieggâ Láávu or Bistro & Cafe Kuukkeli. Gastropub Giitu is in Saariselkä too.",
       "know": [
         "Kieppi Kitchen & Bar is the hotel's restaurant on Raitopolku.",
-        "Ivalo airport is about 25 km from Saariselkä.",
+        "Ivalo airport is about 25 km from Saariselkä.",
         "Saariselkä is in the municipality of Inari. That is why some addresses say Inari."
       ],
       "at": "Saariselkä"
@@ -194,7 +195,7 @@
       "description": "Restaurants in Inari municipality. Aanaar and Restaurant Aurora in Inari village, two riverside places in Ivalo, and Muotkan Ruoktu along Highway 92.",
       "h1": "Restaurants in Inari",
       "tagline": "The restaurants are in three places, far from each other.",
-      "intro": "Inari village has Aanaar and Restaurant Aurora at Hotel Inari. You can walk between them. Kultahippu and Arctic River Resort are in Ivalo, about 40 km south. Muotkan Ruoktu is on the Karigasniemi road, 55 km from Inari.",
+      "intro": "Inari village has Aanaar and Restaurant Aurora at Hotel Inari. You can walk between them. Kultahippu and Arctic River Resort are in Ivalo, about 40 km south. Muotkan Ruoktu is on the Karigasniemi road, 55 km from Inari.",
       "know": [
         "You need a car or a bus to reach Ivalo and Muotkan Ruoktu.",
         "Kultahippu and Arctic River Resort are by the Ivalojoki river.",
@@ -236,7 +237,7 @@
       "description": "Five restaurants in Haparanda across the border from Tornio. The town square hotel, a riverside classic 15 km upstream, sushi and Thai. Ratings and menu links.",
       "h1": "Restaurants in Haparanda",
       "tagline": "On the Swedish side, a walk from Tornio.",
-      "intro": "Haparanda Stadshotell is on the square. Leilani and Haparanda Sushi & Indiskt are a few streets away, and Cape East is on Sundholmen. Kukkolaforsen is 15 km north by the river.",
+      "intro": "Haparanda Stadshotell is on the square. Leilani and Haparanda Sushi & Indiskt are a few streets away, and Cape East is on Sundholmen. Kukkolaforsen is 15 km north by the river.",
       "know": [
         "Prices are in Swedish kronor. The clock is one hour behind Finland.",
         "You need a car to reach Kukkolaforsen.",
@@ -294,7 +295,7 @@
       "tagline": "Most restaurants are in the village next to the slopes.",
       "intro": "On Rukatunturintie are Burger Cafe & Bar Ruka, Pizzeria Ruka, Riipisen Riistaravintola, Ravintola Vespino and the Talonpöytä café. On Rukankyläntie are Colorado Bar & Grill, Kaltiokivi at Scandic and Rinneravintola Piste. Further out are Royal Ruka, Ruka Trek's café, CAMP Kitchen & Bar in Ruka Valley and Iisakin Talo by Lake Rukajärvi.",
       "know": [
-        "Addresses may say Kuusamo. Kuusamo town is about 22 km south of Ruka.",
+        "Addresses may say Kuusamo. Kuusamo town is about 22 km south of Ruka.",
         "Some restaurants close in autumn and open again when the ski season starts.",
         "The restaurants in Kuusamo town are on their own page."
       ],
@@ -305,8 +306,8 @@
       "title": "Restaurants in Kuusamo, Finland. Where to Eat",
       "description": "Five places to eat in Kuusamo town, about 22 km south of Ruka. Two lunch buffets, a French café, a pub-restaurant and a sports bar at the spa hotel.",
       "h1": "Restaurants in Kuusamo",
-      "tagline": "A town about 22 km south of Ruka.",
-      "intro": "Talonpöytä and Torin Vintti serve a lunch buffet on weekdays. The French Café bakes its own pastries. Wanha Mestari is a pub and restaurant. O'Learys is in the Kuusamon Tropiikki spa hotel, about 4 km from the centre.",
+      "tagline": "A town about 22 km south of Ruka.",
+      "intro": "Talonpöytä and Torin Vintti serve a lunch buffet on weekdays. The French Café bakes its own pastries. Wanha Mestari is a pub and restaurant. O'Learys is in the Kuusamon Tropiikki spa hotel, about 4 km from the centre.",
       "know": [
         "Ruka has its own page.",
         "The lunch buffets are open only on weekdays. Check where to have dinner in advance.",
@@ -347,7 +348,7 @@
     "whyHeadline": "When the sun never sets",
     "whyParagraphs": [
       "Lapland is quieter in summer than in winter. Some restaurants close, and some open a terrace.",
-      "On the Arctic Circle and north of it the sun is up all night in June. In Rovaniemi nights stay light into August. Bring a jacket for the terrace, because it can be below 10 °C at night.",
+      "On the Arctic Circle and north of it the sun is up all night in June. In Rovaniemi nights stay light into August. Bring a jacket for the terrace, because it can be below 10 °C at night.",
       "In summer the menu often has lake fish and new potatoes. Cloudberries ripen in late July, then blueberries, and mushrooms in August."
     ],
     "citiesHeadline": "Four cities, four ways to eat the sun",
@@ -407,7 +408,7 @@
             "label": "months of winter"
           },
           {
-            "value": "-40 °C",
+            "value": "-40 °C",
             "label": "at its coldest"
           }
         ],

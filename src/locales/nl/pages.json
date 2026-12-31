@@ -105,7 +105,7 @@
       "Muonio": "Een dorp aan de rivier, vlak bij de fjälls van Pallas",
       "Hetta": "Het hoofddorp van Enontekiö",
       "Ruka": "Skidorp aan de voet van de Rukatunturi",
-      "Kuusamo": "Het stadscentrum, ongeveer 22 km ten zuiden van de pistes van Ruka",
+      "Kuusamo": "Het stadscentrum, ongeveer 22 km ten zuiden van de pistes van Ruka",
       "Kemijärvi": "Een stad aan een meer",
       "Salla": "Een fjälldorp vlak bij de oostgrens",
       "Posio": "Meren en ambachten, vlak bij Riisitunturi"
@@ -130,7 +130,8 @@
       "stayCta": "Overnachten in {{at}}",
       "otherCities": "Eet ergens anders in Lapland",
       "allRestaurants": "Alle restaurants →",
-      "cityPageCta": "Restaurants in {{at}} →"
+      "cityPageCta": "Restaurants in {{at}} →",
+      "goodToKnow": "Goed om te weten"
     },
     "rovaniemi": {
       "name": "Rovaniemi",
@@ -155,7 +156,7 @@
       "intro": "De meeste restaurants liggen in het centrum van het dorp. Ämmilä en Wanha Hullu Poro zitten naast elkaar aan de Rakkavaarantie, en Ristorante Renna serveert Italiaans eten. Saamen Kammi, Boneless en Kekäle zijn ook dichtbij. Panoramic Restaurant TUIKKU ligt op de fjäll.",
       "know": [
         "In adressen staat Sirkka of Kittilä. Met beide wordt Levi bedoeld.",
-        "Het dorp Kittilä is een andere plaats, 17 km van Levi.",
+        "Het dorp Kittilä is een andere plaats, 17 km van Levi.",
         "Voor Tuikku moet u de fjäll op. Bedenk vooraf hoe u ’s avonds weer beneden komt."
       ],
       "at": "Levi"
@@ -183,7 +184,7 @@
       "intro": "Bij Fieno en Gáldu wordt u aan tafel bediend. Kieppi Kitchen & Bar zit in Wilderness Hotel Kieppi. Voor een snelle maaltijd gaat u naar ScanBurger, Lieggâ Láávu of Bistro & Cafe Kuukkeli. Ook Gastropub Giitu is in Saariselkä.",
       "know": [
         "Kieppi Kitchen & Bar is het restaurant van het hotel aan de Raitopolku.",
-        "De luchthaven van Ivalo ligt ongeveer 25 km van Saariselkä.",
+        "De luchthaven van Ivalo ligt ongeveer 25 km van Saariselkä.",
         "Saariselkä hoort bij de gemeente Inari. Daarom kan er Inari in het adres staan."
       ],
       "at": "Saariselkä"
@@ -194,7 +195,7 @@
       "description": "Restaurants in de gemeente Inari. Aanaar en Restaurant Aurora in het dorp Inari, twee zaken aan de rivier in Ivalo en Muotkan Ruoktu.",
       "h1": "Restaurants in Inari",
       "tagline": "Er zijn restaurants op drie plekken, en de afstanden ertussen zijn groot.",
-      "intro": "In het dorp Inari zijn Aanaar en restaurant Aurora van Hotel Inari. Ze liggen op loopafstand van elkaar. Kultahippu en Arctic River Resort zijn in Ivalo, ongeveer 40 km naar het zuiden. Muotkan Ruoktu ligt aan de weg naar Karigasniemi, 55 km van Inari.",
+      "intro": "In het dorp Inari zijn Aanaar en restaurant Aurora van Hotel Inari. Ze liggen op loopafstand van elkaar. Kultahippu en Arctic River Resort zijn in Ivalo, ongeveer 40 km naar het zuiden. Muotkan Ruoktu ligt aan de weg naar Karigasniemi, 55 km van Inari.",
       "know": [
         "Voor Ivalo en Muotkan Ruoktu hebt u een auto of de bus nodig.",
         "Kultahippu en Arctic River Resort liggen aan de rivier de Ivalojoki.",
@@ -236,7 +237,7 @@
       "description": "Vijf restaurants in Haparanda tegenover Tornio. Het hotel aan het plein, een klassieker 15 km stroomopwaarts, sushi en Thais. Beoordelingen en menulinks.",
       "h1": "Restaurants in Haparanda",
       "tagline": "Aan de Zweedse kant, op loopafstand van Tornio.",
-      "intro": "Haparanda Stadshotell ligt aan het plein. Leilani en Haparanda Sushi & Indiskt zitten een paar straten verderop, en Cape East ligt op Sundholmen. Kukkolaforsen ligt 15 km naar het noorden aan de rivier.",
+      "intro": "Haparanda Stadshotell ligt aan het plein. Leilani en Haparanda Sushi & Indiskt zitten een paar straten verderop, en Cape East ligt op Sundholmen. Kukkolaforsen ligt 15 km naar het noorden aan de rivier.",
       "know": [
         "De prijzen zijn in Zweedse kronen. Het is er een uur vroeger dan in Finland.",
         "Voor Kukkolaforsen hebt u een auto nodig.",
@@ -294,7 +295,7 @@
       "tagline": "De meeste restaurants liggen in het dorp naast de pistes.",
       "intro": "Aan de Rukatunturintie zijn Burger Cafe & Bar Ruka, Pizzeria Ruka, Riipisen Riistaravintola, Ravintola Vespino en het café van Talonpöytä. Aan de Rukankyläntie zijn Colorado Bar & Grill, Kaltiokivi van Scandic en Rinneravintola Piste. Verder weg liggen Royal Ruka, het café van Ruka Trek, CAMP Kitchen & Bar in Ruka Valley en Iisakin Talo aan het meer Rukajärvi.",
       "know": [
-        "In het adres kan Kuusamo staan. Het centrum van Kuusamo ligt ongeveer 22 km ten zuiden van Ruka.",
+        "In het adres kan Kuusamo staan. Het centrum van Kuusamo ligt ongeveer 22 km ten zuiden van Ruka.",
         "Sommige restaurants zijn in de herfst dicht en gaan open aan het begin van het skiseizoen.",
         "De restaurants in het centrum van Kuusamo staan op een eigen pagina."
       ],
@@ -305,8 +306,8 @@
       "title": "Restaurants in Kuusamo, Finland. Waar u goed eet",
       "description": "Vijf eetadressen in de stad Kuusamo, ongeveer 22 km ten zuiden van Ruka. Twee lunchbuffetten, een Frans café, een pubrestaurant en de sportbar van het spahotel.",
       "h1": "Restaurants in Kuusamo",
-      "tagline": "Een stad ongeveer 22 km ten zuiden van Ruka.",
-      "intro": "Talonpöytä en Torin Vintti serveren op werkdagen een lunchbuffet. The French Café bakt het gebak zelf. Wanha Mestari is een pub met restaurant. O'Learys zit in het spahotel Kuusamon Tropiikki, ongeveer 4 km van het centrum.",
+      "tagline": "Een stad ongeveer 22 km ten zuiden van Ruka.",
+      "intro": "Talonpöytä en Torin Vintti serveren op werkdagen een lunchbuffet. The French Café bakt het gebak zelf. Wanha Mestari is een pub met restaurant. O'Learys zit in het spahotel Kuusamon Tropiikki, ongeveer 4 km van het centrum.",
       "know": [
         "Ruka heeft een eigen pagina.",
         "De lunchbuffetten zijn alleen op werkdagen open. Kijk vooraf waar u kunt dineren.",
@@ -407,7 +408,7 @@
             "label": "maanden winter"
           },
           {
-            "value": "-40 °C",
+            "value": "-40 °C",
             "label": "op het koudst"
           }
         ],
@@ -623,7 +624,7 @@
     "arvosteluja": "{{count}} recensies",
     "kiinni": "Nu gesloten",
     "kiinniTanaan": "Vandaag gesloten",
-    "ympariVuorokauden": "24 uur open",
+    "ympariVuorokauden": "24 uur open",
     "luettu": "Openingstijden en beoordelingen van Google, bekeken op {{d}}. Op feestdagen kunnen de tijden afwijken.",
     "lisaaListalla": "Meer restaurants in {{at}}",
     "kumppanilinkki": "Partnerlink",

@@ -131,7 +131,8 @@
       "stayCta": "{{at}}の宿を探す",
       "otherCities": "ラップランドの別の町で食べる",
       "allRestaurants": "すべてのレストラン →",
-      "cityPageCta": "{{at}}のレストランガイド →"
+      "cityPageCta": "{{at}}のレストランガイド →",
+      "goodToKnow": "知っておきたいこと"
     },
     "rovaniemi": {
       "name": "ロヴァニエミ",
@@ -408,7 +409,7 @@
             "label": "か月の冬"
           },
           {
-            "value": "-40 °C",
+            "value": "-40 °C",
             "label": "最も寒い日"
           }
         ],

@@ -107,7 +107,7 @@
       "Muonio": "En by vid älven nära Pallasfjällen",
       "Hetta": "Kyrkbyn i Enontekis",
       "Ruka": "Skidby vid foten av Rukatunturi",
-      "Kuusamo": "Kuusamo centrum, cirka 22 km söder om Rukas backar",
+      "Kuusamo": "Kuusamo centrum, cirka 22 km söder om Rukas backar",
       "Kemijärvi": "En stad vid en sjö",
       "Salla": "En fjällby nära östgränsen",
       "Posio": "Sjöar och hantverk, nära Riisitunturi"
@@ -132,7 +132,8 @@
       "stayCta": "Hitta boende i {{at}}",
       "otherCities": "Ät någon annanstans i Lappland",
       "allRestaurants": "Alla restauranger →",
-      "cityPageCta": "Restauranger i {{at}} →"
+      "cityPageCta": "Restauranger i {{at}} →",
+      "goodToKnow": "Bra att veta"
     },
     "rovaniemi": {
       "name": "Rovaniemi",
@@ -157,7 +158,7 @@
       "intro": "De flesta restaurangerna ligger i byns centrum. Ämmilä och Wanha Hullu Poro ligger sida vid sida på Rakkavaarantie, och Ristorante Renna serverar italiensk mat. Saamen Kammi, Boneless och Kekäle ligger också i närheten. Panoramic Restaurant TUIKKU ligger uppe på fjället.",
       "know": [
         "I adresserna står det Sirkka eller Kittilä. Båda betyder Levi.",
-        "Kittilä kyrkby är en annan plats, 17 km från Levi.",
+        "Kittilä kyrkby är en annan plats, 17 km från Levi.",
         "Till Tuikku måste du ta dig upp på fjället. Tänk i förväg ut hur du kommer ner på kvällen."
       ],
       "at": "Levi"
@@ -185,7 +186,7 @@
       "intro": "Fieno och Gáldu har bordsservering. Kieppi Kitchen & Bar ligger i Wilderness Hotel Kieppi. En snabb måltid får du på ScanBurger, Lieggâ Láávu eller Bistro & Cafe Kuukkeli. Även Gastropub Giitu ligger i Saariselkä.",
       "know": [
         "Kieppi Kitchen & Bar är hotellets restaurang på Raitopolku.",
-        "Från Ivalo flygplats är det cirka 25 km till Saariselkä.",
+        "Från Ivalo flygplats är det cirka 25 km till Saariselkä.",
         "Saariselkä hör till Enare (Inari) kommun. Därför kan det stå Inari i adresserna."
       ],
       "at": "Saariselkä"
@@ -196,7 +197,7 @@
       "description": "Restauranger i Enare kommun. Aanaar och Restaurant Aurora i Enare by, två restauranger vid älven i Ivalo och Muotkan Ruoktu längs vägen mot Karigasniemi.",
       "h1": "Restauranger i Enare",
       "tagline": "Restaurangerna finns på tre platser, och avstånden mellan dem är långa.",
-      "intro": "I Enare by finns Aanaar och Ravintola Aurora på Hotelli Inari. De ligger på gångavstånd från varandra. Kultahippu och Arctic River Resort ligger i Ivalo, cirka 40 km söderut. Muotkan Ruoktu ligger vid vägen mot Karigasniemi, 55 km från Enare.",
+      "intro": "I Enare by finns Aanaar och Ravintola Aurora på Hotelli Inari. De ligger på gångavstånd från varandra. Kultahippu och Arctic River Resort ligger i Ivalo, cirka 40 km söderut. Muotkan Ruoktu ligger vid vägen mot Karigasniemi, 55 km från Enare.",
       "know": [
         "Till Ivalo och Muotkan Ruoktu behöver du bil eller buss.",
         "Kultahippu och Arctic River Resort ligger vid älven Ivalojoki.",
@@ -238,7 +239,7 @@
       "description": "Fem restauranger i Haparanda mitt emot Torneå. Hotellet vid torget, en klassiker 15 km uppströms, sushi och thai. Betyg och menylänkar.",
       "h1": "Restauranger i Haparanda",
       "tagline": "På den svenska sidan, på gångavstånd från Torneå.",
-      "intro": "Haparanda Stadshotell ligger vid torget. Leilani och Haparanda Sushi & Indiskt ligger några gator bort, och Cape East ligger på Sundholmen. Kukkolaforsen ligger 15 km norrut vid älven.",
+      "intro": "Haparanda Stadshotell ligger vid torget. Leilani och Haparanda Sushi & Indiskt ligger några gator bort, och Cape East ligger på Sundholmen. Kukkolaforsen ligger 15 km norrut vid älven.",
       "know": [
         "Priserna är i svenska kronor. Klockan ligger en timme efter den finska.",
         "Till Kukkolaforsen behöver du bil.",
@@ -296,7 +297,7 @@
       "tagline": "De flesta restaurangerna ligger i byn intill backarna.",
       "intro": "På Rukatunturintie ligger Burger Cafe & Bar Ruka, Pizzeria Ruka, Riipisen Riistaravintola, Ravintola Vespino och kaféet på Talonpöytä. På Rukankyläntie ligger Colorado Bar & Grill, Kaltiokivi på Scandic och Rinneravintola Piste. Längre bort ligger Royal Ruka, kaféet hos Ruka Trek, CAMP Kitchen & Bar i Ruka Valley och Iisakin Talo vid Rukajärvi.",
       "know": [
-        "I adresserna kan det stå Kuusamo. Kuusamo centrum ligger cirka 22 km söder om Ruka.",
+        "I adresserna kan det stå Kuusamo. Kuusamo centrum ligger cirka 22 km söder om Ruka.",
         "En del restauranger har stängt på hösten och öppnar när skidsäsongen börjar.",
         "Restaurangerna i centrala Kuusamo har en egen sida."
       ],
@@ -307,8 +308,8 @@
       "title": "Restauranger i Kuusamo, Finland. Var man äter",
       "description": "Fem ställen att äta på i Kuusamo stad, cirka 22 km söder om Ruka. Två lunchbufféer, ett franskt kafé, en pubrestaurang och en sportbar på spahotellet.",
       "h1": "Restauranger i Kuusamo",
-      "tagline": "En stad cirka 22 km söder om Ruka.",
-      "intro": "Talonpöytä och Torin Vintti serverar lunchbuffé på vardagar. The French Café bakar sina bakverk själv. Wanha Mestari är en pubrestaurang. O'Learys ligger på spahotellet Kuusamon Tropiikki, cirka 4 km från centrum.",
+      "tagline": "En stad cirka 22 km söder om Ruka.",
+      "intro": "Talonpöytä och Torin Vintti serverar lunchbuffé på vardagar. The French Café bakar sina bakverk själv. Wanha Mestari är en pubrestaurang. O'Learys ligger på spahotellet Kuusamon Tropiikki, cirka 4 km från centrum.",
       "know": [
         "Ruka har en egen sida.",
         "Lunchbufféerna är bara öppna på vardagar. Kolla i förväg var du kan äta middag.",
@@ -409,7 +410,7 @@
             "label": "månader vinter"
           },
           {
-            "value": "-40 °C",
+            "value": "-40 °C",
             "label": "som kallast"
           }
         ],
@@ -444,7 +445,7 @@
             "label": "renkött per år"
           },
           {
-            "value": "27 %",
+            "value": "27 %",
             "label": "av ägarna är under 25 år"
           }
         ],

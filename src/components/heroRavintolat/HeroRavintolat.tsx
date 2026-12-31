@@ -9,7 +9,7 @@ import { paivays } from '../aukiolo/aukiolo';
 import { ilmanNuolta, Nuoli } from '../evOsat';
 import { isSummerSeason, kuva, seasonal } from '../../data/images';
 import { imageAlt } from '../../data/imageAlts';
-import { DINING_CITIES, restaurantsForCity } from '../../data/diningCities';
+import { DINING_CITIES, majoituspaikka, restaurantsForCity } from '../../data/diningCities';
 import { JUHLAPYHA_TEKSTI } from '../../shared/openNow/juhlapyhat';
 
 /**
@@ -44,6 +44,7 @@ export default function HeroRavintolat() {
   const auki = aukiMaara(rivit);
   const nimi = (slug: string) => t(`cities.${slug}.name`) as string;
   const at = t(`cities.${kyla.slug}.at`) as string;
+  const yopaikka = majoituspaikka(kyla, locale);
   const k = kuva(HERO);
   const cjk = locale === 'ja' || locale === 'zh-CN';
   const otsikko = t('home.heroH1') as string;
@@ -87,8 +88,8 @@ export default function HeroRavintolat() {
             <Link to={to(`/city/${kyla.slug}`)} className="ev-nappi ev-nappi--teko" data-umami-event="hero_cities_opas" data-umami-event-kyla={kyla.slug}>
               {ilmanNuolta(t('cities.shared.cityPageCta', { at }))}<Nuoli />
             </Link>
-            <AffiliateCTA partner="hotels" sid={`hero_city_${kyla.slug}`} destination={kyla.city} className="ev-nappi ev-nappi--toinen">
-              {t('cities.shared.stayCta', { at })}<Nuoli suunta="ulos" />
+            <AffiliateCTA partner="hotels" sid={`hero_city_${kyla.slug}`} destination={yopaikka.city} className="ev-nappi ev-nappi--toinen">
+              {t('cities.shared.stayCta', { at: t(`cities.${yopaikka.slug}.at`) })}<Nuoli suunta="ulos" />
             </AffiliateCTA>
             <p className="ld-minne-kumppani">{t('kortti.kumppanilinkki')}</p>
           </div>

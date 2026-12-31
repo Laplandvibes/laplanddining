@@ -107,7 +107,7 @@
       "Muonio": "Un village au bord de la rivière, près des fjälls de Pallas",
       "Hetta": "Le village principal d’Enontekiö",
       "Ruka": "Village de ski au pied du Rukatunturi",
-      "Kuusamo": "Le centre-ville, à environ 22 km au sud des pistes de Ruka",
+      "Kuusamo": "Le centre-ville, à environ 22 km au sud des pistes de Ruka",
       "Kemijärvi": "Une ville au bord d’un lac",
       "Salla": "Un village de fjäll près de la frontière est",
       "Posio": "Des lacs et de l’artisanat, près de Riisitunturi"
@@ -132,7 +132,8 @@
       "stayCta": "Hébergements à {{at}}",
       "otherCities": "Manger ailleurs en Laponie",
       "allRestaurants": "Tous les restaurants →",
-      "cityPageCta": "Restaurants à {{at}} →"
+      "cityPageCta": "Restaurants à {{at}} →",
+      "goodToKnow": "Bon à savoir"
     },
     "rovaniemi": {
       "name": "Rovaniemi",
@@ -157,7 +158,7 @@
       "intro": "La plupart des restaurants sont au centre du village. Ämmilä et Wanha Hullu Poro sont côte à côte sur Rakkavaarantie, et Ristorante Renna sert de la cuisine italienne. Saamen Kammi, Boneless et Kekäle sont proches aussi. Panoramic Restaurant TUIKKU est en haut du fjäll.",
       "know": [
         "Les adresses indiquent Sirkka ou Kittilä. Les deux désignent Levi.",
-        "Le bourg de Kittilä est un autre endroit, à 17 km de Levi.",
+        "Le bourg de Kittilä est un autre endroit, à 17 km de Levi.",
         "Pour aller à Tuikku, il faut monter sur le fjäll. Prévoyez comment redescendre le soir."
       ],
       "at": "Levi"
@@ -185,7 +186,7 @@
       "intro": "Fieno et Gáldu assurent le service à table. Kieppi Kitchen & Bar se trouve au Wilderness Hotel Kieppi. Pour un repas rapide, allez chez ScanBurger, Lieggâ Láávu ou Bistro & Cafe Kuukkeli. Gastropub Giitu est aussi à Saariselkä.",
       "know": [
         "Kieppi Kitchen & Bar est le restaurant de l’hôtel, sur Raitopolku.",
-        "L’aéroport d’Ivalo est à environ 25 km de Saariselkä.",
+        "L’aéroport d’Ivalo est à environ 25 km de Saariselkä.",
         "Saariselkä fait partie de la commune d’Inari. C’est pourquoi les adresses peuvent indiquer Inari."
       ],
       "at": "Saariselkä"
@@ -196,7 +197,7 @@
       "description": "Restaurants dans la commune d’Inari. Aanaar et le Restaurant Aurora au village d’Inari, deux adresses au bord de la rivière à Ivalo et Muotkan Ruoktu.",
       "h1": "Restaurants à Inari",
       "tagline": "Les restaurants se trouvent dans trois lieux, loin les uns des autres.",
-      "intro": "Dans le village d’Inari se trouvent Aanaar et Ravintola Aurora, le restaurant de Hotelli Inari. On va de l’un à l’autre à pied. Kultahippu et Arctic River Resort sont à Ivalo, à environ 40 km plus au sud. Muotkan Ruoktu est sur la route de Karigasniemi, à 55 km d’Inari.",
+      "intro": "Dans le village d’Inari se trouvent Aanaar et Ravintola Aurora, le restaurant de Hotelli Inari. On va de l’un à l’autre à pied. Kultahippu et Arctic River Resort sont à Ivalo, à environ 40 km plus au sud. Muotkan Ruoktu est sur la route de Karigasniemi, à 55 km d’Inari.",
       "know": [
         "Pour Ivalo et Muotkan Ruoktu, il vous faut une voiture ou un bus.",
         "Kultahippu et Arctic River Resort sont au bord de la rivière Ivalojoki.",
@@ -238,7 +239,7 @@
       "description": "Cinq restaurants à Haparanda, face à Tornio. L'hôtel de la place, un classique 15 km en amont, sushi et thaï. Notes et liens vers les cartes.",
       "h1": "Restaurants à Haparanda",
       "tagline": "Côté suédois, à pied depuis Tornio.",
-      "intro": "Haparanda Stadshotell donne sur la place du marché. Leilani et Haparanda Sushi & Indiskt sont à quelques rues de là, et Cape East est à Sundholmen. Kukkolaforsen est à 15 km au nord, au bord du fleuve.",
+      "intro": "Haparanda Stadshotell donne sur la place du marché. Leilani et Haparanda Sushi & Indiskt sont à quelques rues de là, et Cape East est à Sundholmen. Kukkolaforsen est à 15 km au nord, au bord du fleuve.",
       "know": [
         "Les prix sont en couronnes suédoises. Il est une heure de moins qu’en Finlande.",
         "Pour aller à Kukkolaforsen, il vous faut une voiture.",
@@ -296,7 +297,7 @@
       "tagline": "La plupart des restaurants sont dans le village, à côté des pistes.",
       "intro": "Sur Rukatunturintie se trouvent Burger Cafe & Bar Ruka, Pizzeria Ruka, Riipisen Riistaravintola, Ravintola Vespino et le café de Talonpöytä. Sur Rukankyläntie se trouvent Colorado Bar & Grill, Kaltiokivi au Scandic et Rinneravintola Piste. Plus loin, il y a Royal Ruka, le café de Ruka Trek, CAMP Kitchen & Bar à Ruka Valley et Iisakin Talo au bord du lac Rukajärvi.",
       "know": [
-        "Les adresses peuvent indiquer Kuusamo. Le centre de Kuusamo est à environ 22 km au sud de Ruka.",
+        "Les adresses peuvent indiquer Kuusamo. Le centre de Kuusamo est à environ 22 km au sud de Ruka.",
         "Certains restaurants ferment en automne et rouvrent au début de la saison de ski.",
         "Les restaurants du centre de Kuusamo ont leur propre page."
       ],
@@ -307,8 +308,8 @@
       "title": "Restaurants à Kuusamo, Finlande. Où manger",
       "description": "Cinq adresses à Kuusamo, à environ 22 km au sud de Ruka. Deux buffets du midi, un café français, un pub-restaurant et le bar sportif de l'hôtel spa.",
       "h1": "Restaurants à Kuusamo",
-      "tagline": "Une ville à environ 22 km au sud de Ruka.",
-      "intro": "Talonpöytä et Torin Vintti servent un buffet le midi en semaine. The French Café fait ses propres pâtisseries. Wanha Mestari est un pub-restaurant. O'Learys se trouve dans l’hôtel-spa Kuusamon Tropiikki, à environ 4 km du centre.",
+      "tagline": "Une ville à environ 22 km au sud de Ruka.",
+      "intro": "Talonpöytä et Torin Vintti servent un buffet le midi en semaine. The French Café fait ses propres pâtisseries. Wanha Mestari est un pub-restaurant. O'Learys se trouve dans l’hôtel-spa Kuusamon Tropiikki, à environ 4 km du centre.",
       "know": [
         "Ruka a sa propre page.",
         "Les buffets du midi ne sont ouverts qu’en semaine. Vérifiez à l’avance où dîner.",
@@ -409,7 +410,7 @@
             "label": "mois d'hiver"
           },
           {
-            "value": "-40 °C",
+            "value": "-40 °C",
             "label": "au plus froid"
           }
         ],
@@ -444,7 +445,7 @@
             "label": "de viande de renne par an"
           },
           {
-            "value": "27 %",
+            "value": "27 %",
             "label": "des propriétaires ont moins de 25 ans"
           }
         ],
@@ -501,7 +502,7 @@
         "title": "Tout le monde peut cueillir baies et champignons",
         "paragraphs": [
           "En Finlande, chacun peut marcher en forêt et cueillir des baies et des champignons. Aucune autorisation n’est nécessaire. C’est ce qu’on appelle le droit de tout un chacun (jokaisenoikeus). Il ne s’applique ni dans les jardins ni dans les champs.",
-          "Les forêts finlandaises produisent chaque année environ 500 millions de kilos de baies sauvages, selon les estimations. On en cueille 3 à 10 %.",
+          "Les forêts finlandaises produisent chaque année environ 500 millions de kilos de baies sauvages, selon les estimations. On en cueille 3 à 10 %.",
           "Les restaurants aussi achètent des baies et des champignons aux cueilleurs. Si vous cueillez vous-même, ne mangez que les espèces que vous connaissez avec certitude."
         ],
         "quote": "Ne cueillez que les baies et les champignons que vous connaissez."
@@ -625,7 +626,7 @@
     "arvosteluja": "{{count}} avis",
     "kiinni": "Fermé actuellement",
     "kiinniTanaan": "Fermé aujourd’hui",
-    "ympariVuorokauden": "Ouvert 24 h/24",
+    "ympariVuorokauden": "Ouvert 24 h/24",
     "luettu": "Horaires et notes issus de Google, relevés le {{d}}. Les jours fériés, les horaires peuvent être différents.",
     "lisaaListalla": "Plus de restaurants à {{at}}",
     "kumppanilinkki": "Lien partenaire",

@@ -551,6 +551,7 @@ html:lang(ja) :is(summary, b, .ev-nappi, .ev-linkki) { word-break: auto-phrase; 
 @media (min-width: 1024px) { .ld-kaksi { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; } .ld-kaksi > :only-child { grid-column: 1 / -1; } }
 .ld-vinkki--iso { padding: 22px 20px; border-radius: 22px; }
 .ld-vinkki--iso .ld-pallot { gap: 14px; }
+.ld-vinkki-ots { margin: 0 0 12px; font-size: 20px; font-weight: 700; line-height: 1.25; color: #7A4B00; }
 @media (min-width: 640px) { .ld-vinkki--iso { padding: 32px 34px; border-radius: 24px; } }
 @media (min-width: 1024px) { .ld-allekkain { gap: 20px; } .ld-vinkki--iso .ld-pallot:has(> :nth-child(3)) { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 36px; } }
 .ld-yopaneeli { display: grid; gap: 16px; }

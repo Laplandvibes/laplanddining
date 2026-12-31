@@ -65,7 +65,7 @@
         },
         {
           "question": "Milloin Lapissa kannattaa syödä ulkona?",
-          "answer": "Kesäkuusta elokuuhun, kun illat ovat valoisia. Rovaniemellä aurinko ei laske 6.6.–7.7., ja pohjoisempana aika on pidempi. Tarkista ravintolasta, milloin terassi on auki. Ota takki, sillä yöt ovat viileitä."
+          "answer": "Kesäkuusta elokuuhun, kun illat ovat valoisia. Rovaniemellä aurinko ei laske 6.6.⁠–⁠7.7., ja pohjoisempana aika on pidempi. Tarkista ravintolasta, milloin terassi on auki. Ota takki, sillä yöt ovat viileitä."
         },
         {
           "question": "Mitä Lapissa syödään?",
@@ -105,7 +105,7 @@
       "Muonio": "Kylä joen varrella lähellä Pallastuntureita",
       "Hetta": "Enontekiön kirkonkylä",
       "Ruka": "Hiihtokylä Rukatunturin juurella",
-      "Kuusamo": "Kuusamon keskusta, noin 22 km Rukan rinteistä etelään",
+      "Kuusamo": "Kuusamon keskusta, noin 22 km Rukan rinteistä etelään",
       "Kemijärvi": "Kaupunki järven rannalla",
       "Salla": "Tunturikylä itärajan lähellä",
       "Posio": "Järviä ja käsityötä, lähellä Riisitunturi"
@@ -130,7 +130,8 @@
       "stayCta": "Katso majoitus {{at}}",
       "otherCities": "Syö muualla Lapissa",
       "allRestaurants": "Kaikki ravintolat →",
-      "cityPageCta": "Ravintolat {{at}} →"
+      "cityPageCta": "Ravintolat {{at}} →",
+      "goodToKnow": "Hyvä tietää"
     },
     "rovaniemi": {
       "name": "Rovaniemi",
@@ -155,7 +156,7 @@
       "intro": "Useimmat ravintolat ovat kylän keskustassa. Ämmilä ja Wanha Hullu Poro ovat vierekkäin Rakkavaarantiellä, ja Ristorante Renna tarjoaa italialaista ruokaa. Saamen Kammi, Boneless ja Kekäle ovat myös lähellä. Panoramic Restaurant TUIKKU on tunturissa.",
       "know": [
         "Osoitteissa lukee Sirkka tai Kittilä. Molemmat tarkoittavat Leviä.",
-        "Kittilän kirkonkylä on eri paikka, 17 km Leviltä.",
+        "Kittilän kirkonkylä on eri paikka, 17 km Leviltä.",
         "Tuikkuun pitää päästä tunturiin. Mieti etukäteen, miten tulet illalla alas."
       ],
       "at": "Levillä"
@@ -183,7 +184,7 @@
       "intro": "Fienossa ja Gáldussa tarjoillaan pöytiin. Kieppi Kitchen & Bar on Wilderness Hotel Kiepissä. Nopean aterian saat ScanBurgerista, Lieggâ Láávusta tai Bistro & Cafe Kuukkelista. Myös Gastropub Giitu on Saariselällä.",
       "know": [
         "Kieppi Kitchen & Bar on hotellin ravintola Raitopolulla.",
-        "Ivalon lentokentältä on noin 25 km Saariselälle.",
+        "Ivalon lentokentältä on noin 25 km Saariselälle.",
         "Saariselkä kuuluu Inarin kuntaan. Siksi osoitteissa voi lukea Inari."
       ],
       "at": "Saariselällä"
@@ -194,7 +195,7 @@
       "description": "Ravintolat Inarin kunnassa. Saamelaisvaikutteinen Aanaar ja Ravintola Aurora Inarin kylässä, kaksi ravintolaa Ivalossa ja Muotkan Ruoktu Karigasniementiellä.",
       "h1": "Inarin ravintolat",
       "tagline": "Ravintoloita on kolmessa paikassa, ja niiden välit ovat pitkiä.",
-      "intro": "Inarin kylässä ovat Aanaar ja Hotelli Inarin Ravintola Aurora. Ne ovat kävelymatkan päässä toisistaan. Kultahippu ja Arctic River Resort ovat Ivalossa, noin 40 km etelämpänä. Muotkan Ruoktu on Karigasniemen tien varrella, 55 km Inarista.",
+      "intro": "Inarin kylässä ovat Aanaar ja Hotelli Inarin Ravintola Aurora. Ne ovat kävelymatkan päässä toisistaan. Kultahippu ja Arctic River Resort ovat Ivalossa, noin 40 km etelämpänä. Muotkan Ruoktu on Karigasniemen tien varrella, 55 km Inarista.",
       "know": [
         "Ivaloon ja Muotkan Ruoktuun tarvitset auton tai bussin.",
         "Kultahippu ja Arctic River Resort ovat Ivalojoen varrella.",
@@ -236,7 +237,7 @@
       "description": "Viisi ravintolaa Haaparannalla Tornion rajan takana. Torin hotelli, jokivarren klassikko 15 km ylävirtaan, sushia ja thaita. Arviot ja ruokalistalinkit.",
       "h1": "Haaparannan ravintolat",
       "tagline": "Ruotsin puolella, kävelymatkan päässä Torniosta.",
-      "intro": "Haparanda Stadshotell on torin laidalla. Leilani ja Haparanda Sushi & Indiskt ovat muutaman kadun päässä, ja Cape East on Sundholmenilla. Kukkolaforsen on 15 km pohjoiseen joen varrella.",
+      "intro": "Haparanda Stadshotell on torin laidalla. Leilani ja Haparanda Sushi & Indiskt ovat muutaman kadun päässä, ja Cape East on Sundholmenilla. Kukkolaforsen on 15 km pohjoiseen joen varrella.",
       "know": [
         "Hinnat ovat Ruotsin kruunuissa. Kello on tunnin vähemmän kuin Suomessa.",
         "Kukkolaforseniin tarvitset auton.",
@@ -294,7 +295,7 @@
       "tagline": "Useimmat ravintolat ovat kylässä rinteiden vieressä.",
       "intro": "Rukatunturintiellä ovat Burger Cafe & Bar Ruka, Pizzeria Ruka, Riipisen Riistaravintola, Ravintola Vespino ja Talonpöydän kahvila. Rukankyläntiellä ovat Colorado Bar & Grill, Scandicin Kaltiokivi ja Rinneravintola Piste. Kauempana ovat Royal Ruka, Ruka Trekin kahvila, CAMP Kitchen & Bar Ruka Valleyssa ja Iisakin Talo Rukajärvellä.",
       "know": [
-        "Osoitteissa voi lukea Kuusamo. Kuusamon keskusta on noin 22 km Rukalta etelään.",
+        "Osoitteissa voi lukea Kuusamo. Kuusamon keskusta on noin 22 km Rukalta etelään.",
         "Osa ravintoloista on syksyllä kiinni ja avaa hiihtokauden alussa.",
         "Kuusamon keskustan ravintolat ovat omalla sivullaan."
       ],
@@ -305,8 +306,8 @@
       "title": "Kuusamon ravintolat. Missä syödä Kuusamon keskustassa",
       "description": "Viisi ruokapaikkaa Kuusamon keskustassa, noin 22 km Rukalta etelään. Kaksi lounasbuffetia, ranskalainen kahvila, pubiravintola ja kylpylähotellin urheilubaari.",
       "h1": "Kuusamon ravintolat",
-      "tagline": "Kaupunki noin 22 km Rukalta etelään.",
-      "intro": "Talonpöytä ja Torin Vintti tarjoavat arkisin lounasta buffetista. The French Café leipoo leivonnaiset itse. Wanha Mestari on pubiravintola. O'Learys on Kuusamon Tropiikin kylpylähotellissa, noin 4 km keskustasta.",
+      "tagline": "Kaupunki noin 22 km Rukalta etelään.",
+      "intro": "Talonpöytä ja Torin Vintti tarjoavat arkisin lounasta buffetista. The French Café leipoo leivonnaiset itse. Wanha Mestari on pubiravintola. O'Learys on Kuusamon Tropiikin kylpylähotellissa, noin 4 km keskustasta.",
       "know": [
         "Rukalla on oma sivunsa.",
         "Lounasbuffetit ovat auki vain arkisin. Tarkista illallispaikka etukäteen.",
@@ -341,7 +342,7 @@
   "midnightSunDining": {
     "title": "Illallinen yöttömän yön aikaan Lapissa",
     "description": "Missä syöt yöttömän yön aikaan Rovaniemellä, Levillä, Inarissa ja Saariselällä. Kesän raaka-aineet ja mitä aukioloista pitää tarkistaa.",
-    "heroLead": "Kesällä voit syödä ulkona vielä myöhään illalla, koska on valoisaa. Rovaniemellä aurinko ei laske 6.6.–7.7. Pohjoisempana aika on pidempi. Tarkista ravintolan kesäajat ennen kuin lähdet.",
+    "heroLead": "Kesällä voit syödä ulkona vielä myöhään illalla, koska on valoisaa. Rovaniemellä aurinko ei laske 6.6.⁠–⁠7.7. Pohjoisempana aika on pidempi. Tarkista ravintolan kesäajat ennen kuin lähdet.",
     "heroCtaWhere": "Katso paikat",
     "heroCtaStays": "Etsi majoitus kesäksi",
     "whyHeadline": "Kun aurinko ei laske",
@@ -382,7 +383,7 @@
     "heroH1": "Illallinen yöttömän yön aikaan Lapissa",
     "nosto": {
       "otsikko": "Illallinen ulkona, kun aurinko ei laske",
-      "teksti": "Rovaniemellä aurinko ei laske 6.6.–7.7. Pohjoisempana aika on pidempi. Silloin voit syödä terassilla illalla ja lukea ruokalistan ilman lamppua. Tarkista aukioloajat, sillä osa ravintoloista on kesällä kiinni.",
+      "teksti": "Rovaniemellä aurinko ei laske 6.6.⁠–⁠7.7. Pohjoisempana aika on pidempi. Silloin voit syödä terassilla illalla ja lukea ruokalistan ilman lamppua. Tarkista aukioloajat, sillä osa ravintoloista on kesällä kiinni.",
       "opas": "Lue kesän ruokaopas",
       "majoitus": "Etsi kesän yöpaikat"
     }
@@ -407,7 +408,7 @@
             "label": "kuukautta talvea"
           },
           {
-            "value": "-40 °C",
+            "value": "-40 °C",
             "label": "kylmimmillään"
           }
         ],
@@ -442,14 +443,14 @@
             "label": "poronlihaa vuodessa"
           },
           {
-            "value": "27 %",
+            "value": "27 %",
             "label": "omistajista alle 25-vuotiaita"
           }
         ],
         "figuresLabel": "Poronhoito lukuina"
       },
       {
-        "title": "Nämä ovat eläviä perinteitä, eivät rekonstruktioita",
+        "title": "Loimulohi ja lohikeitto",
         "paragraphs": [
           "Lohi, siika, nieriä, ahven ja hauki ovat olleet tärkeää ruokaa ympäri vuoden. Kalaa pyydettiin verkolla, lipolla ja padolla.",
           "Loimulohi kypsyy puulaudalla tulen vieressä. Siikaa savustetaan, ja lohikeitossa on kermaa ja tilliä. Näitä saa monesta ravintolasta.",

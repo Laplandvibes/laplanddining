@@ -108,7 +108,7 @@
       "Muonio": "Um vilarejo à beira do rio, perto dos fells de Pallas",
       "Hetta": "O vilarejo principal de Enontekiö",
       "Ruka": "Vila de esqui ao pé do monte Rukatunturi",
-      "Kuusamo": "O centro da cidade, cerca de 22 km ao sul das pistas de Ruka",
+      "Kuusamo": "O centro da cidade, cerca de 22 km ao sul das pistas de Ruka",
       "Kemijärvi": "Uma cidade à beira de um lago",
       "Salla": "Um vilarejo de fell perto da fronteira leste",
       "Posio": "Lagos e artesanato, perto de Riisitunturi"
@@ -133,7 +133,8 @@
       "stayCta": "Hospedagem em {{at}}",
       "otherCities": "Coma em outro ponto da Lapônia",
       "allRestaurants": "Todos os restaurantes →",
-      "cityPageCta": "Restaurantes em {{at}} →"
+      "cityPageCta": "Restaurantes em {{at}} →",
+      "goodToKnow": "Bom saber"
     },
     "rovaniemi": {
       "name": "Rovaniemi",
@@ -158,7 +159,7 @@
       "intro": "A maioria dos restaurantes fica no centro do vilarejo. O Ämmilä e o Wanha Hullu Poro ficam lado a lado na Rakkavaarantie, e o Ristorante Renna serve comida italiana. O Saamen Kammi, o Boneless e o Kekäle também ficam perto. O Panoramic Restaurant TUIKKU fica no fell.",
       "know": [
         "Nos endereços aparece Sirkka ou Kittilä. Os dois se referem a Levi.",
-        "O vilarejo de Kittilä é outro lugar, a 17 km de Levi.",
+        "O vilarejo de Kittilä é outro lugar, a 17 km de Levi.",
         "Para chegar ao Tuikku, é preciso subir o fell. Pense com antecedência em como vai descer à noite."
       ],
       "at": "Levi"
@@ -186,7 +187,7 @@
       "intro": "O Fieno e o Gáldu têm serviço à mesa. O Kieppi Kitchen & Bar fica no Wilderness Hotel Kieppi. Para uma refeição rápida, vá ao ScanBurger, ao Lieggâ Láávu ou ao Bistro & Cafe Kuukkeli. O Gastropub Giitu também fica em Saariselkä.",
       "know": [
         "O Kieppi Kitchen & Bar é o restaurante do hotel, na Raitopolku.",
-        "O aeroporto de Ivalo fica a cerca de 25 km de Saariselkä.",
+        "O aeroporto de Ivalo fica a cerca de 25 km de Saariselkä.",
         "Saariselkä pertence ao município de Inari. Por isso, nos endereços pode aparecer Inari."
       ],
       "at": "Saariselkä"
@@ -197,7 +198,7 @@
       "description": "Restaurantes no município de Inari. Aanaar e Restaurant Aurora na vila de Inari, dois endereços à beira do rio em Ivalo e Muotkan Ruoktu.",
       "h1": "Restaurantes em Inari",
       "tagline": "Há restaurantes em três lugares, e as distâncias entre eles são longas.",
-      "intro": "No vilarejo de Inari ficam o Aanaar e o Ravintola Aurora, restaurante do Hotelli Inari. Dá para ir a pé de um ao outro. O Kultahippu e o Arctic River Resort ficam em Ivalo, cerca de 40 km mais ao sul. O Muotkan Ruoktu fica na estrada de Karigasniemi, a 55 km de Inari.",
+      "intro": "No vilarejo de Inari ficam o Aanaar e o Ravintola Aurora, restaurante do Hotelli Inari. Dá para ir a pé de um ao outro. O Kultahippu e o Arctic River Resort ficam em Ivalo, cerca de 40 km mais ao sul. O Muotkan Ruoktu fica na estrada de Karigasniemi, a 55 km de Inari.",
       "know": [
         "Para ir a Ivalo e ao Muotkan Ruoktu, você precisa de carro ou ônibus.",
         "O Kultahippu e o Arctic River Resort ficam à beira do rio Ivalojoki.",
@@ -239,7 +240,7 @@
       "description": "Cinco restaurantes em Haparanda, em frente a Tornio. O hotel da praça, um clássico 15 km rio acima, sushi e tailandês. Notas e links de cardápio.",
       "h1": "Restaurantes em Haparanda",
       "tagline": "No lado sueco, a uma caminhada de Tornio.",
-      "intro": "O Haparanda Stadshotell fica na praça. O Leilani e o Haparanda Sushi & Indiskt ficam a poucas ruas dali, e o Cape East, em Sundholmen. O Kukkolaforsen fica 15 km ao norte, à beira do rio.",
+      "intro": "O Haparanda Stadshotell fica na praça. O Leilani e o Haparanda Sushi & Indiskt ficam a poucas ruas dali, e o Cape East, em Sundholmen. O Kukkolaforsen fica 15 km ao norte, à beira do rio.",
       "know": [
         "Os preços são em coroas suecas. O relógio marca uma hora a menos do que na Finlândia.",
         "Para ir ao Kukkolaforsen, você precisa de carro.",
@@ -297,7 +298,7 @@
       "tagline": "A maioria dos restaurantes fica no vilarejo, ao lado das pistas.",
       "intro": "Na Rukatunturintie ficam o Burger Cafe & Bar Ruka, a Pizzeria Ruka, o Riipisen Riistaravintola, o Ravintola Vespino e o café do Talonpöytä. Na Rukankyläntie ficam o Colorado Bar & Grill, o Kaltiokivi, no Scandic, e o Rinneravintola Piste. Mais longe ficam o Royal Ruka, o café do Ruka Trek, o CAMP Kitchen & Bar, em Ruka Valley, e o Iisakin Talo, no lago Rukajärvi.",
       "know": [
-        "Nos endereços pode aparecer Kuusamo. O centro de Kuusamo fica cerca de 22 km ao sul de Ruka.",
+        "Nos endereços pode aparecer Kuusamo. O centro de Kuusamo fica cerca de 22 km ao sul de Ruka.",
         "Alguns restaurantes fecham no outono e abrem no começo da temporada de esqui.",
         "Os restaurantes do centro de Kuusamo têm sua própria página."
       ],
@@ -308,8 +309,8 @@
       "title": "Restaurantes em Kuusamo, Finlândia. Onde comer",
       "description": "Cinco lugares para comer na cidade de Kuusamo, cerca de 22 km ao sul de Ruka. Dois bufês de almoço, café francês, pub-restaurante e bar esportivo no hotel-spa.",
       "h1": "Restaurantes em Kuusamo",
-      "tagline": "Uma cidade cerca de 22 km ao sul de Ruka.",
-      "intro": "O Talonpöytä e o Torin Vintti servem almoço em bufê nos dias úteis. The French Café faz os próprios doces. O Wanha Mestari é um pub com restaurante. No hotel spa Kuusamon Tropiikki, a cerca de 4 km do centro, fica o O'Learys.",
+      "tagline": "Uma cidade cerca de 22 km ao sul de Ruka.",
+      "intro": "O Talonpöytä e o Torin Vintti servem almoço em bufê nos dias úteis. The French Café faz os próprios doces. O Wanha Mestari é um pub com restaurante. No hotel spa Kuusamon Tropiikki, a cerca de 4 km do centro, fica o O'Learys.",
       "know": [
         "Ruka tem sua própria página.",
         "Os bufês de almoço só abrem nos dias úteis. Confira com antecedência onde jantar.",
@@ -410,7 +411,7 @@
             "label": "meses de inverno"
           },
           {
-            "value": "-40 °C",
+            "value": "-40 °C",
             "label": "no auge do frio"
           }
         ],
