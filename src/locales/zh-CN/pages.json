@@ -125,6 +125,8 @@
     "shared": {
       "countLabel": "{{at}}的{{count}}家餐厅",
       "countLabel_one": "{{at}}的1家餐厅",
+      "cardCount": "{{count}}家餐厅",
+      "cardCount_one": "{{count}}家餐厅",
       "hoursNote": "营业时间随季节变化。请在餐厅自己的网站上查看。",
       "stayHeadline": "住在{{at}}吗？",
       "stayLead": "查看餐厅附近的客房。",

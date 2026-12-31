@@ -126,6 +126,8 @@
     "shared": {
       "countLabel": "{{count}} ristoranti a {{at}}",
       "countLabel_one": "Un ristorante a {{at}}",
+      "cardCount": "{{count}} ristoranti",
+      "cardCount_one": "{{count}} ristorante",
       "hoursNote": "Gli orari variano con la stagione. Li controlli sul sito del ristorante.",
       "stayHeadline": "Dove dormire a {{at}}?",
       "stayLead": "Veda le camere vicino ai ristoranti.",

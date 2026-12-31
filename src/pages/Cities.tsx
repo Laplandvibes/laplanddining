@@ -8,6 +8,7 @@ import Newsletter from '../components/Newsletter';
 import PageHero from '../components/PageHero';
 import { aukiMaara, tilat } from '../components/AukiRivit';
 import { useAukiolot } from '../components/aukiolo/useAukiolot';
+import PaikanLuvut from '../components/PaikanLuvut';
 import { ilmanNuolta, Nuoli, taustat } from '../components/evOsat';
 import { kuva, seasonal } from '../data/images';
 import { DINING_CITIES, restaurantsForCity } from '../data/diningCities';
@@ -77,10 +78,7 @@ export default function Cities() {
                   <div className="ev-kortti-sisus">
                     <h2>{t(`cities.${c.slug}.name`)}</h2>
                     <p className="ev-kortti-teksti">{t(`cities.${c.slug}.tagline`)}</p>
-                    <p className="ld-paikkakortti-luvut">
-                      <span>{t('cities.shared.countLabel', { count: lista.length, at: t(`cities.${c.slug}.at`) })}</span>
-                      {auki > 0 && <em className="ld-merkki ld-merkki--vihrea">{t('home.heroCities.openCount', { count: auki })}</em>}
-                    </p>
+                    <PaikanLuvut maara={lista.length} auki={auki} />
                   </div>
                 </Link>
               );
