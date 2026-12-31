@@ -124,6 +124,8 @@
     "shared": {
       "countLabel": "{{count}} restaurants in {{at}}",
       "countLabel_one": "1 restaurant in {{at}}",
+      "cardCount": "{{count}} restaurants",
+      "cardCount_one": "{{count}} restaurant",
       "hoursNote": "Opening hours change with the season. Check them on the restaurant's own website.",
       "stayHeadline": "Staying in {{at}}?",
       "stayLead": "See rooms near the restaurants.",

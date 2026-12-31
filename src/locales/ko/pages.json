@@ -125,6 +125,8 @@
     "shared": {
       "countLabel": "{{at}}의 레스토랑 {{count}}곳",
       "countLabel_one": "{{at}}의 레스토랑 1곳",
+      "cardCount": "식당 {{count}}곳",
+      "cardCount_one": "식당 {{count}}곳",
       "hoursNote": "영업시간은 계절에 따라 다릅니다. 식당 웹사이트에서 확인하세요.",
       "stayHeadline": "{{at}}에서 묵으시나요?",
       "stayLead": "식당 근처의 객실을 살펴보세요.",

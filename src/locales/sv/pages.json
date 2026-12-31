@@ -126,6 +126,8 @@
     "shared": {
       "countLabel": "{{count}} restauranger i {{at}}",
       "countLabel_one": "En restaurang i {{at}}",
+      "cardCount": "{{count}} krogar",
+      "cardCount_one": "{{count}} krog",
       "hoursNote": "Öppettiderna varierar med årstiden. Kolla dem på restaurangens egen webbplats.",
       "stayHeadline": "Bor du i {{at}}?",
       "stayLead": "Se rum nära restaurangerna.",

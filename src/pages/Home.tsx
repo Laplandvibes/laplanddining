@@ -15,6 +15,7 @@ import KuvienTekijat from '../components/KuvienTekijat';
 import PitkaLista from '../components/PitkaLista';
 import { aukiMaara, tilat } from '../components/AukiRivit';
 import { useAukiolot } from '../components/aukiolo/useAukiolot';
+import PaikanLuvut from '../components/PaikanLuvut';
 import { isSummerSeason, kuva } from '../data/images';
 import { imageAlt } from '../data/imageAlts';
 import { cities, restaurants, type Restaurant } from '../data/restaurants';
@@ -116,10 +117,7 @@ export default function Home() {
                     </div>
                     <div className="ld-laatta-teksti">
                       <h3>{t(`cities.${c.slug}.name`)}</h3>
-                      <p>
-                        <span>{lista.length} {lista.length === 1 ? t('restaurants.cityRestaurantsSingular') : t('restaurants.cityRestaurantsPlural')}</span>
-                        {auki > 0 && <em className="ld-merkki ld-merkki--vihrea">{t('home.heroCities.openCount', { count: auki })}</em>}
-                      </p>
+                      <PaikanLuvut maara={lista.length} auki={auki} />
                     </div>
                   </Link>
                 );

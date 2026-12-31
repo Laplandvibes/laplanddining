@@ -125,6 +125,8 @@
     "shared": {
       "countLabel": "{{at}}の{{count}}軒",
       "countLabel_one": "{{at}}の1軒",
+      "cardCount": "{{count}}軒",
+      "cardCount_one": "{{count}}軒",
       "hoursNote": "営業時間は季節によって変わります。レストランの公式サイトでご確認ください。",
       "stayHeadline": "{{at}}に泊まりますか",
       "stayLead": "レストランの近くの部屋をご覧ください。",

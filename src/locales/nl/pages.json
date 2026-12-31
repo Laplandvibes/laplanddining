@@ -124,6 +124,8 @@
     "shared": {
       "countLabel": "{{count}} restaurants in {{at}}",
       "countLabel_one": "Eén restaurant in {{at}}",
+      "cardCount": "{{count}} restaurants",
+      "cardCount_one": "{{count}} restaurant",
       "hoursNote": "De openingstijden verschillen per seizoen. Bekijk ze op de eigen website van het restaurant.",
       "stayHeadline": "Overnacht u in {{at}}?",
       "stayLead": "Bekijk kamers vlak bij de restaurants.",

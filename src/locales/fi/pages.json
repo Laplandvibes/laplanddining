@@ -124,6 +124,8 @@
     "shared": {
       "countLabel": "{{count}} ravintolaa {{at}}",
       "countLabel_one": "Yksi ravintola {{at}}",
+      "cardCount": "{{count}} ravintolaa",
+      "cardCount_one": "{{count}} ravintola",
       "hoursNote": "Aukioloajat vaihtelevat vuodenajan mukaan. Tarkista ne ravintolan omalta sivulta.",
       "stayHeadline": "Yövytkö {{at}}?",
       "stayLead": "Katso huoneet ravintoloiden lähellä.",
