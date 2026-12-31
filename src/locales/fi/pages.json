@@ -623,7 +623,7 @@
   "kortti": {
     "tanaan": "Tänään",
     "osoite": "Osoite",
-    "arvosteluja": "{{count}} arvostelua",
+    "arvosteluja": "{{count}} arvostelua Googlessa",
     "kiinni": "Kiinni nyt",
     "kiinniTanaan": "Kiinni tänään",
     "ympariVuorokauden": "Ympäri vuorokauden",

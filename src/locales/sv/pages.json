@@ -625,7 +625,7 @@
   "kortti": {
     "tanaan": "I dag",
     "osoite": "Adress",
-    "arvosteluja": "{{count}} recensioner",
+    "arvosteluja": "{{count}} Google-recensioner",
     "kiinni": "Stängt nu",
     "kiinniTanaan": "Stängt i dag",
     "ympariVuorokauden": "Dygnet runt",

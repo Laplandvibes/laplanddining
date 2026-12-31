@@ -626,7 +626,7 @@
   "kortti": {
     "tanaan": "Hoje",
     "osoite": "Endereço",
-    "arvosteluja": "{{count}} avaliações",
+    "arvosteluja": "{{count}} avaliações no Google",
     "kiinni": "Fechado agora",
     "kiinniTanaan": "Fechado hoje",
     "ympariVuorokauden": "Aberto 24 horas",

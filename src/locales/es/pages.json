@@ -625,7 +625,7 @@
   "kortti": {
     "tanaan": "Hoy",
     "osoite": "Dirección",
-    "arvosteluja": "{{count}} reseñas",
+    "arvosteluja": "{{count}} reseñas en Google",
     "kiinni": "Cerrado ahora",
     "kiinniTanaan": "Cerrado hoy",
     "ympariVuorokauden": "Abierto 24 horas",

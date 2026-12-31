@@ -624,7 +624,7 @@
   "kortti": {
     "tanaan": "今天",
     "osoite": "地址",
-    "arvosteluja": "{{count}}条评价",
+    "arvosteluja": "{{count}} 条 Google 评价",
     "kiinni": "休息中",
     "kiinniTanaan": "今天休息",
     "ympariVuorokauden": "24小时营业",

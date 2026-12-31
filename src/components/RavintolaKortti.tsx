@@ -7,6 +7,7 @@ import { monthYear } from '../data/photoCredit';
 import { withReferral } from '../lib/outbound';
 import { reviewsAria } from '../lib/a11yNimet';
 import { JUHLAPYHA_TEKSTI } from '../shared/openNow/juhlapyhat';
+import Arvosana from './Arvosana';
 import { Nuoli } from './evOsat';
 import { kellovali, paivanAjat, tilaNyt } from './aukiolo/aukiolo';
 import type { Aukiolot } from './aukiolo/useAukiolot';
@@ -102,11 +103,12 @@ function Arvio({ r, aukiolot }: { r: Restaurant; aukiolot: Aukiolot }) {
   if (typeof rivi?.r !== 'number' || !rivi.rc) return null;
   const maara = new Intl.NumberFormat(locale).format(rivi.rc);
   return (
-    <a className="ld-rk-arvio" href={googleReviewsUrl(r.googlePlaceId)} target="_blank" rel="nofollow noopener" aria-label={`${luku(rivi.r, locale)}, ${reviewsAria(rivi.rc, r.name, locale)}`}>
-      <span className="ld-tahti" aria-hidden="true">★</span>
-      <span>{luku(rivi.r, locale)}</span>
-      <span className="ld-rk-maara">{t('kortti.arvosteluja', { count: maara as unknown as number })}</span>
-    </a>
+    <Arvosana
+      arvo={luku(rivi.r, locale)}
+      maara={t('kortti.arvosteluja', { count: maara as unknown as number })}
+      href={googleReviewsUrl(r.googlePlaceId)}
+      nimi={`${luku(rivi.r, locale)}, ${reviewsAria(rivi.rc, r.name, locale)}`}
+    />
   );
 }
 

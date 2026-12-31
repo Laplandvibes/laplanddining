@@ -624,7 +624,7 @@
   "kortti": {
     "tanaan": "本日",
     "osoite": "住所",
-    "arvosteluja": "レビュー{{count}}件",
+    "arvosteluja": "Googleのクチコミ{{count}}件",
     "kiinni": "営業時間外",
     "kiinniTanaan": "本日休業",
     "ympariVuorokauden": "24時間営業",

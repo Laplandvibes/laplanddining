@@ -623,7 +623,7 @@
   "kortti": {
     "tanaan": "Today",
     "osoite": "Address",
-    "arvosteluja": "{{count}} reviews",
+    "arvosteluja": "{{count}} reviews on Google",
     "kiinni": "Closed now",
     "kiinniTanaan": "Closed today",
     "ympariVuorokauden": "Open 24 hours",

@@ -623,7 +623,7 @@
   "kortti": {
     "tanaan": "Vandaag",
     "osoite": "Adres",
-    "arvosteluja": "{{count}} recensies",
+    "arvosteluja": "{{count}} Google-reviews",
     "kiinni": "Nu gesloten",
     "kiinniTanaan": "Vandaag gesloten",
     "ympariVuorokauden": "24 uur open",

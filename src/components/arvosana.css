@@ -1,0 +1,13 @@
+/* Arvosana korteissa ja listoissa (Vesa 31.12.2026): pinkki tähti, iso lihavoitu luku ja arvostelujen määrä linkkinä. Osa Arvosana.tsx. */
+.ev-arvosana-rivi { container-type: inline-size; min-width: 0; }
+.ev-arvosana-rivi .ev-arvosana { position: relative; display: flex; flex-wrap: wrap; align-items: baseline; gap: 1px 9px; width: fit-content; max-width: 100%; margin: 0; line-height: 1.35; color: #0F172A; text-decoration: none; }
+.ev-arvosana-rivi a.ev-arvosana::after { content: ""; position: absolute; inset: -8px -6px; }
+.ev-arvosana-luku { display: inline-flex; align-items: baseline; gap: 5px; white-space: nowrap; }
+.ev-arvosana-luku b { display: inline; margin: 0; font-size: 21px; font-weight: 800; line-height: 1.25; letter-spacing: -.02em; color: #0F172A; }
+.ev-arvosana-luku svg { flex: none; width: 19px; height: 19px; transform: translateY(2px); fill: currentColor; color: #DB2777; }
+.ev-arvosana-maara { min-width: 0; font-size: 16px; font-weight: 600; line-height: 1.35; color: #002F6C; text-wrap: balance; }
+a.ev-arvosana .ev-arvosana-maara { text-decoration: underline; text-decoration-color: #7C93B2; text-underline-offset: 3px; }
+a.ev-arvosana:hover .ev-arvosana-maara { text-decoration-color: #DB2777; }
+/* Kapeassa kortissa määrä on aina luvun alla, jotta vierekkäiset kortit ovat samanlaisia. */
+@container (max-width: 284.98px) { .ev-arvosana-rivi .ev-arvosana { flex-direction: column; align-items: flex-start; } }
+@media (min-width: 1024px) { .ev-arvosana-luku b { font-size: 23px; } .ev-arvosana-luku svg { width: 21px; height: 21px; } }
