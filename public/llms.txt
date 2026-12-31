@@ -1,6 +1,6 @@
 # LaplandDining
 
-> Guide to restaurants in Finnish Lapland. 97 restaurants in 19 towns, with opening hours, Google ratings, addresses and links to the restaurants' own menus.
+> Guide to restaurants in Finnish Lapland. 97 restaurants in 18 towns, with opening hours, Google ratings, addresses and links to the restaurants' own menus.
 
 ## Main pages
 
