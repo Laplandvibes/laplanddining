@@ -1,0 +1,23 @@
+name: Checks (does not publish)
+on:
+  push:
+    branches: [koe-dining-testit]
+concurrency:
+  group: koe-dining-testit
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  t0:
+    name: testit
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - run: |
+          npx -y node@24 --test 'scripts/lib/*.test.mjs'
