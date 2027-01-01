@@ -1,6 +1,6 @@
 import { Fragment, useEffect, useRef, useState } from 'react';
 import { useLocation } from 'react-router-dom';
-import { asetaKirjeVuoro, kirjaaSivu, kunRauhaOhi, merkitseNosto, merkitsePyynto, odotettava, onJuttu, ostosivu, pyyntoTehty, seuraaOmaaVieritysta, valintaTehty } from './nostot';
+import { asetaKirjeVuoro, kirjaaSivu, kortinVuorossa, kunRauhaOhi, merkitseNosto, merkitsePyynto, odotettava, onJuttu, ostosivu, pyyntoTehty, seuraaOmaaVieritysta, valintaTehty } from './nostot';
 
 // Uutiskirjeen kieliohje sivun kielestä (ei <html lang>:sta, joka on esirenderöinnissä aina 'en').
 // Kirjeitä lähtee vain suomeksi ja englanniksi, joten fi/en-sivulla ohje toistaisi itsestäänselvää
@@ -1018,10 +1018,10 @@ export default function NewsletterPopup({
       setStatus('visible');
       trackView();
     };
-    /** Avataan vasta, kun rauha on ohi ja kävijä on lukenut: toinen sivu tai 75 % jutusta. */
+    /** Avataan vasta, kun rauha on ohi ja kävijä on lukenut: toinen sivu tai 75 % jutusta. Muualla kuin jutussa vuoro on ensin sovelluskortilla. */
     const kokeile = () => {
       if (!rauha) return;
-      if (lukuehto ? (sivuja >= 2 && viipynyt) || (luettu && onJuttu(location.pathname)) : viipynyt || luettu) trigger();
+      if (lukuehto ? (sivuja >= 2 && viipynyt && (onJuttu(location.pathname) || !kortinVuorossa())) || (luettu && onJuttu(location.pathname)) : viipynyt || luettu) trigger();
     };
     const lopetaRauha = kunRauhaOhi(() => { rauha = true; kokeile(); });
     const timer = lukuehto || delaySeconds > 0

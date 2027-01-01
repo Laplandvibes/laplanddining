@@ -98,6 +98,11 @@ let vuoro: (() => boolean) | null = null;
 export const asetaKirjeVuoro = (f: (() => boolean) | null): void => { vuoro = f; };
 export const kirjeVuorossa = (): boolean => vuoro?.() ?? false;
 
+let korttiTulossa = false;
+/** Sovelluskortti kertoo, että se on vielä tulossa tällä käynnillä. Silloin kirje aukeaa vain juttusivulla. */
+export const asetaKortinVuoro = (tulossa: boolean): void => { korttiTulossa = tulossa; };
+export const kortinVuorossa = (): boolean => korttiTulossa;
+
 const VIERITYSNAPPAIMET = new Set(['PageDown', 'PageUp', 'ArrowDown', 'ArrowUp', 'End', 'Home', ' ']);
 
 /**

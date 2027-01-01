@@ -65,7 +65,7 @@ import { Fragment, useEffect, useRef, useState, type CSSProperties } from 'react
 import { useLocation } from 'react-router-dom';
 import { ChevronRight, Download } from 'lucide-react';
 import APP_STATS from '../appStats';
-import { kirjeVuorossa, kunRauhaOhi, merkitseNosto, merkitsePyynto, odotettava, ostosivu, pyyntoTehty, seuraaOmaaVieritysta, VALI_MS } from '../nostot';
+import { asetaKortinVuoro, kirjeVuorossa, kunRauhaOhi, merkitseNosto, merkitsePyynto, odotettava, ostosivu, pyyntoTehty, seuraaOmaaVieritysta, VALI_MS } from '../nostot';
 import { COPY, UNIT_COPY, type Copy, type TextFocus } from './copy';
 import { Nurkkakortti, useVaisto } from './Nurkkakortti';
 import { FOCUS_SCREENS, SCREEN_TAB, shotSrc, type Focus, type Screen } from './screens';
@@ -481,6 +481,7 @@ export function AppPromoNudge({ focus }: Props) {
     } catch {
       return; // yksityinen tila: ei koskaan, ennemmin kuin joka sivulla
     }
+    asetaKortinVuoro(true);
     let done = false;
     let puolivali = 0;
     let uusi = 0;
@@ -525,7 +526,7 @@ export function AppPromoNudge({ focus }: Props) {
       lopetaVieritys();
       document.removeEventListener('mouseleave', onExit);
     }
-    return cleanup;
+    return () => { asetaKortinVuoro(false); cleanup(); };
   }, [onFrontPage]);
 
   // 🔴 Väistä modaalia myös jälkikäteen (laplandvisit 9.9.2026): kortti oli jo ruudussa, kun uutiskirjemodaali nousi sen
