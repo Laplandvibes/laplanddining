@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { Fragment, useEffect, useRef, useState } from 'react';
 import { useLocation } from 'react-router-dom';
 import { asetaKirjeVuoro, kirjaaSivu, kunRauhaOhi, merkitseNosto, merkitsePyynto, odotettava, onJuttu, ostosivu, pyyntoTehty, seuraaOmaaVieritysta, valintaTehty } from './nostot';
 
@@ -481,7 +481,7 @@ const LETTER: Record<SupportedLang, { headline: string; intro: string; text: str
 const LOCALE_DICTS: Record<SupportedLang, Required<NewsletterPopupDict>> = {
   en: {
     successHeadline: 'Almost there.',
-    successBody: 'Confirm your subscription in the email we just sent you.',
+    successBody: "I sent an email to {email}. Open it and press Confirm subscription. If you can't see it, check your spam folder.",
     alreadyHeadline: 'Already on the list!',
     alreadyBody: "You were already subscribed. You'll hear from me when there's something worth telling.",
     emailPlaceholder: 'Your email address',
@@ -499,7 +499,7 @@ const LOCALE_DICTS: Record<SupportedLang, Required<NewsletterPopupDict>> = {
   },
   fi: {
     successHeadline: 'Melkein valmista.',
-    successBody: 'Käy vahvistamassa tilaus sähköpostiisi tulleesta viestistä.',
+    successBody: 'Lähetin viestin osoitteeseen {email}. Avaa se ja paina Vahvista tilaus. Jos viestiä ei näy, katso roskapostikansio.',
     alreadyHeadline: 'Olit jo listalla.',
     alreadyBody: 'Tilauksesi oli jo voimassa. Kuulet minusta, kun on kerrottavaa.',
     emailPlaceholder: 'Sähköpostiosoitteesi',
@@ -517,7 +517,7 @@ const LOCALE_DICTS: Record<SupportedLang, Required<NewsletterPopupDict>> = {
   },
   de: {
     successHeadline: 'Fast geschafft.',
-    successBody: 'Bestätigen Sie Ihr Abo über die E-Mail, die wir Ihnen gerade geschickt haben.',
+    successBody: 'Ich habe eine E-Mail an {email} geschickt. Öffnen Sie sie und klicken Sie auf „Confirm subscription“. Wenn Sie die E-Mail nicht sehen, schauen Sie bitte im Spam-Ordner nach.',
     alreadyHeadline: 'Schon auf der Liste!',
     alreadyBody: 'Sie waren bereits angemeldet. Sie hören von mir, wenn es etwas zu erzählen gibt.',
     emailPlaceholder: 'Ihre E-Mail-Adresse',
@@ -535,7 +535,7 @@ const LOCALE_DICTS: Record<SupportedLang, Required<NewsletterPopupDict>> = {
   },
   ja: {
     successHeadline: 'あと少しです。',
-    successBody: 'いまお送りしたメールから登録を確認してください。',
+    successBody: '{email} にメールをお送りしました。メールを開いて「Confirm subscription」を押してください。見当たらない場合は、迷惑メールフォルダをご確認ください。',
     alreadyHeadline: 'すでに登録済みです！',
     alreadyBody: 'すでにご登録いただいています。お伝えしたいことがあるときにご連絡します。',
     emailPlaceholder: 'メールアドレス',
@@ -553,7 +553,7 @@ const LOCALE_DICTS: Record<SupportedLang, Required<NewsletterPopupDict>> = {
   },
   es: {
     successHeadline: 'Ya casi.',
-    successBody: 'Confirme su suscripción desde el correo que acabamos de enviarle.',
+    successBody: 'He enviado un correo a {email}. Ábralo y pulse «Confirm subscription». Si no lo ve, revise la carpeta de spam.',
     alreadyHeadline: '¡Usted ya estaba en la lista!',
     alreadyBody: 'Su suscripción ya estaba activa. Sabrá de mí cuando haya algo que contar.',
     emailPlaceholder: 'Su correo electrónico',
@@ -571,7 +571,7 @@ const LOCALE_DICTS: Record<SupportedLang, Required<NewsletterPopupDict>> = {
   },
   'pt-BR': {
     successHeadline: 'Quase lá.',
-    successBody: 'Confirme sua inscrição no e-mail que acabamos de enviar.',
+    successBody: 'Enviei um e-mail para {email}. Abra a mensagem e toque em “Confirm subscription”. Se não encontrar, confira a pasta de spam.',
     alreadyHeadline: 'Já está na lista!',
     alreadyBody: 'Sua inscrição já estava ativa. Você vai saber de mim quando houver algo para contar.',
     emailPlaceholder: 'Seu e-mail',
@@ -589,7 +589,7 @@ const LOCALE_DICTS: Record<SupportedLang, Required<NewsletterPopupDict>> = {
   },
   'zh-CN': {
     successHeadline: '就快好了。',
-    successBody: '请在我们刚发送的邮件中确认订阅。',
+    successBody: '我已向 {email} 发送了一封邮件。请打开邮件并点击“Confirm subscription”。如果没有看到，请检查垃圾邮件文件夹。',
     alreadyHeadline: '您已在订阅列表中！',
     alreadyBody: '您的订阅已经生效。有值得分享的内容时，我会告诉您。',
     emailPlaceholder: '您的邮箱地址',
@@ -607,7 +607,7 @@ const LOCALE_DICTS: Record<SupportedLang, Required<NewsletterPopupDict>> = {
   },
   ko: {
     successHeadline: '거의 다 됐습니다.',
-    successBody: '방금 보내드린 이메일에서 구독을 확인해 주세요.',
+    successBody: "{email} 주소로 이메일을 보냈습니다. 이메일을 열고 'Confirm subscription'을 눌러 주세요. 보이지 않으면 스팸함을 확인해 주세요.",
     alreadyHeadline: '이미 구독 중입니다!',
     alreadyBody: '이미 구독하고 계십니다. 전할 소식이 있을 때 연락드리겠습니다.',
     emailPlaceholder: '이메일 주소',
@@ -625,7 +625,7 @@ const LOCALE_DICTS: Record<SupportedLang, Required<NewsletterPopupDict>> = {
   },
   fr: {
     successHeadline: 'Presque fini.',
-    successBody: 'Confirmez votre inscription depuis l\'e-mail que nous venons de vous envoyer.',
+    successBody: 'J’ai envoyé un e-mail à {email}. Ouvrez-le et cliquez sur « Confirm subscription ». Si vous ne le voyez pas, regardez dans vos spams.',
     alreadyHeadline: 'Déjà inscrit·e !',
     alreadyBody: 'Votre inscription était déjà active. Vous aurez de mes nouvelles quand il y aura quelque chose à raconter.',
     emailPlaceholder: 'Votre adresse e-mail',
@@ -643,7 +643,7 @@ const LOCALE_DICTS: Record<SupportedLang, Required<NewsletterPopupDict>> = {
   },
   it: {
     successHeadline: 'Ci siamo quasi.',
-    successBody: 'Confermi l\'iscrizione dall\'e-mail che Le abbiamo appena inviato.',
+    successBody: 'Ho inviato un’e-mail a {email}. La apra e prema “Confirm subscription”. Se non la vede, controlli la cartella dello spam.',
     alreadyHeadline: 'È già nella lista!',
     alreadyBody: 'La Sua iscrizione era già attiva. Le scrivo quando c\'è qualcosa da raccontare.',
     emailPlaceholder: 'Il Suo indirizzo e-mail',
@@ -661,7 +661,7 @@ const LOCALE_DICTS: Record<SupportedLang, Required<NewsletterPopupDict>> = {
   },
   nl: {
     successHeadline: 'Bijna klaar.',
-    successBody: 'Bevestig uw aanmelding via de e-mail die we net hebben gestuurd.',
+    successBody: 'Ik heb een e-mail gestuurd naar {email}. Open die en klik op ‘Confirm subscription’. Ziet u de e-mail niet, kijk dan in uw spammap.',
     alreadyHeadline: 'Al op de lijst!',
     alreadyBody: 'U was al aangemeld. U hoort van mij als er iets te vertellen valt.',
     emailPlaceholder: 'Uw e-mailadres',
@@ -679,7 +679,7 @@ const LOCALE_DICTS: Record<SupportedLang, Required<NewsletterPopupDict>> = {
   },
   sv: {
     successHeadline: 'Nästan klart.',
-    successBody: 'Bekräfta din prenumeration i mejlet vi just skickade.',
+    successBody: 'Jag har skickat ett mejl till {email}. Öppna det och tryck på ”Confirm subscription”. Om du inte ser det, titta i skräpposten.',
     alreadyHeadline: 'Du står redan på listan!',
     alreadyBody: 'Din prenumeration var redan aktiv. Du hör av mig när det finns något att berätta.',
     emailPlaceholder: 'Din e-postadress',
@@ -849,6 +849,8 @@ const KIRJE_STYLES = `
 .lvk.lvk .lvk-kiitos-sisus { padding: 24px 32px 30px; }
 .lvk.lvk .lvk-kiitos .lvk-otsikko { margin: 0; padding: 0; font-size: 34px; }
 .lvk.lvk .lvk-kiitos .lvk-teksti { margin: 8px 0 0; font-size: 18px; text-wrap: balance; }
+/* Pitkä sähköpostiosoite jakautuu riville eikä levennä korttia. */
+.lvk.lvk .lvk-osoite { font-weight: 700; color: inherit; overflow-wrap: anywhere; word-break: normal; }
 .lvk.lvk .lvk-kiitos .lvk-some { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 20px 0 0; padding: 18px 0 0; border-top: 1px solid #dfe7f1; }
 .lvk.lvk .lvk-kiitos .lvk-some p { grid-column: 1 / -1; text-wrap: balance; }
 .lvk.lvk .lvk-kiitos .lvk-some a { display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; height: 50px; border-radius: 999px; font-size: 16px; font-weight: 700; }
@@ -944,6 +946,8 @@ export default function NewsletterPopup({
 
   const [status, setStatus] = useState<Status>(defaultOpen ? 'visible' : 'hidden');
   const [email, setEmail] = useState('');
+  /** Osoite, johon vahvistusviesti lähti. Kenttä tyhjenee tilauksen jälkeen, kiitosteksti näyttää tämän. */
+  const [lahetetty, setLahetetty] = useState('');
   const [website, setWebsite] = useState(''); // honeypot, humans leave blank
   const [consented, setConsented] = useState(false); // [LV-CONSENT-V2] pakollinen
   const [errorMsg, setErrorMsg] = useState('');
@@ -1148,6 +1152,7 @@ export default function NewsletterPopup({
         onSubscribed?.(sourceTag);
       }
       writeStored(storageKey, { subscribed: Date.now() });
+      setLahetetty(email.trim());
       setEmail('');
     } catch (err: any) {
       // Lukija saa virheen omalla kielellään. Palvelimen ja selaimen omat lauseet ("Failed to fetch") ovat englantia, joten ne
@@ -1178,7 +1183,7 @@ export default function NewsletterPopup({
             {!thanksBroken && <img className="lvk-kansi" src={thanksImage} alt={D.founderAlt} width={1180} height={580} onError={() => setThanksBroken(true)} />}
             <div className={thanksBroken ? 'lvk-kiitos-sisus lvk-kiitos-kuvaton' : 'lvk-kiitos-sisus'}>
               <h2 id="lv-newsletter-popup-title" className="lvk-otsikko">{status === 'success' ? D.successHeadline : D.alreadyHeadline}</h2>
-              <p className="lvk-teksti">{(status === 'success' ? D.successBody : D.alreadyBody).replace(/\be-(?=mail)/gi, (m) => `${m[0]}\u2060-\u2060`)}</p>
+              <p className="lvk-teksti">{(status === 'success' ? D.successBody : D.alreadyBody).replace(/\be-(?=mail)/gi, (m) => `${m[0]}\u2060-\u2060`).split('{email}').map((osa, i) => <Fragment key={i}>{i > 0 && <strong className="lvk-osoite" translate="no">{lahetetty}</strong>}{osa}</Fragment>)}</p>
               <div className="lvk-some">
                 <p>{D.socialLead}</p>
                 <a className="lvk-tt" href={SOCIAL_LINKS.tiktok} target="_blank" rel="noopener" aria-label="TikTok: @laplandvibes"><TikTokIcon />TikTok</a>
