@@ -789,6 +789,8 @@ const KIRJE_STYLES = `
 .lvk.lvk .lvk-some .lvk-ig { background: radial-gradient(circle at 30% 107%, #fdf497 0, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%); }
 .lvk.lvk .lvk-some .lvk-fb { background: #0866FF; }
 .lvk.lvk .lvk-otsikko:lang(ja), .lvk.lvk .lvk-teksti:lang(ja) { word-break: auto-phrase; }
+.lvk.lvk .lvk-some p:lang(ja) { word-break: auto-phrase; }
+.lvk.lvk .lvk-some p:lang(ko) { word-break: keep-all; }
 .lvk.lvk .lvk-otsikko:lang(ko), .lvk.lvk .lvk-teksti:lang(ko), .lvk.lvk .lvk-lupa:lang(ko) { word-break: keep-all; }
 .lvk.lvk .lvk-otsikko:is(:lang(ja), :lang(ko), :lang(zh)) { line-height: 1.22; letter-spacing: 0; }
 @media (max-width: 700px) and (orientation: portrait), (max-width: 559px) {
@@ -898,6 +900,9 @@ function track(event: string, data?: Record<string, unknown>) {
     (window as unknown as { umami?: { track: (e: string, d?: unknown) => void } }).umami?.track(event, data);
   } catch { /* ignore */ }
 }
+
+/** Lappi-sana pysyy yhdellä rivillä: japanissa ja kiinassa selain saa muuten katkaista rivin minkä tahansa merkin kohdalta. Safari ei tue auto-phrasea. */
+const sidoLappi = (t: string): string => t.replace(/ラップランド|拉普兰/g, (w) => [...w].join('\u2060'));
 
 export default function NewsletterPopup({
   siteId,
@@ -1185,7 +1190,7 @@ export default function NewsletterPopup({
               <h2 id="lv-newsletter-popup-title" className="lvk-otsikko">{status === 'success' ? D.successHeadline : D.alreadyHeadline}</h2>
               <p className="lvk-teksti">{(status === 'success' ? D.successBody : D.alreadyBody).replace(/\be-(?=mail)/gi, (m) => `${m[0]}\u2060-\u2060`).split('{email}').map((osa, i) => <Fragment key={i}>{i > 0 && <strong className="lvk-osoite" translate="no">{lahetetty}</strong>}{osa}</Fragment>)}</p>
               <div className="lvk-some">
-                <p>{D.socialLead}</p>
+                <p>{sidoLappi(D.socialLead)}</p>
                 <a className="lvk-tt" href={SOCIAL_LINKS.tiktok} target="_blank" rel="noopener" aria-label="TikTok: @laplandvibes"><TikTokIcon />TikTok</a>
                 <a className="lvk-ig" href={SOCIAL_LINKS.instagram} target="_blank" rel="noopener" aria-label="Instagram: @laplandvibesofficial"><InstagramIcon />Instagram</a>
                 <a className="lvk-fb" href={SOCIAL_LINKS.facebook} target="_blank" rel="noopener" aria-label="Facebook: LaplandVibes"><FacebookIcon />Facebook</a>
