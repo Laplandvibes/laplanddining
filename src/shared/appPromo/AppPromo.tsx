@@ -65,7 +65,7 @@ import { Fragment, useEffect, useRef, useState, type CSSProperties } from 'react
 import { useLocation } from 'react-router-dom';
 import { ChevronRight, Download } from 'lucide-react';
 import APP_STATS from '../appStats';
-import { merkitseNosto, odotettava, seuraaOmaaVieritysta, VALI_MS } from '../nostot';
+import { kirjeVuorossa, kunRauhaOhi, merkitseNosto, merkitsePyynto, odotettava, ostosivu, pyyntoTehty, seuraaOmaaVieritysta, VALI_MS } from '../nostot';
 import { COPY, UNIT_COPY, type Copy, type TextFocus } from './copy';
 import { Nurkkakortti, useVaisto } from './Nurkkakortti';
 import { FOCUS_SCREENS, SCREEN_TAB, shotSrc, type Focus, type Screen } from './screens';
@@ -482,19 +482,18 @@ export function AppPromoNudge({ focus }: Props) {
       return; // yksityinen tila: ei koskaan, ennemmin kuin joka sivulla
     }
     let done = false;
-    let retry = 0;
     let puolivali = 0;
-    // 🔴 Ei koskaan kahta pyyntöä yhtä aikaa: uutiskirjepopup on oikea modaali (60 s / 60 %), tämä laukeaa aiemmin.
+    let uusi = 0;
+    // 🔴 Ei koskaan kahta pyyntöä yhtä aikaa: uutiskirjeikkuna on oikea modaali.
     const modalUp = () => Boolean(document.querySelector('[role="dialog"][aria-modal="true"]'));
     const fire = () => {
       if (done) return;
-      // Sivulla on jo kiinteä lohko (revontuli- tai hätäyksikkö): sama sääntö kuin etusivulla, yksi pyyntö per ruutu.
-      // Laukaisijat jäävät kuuntelemaan, joten kortti voi tulla, kun lukija siirtyy sivulle jolla lohkoa ei ole.
-      if (document.querySelector('.lvap')) return;
-      // Uutiskirjeen jälkeen pidetään tauko: kaksi pyyntöä heti peräkkäin on lukijalle sama kuin kaksi yhtä aikaa.
-      if (modalUp() || odotettava('sovellus') > 0) {
-        if (retry++ > 20) return cleanup();
-        window.setTimeout(fire, 6_000);
+      // Yksi pyyntö käyntiä kohti (sääntö 148 b): jos kirje tai kortti on jo nähty, kortti ei enää nouse.
+      if (pyyntoTehty()) return cleanup();
+      // Ei nyt, mutta ehkä seuraavalla sivulla: kiinteä lohko, ostosivu, kirjeen juttusivu, auki oleva ikkuna tai tauko.
+      if (document.querySelector('.lvap') || ostosivu(window.location.pathname) || kirjeVuorossa() || modalUp() || odotettava('sovellus') > 0) {
+        window.clearTimeout(uusi);
+        uusi = window.setTimeout(fire, 6_000);
         return;
       }
       done = true;
@@ -503,18 +502,25 @@ export function AppPromoNudge({ focus }: Props) {
     };
     const onScroll = () => {
       const max = document.documentElement.scrollHeight - window.innerHeight;
-      // Hetken viive: nopeasti sivun loppuun vierittävä saa uutiskirjeen, ei molempia.
+      // Hetken viive, ettei kortti nouse kesken vierityksen.
       if (!puolivali && max > 0 && window.scrollY / max >= 0.5) puolivali = window.setTimeout(fire, 2_500);
     };
     const onExit = (e: MouseEvent) => {
       if (e.clientY <= 0) fire();
     };
-    const timer = window.setTimeout(fire, 45_000);
-    // Vain lukijan oma vieritys lasketaan, ei linkin hyppyä sivun osioon.
-    const lopetaVieritys = seuraaOmaaVieritysta(onScroll);
-    document.addEventListener('mouseleave', onExit);
+    // Kello ja vieritysehto alkavat vasta, kun evästevalinnasta on minuutti (sääntö 148 a).
+    let timer = 0;
+    let lopetaVieritys = () => {};
+    const lopetaRauha = kunRauhaOhi(() => {
+      timer = window.setTimeout(fire, 15_000);
+      // Vain lukijan oma vieritys lasketaan, ei linkin hyppyä sivun osioon.
+      lopetaVieritys = seuraaOmaaVieritysta(onScroll);
+      document.addEventListener('mouseleave', onExit);
+    });
     function cleanup() {
+      lopetaRauha();
       window.clearTimeout(timer);
+      window.clearTimeout(uusi);
       window.clearTimeout(puolivali);
       lopetaVieritys();
       document.removeEventListener('mouseleave', onExit);
@@ -527,12 +533,17 @@ export function AppPromoNudge({ focus }: Props) {
   const [modalUp, setModalUp] = useState(false);
   const kortti = useRef<HTMLDivElement>(null);
   const vaisty = useVaisto(kortti, show && !onFrontPage && !modalUp);
+  // Pyyntö on tehty vasta, kun kortti on oikeasti näkynyt: linkkejä väistävä kortti voi olla piilossa koko käynnin.
+  const estetty = ostosivu(location.pathname);
+  useEffect(() => { if (show && !vaisty && !onFrontPage && !modalUp && !estetty) merkitsePyynto('sovellus'); }, [show, vaisty, onFrontPage, modalUp, estetty]);
   useEffect(() => {
     if (!show) return;
     merkitseNosto('sovellus');
     let paluu = 0;
     let oliAuki = false;
     const check = () => {
+      // Kirje ehti ensin, kun kortti oli vielä piilossa: kortti ei enää nouse tällä käynnillä.
+      if (pyyntoTehty() === 'kirje') { setShow(false); return; }
       if (document.querySelector('[role="dialog"][aria-modal="true"]')) {
         window.clearTimeout(paluu);
         paluu = 0;
@@ -560,6 +571,6 @@ export function AppPromoNudge({ focus }: Props) {
 
   // 🔴 Etusivutarkistus myös tässä: efekti päättää aloittamisesta, mutta ei piilota jo näkyvää korttia, kun lukija siirtyy
   // etusivulle (Vesa 1.8.2026: "se tulee itse asiassa laplandvibes sivulle myös nyt").
-  if (!show || onFrontPage || modalUp) return null;
+  if (!show || onFrontPage || modalUp || estetty) return null;
   return <Nurkkakortti ref={kortti} lang={lang} c={c} focus={textFocus} href={appUrl('', 'nudge')} vaisty={vaisty} onClose={close} onCta={() => { track('nudge'); close(); }} />;
 }

@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { useLocation } from 'react-router-dom';
-import { merkitseNosto, odotettava, seuraaOmaaVieritysta } from './nostot';
+import { asetaKirjeVuoro, kirjaaSivu, kunRauhaOhi, merkitseNosto, merkitsePyynto, odotettava, onJuttu, ostosivu, pyyntoTehty, seuraaOmaaVieritysta, valintaTehty } from './nostot';
 
 // Uutiskirjeen kieliohje sivun kielestä (ei <html lang>:sta, joka on esirenderöinnissä aina 'en').
 // Kirjeitä lähtee vain suomeksi ja englanniksi, joten fi/en-sivulla ohje toistaisi itsestäänselvää
@@ -35,8 +35,8 @@ const withSlash = (href: string) => href.replace(/^([^?#]*[^/?#])(?=[?#]|$)/, '$
  * Shared LaplandVibes ecosystem newsletter popup — founder edition (2026-08-09).
  *
  * Mounted once at the root of every site (laplandvibes.com, laplandstays.com,
- * laplandhuskysafaris.com, etc.). Triggers after 90 s OR 75 % scroll, whichever
- * comes first. Suppressed on policy / utility routes.
+ * laplandhuskysafaris.com, etc.). Avautuu säännön 148 mukaan (nostot.ts, 1.1.2027): evästevalinnasta 60 s rauhaa, sitten toinen sivu tai
+ * 75 % jutusta, enintään yksi pyyntö käynnillä. Suppressed on policy / utility routes.
  *
  * 🔴 VERKOSTON MUISTI (Vesa 2026-09-09: *"uutiskirje tulee vähän liian nopeasti
  * kaikilla sivuilla … jos mennään toiselle sisarsivulle, tulee sama pyyntö"*).
@@ -80,7 +80,10 @@ const withSlash = (href: string) => href.replace(/^([^?#]*[^/?#])(?=[?#]|$)/, '$
  * degrades gracefully to the pre-founder layout (no broken-image icon).
  */
 
-const REMIND_AFTER_MS = 30 * 24 * 60 * 60 * 1000; // 30 days (oli 7)
+/** Suljettu ikkuna palaa aikaisintaan 90 päivän päästä, ja kahdesti suljettu ei palaa (sääntö 148 f, 1.1.2027; oli 30 päivää). */
+const REMIND_AFTER_MS = 90 * 24 * 60 * 60 * 1000;
+/** Lukija saa olla uudella sivulla hetken ennen kuin ikkuna voi nousta. */
+const SIVULLA_MS = 20_000;
 const SUPPRESSED_PATHS = ['/privacy', '/terms', '/cookie-policy', '/unsubscribe'];
 
 // ─── POPUP-KIELI ALKU (scripts/rollout_popup_kielietuliite.mjs lukee tämän lohkon) ─────────────
@@ -152,6 +155,8 @@ type Status = 'hidden' | 'visible' | 'loading' | 'success' | 'already' | 'error'
 interface StoredState {
   subscribed?: number;
   dismissed?: number;
+  /** Montako kertaa lukija on itse sulkenut ikkunan. */
+  kerrat?: number;
 }
 
 /**
@@ -255,6 +260,8 @@ interface NewsletterPopupProps {
    */
   delaySeconds?: number;
   scrollPercent?: number;
+  /** Sääntö 148 c: ikkuna odottaa toista sivua tai jutun lukemista. false = vain aika ja vieritys (laplandwork, jossa ikkuna toimii). */
+  lukuehto?: boolean;
   /** If true the popup opens immediately on mount (debugging / preview). */
   defaultOpen?: boolean;
   /**
@@ -903,6 +910,7 @@ export default function NewsletterPopup({
   onSubscribed,
   delaySeconds = 90,
   scrollPercent = 75,
+  lukuehto = true,
   defaultOpen = false,
   endpoint,
   supabaseUrl,
@@ -971,7 +979,7 @@ export default function NewsletterPopup({
 
     const stored = readStored(storageKey);
     if (stored?.subscribed) return; // never show again after subscribe
-    if (stored?.dismissed && Date.now() - stored.dismissed < REMIND_AFTER_MS) return;
+    if (stored?.dismissed && ((stored.kerrat ?? 1) >= 2 || Date.now() - stored.dismissed < REMIND_AFTER_MS)) return;
     // Already shown once this session → do not re-arm on this (or any later)
     // page view. This is what stops it appearing on every page as you browse.
     try { if (sessionStorage.getItem(sessionShownKey)) return; } catch { /* private mode */ }
@@ -980,17 +988,20 @@ export default function NewsletterPopup({
     // koska UTM-kysely katoaa osoitteesta ensimmäisen sisälinkin jälkeen.
     if (paidSocialVisit()) return;
 
+    const sivuja = kirjaaSivu(location.pathname);
+    if (ostosivu(location.pathname) || pyyntoTehty()) return;
+    // Juttusivulla (ja laplandworkissa joka sivulla) pyynnön vuoro on kirjeellä, muualla sovelluskortilla.
+    asetaKirjeVuoro(() => !pyyntoTehty() && (!lukuehto || onJuttu(location.pathname)));
+
     let fired = false;
-    let pending = false;
+    let luettu = false;
+    let rauha = false;
+    let viipynyt = false;
     let jatko = 0;
-    const cookieObserver = new MutationObserver(() => {
-      if (pending && !document.querySelector('[data-lv-cookie-prompt]')) trigger();
-    });
-    cookieObserver.observe(document.body, { childList: true, subtree: true });
     const trigger = () => {
-      if (fired) return;
-      // A newsletter prompt must not cover an unanswered cookie choice.
-      if (document.querySelector('[data-lv-cookie-prompt]')) { pending = true; return; }
+      if (fired || pyyntoTehty()) return;
+      // Evästekysymys on palannut (valinta muuttui toisessa välilehdessä tai kysymyksestä on uusi versio): ei avata tällä sivulla.
+      if (!valintaTehty()) return;
       // Sovelluskortti on juuri noussut tai suljettu: odotetaan tauko, ettei lukija saa kahta pyyntöä heti peräkkäin.
       const odota = odotettava('kirje');
       if (odota > 0) { window.clearTimeout(jatko); jatko = window.setTimeout(trigger, odota + 50); return; }
@@ -998,31 +1009,39 @@ export default function NewsletterPopup({
       // Kävijä kirjoittaa tai toinen ikkuna on auki (esim. alaosan yhteydenotto): ei avata tällä sivulla lainkaan. Ennen ikkuna
       // aukesi lomakkeen päälle ja vei kirjoituskohdan (Sivustovahti 24.12.2026). Seuraavalla sivulla ikkuna voi taas aueta.
       if (visitorBusy()) return;
+      merkitsePyynto('kirje');
       try { sessionStorage.setItem(sessionShownKey, '1'); } catch { /* private mode */ }
       setStatus('visible');
       trackView();
     };
-
-    const timer =
-      delaySeconds > 0 ? window.setTimeout(trigger, delaySeconds * 1000) : 0;
+    /** Avataan vasta, kun rauha on ohi ja kävijä on lukenut: toinen sivu tai 75 % jutusta. */
+    const kokeile = () => {
+      if (!rauha) return;
+      if (lukuehto ? (sivuja >= 2 && viipynyt) || (luettu && onJuttu(location.pathname)) : viipynyt || luettu) trigger();
+    };
+    const lopetaRauha = kunRauhaOhi(() => { rauha = true; kokeile(); });
+    const timer = lukuehto || delaySeconds > 0
+      ? window.setTimeout(() => { viipynyt = true; kokeile(); }, lukuehto ? SIVULLA_MS : delaySeconds * 1000) : 0;
 
     const onScroll = () => {
-      if (scrollPercent <= 0) return;
+      // Vieritysehto alkaa vasta evästevalinnasta (sääntö 148 a).
+      if (scrollPercent <= 0 || luettu || !valintaTehty()) return;
       const total = document.documentElement.scrollHeight - window.innerHeight;
       if (total <= 0) return;
       const pct = (window.scrollY / total) * 100;
-      if (pct >= scrollPercent) trigger();
+      if (pct >= scrollPercent) { luettu = true; kokeile(); }
     };
     // Vain lukijan oma vieritys lasketaan, ei linkin hyppyä sivun osioon.
     const lopetaVieritys = scrollPercent > 0 ? seuraaOmaaVieritysta(onScroll) : undefined;
 
     return () => {
-      cookieObserver.disconnect();
+      asetaKirjeVuoro(null);
+      lopetaRauha();
       if (timer) window.clearTimeout(timer);
       window.clearTimeout(jatko);
       lopetaVieritys?.();
     };
-  }, [location.pathname, privacyHref, storageKey, sessionShownKey, defaultOpen, delaySeconds, scrollPercent]);
+  }, [location.pathname, privacyHref, storageKey, sessionShownKey, defaultOpen, delaySeconds, scrollPercent, lukuehto]);
 
   // Kohdistus ikkunaan sen avautuessa ja takaisin sen sulkeutuessa. Kohde on ikkuna eikä sähköpostikenttä: kenttä avaisi puhelimen
   // näppäimistön ja kirjaisi nl_startin, vaikka lukija ei ole tehnyt mitään.
@@ -1068,7 +1087,8 @@ export default function NewsletterPopup({
   }, [status]);
 
   const dismiss = () => {
-    writeStored(storageKey, { ...(readStored(storageKey) || {}), dismissed: Date.now() });
+    const ennen = readStored(storageKey);
+    writeStored(storageKey, { ...(ennen ?? {}), dismissed: Date.now(), kerrat: (ennen?.kerrat ?? (ennen?.dismissed ? 1 : 0)) + 1 });
     setStatus('hidden');
     track('nl_dismiss', funnelData);
   };
