@@ -1247,7 +1247,7 @@ export default function NewsletterPopup({
               <label className="lvk-lupa">
                 <input type="checkbox" checked={consented} onChange={(e) => setConsented(e.target.checked)} required disabled={status === 'loading'} />
                 <span>
-                  {D.consent}{gap}{K.unsubscribe}{' '}
+                  {D.consent.replace(/(\d) (?=\S)/g, '$1\u00a0').replace(/(\d)(?=[周岁歳세])/g, '$1\u2060')}{gap}{K.unsubscribe}{' '}
                   <a href={withSlash(localizedPrivacyHref(privacyHref, location.pathname))} target="_blank" rel="noopener" onClick={(e) => e.stopPropagation()}>{D.privacy}</a>
                 </span>
               </label>
