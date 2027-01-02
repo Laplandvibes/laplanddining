@@ -31,3 +31,4 @@ output/
 
 # Rakennus kirjoittaa ravintoloiden tekstit tänne (scripts/ravintolat-html.mjs)
 scripts/.sivutekstit/
+.env

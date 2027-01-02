@@ -1,4 +1,5 @@
 import UutiskirjeKortti from '../shared/uutiskirje/UutiskirjeKortti';
+import { SUPABASE_URL, SUPABASE_ANON_KEY } from '../lib/supabase';
 import { useLocale } from '../i18n/useLocale';
 import { trackNewsletterSignup } from '../lib/analytics';
 
@@ -22,8 +23,6 @@ const JOHDANTO = {
   sv: 'Fjällrestauranger och små kaféer i byarna, med röding och ren på tallriken. Jag berättar var du ska äta, var du behöver boka bord i god tid och vilka ställen som överraskar.',
 };
 
-const SUPABASE_URL = import.meta.env.VITE_SUPABASE_URL as string;
-const SUPABASE_ANON_KEY = import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY as string;
 
 export default function Newsletter() {
   const { locale: lang } = useLocale();

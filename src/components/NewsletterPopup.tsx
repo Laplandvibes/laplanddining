@@ -1,10 +1,9 @@
 import SharedNewsletterPopup from '../shared/NewsletterPopup';
+import { SUPABASE_URL, SUPABASE_ANON_KEY } from '../lib/supabase';
 // Teksti ja ulkoasu ovat verkoston yhteiset (23.12.2026). Ei lupauksia hälytyksistä eikä lähetystahdista (9.8.2026).
 import { trackNewsletterSignup } from '../lib/analytics';
 import { useLocale } from '../i18n/useLocale'
 
-const SUPABASE_URL = import.meta.env.VITE_SUPABASE_URL as string | undefined;
-const SUPABASE_ANON_KEY = import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY as string | undefined;
 
 // Founder popup (2026-08-09): the old site-specific copy promised a monthly
 // restaurant pick the consumer newsletter has never kept (0 sends). Do not

@@ -219,7 +219,7 @@ export default function UutiskirjeKortti({ siteId, lang, supabaseUrl, supabaseAn
             </div>
             <label className="lvuk-suostumus">
               <input type="checkbox" required checked={consented} onChange={(e) => setConsented(e.target.checked)} />
-              <span>{t.consent}{' '}<a href={tietosuojaPolku(privacyHref, kieli)} target="_blank" rel="noopener">{t.privacy}</a></span>
+              <span>{t.consent.replace(/(\d) (?=\S)/g, '$1\u00a0').replace(/(\d)(?=[周岁歳세])/g, '$1\u2060')}{' '}<a href={tietosuojaPolku(privacyHref, kieli)} target="_blank" rel="noopener">{t.privacy}</a></span>
             </label>
             <button type="submit" disabled={tila === 'loading'} className="lvuk-nappi">
               {tila === 'loading' && <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-6.219-8.56" /></svg>}
